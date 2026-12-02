@@ -51,6 +51,5 @@
   {"topic": "Spread.textFrames", "file": "community-types/indesign/spread/text-frames.md", "summary": "Open when looking up Spread.textFrames in Shared Adobe platform.", "keywords": ["Spread.textFrames"]},
   {"topic": "Spread.timingSettings", "file": "community-types/indesign/spread/timing-settings.md", "summary": "Open when looking up Spread.timingSettings in Shared Adobe platform.", "keywords": ["Spread.timingSettings"]},
   {"topic": "Spread.transform", "file": "community-types/indesign/spread/transform.md", "summary": "Open when looking up Spread.transform in Shared Adobe platform.", "keywords": ["Spread.transform"]},
-  {"topic": "Spread.transformValuesOf", "file": "community-types/indesign/spread/transform-values-of.md", "summary": "Open when looking up Spread.transformValuesOf in Shared Adobe platform.", "keywords": ["Spread.transformValuesOf"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Spread.transformValuesOf", "file": "community-types/indesign/spread/transform-values-of.md", "summary": "Open when looking up Spread.transformValuesOf in Shared Adobe platform.", "keywords": ["Spread.transformValuesOf"]}
 ]}

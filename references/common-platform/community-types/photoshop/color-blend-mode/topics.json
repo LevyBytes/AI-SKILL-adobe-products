@@ -28,6 +28,5 @@
   {"topic": "ColorBlendMode.SCREEN", "file": "community-types/photoshop/color-blend-mode/screen.md", "summary": "Open when looking up ColorBlendMode.SCREEN in Shared Adobe platform.", "keywords": ["ColorBlendMode.SCREEN"]},
   {"topic": "ColorBlendMode.SOFTLIGHT", "file": "community-types/photoshop/color-blend-mode/softlight.md", "summary": "Open when looking up ColorBlendMode.SOFTLIGHT in Shared Adobe platform.", "keywords": ["ColorBlendMode.SOFTLIGHT"]},
   {"topic": "ColorBlendMode.SUBTRACT", "file": "community-types/photoshop/color-blend-mode/subtract.md", "summary": "Open when looking up ColorBlendMode.SUBTRACT in Shared Adobe platform.", "keywords": ["ColorBlendMode.SUBTRACT"]},
-  {"topic": "ColorBlendMode.VIVIDLIGHT", "file": "community-types/photoshop/color-blend-mode/vividlight.md", "summary": "Open when looking up ColorBlendMode.VIVIDLIGHT in Shared Adobe platform.", "keywords": ["ColorBlendMode.VIVIDLIGHT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ColorBlendMode.VIVIDLIGHT", "file": "community-types/photoshop/color-blend-mode/vividlight.md", "summary": "Open when looking up ColorBlendMode.VIVIDLIGHT in Shared Adobe platform.", "keywords": ["ColorBlendMode.VIVIDLIGHT"]}
 ]}

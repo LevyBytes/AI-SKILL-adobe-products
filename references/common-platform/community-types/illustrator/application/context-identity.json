@@ -14,6 +14,5 @@
   {"topic": "Application.isUserSharingAppUsageData", "file": "community-types/illustrator/application/is-user-sharing-app-usage-data.md", "summary": "Open when looking up Application.isUserSharingAppUsageData in Shared Adobe platform.", "keywords": ["Application.isUserSharingAppUsageData"]},
   {"topic": "Application.getCCXUserJSONData", "file": "community-types/illustrator/application/get-ccx-user-json-data.md", "summary": "Open when looking up Application.getCCXUserJSONData in Shared Adobe platform.", "keywords": ["Application.getCCXUserJSONData"]},
   {"topic": "Application.getHelloJSONData", "file": "community-types/illustrator/application/get-hello-json-data.md", "summary": "Open when looking up Application.getHelloJSONData in Shared Adobe platform.", "keywords": ["Application.getHelloJSONData"]},
-  {"topic": "Application.preferences", "file": "community-types/illustrator/application/preferences.md", "summary": "Open when looking up Application.preferences in Shared Adobe platform.", "keywords": ["Application.preferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.preferences", "file": "community-types/illustrator/application/preferences.md", "summary": "Open when looking up Application.preferences in Shared Adobe platform.", "keywords": ["Application.preferences"]}
 ]}

@@ -68,6 +68,5 @@
   {"topic": "Application.typeIDToStringID", "file": "community-types/photoshop/application/type-id-to-string-id.md", "summary": "Open when looking up Application.typeIDToStringID in Shared Adobe platform.", "keywords": ["Application.typeIDToStringID"]},
   {"topic": "Application.updateProgress", "file": "community-types/photoshop/application/update-progress.md", "summary": "Open when looking up Application.updateProgress in Shared Adobe platform.", "keywords": ["Application.updateProgress"]},
   {"topic": "Application.version", "file": "community-types/photoshop/application/version.md", "summary": "Open when looking up Application.version in Shared Adobe platform.", "keywords": ["Application.version"]},
-  {"topic": "Application.windowsFileTypes", "file": "community-types/photoshop/application/windows-file-types.md", "summary": "Open when looking up Application.windowsFileTypes in Shared Adobe platform.", "keywords": ["Application.windowsFileTypes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.windowsFileTypes", "file": "community-types/photoshop/application/windows-file-types.md", "summary": "Open when looking up Application.windowsFileTypes in Shared Adobe platform.", "keywords": ["Application.windowsFileTypes"]}
 ]}

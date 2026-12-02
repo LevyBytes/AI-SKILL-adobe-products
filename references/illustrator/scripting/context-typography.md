@@ -21,8 +21,8 @@ Open when selecting an exact reference: [Topic catalog](context-typography.json)
 - Open when looking up Style run alignment type in Illustrator [Style run alignment type references](style-run-alignment-type/reference-index.md).
 - Open when looking up Tab stop alignment in Illustrator [Tab stop alignment references](tab-stop-alignment/reference-index.md).
 - Open when looking up Tab stop info example in Illustrator [Tab stop info example references](tab-stop-info-example/reference-index.md).
-- Open when looking up TabStopInfo in Illustrator [TabStopInfo](tab-stop-info.md).
-- Open when looking up TabStopInfo in Illustrator [TabStopInfo references](tab-stop-info/reference-index.md).
+- Open when looking up TabStopInfo in Illustrator: Describes a ParagraphAttributes tab stop, including its alignment, position, and related details [TabStopInfo](tab-stop-info.md).
+- Open when choosing among the 5 TabStopInfo members in Illustrator, such as TabStopInfo.alignment, TabStopInfo.decimalCharacter and TabStopInfo.leader [TabStopInfo references](tab-stop-info/reference-index.md).
 - Open when looking up Text antialias in Illustrator [Text antialias references](text-antialias/reference-index.md).
 - Open when looking up Text orientation in Illustrator [Text orientation references](text-orientation/reference-index.md).
 - Open when looking up Wari chu justification type in Illustrator [Wari chu justification type references](wari-chu-justification-type/reference-index.md).

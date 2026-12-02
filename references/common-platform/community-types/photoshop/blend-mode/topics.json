@@ -27,6 +27,5 @@
   {"topic": "BlendMode.SCREEN", "file": "community-types/photoshop/blend-mode/screen.md", "summary": "Open when looking up BlendMode.SCREEN in Shared Adobe platform.", "keywords": ["BlendMode.SCREEN"]},
   {"topic": "BlendMode.SOFTLIGHT", "file": "community-types/photoshop/blend-mode/softlight.md", "summary": "Open when looking up BlendMode.SOFTLIGHT in Shared Adobe platform.", "keywords": ["BlendMode.SOFTLIGHT"]},
   {"topic": "BlendMode.SUBTRACT", "file": "community-types/photoshop/blend-mode/subtract.md", "summary": "Open when looking up BlendMode.SUBTRACT in Shared Adobe platform.", "keywords": ["BlendMode.SUBTRACT"]},
-  {"topic": "BlendMode.VIVIDLIGHT", "file": "community-types/photoshop/blend-mode/vividlight.md", "summary": "Open when looking up BlendMode.VIVIDLIGHT in Shared Adobe platform.", "keywords": ["BlendMode.VIVIDLIGHT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BlendMode.VIVIDLIGHT", "file": "community-types/photoshop/blend-mode/vividlight.md", "summary": "Open when looking up BlendMode.VIVIDLIGHT in Shared Adobe platform.", "keywords": ["BlendMode.VIVIDLIGHT"]}
 ]}

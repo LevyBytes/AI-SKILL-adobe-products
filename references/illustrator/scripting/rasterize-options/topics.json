@@ -8,6 +8,5 @@
   {"topic": "RasterizeOptions.includeLayers", "file": "scripting/rasterize-options/include-layers.md", "summary": "Open when looking up RasterizeOptions.includeLayers in Illustrator.", "keywords": ["RasterizeOptions.includeLayers"]},
   {"topic": "RasterizeOptions.padding", "file": "scripting/rasterize-options/padding.md", "summary": "Open when looking up RasterizeOptions.padding in Illustrator.", "keywords": ["RasterizeOptions.padding"]},
   {"topic": "RasterizeOptions.resolution", "file": "scripting/rasterize-options/resolution.md", "summary": "Open when looking up RasterizeOptions.resolution in Illustrator.", "keywords": ["RasterizeOptions.resolution"]},
-  {"topic": "RasterizeOptions.transparency", "file": "scripting/rasterize-options/transparency.md", "summary": "Open when looking up RasterizeOptions.transparency in Illustrator.", "keywords": ["RasterizeOptions.transparency"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RasterizeOptions.transparency", "file": "scripting/rasterize-options/transparency.md", "summary": "Open when looking up RasterizeOptions.transparency in Illustrator.", "keywords": ["RasterizeOptions.transparency"]}
 ]}

@@ -21,6 +21,5 @@
   {"topic": "Host application API and object model", "file": "uxp/context-host-api.md", "summary": "Open when working with host application api and object model in InDesign - UXP plugins and APIs.", "keywords": ["Host application API and object model"]},
   {"topic": "InDesign text, search and writing systems", "file": "uxp/context-indesign-text.md", "summary": "Open when working with indesign text, search and writing systems in InDesign - UXP plugins and APIs.", "keywords": ["InDesign text, search and writing systems"]},
   {"topic": "InDesign document changes and XML", "file": "uxp/context-indesign-documents.md", "summary": "Open when working with indesign document changes and xml in InDesign - UXP plugins and APIs.", "keywords": ["InDesign document changes and XML"]},
-  {"topic": "Developer community", "file": "uxp/context-community.md", "summary": "Open when working with developer community in InDesign - UXP plugins and APIs.", "keywords": ["Developer community"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Developer community", "file": "uxp/context-community.md", "summary": "Open when working with developer community in InDesign - UXP plugins and APIs.", "keywords": ["Developer community"]}
 ]}

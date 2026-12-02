@@ -17,6 +17,5 @@
   {"topic": "Lists, numbering and drop caps", "file": "community-types/indesign/paragraph-style/context-lists-and-drop-caps.md", "summary": "Open when checking lists, numbering and drop caps in Shared Adobe platform - ParagraphStyle.", "keywords": ["Lists, numbering and drop caps"]},
   {"topic": "Apply and manage styles", "file": "community-types/indesign/paragraph-style/context-style-application.md", "summary": "Open when checking apply and manage styles in Shared Adobe platform - ParagraphStyle.", "keywords": ["Apply and manage styles"]},
   {"topic": "Fill, stroke and transparency", "file": "community-types/indesign/paragraph-style/context-fill-and-stroke.md", "summary": "Open when checking fill, stroke and transparency in Shared Adobe platform - ParagraphStyle.", "keywords": ["Fill, stroke and transparency"]},
-  {"topic": "Events and listeners", "file": "community-types/indesign/paragraph-style/context-event-delivery.md", "summary": "Open when checking events and listeners in Shared Adobe platform - ParagraphStyle.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "community-types/indesign/paragraph-style/context-event-delivery.md", "summary": "Open when checking events and listeners in Shared Adobe platform - ParagraphStyle.", "keywords": ["Events and listeners"]}
 ]}

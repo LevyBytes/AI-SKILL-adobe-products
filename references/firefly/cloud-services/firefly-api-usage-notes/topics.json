@@ -8,6 +8,5 @@
   {"topic": "Supported aspect ratios", "file": "cloud-services/firefly-api-usage-notes/supported-aspect-ratios.md", "summary": "Open when looking up Supported aspect ratios in Firefly.", "keywords": ["Supported aspect ratios"]},
   {"topic": "Supported storage domains", "file": "cloud-services/firefly-api-usage-notes/supported-storage-domains.md", "summary": "Open when looking up Supported storage domains in Firefly.", "keywords": ["Supported storage domains"]},
   {"topic": "What to do if you run into issues", "file": "cloud-services/firefly-api-usage-notes/what-to-do-if-you-run-into-issues.md", "summary": "Open when looking up What to do if you run into issues in Firefly.", "keywords": ["What to do if you run into issues"]},
-  {"topic": "Why do API rate limits exist?", "file": "cloud-services/firefly-api-usage-notes/why-do-api-rate-limits-exist.md", "summary": "Open when looking up Why do API rate limits exist? in Firefly.", "keywords": ["Why do API rate limits exist?"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Why do API rate limits exist?", "file": "cloud-services/firefly-api-usage-notes/why-do-api-rate-limits-exist.md", "summary": "Open when looking up Why do API rate limits exist? in Firefly.", "keywords": ["Why do API rate limits exist?"]}
 ]}

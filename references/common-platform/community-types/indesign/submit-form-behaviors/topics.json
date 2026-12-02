@@ -7,6 +7,5 @@
   {"topic": "SubmitFormBehaviors.IndexSignature", "file": "community-types/indesign/submit-form-behaviors/index-signature.md", "summary": "Open when looking up SubmitFormBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["SubmitFormBehaviors.IndexSignature"]},
   {"topic": "SubmitFormBehaviors.itemByRange", "file": "community-types/indesign/submit-form-behaviors/item-by-range.md", "summary": "Open when looking up SubmitFormBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["SubmitFormBehaviors.itemByRange"]},
   {"topic": "SubmitFormBehaviors.length", "file": "community-types/indesign/submit-form-behaviors/length.md", "summary": "Open when looking up SubmitFormBehaviors.length in Shared Adobe platform.", "keywords": ["SubmitFormBehaviors.length"]},
-  {"topic": "SubmitFormBehaviors.toSource", "file": "community-types/indesign/submit-form-behaviors/to-source.md", "summary": "Open when looking up SubmitFormBehaviors.toSource in Shared Adobe platform.", "keywords": ["SubmitFormBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SubmitFormBehaviors.toSource", "file": "community-types/indesign/submit-form-behaviors/to-source.md", "summary": "Open when looking up SubmitFormBehaviors.toSource in Shared Adobe platform.", "keywords": ["SubmitFormBehaviors.toSource"]}
 ]}

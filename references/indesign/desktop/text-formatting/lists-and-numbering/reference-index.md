@@ -1,18 +1,18 @@
 # InDesign - Lists and numbering
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add or change bullet characters in InDesign. [Add or change bullet characters](add-or-change-bullet-characters.md).
-- Open when looking up Add or change bullet characters in InDesign. [Add or change bullet characters references](add-or-change-bullet-characters/reference-index.md).
-- Open when looking up Change numbered list options in InDesign. [Change numbered list options](change-numbered-list-options.md).
-- Open when looking up Change numbered list options in InDesign. [Change numbered list options references](change-numbered-list-options/reference-index.md).
-- Open when looking up Create a running list with paragraph styles in InDesign. [Create a running list with paragraph styles](create-a-running-list-with-paragraph-styles.md).
-- Open when looking up Create a running list with paragraph styles in InDesign. [Create a running list with paragraph styles references](create-a-running-list-with-paragraph-styles/reference-index.md).
-- Open when looking up Create bulleted and numbered lists in InDesign. [Create bulleted and numbered lists](create-bulleted-and-numbered-lists.md).
-- Open when looking up Create bulleted and numbered lists in InDesign. [Create bulleted and numbered lists references](create-bulleted-and-numbered-lists/reference-index.md).
-- Open when looking up Create multi-level lists in InDesign. [Create multi-level lists](create-multi-level-lists.md).
-- Open when looking up Create multi-level lists in InDesign. [Create multi-level lists references](create-multi-level-lists/reference-index.md).
+- Open when looking up Add or change bullet characters in InDesign: In Adobe InDesign, bullet characters can be added, replaced, or removed so lists keep the intended appearance and stay consistently formatted across documents. [Add or change bullet characters](add-or-change-bullet-characters.md).
+- Open when choosing among the Add or change bullet characters topics in InDesign: Add a bullet character, Change a bullet character and Remove a bullet character. [Add or change bullet characters references](add-or-change-bullet-characters/reference-index.md).
+- Open when looking up Change numbered list options in InDesign: In Adobe InDesign, numbered-list behavior can be managed by changing number styles, editing formatting expressions, and controlling the way numbering continues. [Change numbered list options](change-numbered-list-options.md).
+- Open when choosing among the Change numbered list options topics in InDesign: Control numbering flow and Customize numbering styles. [Change numbered list options references](change-numbered-list-options/reference-index.md).
+- Open when looking up Create a running list with paragraph styles in InDesign: In Adobe InDesign, paragraph styles can create running lists that keep bullets or numbers consistent across content, stories, or documents. [Create a running list with paragraph styles](create-a-running-list-with-paragraph-styles.md).
+- Open when choosing among the Create a running list with paragraph styles topics in InDesign: Apply style to the content, Create the paragraph list and Define the list. [Create a running list with paragraph styles references](create-a-running-list-with-paragraph-styles/reference-index.md).
+- Open when looking up Create bulleted and numbered lists in InDesign: In Adobe InDesign, automatic list formatting can add bullets or sequential numbering to paragraphs. [Create bulleted and numbered lists](create-bulleted-and-numbered-lists.md).
+- Open when choosing among the 6 Create bulleted and numbered lists topics in InDesign, such as Convert list bullets, numbers, or both to text, Create a list and Create nested lists. [Create bulleted and numbered lists references](create-bulleted-and-numbered-lists/reference-index.md).
+- Open when looking up Create multi-level lists in InDesign: Learn to build multi-level lists in Adobe InDesign with paragraph styles that express hierarchy through numbering and indentation. [Create multi-level lists](create-multi-level-lists.md).
+- Open when choosing among the 5 Create multi-level lists topics in InDesign, such as Adjust indentation, Control numbering behavior and Create paragraph styles for each level. [Create multi-level lists references](create-multi-level-lists/reference-index.md).
 - Open when looking up Create running captions for figures and tables in InDesign. [Create running captions for figures and tables](create-running-captions-for-figures-and-tables.md).
-- Open when looking up Define and manage list options in InDesign. [Define and manage list options](define-and-manage-list-options.md).
-- Open when looking up Define and manage list options in InDesign. [Define and manage list options references](define-and-manage-list-options/reference-index.md).
-- Open when looking up Restart or continue numbered lists in InDesign. [Restart or continue numbered lists](restart-or-continue-numbered-lists.md).
-- Open when looking up Restart or continue numbered lists in InDesign. [Restart or continue numbered lists references](restart-or-continue-numbered-lists/reference-index.md).
+- Open when looking up Define and manage list options in InDesign: In Adobe InDesign, defined numbered lists help keep numbering steady across stories, pages, and book documents. [Define and manage list options](define-and-manage-list-options.md).
+- Open when choosing among the Define and manage list options topics in InDesign: Define a list, Delete a defined list and Edit a defined list. [Define and manage list options references](define-and-manage-list-options/reference-index.md).
+- Open when looking up Restart or continue numbered lists in InDesign: Adobe InDesign lets you restart or continue numbered lists, including numbering that spans stories and book documents. [Restart or continue numbered lists](restart-or-continue-numbered-lists.md).
+- Open when choosing among the 4 Restart or continue numbered lists topics in InDesign, such as Continue numbered list and Number a list from a previous or current document. [Restart or continue numbered lists references](restart-or-continue-numbered-lists/reference-index.md).

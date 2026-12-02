@@ -5,6 +5,5 @@
   {"topic": "PRESERVE_EXISTING", "file": "document-model/layout-rule-options/preserveexisting.md", "summary": "Open when looking up PRESERVE_EXISTING in InDesign.", "keywords": ["PRESERVE_EXISTING"]},
   {"topic": "RECENTER", "file": "document-model/layout-rule-options/recenter.md", "summary": "Open when looking up RECENTER in InDesign.", "keywords": ["RECENTER"]},
   {"topic": "SCALE", "file": "document-model/layout-rule-options/scale.md", "summary": "Open when looking up SCALE in InDesign.", "keywords": ["SCALE"]},
-  {"topic": "USE_MASTER", "file": "document-model/layout-rule-options/usemaster.md", "summary": "Open when looking up USE_MASTER in InDesign.", "keywords": ["USE_MASTER"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "USE_MASTER", "file": "document-model/layout-rule-options/usemaster.md", "summary": "Open when looking up USE_MASTER in InDesign.", "keywords": ["USE_MASTER"]}
 ]}

@@ -10,6 +10,5 @@
   {"topic": "Document.rgbProfileList", "file": "community-types/indesign/document/rgb-profile-list.md", "summary": "Open when looking up Document.rgbProfileList in Shared Adobe platform.", "keywords": ["Document.rgbProfileList"]},
   {"topic": "Document.solidColorIntent", "file": "community-types/indesign/document/solid-color-intent.md", "summary": "Open when looking up Document.solidColorIntent in Shared Adobe platform.", "keywords": ["Document.solidColorIntent"]},
   {"topic": "Document.transparencyPreferences", "file": "community-types/indesign/document/transparency-preferences.md", "summary": "Open when looking up Document.transparencyPreferences in Shared Adobe platform.", "keywords": ["Document.transparencyPreferences"]},
-  {"topic": "Document.trapPresets", "file": "community-types/indesign/document/trap-presets.md", "summary": "Open when looking up Document.trapPresets in Shared Adobe platform.", "keywords": ["Document.trapPresets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.trapPresets", "file": "community-types/indesign/document/trap-presets.md", "summary": "Open when looking up Document.trapPresets in Shared Adobe platform.", "keywords": ["Document.trapPresets"]}
 ]}

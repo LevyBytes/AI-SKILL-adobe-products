@@ -7,6 +7,5 @@
   {"topic": "Server Connection", "file": "plugin-samples/websocket-example/server-connection.md", "summary": "Open when looking up Server Connection in Photoshop.", "keywords": ["Server Connection"]},
   {"topic": "Server Status", "file": "plugin-samples/websocket-example/server-status.md", "summary": "Open when looking up Server Status in Photoshop.", "keywords": ["Server Status"]},
   {"topic": "Start the Node Websocket Server", "file": "plugin-samples/websocket-example/start-the-node-websocket-server.md", "summary": "Open when looking up Start the Node Websocket Server in Photoshop.", "keywords": ["Start the Node Websocket Server"]},
-  {"topic": "Using the plugin", "file": "plugin-samples/websocket-example/using-the-plugin.md", "summary": "Open when looking up Using the plugin in Photoshop.", "keywords": ["Using the plugin"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Using the plugin", "file": "plugin-samples/websocket-example/using-the-plugin.md", "summary": "Open when looking up Using the plugin in Photoshop.", "keywords": ["Using the plugin"]}
 ]}

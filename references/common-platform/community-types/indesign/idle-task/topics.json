@@ -7,6 +7,5 @@
   {"topic": "IdleTask.ON_IDLE", "file": "community-types/indesign/idle-task/onidle.md", "summary": "Open when looking up IdleTask.ON_IDLE in Shared Adobe platform.", "keywords": ["IdleTask.ON_IDLE"]},
   {"topic": "IdleTask.properties", "file": "community-types/indesign/idle-task/properties.md", "summary": "Open when looking up IdleTask.properties in Shared Adobe platform.", "keywords": ["IdleTask.properties"]},
   {"topic": "IdleTask.remove", "file": "community-types/indesign/idle-task/remove.md", "summary": "Open when looking up IdleTask.remove in Shared Adobe platform.", "keywords": ["IdleTask.remove"]},
-  {"topic": "IdleTask.sleep", "file": "community-types/indesign/idle-task/sleep.md", "summary": "Open when looking up IdleTask.sleep in Shared Adobe platform.", "keywords": ["IdleTask.sleep"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "IdleTask.sleep", "file": "community-types/indesign/idle-task/sleep.md", "summary": "Open when looking up IdleTask.sleep in Shared Adobe platform.", "keywords": ["IdleTask.sleep"]}
 ]}

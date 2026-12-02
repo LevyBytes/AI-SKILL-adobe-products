@@ -20,10 +20,7 @@ metadata:
 - Open when the task concerns Media Encoder workflows, APIs or integrations. [Media Encoder](references/media-encoder/INDEX.md).
 - Open when the task concerns Photoshop workflows, APIs or integrations. [Photoshop](references/photoshop/INDEX.md).
 - Open when the task concerns Premiere Pro workflows, APIs or integrations. [Premiere Pro](references/premiere-pro/INDEX.md).
-
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
+- Open when the task spans several Adobe products or names none. [Reference index](references/INDEX.md).
 
 # Context For Open Source
 

@@ -7,6 +7,5 @@
   {"topic": "EnablingGroups.IndexSignature", "file": "community-types/indesign/enabling-groups/index-signature.md", "summary": "Open when looking up EnablingGroups.IndexSignature in Shared Adobe platform.", "keywords": ["EnablingGroups.IndexSignature"]},
   {"topic": "EnablingGroups.itemByRange", "file": "community-types/indesign/enabling-groups/item-by-range.md", "summary": "Open when looking up EnablingGroups.itemByRange in Shared Adobe platform.", "keywords": ["EnablingGroups.itemByRange"]},
   {"topic": "EnablingGroups.length", "file": "community-types/indesign/enabling-groups/length.md", "summary": "Open when looking up EnablingGroups.length in Shared Adobe platform.", "keywords": ["EnablingGroups.length"]},
-  {"topic": "EnablingGroups.toSource", "file": "community-types/indesign/enabling-groups/to-source.md", "summary": "Open when looking up EnablingGroups.toSource in Shared Adobe platform.", "keywords": ["EnablingGroups.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EnablingGroups.toSource", "file": "community-types/indesign/enabling-groups/to-source.md", "summary": "Open when looking up EnablingGroups.toSource in Shared Adobe platform.", "keywords": ["EnablingGroups.toSource"]}
 ]}

@@ -17,6 +17,5 @@
   {"topic": "toSource", "file": "document-model/spell-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/spell-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "uncapitalizedSentenceColor", "file": "document-model/spell-preference/uncapitalized-sentence-color.md", "summary": "Open when looking up uncapitalizedSentenceColor in InDesign.", "keywords": ["uncapitalizedSentenceColor"]},
-  {"topic": "uncapitalizedWordColor", "file": "document-model/spell-preference/uncapitalized-word-color.md", "summary": "Open when looking up uncapitalizedWordColor in InDesign.", "keywords": ["uncapitalizedWordColor"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "uncapitalizedWordColor", "file": "document-model/spell-preference/uncapitalized-word-color.md", "summary": "Open when looking up uncapitalizedWordColor in InDesign.", "keywords": ["uncapitalizedWordColor"]}
 ]}

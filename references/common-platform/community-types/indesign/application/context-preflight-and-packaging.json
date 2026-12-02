@@ -9,6 +9,5 @@
   {"topic": "Application.preflightOptions", "file": "community-types/indesign/application/preflight-options.md", "summary": "Open when looking up Application.preflightOptions in Shared Adobe platform.", "keywords": ["Application.preflightOptions"]},
   {"topic": "Application.preflightProcesses", "file": "community-types/indesign/application/preflight-processes.md", "summary": "Open when looking up Application.preflightProcesses in Shared Adobe platform.", "keywords": ["Application.preflightProcesses"]},
   {"topic": "Application.preflightProfiles", "file": "community-types/indesign/application/preflight-profiles.md", "summary": "Open when looking up Application.preflightProfiles in Shared Adobe platform.", "keywords": ["Application.preflightProfiles"]},
-  {"topic": "Application.preflightRules", "file": "community-types/indesign/application/preflight-rules.md", "summary": "Open when looking up Application.preflightRules in Shared Adobe platform.", "keywords": ["Application.preflightRules"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.preflightRules", "file": "community-types/indesign/application/preflight-rules.md", "summary": "Open when looking up Application.preflightRules in Shared Adobe platform.", "keywords": ["Application.preflightRules"]}
 ]}

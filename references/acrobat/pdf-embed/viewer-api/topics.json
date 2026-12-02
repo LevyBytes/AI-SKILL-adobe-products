@@ -25,6 +25,5 @@
   {"topic": "setZoomLevel", "file": "pdf-embed/viewer-api/set-zoom-level.md", "summary": "Open when looking up setZoomLevel in Acrobat.", "keywords": ["setZoomLevel"]},
   {"topic": "Zoom APIs", "file": "pdf-embed/viewer-api/zoom-apis.md", "summary": "Open when looking up Zoom APIs in Acrobat.", "keywords": ["Zoom APIs"]},
   {"topic": "zoomIn", "file": "pdf-embed/viewer-api/zoom-in.md", "summary": "Open when looking up zoomIn in Acrobat.", "keywords": ["zoomIn"]},
-  {"topic": "zoomOut", "file": "pdf-embed/viewer-api/zoom-out.md", "summary": "Open when looking up zoomOut in Acrobat.", "keywords": ["zoomOut"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "zoomOut", "file": "pdf-embed/viewer-api/zoom-out.md", "summary": "Open when looking up zoomOut in Acrobat.", "keywords": ["zoomOut"]}
 ]}

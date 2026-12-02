@@ -7,6 +7,5 @@
   {"topic": "CharacterStyle.previewColor", "file": "community-types/indesign/character-style/preview-color.md", "summary": "Open when looking up CharacterStyle.previewColor in Shared Adobe platform.", "keywords": ["CharacterStyle.previewColor"]},
   {"topic": "CharacterStyle.splitDocument", "file": "community-types/indesign/character-style/split-document.md", "summary": "Open when looking up CharacterStyle.splitDocument in Shared Adobe platform.", "keywords": ["CharacterStyle.splitDocument"]},
   {"topic": "CharacterStyle.styleExportTagMaps", "file": "community-types/indesign/character-style/style-export-tag-maps.md", "summary": "Open when looking up CharacterStyle.styleExportTagMaps in Shared Adobe platform.", "keywords": ["CharacterStyle.styleExportTagMaps"]},
-  {"topic": "CharacterStyle.styleUniqueId", "file": "community-types/indesign/character-style/style-unique-id.md", "summary": "Open when looking up CharacterStyle.styleUniqueId in Shared Adobe platform.", "keywords": ["CharacterStyle.styleUniqueId"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.styleUniqueId", "file": "community-types/indesign/character-style/style-unique-id.md", "summary": "Open when looking up CharacterStyle.styleUniqueId in Shared Adobe platform.", "keywords": ["CharacterStyle.styleUniqueId"]}
 ]}

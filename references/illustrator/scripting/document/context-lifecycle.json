@@ -11,6 +11,5 @@
   {"topic": "Document.path", "file": "scripting/document/path.md", "summary": "Open when looking up Document.path in Illustrator.", "keywords": ["Document.path"]},
   {"topic": "Document.saved", "file": "scripting/document/saved.md", "summary": "Open when looking up Document.saved in Illustrator.", "keywords": ["Document.saved"]},
   {"topic": "Document.stationery", "file": "scripting/document/stationery.md", "summary": "Open when looking up Document.stationery in Illustrator.", "keywords": ["Document.stationery"]},
-  {"topic": "Document.typename", "file": "scripting/document/typename.md", "summary": "Open when looking up Document.typename in Illustrator.", "keywords": ["Document.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.typename", "file": "scripting/document/typename.md", "summary": "Open when looking up Document.typename in Illustrator.", "keywords": ["Document.typename"]}
 ]}

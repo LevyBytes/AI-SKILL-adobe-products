@@ -7,6 +7,5 @@
   {"topic": "XMLTags.IndexSignature", "file": "community-types/indesign/xml-tags/index-signature.md", "summary": "Open when looking up XMLTags.IndexSignature in Shared Adobe platform.", "keywords": ["XMLTags.IndexSignature"]},
   {"topic": "XMLTags.itemByRange", "file": "community-types/indesign/xml-tags/item-by-range.md", "summary": "Open when looking up XMLTags.itemByRange in Shared Adobe platform.", "keywords": ["XMLTags.itemByRange"]},
   {"topic": "XMLTags.length", "file": "community-types/indesign/xml-tags/length.md", "summary": "Open when looking up XMLTags.length in Shared Adobe platform.", "keywords": ["XMLTags.length"]},
-  {"topic": "XMLTags.toSource", "file": "community-types/indesign/xml-tags/to-source.md", "summary": "Open when looking up XMLTags.toSource in Shared Adobe platform.", "keywords": ["XMLTags.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLTags.toSource", "file": "community-types/indesign/xml-tags/to-source.md", "summary": "Open when looking up XMLTags.toSource in Shared Adobe platform.", "keywords": ["XMLTags.toSource"]}
 ]}

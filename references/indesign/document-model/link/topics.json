@@ -56,6 +56,5 @@
   {"topic": "unembed", "file": "document-model/link/unembed.md", "summary": "Open when looking up unembed in InDesign.", "keywords": ["unembed"]},
   {"topic": "unlink", "file": "document-model/link/unlink.md", "summary": "Open when looking up unlink in InDesign.", "keywords": ["unlink"]},
   {"topic": "update", "file": "document-model/link/update.md", "summary": "Open when looking up update in InDesign.", "keywords": ["update"]},
-  {"topic": "versionState", "file": "document-model/link/version-state.md", "summary": "Open when looking up versionState in InDesign.", "keywords": ["versionState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "versionState", "file": "document-model/link/version-state.md", "summary": "Open when looking up versionState in InDesign.", "keywords": ["versionState"]}
 ]}

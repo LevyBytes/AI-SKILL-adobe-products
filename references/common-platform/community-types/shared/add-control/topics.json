@@ -16,6 +16,5 @@
   {"topic": "_AddControl slider", "file": "community-types/shared/add-control/slider.md", "summary": "Open when looking up _AddControl slider in Shared Adobe platform.", "keywords": ["_AddControl slider"]},
   {"topic": "_AddControl statictext", "file": "community-types/shared/add-control/statictext.md", "summary": "Open when looking up _AddControl statictext in Shared Adobe platform.", "keywords": ["_AddControl statictext"]},
   {"topic": "_AddControl tabbedpanel", "file": "community-types/shared/add-control/tabbedpanel.md", "summary": "Open when looking up _AddControl tabbedpanel in Shared Adobe platform.", "keywords": ["_AddControl tabbedpanel"]},
-  {"topic": "_AddControl treeview", "file": "community-types/shared/add-control/treeview.md", "summary": "Open when looking up _AddControl treeview in Shared Adobe platform.", "keywords": ["_AddControl treeview"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_AddControl treeview", "file": "community-types/shared/add-control/treeview.md", "summary": "Open when looking up _AddControl treeview in Shared Adobe platform.", "keywords": ["_AddControl treeview"]}
 ]}

@@ -5,6 +5,5 @@
   {"topic": "ParagraphStyle labels and metadata", "file": "community-types/indesign/paragraph-style/labels-and-metadata.md", "summary": "Open when looking up ParagraphStyle labels and metadata in Shared Adobe platform.", "keywords": ["ParagraphStyle labels and metadata"]},
   {"topic": "ParagraphStyle object lifecycle", "file": "community-types/indesign/paragraph-style/object-lifecycle.md", "summary": "Open when looking up ParagraphStyle object lifecycle in Shared Adobe platform.", "keywords": ["ParagraphStyle object lifecycle"]},
   {"topic": "ParagraphStyle object resolution", "file": "community-types/indesign/paragraph-style/object-resolution.md", "summary": "Open when looking up ParagraphStyle object resolution in Shared Adobe platform.", "keywords": ["ParagraphStyle object resolution"]},
-  {"topic": "ParagraphStyle.properties", "file": "community-types/indesign/paragraph-style/properties.md", "summary": "Open when looking up ParagraphStyle.properties in Shared Adobe platform.", "keywords": ["ParagraphStyle.properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.properties", "file": "community-types/indesign/paragraph-style/properties.md", "summary": "Open when looking up ParagraphStyle.properties in Shared Adobe platform.", "keywords": ["ParagraphStyle.properties"]}
 ]}

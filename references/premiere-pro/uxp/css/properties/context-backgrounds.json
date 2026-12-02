@@ -1,13 +1,12 @@
 {"schema_version": 1, "owner": "references/premiere-pro", "topics": [
   {"topic": "background", "file": "uxp/css/properties/background.md", "summary": "Open when looking up background in Premiere Pro.", "keywords": ["background"]},
   {"topic": "background-attachment", "file": "uxp/css/properties/background-attachment.md", "summary": "Open when looking up background-attachment in Premiere Pro.", "keywords": ["background-attachment"]},
-  {"topic": "background-color", "file": "uxp/css/properties/background-color.md", "summary": "Open when looking up background-color in Premiere Pro.", "keywords": ["background-color"]},
-  {"topic": "background-color references", "file": "uxp/css/properties/background-color/reference-index.md", "summary": "Open when looking up background-color in Premiere Pro.", "keywords": ["background-color references"]},
-  {"topic": "background-image", "file": "uxp/css/properties/background-image.md", "summary": "Open when looking up background-image in Premiere Pro.", "keywords": ["background-image"]},
-  {"topic": "background-image references", "file": "uxp/css/properties/background-image/reference-index.md", "summary": "Open when looking up background-image in Premiere Pro.", "keywords": ["background-image references"]},
+  {"topic": "background-color", "file": "uxp/css/properties/background-color.md", "summary": "Open when looking up background-color in Premiere Pro: Use this property to give an element a background color.", "keywords": ["background-color"]},
+  {"topic": "background-color references", "file": "uxp/css/properties/background-color/reference-index.md", "summary": "Open when choosing among the background-color topics in Premiere Pro: Quirks and Exceptions.", "keywords": ["background-color references"]},
+  {"topic": "background-image", "file": "uxp/css/properties/background-image.md", "summary": "Open when looking up background-image in Premiere Pro: Apply a background image with this property.", "keywords": ["background-image"]},
+  {"topic": "background-image references", "file": "uxp/css/properties/background-image/reference-index.md", "summary": "Open when choosing among the background-image topics in Premiere Pro: Quirks and Exceptions.", "keywords": ["background-image references"]},
   {"topic": "background-repeat", "file": "uxp/css/properties/background-repeat.md", "summary": "Open when looking up background-repeat in Premiere Pro.", "keywords": ["background-repeat"]},
   {"topic": "background-size", "file": "uxp/css/properties/background-size.md", "summary": "Open when looking up background-size in Premiere Pro.", "keywords": ["background-size"]},
-  {"topic": "opacity", "file": "uxp/css/properties/opacity.md", "summary": "Open when looking up opacity in Premiere Pro.", "keywords": ["opacity"]},
-  {"topic": "opacity references", "file": "uxp/css/properties/opacity/reference-index.md", "summary": "Open when looking up opacity in Premiere Pro.", "keywords": ["opacity references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "opacity", "file": "uxp/css/properties/opacity.md", "summary": "Open when looking up opacity in Premiere Pro: Since : UXP v2.0.", "keywords": ["opacity"]},
+  {"topic": "opacity references", "file": "uxp/css/properties/opacity/reference-index.md", "summary": "Open when choosing among the opacity topics in Premiere Pro: Quirks and Exceptions.", "keywords": ["opacity references"]}
 ]}

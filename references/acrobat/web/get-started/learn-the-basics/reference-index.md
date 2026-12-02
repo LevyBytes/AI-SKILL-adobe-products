@@ -1,13 +1,13 @@
 # Acrobat - Learn the basics
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Accessibility overview in Acrobat. [Accessibility overview](accessibility-overview.md).
-- Open when looking up Accessibility overview in Acrobat. [Accessibility overview references](accessibility-overview/reference-index.md).
-- Open when looking up Acrobat on the web overview in Acrobat. [Acrobat on the web overview](acrobat-on-the-web-overview.md).
-- Open when looking up Acrobat on the web overview in Acrobat. [Acrobat on the web overview references](acrobat-on-the-web-overview/reference-index.md).
-- Open when looking up Overview of Acrobat Express home in Acrobat. [Overview of Acrobat Express home](overview-of-acrobat-express-home.md).
-- Open when looking up Overview of Acrobat Express home in Acrobat. [Overview of Acrobat Express home references](overview-of-acrobat-express-home/reference-index.md).
-- Open when looking up Technical requirements in Acrobat. [Technical requirements](technical-requirements.md).
-- Open when looking up Technical requirements in Acrobat. [Technical requirements references](technical-requirements/reference-index.md).
-- Open when looking up Work faster with prompt bar in Acrobat Studio in Acrobat. [Work faster with prompt bar in Acrobat Studio](work-faster-with-prompt-bar-in-acrobat-studio.md).
-- Open when looking up Work faster with prompt bar in Acrobat Studio in Acrobat. [Work faster with prompt bar in Acrobat Studio references](work-faster-with-prompt-bar-in-acrobat-studio/reference-index.md).
+- Open when looking up Accessibility overview in Acrobat: Get to know the accessibility support that covers PDF documents and forms held in Adobe cloud storage. [Accessibility overview](accessibility-overview.md).
+- Open when choosing among the Accessibility overview topics in Acrobat: Features to support creating PDFs, Features to support reading PDFs and What is accessibility?. [Accessibility overview references](accessibility-overview/reference-index.md).
+- Open when looking up Acrobat on the web overview in Acrobat: Rely on the full set of PDF management tools in Acrobat on the web to build, modify, arrange, convert, combine, or e-sign documents from whatever device you happen to use. [Acrobat on the web overview](acrobat-on-the-web-overview.md).
+- Open when choosing among the 3 Acrobat on the web overview topics in Acrobat, such as Benefits of using Acrobat on the web and Drive effective meetings with AI Assistant. [Acrobat on the web overview references](acrobat-on-the-web-overview/reference-index.md).
+- Open when looking up Overview of Acrobat Express home in Acrobat: Get acquainted with Acrobat Express home, the single platform where document insights, sharing of information, and content creation all come together. [Overview of Acrobat Express home](overview-of-acrobat-express-home.md).
+- Open when choosing among the Overview of Acrobat Express home topics in Acrobat: Availability and access and Get started with Acrobat Express home. [Overview of Acrobat Express home references](overview-of-acrobat-express-home/reference-index.md).
+- Open when looking up Technical requirements in Acrobat: Find out the technical requirements for running Acrobat on the web so your experience stays smooth and efficient. [Technical requirements](technical-requirements.md).
+- Open when choosing among the Technical requirements topics in Acrobat: On desktop and On mobile devices. [Technical requirements references](technical-requirements/reference-index.md).
+- Open when looking up Work faster with prompt bar in Acrobat Studio in Acrobat: On the Acrobat Studio homepage, the prompt bar pulls the AI help, search, and creation power of Acrobat and Adobe Express together into a single tidy area. [Work faster with prompt bar in Acrobat Studio](work-faster-with-prompt-bar-in-acrobat-studio.md).
+- Open when choosing among the Work faster with prompt bar in Acrobat Studio topics in Acrobat: Unified starting point for your work. [Work faster with prompt bar in Acrobat Studio references](work-faster-with-prompt-bar-in-acrobat-studio/reference-index.md).

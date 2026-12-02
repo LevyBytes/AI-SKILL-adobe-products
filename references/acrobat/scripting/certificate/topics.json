@@ -13,6 +13,5 @@
   {"topic": "ubRights", "file": "scripting/certificate/ub-rights.md", "summary": "Open when looking up ubRights in Acrobat.", "keywords": ["ubRights"]},
   {"topic": "usage", "file": "scripting/certificate/usage.md", "summary": "Open when looking up usage in Acrobat.", "keywords": ["usage"]},
   {"topic": "validityEnd", "file": "scripting/certificate/validity-end.md", "summary": "Open when looking up validityEnd in Acrobat.", "keywords": ["validityEnd"]},
-  {"topic": "validityStart", "file": "scripting/certificate/validity-start.md", "summary": "Open when looking up validityStart in Acrobat.", "keywords": ["validityStart"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "validityStart", "file": "scripting/certificate/validity-start.md", "summary": "Open when looking up validityStart in Acrobat.", "keywords": ["validityStart"]}
 ]}

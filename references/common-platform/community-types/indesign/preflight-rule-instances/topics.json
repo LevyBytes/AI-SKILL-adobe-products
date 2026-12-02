@@ -7,6 +7,5 @@
   {"topic": "PreflightRuleInstances.IndexSignature", "file": "community-types/indesign/preflight-rule-instances/index-signature.md", "summary": "Open when looking up PreflightRuleInstances.IndexSignature in Shared Adobe platform.", "keywords": ["PreflightRuleInstances.IndexSignature"]},
   {"topic": "PreflightRuleInstances.itemByRange", "file": "community-types/indesign/preflight-rule-instances/item-by-range.md", "summary": "Open when looking up PreflightRuleInstances.itemByRange in Shared Adobe platform.", "keywords": ["PreflightRuleInstances.itemByRange"]},
   {"topic": "PreflightRuleInstances.length", "file": "community-types/indesign/preflight-rule-instances/length.md", "summary": "Open when looking up PreflightRuleInstances.length in Shared Adobe platform.", "keywords": ["PreflightRuleInstances.length"]},
-  {"topic": "PreflightRuleInstances.toSource", "file": "community-types/indesign/preflight-rule-instances/to-source.md", "summary": "Open when looking up PreflightRuleInstances.toSource in Shared Adobe platform.", "keywords": ["PreflightRuleInstances.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PreflightRuleInstances.toSource", "file": "community-types/indesign/preflight-rule-instances/to-source.md", "summary": "Open when looking up PreflightRuleInstances.toSource in Shared Adobe platform.", "keywords": ["PreflightRuleInstances.toSource"]}
 ]}

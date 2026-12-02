@@ -7,6 +7,5 @@
   {"topic": "Document.exportPageItemsToSnippet", "file": "community-types/indesign/document/export-page-items-to-snippet.md", "summary": "Open when looking up Document.exportPageItemsToSnippet in Shared Adobe platform.", "keywords": ["Document.exportPageItemsToSnippet"]},
   {"topic": "Document.htmlExportPreferences", "file": "community-types/indesign/document/html-export-preferences.md", "summary": "Open when looking up Document.htmlExportPreferences in Shared Adobe platform.", "keywords": ["Document.htmlExportPreferences"]},
   {"topic": "Document.htmlFXLExportPreferences", "file": "community-types/indesign/document/html-fxl-export-preferences.md", "summary": "Open when looking up Document.htmlFXLExportPreferences in Shared Adobe platform.", "keywords": ["Document.htmlFXLExportPreferences"]},
-  {"topic": "Document.publishExportPreferences", "file": "community-types/indesign/document/publish-export-preferences.md", "summary": "Open when looking up Document.publishExportPreferences in Shared Adobe platform.", "keywords": ["Document.publishExportPreferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.publishExportPreferences", "file": "community-types/indesign/document/publish-export-preferences.md", "summary": "Open when looking up Document.publishExportPreferences in Shared Adobe platform.", "keywords": ["Document.publishExportPreferences"]}
 ]}

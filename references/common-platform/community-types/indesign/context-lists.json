@@ -10,6 +10,5 @@
   {"topic": "NumberingLists references", "file": "community-types/indesign/numbering-lists/reference-index.md", "summary": "Open when looking up NumberingLists in Shared Adobe platform.", "keywords": ["NumberingLists references"]},
   {"topic": "NumberingRestartPolicy", "file": "community-types/indesign/numbering-restart-policy.md", "summary": "Open when looking up NumberingRestartPolicy in Shared Adobe platform.", "keywords": ["NumberingRestartPolicy"]},
   {"topic": "NumberingStyle references", "file": "community-types/indesign/numbering-style/reference-index.md", "summary": "Open when looking up NumberingStyle in Shared Adobe platform.", "keywords": ["NumberingStyle references"]},
-  {"topic": "RestartPolicy", "file": "community-types/indesign/restart-policy.md", "summary": "Open when looking up RestartPolicy in Shared Adobe platform.", "keywords": ["RestartPolicy"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RestartPolicy", "file": "community-types/indesign/restart-policy.md", "summary": "Open when looking up RestartPolicy in Shared Adobe platform.", "keywords": ["RestartPolicy"]}
 ]}

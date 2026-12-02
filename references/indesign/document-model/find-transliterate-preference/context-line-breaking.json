@@ -10,6 +10,5 @@
   {"topic": "keepRuleAboveInFrame", "file": "document-model/find-transliterate-preference/keep-rule-above-in-frame.md", "summary": "Open when looking up keepRuleAboveInFrame in InDesign.", "keywords": ["keepRuleAboveInFrame"]},
   {"topic": "keepWithNext", "file": "document-model/find-transliterate-preference/keep-with-next.md", "summary": "Open when looking up keepWithNext in InDesign.", "keywords": ["keepWithNext"]},
   {"topic": "noBreak", "file": "document-model/find-transliterate-preference/no-break.md", "summary": "Open when looking up noBreak in InDesign.", "keywords": ["noBreak"]},
-  {"topic": "startParagraph", "file": "document-model/find-transliterate-preference/start-paragraph.md", "summary": "Open when looking up startParagraph in InDesign.", "keywords": ["startParagraph"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "startParagraph", "file": "document-model/find-transliterate-preference/start-paragraph.md", "summary": "Open when looking up startParagraph in InDesign.", "keywords": ["startParagraph"]}
 ]}

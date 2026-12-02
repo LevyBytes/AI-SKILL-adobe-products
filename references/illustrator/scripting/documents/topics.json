@@ -6,6 +6,5 @@
   {"topic": "Documents.index()", "file": "scripting/documents/index.md", "summary": "Open when looking up Documents.index() in Illustrator.", "keywords": ["Documents.index()"]},
   {"topic": "Documents.length", "file": "scripting/documents/length.md", "summary": "Open when looking up Documents.length in Illustrator.", "keywords": ["Documents.length"]},
   {"topic": "Documents.parent", "file": "scripting/documents/parent.md", "summary": "Open when looking up Documents.parent in Illustrator.", "keywords": ["Documents.parent"]},
-  {"topic": "Documents.typename", "file": "scripting/documents/typename.md", "summary": "Open when looking up Documents.typename in Illustrator.", "keywords": ["Documents.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Documents.typename", "file": "scripting/documents/typename.md", "summary": "Open when looking up Documents.typename in Illustrator.", "keywords": ["Documents.typename"]}
 ]}

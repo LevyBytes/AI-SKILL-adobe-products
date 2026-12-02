@@ -7,6 +7,5 @@
   {"topic": "SVGs.IndexSignature", "file": "community-types/indesign/sv-gs/index-signature.md", "summary": "Open when looking up SVGs.IndexSignature in Shared Adobe platform.", "keywords": ["SVGs.IndexSignature"]},
   {"topic": "SVGs.itemByRange", "file": "community-types/indesign/sv-gs/item-by-range.md", "summary": "Open when looking up SVGs.itemByRange in Shared Adobe platform.", "keywords": ["SVGs.itemByRange"]},
   {"topic": "SVGs.length", "file": "community-types/indesign/sv-gs/length.md", "summary": "Open when looking up SVGs.length in Shared Adobe platform.", "keywords": ["SVGs.length"]},
-  {"topic": "SVGs.toSource", "file": "community-types/indesign/sv-gs/to-source.md", "summary": "Open when looking up SVGs.toSource in Shared Adobe platform.", "keywords": ["SVGs.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SVGs.toSource", "file": "community-types/indesign/sv-gs/to-source.md", "summary": "Open when looking up SVGs.toSource in Shared Adobe platform.", "keywords": ["SVGs.toSource"]}
 ]}

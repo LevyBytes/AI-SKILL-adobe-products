@@ -28,6 +28,5 @@
   {"topic": "workingSpaceCMYK", "file": "document-model/color-setting/working-space-cmyk.md", "summary": "Open when looking up workingSpaceCMYK in InDesign.", "keywords": ["workingSpaceCMYK"]},
   {"topic": "workingSpaceCMYKList", "file": "document-model/color-setting/working-space-cmyk-list.md", "summary": "Open when looking up workingSpaceCMYKList in InDesign.", "keywords": ["workingSpaceCMYKList"]},
   {"topic": "workingSpaceRGB", "file": "document-model/color-setting/working-space-rgb.md", "summary": "Open when looking up workingSpaceRGB in InDesign.", "keywords": ["workingSpaceRGB"]},
-  {"topic": "workingSpaceRGBList", "file": "document-model/color-setting/working-space-rgb-list.md", "summary": "Open when looking up workingSpaceRGBList in InDesign.", "keywords": ["workingSpaceRGBList"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "workingSpaceRGBList", "file": "document-model/color-setting/working-space-rgb-list.md", "summary": "Open when looking up workingSpaceRGBList in InDesign.", "keywords": ["workingSpaceRGBList"]}
 ]}

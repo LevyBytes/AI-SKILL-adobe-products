@@ -29,6 +29,5 @@
   {"topic": "PF_Cmd_SMART_RENDER", "file": "plugin-sdk/command-selectors-table/pf-cmd-smartrender.md", "summary": "Open when looking up PF_Cmd_SMART_RENDER in After Effects.", "keywords": ["PF_Cmd_SMART_RENDER"]},
   {"topic": "PF_Cmd_UPDATE_PARAMS_UI", "file": "plugin-sdk/command-selectors-table/pf-cmd-updateparamsui.md", "summary": "Open when looking up PF_Cmd_UPDATE_PARAMS_UI in After Effects.", "keywords": ["PF_Cmd_UPDATE_PARAMS_UI"]},
   {"topic": "PF_Cmd_USER_CHANGED_PARAM", "file": "plugin-sdk/command-selectors-table/pf-cmd-userchangedparam.md", "summary": "Open when looking up PF_Cmd_USER_CHANGED_PARAM in After Effects.", "keywords": ["PF_Cmd_USER_CHANGED_PARAM"]},
-  {"topic": "Sequence Selectors", "file": "plugin-sdk/command-selectors-table/sequence-selectors.md", "summary": "Open when looking up Sequence Selectors in After Effects.", "keywords": ["Sequence Selectors"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Sequence Selectors", "file": "plugin-sdk/command-selectors-table/sequence-selectors.md", "summary": "Open when looking up Sequence Selectors in After Effects.", "keywords": ["Sequence Selectors"]}
 ]}

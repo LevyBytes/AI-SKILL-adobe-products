@@ -6,6 +6,5 @@
   {"topic": "Generate PDF or Word document", "file": "document-generation/how-it-works/generate-pdf-or-word-document.md", "summary": "Open when looking up Generate PDF or Word document in Acrobat.", "keywords": ["Generate PDF or Word document"]},
   {"topic": "Java", "file": "document-generation/how-it-works/java.md", "summary": "Open when looking up Java in Acrobat.", "keywords": ["Java"]},
   {"topic": "Node JS", "file": "document-generation/how-it-works/node-js.md", "summary": "Open when looking up Node JS in Acrobat.", "keywords": ["Node JS"]},
-  {"topic": "Python", "file": "document-generation/how-it-works/python.md", "summary": "Open when looking up Python in Acrobat.", "keywords": ["Python"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Python", "file": "document-generation/how-it-works/python.md", "summary": "Open when looking up Python in Acrobat.", "keywords": ["Python"]}
 ]}

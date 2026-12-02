@@ -7,6 +7,5 @@
   {"topic": "MojikumiTables.IndexSignature", "file": "community-types/indesign/mojikumi-tables/index-signature.md", "summary": "Open when looking up MojikumiTables.IndexSignature in Shared Adobe platform.", "keywords": ["MojikumiTables.IndexSignature"]},
   {"topic": "MojikumiTables.itemByRange", "file": "community-types/indesign/mojikumi-tables/item-by-range.md", "summary": "Open when looking up MojikumiTables.itemByRange in Shared Adobe platform.", "keywords": ["MojikumiTables.itemByRange"]},
   {"topic": "MojikumiTables.length", "file": "community-types/indesign/mojikumi-tables/length.md", "summary": "Open when looking up MojikumiTables.length in Shared Adobe platform.", "keywords": ["MojikumiTables.length"]},
-  {"topic": "MojikumiTables.toSource", "file": "community-types/indesign/mojikumi-tables/to-source.md", "summary": "Open when looking up MojikumiTables.toSource in Shared Adobe platform.", "keywords": ["MojikumiTables.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MojikumiTables.toSource", "file": "community-types/indesign/mojikumi-tables/to-source.md", "summary": "Open when looking up MojikumiTables.toSource in Shared Adobe platform.", "keywords": ["MojikumiTables.toSource"]}
 ]}

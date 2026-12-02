@@ -8,6 +8,5 @@
   {"topic": "FXGSaveOptions.preserveEditingCapabilities", "file": "scripting/fxg-save-options/preserve-editing-capabilities.md", "summary": "Open when looking up FXGSaveOptions.preserveEditingCapabilities in Illustrator.", "keywords": ["FXGSaveOptions.preserveEditingCapabilities"]},
   {"topic": "FXGSaveOptions.saveMultipleArtboards", "file": "scripting/fxg-save-options/save-multiple-artboards.md", "summary": "Open when looking up FXGSaveOptions.saveMultipleArtboards in Illustrator.", "keywords": ["FXGSaveOptions.saveMultipleArtboards"]},
   {"topic": "FXGSaveOptions.textPolicy", "file": "scripting/fxg-save-options/text-policy.md", "summary": "Open when looking up FXGSaveOptions.textPolicy in Illustrator.", "keywords": ["FXGSaveOptions.textPolicy"]},
-  {"topic": "FXGSaveOptions.version", "file": "scripting/fxg-save-options/version.md", "summary": "Open when looking up FXGSaveOptions.version in Illustrator.", "keywords": ["FXGSaveOptions.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FXGSaveOptions.version", "file": "scripting/fxg-save-options/version.md", "summary": "Open when looking up FXGSaveOptions.version in Illustrator.", "keywords": ["FXGSaveOptions.version"]}
 ]}

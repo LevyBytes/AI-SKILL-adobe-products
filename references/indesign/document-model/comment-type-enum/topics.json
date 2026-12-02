@@ -18,6 +18,5 @@
   {"topic": "TEXT_BOX_TYPE", "file": "document-model/comment-type-enum/textboxtype.md", "summary": "Open when looking up TEXT_BOX_TYPE in InDesign.", "keywords": ["TEXT_BOX_TYPE"]},
   {"topic": "TEXT_CALLOUT_TYPE", "file": "document-model/comment-type-enum/textcallouttype.md", "summary": "Open when looking up TEXT_CALLOUT_TYPE in InDesign.", "keywords": ["TEXT_CALLOUT_TYPE"]},
   {"topic": "TEXT_TYPEWRITER_TYPE", "file": "document-model/comment-type-enum/texttypewritertype.md", "summary": "Open when looking up TEXT_TYPEWRITER_TYPE in InDesign.", "keywords": ["TEXT_TYPEWRITER_TYPE"]},
-  {"topic": "UNDERLINE_TEXT_TYPE", "file": "document-model/comment-type-enum/underlinetexttype.md", "summary": "Open when looking up UNDERLINE_TEXT_TYPE in InDesign.", "keywords": ["UNDERLINE_TEXT_TYPE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UNDERLINE_TEXT_TYPE", "file": "document-model/comment-type-enum/underlinetexttype.md", "summary": "Open when looking up UNDERLINE_TEXT_TYPE in InDesign.", "keywords": ["UNDERLINE_TEXT_TYPE"]}
 ]}

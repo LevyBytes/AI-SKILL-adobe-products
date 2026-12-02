@@ -28,6 +28,5 @@
   {"topic": "Story.splitColumnInsideGutter", "file": "community-types/indesign/story/split-column-inside-gutter.md", "summary": "Open when looking up Story.splitColumnInsideGutter in Shared Adobe platform.", "keywords": ["Story.splitColumnInsideGutter"]},
   {"topic": "Story.splitColumnOutsideGutter", "file": "community-types/indesign/story/split-column-outside-gutter.md", "summary": "Open when looking up Story.splitColumnOutsideGutter in Shared Adobe platform.", "keywords": ["Story.splitColumnOutsideGutter"]},
   {"topic": "Story.tabList", "file": "community-types/indesign/story/tab-list.md", "summary": "Open when looking up Story.tabList in Shared Adobe platform.", "keywords": ["Story.tabList"]},
-  {"topic": "Story.tabStops", "file": "community-types/indesign/story/tab-stops.md", "summary": "Open when looking up Story.tabStops in Shared Adobe platform.", "keywords": ["Story.tabStops"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.tabStops", "file": "community-types/indesign/story/tab-stops.md", "summary": "Open when looking up Story.tabStops in Shared Adobe platform.", "keywords": ["Story.tabStops"]}
 ]}

@@ -13,6 +13,5 @@
   {"topic": "Preferences.setIntegerPreference", "file": "scripting/preferences/set-integer-preference.md", "summary": "Open when looking up Preferences.setIntegerPreference in Illustrator.", "keywords": ["Preferences.setIntegerPreference"]},
   {"topic": "Preferences.setRealPreference", "file": "scripting/preferences/set-real-preference.md", "summary": "Open when looking up Preferences.setRealPreference in Illustrator.", "keywords": ["Preferences.setRealPreference"]},
   {"topic": "Preferences.setStringPreference", "file": "scripting/preferences/set-string-preference.md", "summary": "Open when looking up Preferences.setStringPreference in Illustrator.", "keywords": ["Preferences.setStringPreference"]},
-  {"topic": "Preferences.typename", "file": "scripting/preferences/typename.md", "summary": "Open when looking up Preferences.typename in Illustrator.", "keywords": ["Preferences.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Preferences.typename", "file": "scripting/preferences/typename.md", "summary": "Open when looking up Preferences.typename in Illustrator.", "keywords": ["Preferences.typename"]}
 ]}

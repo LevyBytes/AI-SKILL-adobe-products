@@ -11,6 +11,5 @@
   {"topic": "PrinterPreset.omitPDF", "file": "community-types/indesign/printer-preset/omit-pdf.md", "summary": "Open when looking up PrinterPreset.omitPDF in Shared Adobe platform.", "keywords": ["PrinterPreset.omitPDF"]},
   {"topic": "PrinterPreset.opiImageReplacement", "file": "community-types/indesign/printer-preset/opi-image-replacement.md", "summary": "Open when looking up PrinterPreset.opiImageReplacement in Shared Adobe platform.", "keywords": ["PrinterPreset.opiImageReplacement"]},
   {"topic": "PrinterPreset.postscriptLevel", "file": "community-types/indesign/printer-preset/postscript-level.md", "summary": "Open when looking up PrinterPreset.postscriptLevel in Shared Adobe platform.", "keywords": ["PrinterPreset.postscriptLevel"]},
-  {"topic": "PrinterPreset.sendImageData", "file": "community-types/indesign/printer-preset/send-image-data.md", "summary": "Open when looking up PrinterPreset.sendImageData in Shared Adobe platform.", "keywords": ["PrinterPreset.sendImageData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrinterPreset.sendImageData", "file": "community-types/indesign/printer-preset/send-image-data.md", "summary": "Open when looking up PrinterPreset.sendImageData in Shared Adobe platform.", "keywords": ["PrinterPreset.sendImageData"]}
 ]}

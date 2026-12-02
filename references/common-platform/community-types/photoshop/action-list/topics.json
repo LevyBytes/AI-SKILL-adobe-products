@@ -32,6 +32,5 @@
   {"topic": "ActionList.putReference", "file": "community-types/photoshop/action-list/put-reference.md", "summary": "Open when looking up ActionList.putReference in Shared Adobe platform.", "keywords": ["ActionList.putReference"]},
   {"topic": "ActionList.putString", "file": "community-types/photoshop/action-list/put-string.md", "summary": "Open when looking up ActionList.putString in Shared Adobe platform.", "keywords": ["ActionList.putString"]},
   {"topic": "ActionList.putUnitDouble", "file": "community-types/photoshop/action-list/put-unit-double.md", "summary": "Open when looking up ActionList.putUnitDouble in Shared Adobe platform.", "keywords": ["ActionList.putUnitDouble"]},
-  {"topic": "ActionList.typename", "file": "community-types/photoshop/action-list/typename.md", "summary": "Open when looking up ActionList.typename in Shared Adobe platform.", "keywords": ["ActionList.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ActionList.typename", "file": "community-types/photoshop/action-list/typename.md", "summary": "Open when looking up ActionList.typename in Shared Adobe platform.", "keywords": ["ActionList.typename"]}
 ]}

@@ -16,6 +16,5 @@
   {"topic": "removeEventListener", "file": "document-model/library/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]},
   {"topic": "store", "file": "document-model/library/store.md", "summary": "Open when looking up store in InDesign.", "keywords": ["store"]},
   {"topic": "toSource", "file": "document-model/library/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/library/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/library/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "GradientColor.length", "file": "scripting/gradient-color/length.md", "summary": "Open when looking up GradientColor.length in Illustrator.", "keywords": ["GradientColor.length"]},
   {"topic": "GradientColor.matrix", "file": "scripting/gradient-color/matrix.md", "summary": "Open when looking up GradientColor.matrix in Illustrator.", "keywords": ["GradientColor.matrix"]},
   {"topic": "GradientColor.origin", "file": "scripting/gradient-color/origin.md", "summary": "Open when looking up GradientColor.origin in Illustrator.", "keywords": ["GradientColor.origin"]},
-  {"topic": "GradientColor.typename", "file": "scripting/gradient-color/typename.md", "summary": "Open when looking up GradientColor.typename in Illustrator.", "keywords": ["GradientColor.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GradientColor.typename", "file": "scripting/gradient-color/typename.md", "summary": "Open when looking up GradientColor.typename in Illustrator.", "keywords": ["GradientColor.typename"]}
 ]}

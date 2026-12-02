@@ -31,6 +31,5 @@
   {"topic": "window.Element - scrollTo(xOrOptions, y)", "file": "uxp/dom/element/scroll-to.md", "summary": "Open when looking up window.Element - scrollTo(xOrOptions, y) in Photoshop.", "keywords": ["window.Element - scrollTo(xOrOptions, y)"]},
   {"topic": "window.Element - setPointerCapture(pointerId)", "file": "uxp/dom/element/set-pointer-capture.md", "summary": "Open when looking up window.Element - setPointerCapture(pointerId) in Photoshop.", "keywords": ["window.Element - setPointerCapture(pointerId)"]},
   {"topic": "window.Element - hasPointerCapture(pointerId)", "file": "uxp/dom/element/has-pointer-capture.md", "summary": "Open when looking up window.Element - hasPointerCapture(pointerId) in Photoshop.", "keywords": ["window.Element - hasPointerCapture(pointerId)"]},
-  {"topic": "window.Element - releasePointerCapture(pointerId)", "file": "uxp/dom/element/release-pointer-capture.md", "summary": "Open when looking up window.Element - releasePointerCapture(pointerId) in Photoshop.", "keywords": ["window.Element - releasePointerCapture(pointerId)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Element - releasePointerCapture(pointerId)", "file": "uxp/dom/element/release-pointer-capture.md", "summary": "Open when looking up window.Element - releasePointerCapture(pointerId) in Photoshop.", "keywords": ["window.Element - releasePointerCapture(pointerId)"]}
 ]}

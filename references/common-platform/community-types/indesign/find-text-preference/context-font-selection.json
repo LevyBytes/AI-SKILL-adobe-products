@@ -28,6 +28,5 @@
   {"topic": "FindTextPreference.otfTitling", "file": "community-types/indesign/find-text-preference/otf-titling.md", "summary": "Open when looking up FindTextPreference.otfTitling in Shared Adobe platform.", "keywords": ["FindTextPreference.otfTitling"]},
   {"topic": "FindTextPreference.pointSize", "file": "community-types/indesign/find-text-preference/point-size.md", "summary": "Open when looking up FindTextPreference.pointSize in Shared Adobe platform.", "keywords": ["FindTextPreference.pointSize"]},
   {"topic": "FindTextPreference.positionalForm", "file": "community-types/indesign/find-text-preference/positional-form.md", "summary": "Open when looking up FindTextPreference.positionalForm in Shared Adobe platform.", "keywords": ["FindTextPreference.positionalForm"]},
-  {"topic": "FindTextPreference.setNthDesignAxis", "file": "community-types/indesign/find-text-preference/set-nth-design-axis.md", "summary": "Open when looking up FindTextPreference.setNthDesignAxis in Shared Adobe platform.", "keywords": ["FindTextPreference.setNthDesignAxis"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindTextPreference.setNthDesignAxis", "file": "community-types/indesign/find-text-preference/set-nth-design-axis.md", "summary": "Open when looking up FindTextPreference.setNthDesignAxis in Shared Adobe platform.", "keywords": ["FindTextPreference.setNthDesignAxis"]}
 ]}

@@ -1,9 +1,8 @@
 {"schema_version": 1, "owner": "references/illustrator", "topics": [
   {"topic": "Pdf file options example references", "file": "scripting/pdf-file-options-example/reference-index.md", "summary": "Open when looking up Pdf file options example in Illustrator.", "keywords": ["Pdf file options example references"]},
-  {"topic": "PDFFileOptions", "file": "scripting/pdf-file-options.md", "summary": "Open when looking up PDFFileOptions in Illustrator.", "keywords": ["PDFFileOptions"]},
-  {"topic": "PDFFileOptions references", "file": "scripting/pdf-file-options/reference-index.md", "summary": "Open when looking up PDFFileOptions in Illustrator.", "keywords": ["PDFFileOptions references"]},
+  {"topic": "PDFFileOptions", "file": "scripting/pdf-file-options.md", "summary": "Open when looking up PDFFileOptions in Illustrator: Application.open() uses these settings when it opens a PDF file.", "keywords": ["PDFFileOptions"]},
+  {"topic": "PDFFileOptions references", "file": "scripting/pdf-file-options/reference-index.md", "summary": "Open when choosing among the 4 PDFFileOptions members in Illustrator, such as PDFFileOptions.pageToOpen, PDFFileOptions.parent and PDFFileOptions.pDFCropToBox.", "keywords": ["PDFFileOptions references"]},
   {"topic": "Photoshop file options example references", "file": "scripting/photoshop-file-options-example/reference-index.md", "summary": "Open when looking up Photoshop file options example in Illustrator.", "keywords": ["Photoshop file options example references"]},
-  {"topic": "PhotoshopFileOptions", "file": "scripting/photoshop-file-options.md", "summary": "Open when looking up PhotoshopFileOptions in Illustrator.", "keywords": ["PhotoshopFileOptions"]},
-  {"topic": "PhotoshopFileOptions references", "file": "scripting/photoshop-file-options/reference-index.md", "summary": "Open when looking up PhotoshopFileOptions in Illustrator.", "keywords": ["PhotoshopFileOptions references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PhotoshopFileOptions", "file": "scripting/photoshop-file-options.md", "summary": "Open when looking up PhotoshopFileOptions in Illustrator: Application.open() uses these optional settings when opening a Photoshop file.", "keywords": ["PhotoshopFileOptions"]},
+  {"topic": "PhotoshopFileOptions references", "file": "scripting/photoshop-file-options/reference-index.md", "summary": "Open when choosing among the 6 PhotoshopFileOptions members in Illustrator, such as PhotoshopFileOptions.parent and PhotoshopFileOptions.pixelAspectRatioCorrection.", "keywords": ["PhotoshopFileOptions references"]}
 ]}

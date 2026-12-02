@@ -36,6 +36,5 @@
   {"topic": "CompoundPathItem.wrapOffset", "file": "scripting/compound-path-item/wrap-offset.md", "summary": "Open when looking up CompoundPathItem.wrapOffset in Illustrator.", "keywords": ["CompoundPathItem.wrapOffset"]},
   {"topic": "CompoundPathItem.wrapped", "file": "scripting/compound-path-item/wrapped.md", "summary": "Open when looking up CompoundPathItem.wrapped in Illustrator.", "keywords": ["CompoundPathItem.wrapped"]},
   {"topic": "CompoundPathItem.zOrder()", "file": "scripting/compound-path-item/z-order.md", "summary": "Open when looking up CompoundPathItem.zOrder() in Illustrator.", "keywords": ["CompoundPathItem.zOrder()"]},
-  {"topic": "CompoundPathItem.zOrderPosition", "file": "scripting/compound-path-item/z-order-position.md", "summary": "Open when looking up CompoundPathItem.zOrderPosition in Illustrator.", "keywords": ["CompoundPathItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CompoundPathItem.zOrderPosition", "file": "scripting/compound-path-item/z-order-position.md", "summary": "Open when looking up CompoundPathItem.zOrderPosition in Illustrator.", "keywords": ["CompoundPathItem.zOrderPosition"]}
 ]}

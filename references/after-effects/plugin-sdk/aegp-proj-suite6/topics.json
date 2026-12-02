@@ -12,6 +12,5 @@
   {"topic": "AEGP_SaveProjectAs", "file": "plugin-sdk/aegp-proj-suite6/aegp-save-project-as.md", "summary": "Open when looking up AEGP_SaveProjectAs in After Effects.", "keywords": ["AEGP_SaveProjectAs"]},
   {"topic": "AEGP_SaveProjectToPath", "file": "plugin-sdk/aegp-proj-suite6/aegp-save-project-to-path.md", "summary": "Open when looking up AEGP_SaveProjectToPath in After Effects.", "keywords": ["AEGP_SaveProjectToPath"]},
   {"topic": "AEGP_SetProjectBitDepth", "file": "plugin-sdk/aegp-proj-suite6/aegp-set-project-bit-depth.md", "summary": "Open when looking up AEGP_SetProjectBitDepth in After Effects.", "keywords": ["AEGP_SetProjectBitDepth"]},
-  {"topic": "AEGP_SetProjectTimeDisplay", "file": "plugin-sdk/aegp-proj-suite6/aegp-set-project-time-display.md", "summary": "Open when looking up AEGP_SetProjectTimeDisplay in After Effects.", "keywords": ["AEGP_SetProjectTimeDisplay"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetProjectTimeDisplay", "file": "plugin-sdk/aegp-proj-suite6/aegp-set-project-time-display.md", "summary": "Open when looking up AEGP_SetProjectTimeDisplay in After Effects.", "keywords": ["AEGP_SetProjectTimeDisplay"]}
 ]}

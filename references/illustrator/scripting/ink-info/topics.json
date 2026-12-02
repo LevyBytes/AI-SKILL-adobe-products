@@ -8,6 +8,5 @@
   {"topic": "InkInfo.printingStatus", "file": "scripting/ink-info/printing-status.md", "summary": "Open when looking up InkInfo.printingStatus in Illustrator.", "keywords": ["InkInfo.printingStatus"]},
   {"topic": "InkInfo.trapping", "file": "scripting/ink-info/trapping.md", "summary": "Open when looking up InkInfo.trapping in Illustrator.", "keywords": ["InkInfo.trapping"]},
   {"topic": "InkInfo.trappingOrder", "file": "scripting/ink-info/trapping-order.md", "summary": "Open when looking up InkInfo.trappingOrder in Illustrator.", "keywords": ["InkInfo.trappingOrder"]},
-  {"topic": "InkInfo.typename", "file": "scripting/ink-info/typename.md", "summary": "Open when looking up InkInfo.typename in Illustrator.", "keywords": ["InkInfo.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "InkInfo.typename", "file": "scripting/ink-info/typename.md", "summary": "Open when looking up InkInfo.typename in Illustrator.", "keywords": ["InkInfo.typename"]}
 ]}

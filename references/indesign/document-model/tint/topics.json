@@ -23,6 +23,5 @@
   {"topic": "space", "file": "document-model/tint/space.md", "summary": "Open when looking up space in InDesign.", "keywords": ["space"]},
   {"topic": "tintValue", "file": "document-model/tint/tint-value.md", "summary": "Open when looking up tintValue in InDesign.", "keywords": ["tintValue"]},
   {"topic": "toSource", "file": "document-model/tint/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/tint/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/tint/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

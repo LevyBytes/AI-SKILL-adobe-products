@@ -7,6 +7,5 @@
   {"topic": "Step 1 - Upload the images", "file": "cloud-services/firefly-fill-image-api-tutorial/step-1-upload-the-images.md", "summary": "Open when looking up Step 1 - Upload the images in Firefly.", "keywords": ["Step 1 - Upload the images"]},
   {"topic": "Step 2 - Write a background prompt", "file": "cloud-services/firefly-fill-image-api-tutorial/step-2-write-a-background-prompt.md", "summary": "Open when looking up Step 2 - Write a background prompt in Firefly.", "keywords": ["Step 2 - Write a background prompt"]},
   {"topic": "Step 3 - Replace the backgrounds", "file": "cloud-services/firefly-fill-image-api-tutorial/step-3-replace-the-backgrounds.md", "summary": "Open when looking up Step 3 - Replace the backgrounds in Firefly.", "keywords": ["Step 3 - Replace the backgrounds"]},
-  {"topic": "Step 4 - Generate new backgrounds", "file": "cloud-services/firefly-fill-image-api-tutorial/step-4-generate-new-backgrounds.md", "summary": "Open when looking up Step 4 - Generate new backgrounds in Firefly.", "keywords": ["Step 4 - Generate new backgrounds"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Step 4 - Generate new backgrounds", "file": "cloud-services/firefly-fill-image-api-tutorial/step-4-generate-new-backgrounds.md", "summary": "Open when looking up Step 4 - Generate new backgrounds in Firefly.", "keywords": ["Step 4 - Generate new backgrounds"]}
 ]}

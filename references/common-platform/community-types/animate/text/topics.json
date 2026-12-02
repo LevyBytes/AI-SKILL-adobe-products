@@ -30,6 +30,5 @@
   {"topic": "Text.textRuns", "file": "community-types/animate/text/text-runs.md", "summary": "Open when looking up Text.textRuns in Shared Adobe platform.", "keywords": ["Text.textRuns"]},
   {"topic": "Text.textType", "file": "community-types/animate/text/text-type.md", "summary": "Open when looking up Text.textType in Shared Adobe platform.", "keywords": ["Text.textType"]},
   {"topic": "Text.useDeviceFonts", "file": "community-types/animate/text/use-device-fonts.md", "summary": "Open when looking up Text.useDeviceFonts in Shared Adobe platform.", "keywords": ["Text.useDeviceFonts"]},
-  {"topic": "Text.variableName", "file": "community-types/animate/text/variable-name.md", "summary": "Open when looking up Text.variableName in Shared Adobe platform.", "keywords": ["Text.variableName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text.variableName", "file": "community-types/animate/text/variable-name.md", "summary": "Open when looking up Text.variableName in Shared Adobe platform.", "keywords": ["Text.variableName"]}
 ]}

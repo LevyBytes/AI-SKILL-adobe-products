@@ -30,6 +30,5 @@
   {"topic": "Status bar information", "file": "community-types/audition/application/context-view-status.md", "summary": "Open when working with status bar information in Shared Adobe platform - Application.", "keywords": ["Status bar information"]},
   {"topic": "Panels and analysis windows", "file": "community-types/audition/application/context-window-commands.md", "summary": "Open when working with panels and analysis windows in Shared Adobe platform - Application.", "keywords": ["Panels and analysis windows"]},
   {"topic": "Workspace arrangements", "file": "community-types/audition/application/context-workspace-commands.md", "summary": "Open when working with workspace arrangements in Shared Adobe platform - Application.", "keywords": ["Workspace arrangements"]},
-  {"topic": "Help and application information", "file": "community-types/audition/application/context-help-commands.md", "summary": "Open when working with help and application information in Shared Adobe platform - Application.", "keywords": ["Help and application information"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Help and application information", "file": "community-types/audition/application/context-help-commands.md", "summary": "Open when working with help and application information in Shared Adobe platform - Application.", "keywords": ["Help and application information"]}
 ]}

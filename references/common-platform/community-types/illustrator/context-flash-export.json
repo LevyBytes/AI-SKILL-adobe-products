@@ -6,6 +6,5 @@
   {"topic": "FlashJPEGMethod", "file": "community-types/illustrator/flash-jpeg-method.md", "summary": "Open when looking up FlashJPEGMethod in Shared Adobe platform.", "keywords": ["FlashJPEGMethod"]},
   {"topic": "FlashPlaybackSecurity", "file": "community-types/illustrator/flash-playback-security.md", "summary": "Open when looking up FlashPlaybackSecurity in Shared Adobe platform.", "keywords": ["FlashPlaybackSecurity"]},
   {"topic": "BlendAnimationType", "file": "community-types/illustrator/blend-animation-type.md", "summary": "Open when looking up BlendAnimationType in Shared Adobe platform.", "keywords": ["BlendAnimationType"]},
-  {"topic": "LayerOrderType", "file": "community-types/illustrator/layer-order-type.md", "summary": "Open when looking up LayerOrderType in Shared Adobe platform.", "keywords": ["LayerOrderType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "LayerOrderType", "file": "community-types/illustrator/layer-order-type.md", "summary": "Open when looking up LayerOrderType in Shared Adobe platform.", "keywords": ["LayerOrderType"]}
 ]}

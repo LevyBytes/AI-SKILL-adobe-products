@@ -26,6 +26,5 @@
   {"topic": "Project - Properties", "file": "uxp/host-api/project/project-properties.md", "summary": "Open when looking up Project - Properties in Premiere Pro.", "keywords": ["Project - Properties"]},
   {"topic": "save", "file": "uxp/host-api/project/save.md", "summary": "Open when looking up save in Premiere Pro.", "keywords": ["save"]},
   {"topic": "saveAs", "file": "uxp/host-api/project/save-as.md", "summary": "Open when looking up saveAs in Premiere Pro.", "keywords": ["saveAs"]},
-  {"topic": "setActiveSequence", "file": "uxp/host-api/project/set-active-sequence.md", "summary": "Open when looking up setActiveSequence in Premiere Pro.", "keywords": ["setActiveSequence"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setActiveSequence", "file": "uxp/host-api/project/set-active-sequence.md", "summary": "Open when looking up setActiveSequence in Premiere Pro.", "keywords": ["setActiveSequence"]}
 ]}

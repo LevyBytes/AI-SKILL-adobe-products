@@ -7,6 +7,5 @@
   {"topic": "removeEventListener()", "file": "scripting/control-object-functions/remove-event-listener.md", "summary": "Open when looking up removeEventListener() in Shared Adobe platform.", "keywords": ["removeEventListener()"]},
   {"topic": "show()", "file": "scripting/control-object-functions/show.md", "summary": "Open when looking up show() in Shared Adobe platform.", "keywords": ["show()"]},
   {"topic": "toString()", "file": "scripting/control-object-functions/to-string.md", "summary": "Open when looking up toString() in Shared Adobe platform.", "keywords": ["toString()"]},
-  {"topic": "valueOf()", "file": "scripting/control-object-functions/value-of.md", "summary": "Open when looking up valueOf() in Shared Adobe platform.", "keywords": ["valueOf()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "valueOf()", "file": "scripting/control-object-functions/value-of.md", "summary": "Open when looking up valueOf() in Shared Adobe platform.", "keywords": ["valueOf()"]}
 ]}

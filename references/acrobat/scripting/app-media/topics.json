@@ -33,6 +33,5 @@
   {"topic": "startPlayer", "file": "scripting/app-media/start-player.md", "summary": "Open when looking up startPlayer in Acrobat.", "keywords": ["startPlayer"]},
   {"topic": "status", "file": "scripting/app-media/status.md", "summary": "Open when looking up status in Acrobat.", "keywords": ["status"]},
   {"topic": "trace", "file": "scripting/app-media/trace.md", "summary": "Open when looking up trace in Acrobat.", "keywords": ["trace"]},
-  {"topic": "windowType", "file": "scripting/app-media/window-type.md", "summary": "Open when looking up windowType in Acrobat.", "keywords": ["windowType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "windowType", "file": "scripting/app-media/window-type.md", "summary": "Open when looking up windowType in Acrobat.", "keywords": ["windowType"]}
 ]}

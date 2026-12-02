@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Improved UI language support", "file": "desktop/get-started/language-support/improved-ui-language-support.md", "summary": "Open when looking up Improved UI language support in After Effects.", "keywords": ["Improved UI language support"]},
-  {"topic": "Improved UI language support references", "file": "desktop/get-started/language-support/improved-ui-language-support/reference-index.md", "summary": "Open when looking up Improved UI language support in After Effects.", "keywords": ["Improved UI language support references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Improved UI language support", "file": "desktop/get-started/language-support/improved-ui-language-support.md", "summary": "Open when looking up Improved UI language support in After Effects: Learn how improved UI language support in After Effects can enhance your workflow and unlock new possibilities.", "keywords": ["Improved UI language support"]},
+  {"topic": "Improved UI language support references", "file": "desktop/get-started/language-support/improved-ui-language-support/reference-index.md", "summary": "Open when choosing among the 2 Improved UI language support topics in After Effects, such as Enter Unicode characters in UI text fields.", "keywords": ["Improved UI language support references"]}
 ]}

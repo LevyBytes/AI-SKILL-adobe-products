@@ -8,6 +8,5 @@
   {"topic": "si", "file": "scripting/dbg/si.md", "summary": "Open when looking up si in Acrobat.", "keywords": ["si"]},
   {"topic": "sn", "file": "scripting/dbg/sn.md", "summary": "Open when looking up sn in Acrobat.", "keywords": ["sn"]},
   {"topic": "so", "file": "scripting/dbg/so.md", "summary": "Open when looking up so in Acrobat.", "keywords": ["so"]},
-  {"topic": "sv", "file": "scripting/dbg/sv.md", "summary": "Open when looking up sv in Acrobat.", "keywords": ["sv"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "sv", "file": "scripting/dbg/sv.md", "summary": "Open when looking up sv in Acrobat.", "keywords": ["sv"]}
 ]}

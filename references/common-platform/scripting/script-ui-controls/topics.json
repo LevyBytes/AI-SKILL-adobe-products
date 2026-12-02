@@ -19,6 +19,5 @@
   {"topic": "statictext", "file": "scripting/script-ui-controls/statictext.md", "summary": "Open when looking up statictext in Shared Adobe platform.", "keywords": ["statictext"]},
   {"topic": "tab", "file": "scripting/script-ui-controls/tab.md", "summary": "Open when looking up tab in Shared Adobe platform.", "keywords": ["tab"]},
   {"topic": "tabbedpanel", "file": "scripting/script-ui-controls/tabbedpanel.md", "summary": "Open when looking up tabbedpanel in Shared Adobe platform.", "keywords": ["tabbedpanel"]},
-  {"topic": "treeview", "file": "scripting/script-ui-controls/treeview.md", "summary": "Open when looking up treeview in Shared Adobe platform.", "keywords": ["treeview"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "treeview", "file": "scripting/script-ui-controls/treeview.md", "summary": "Open when looking up treeview in Shared Adobe platform.", "keywords": ["treeview"]}
 ]}

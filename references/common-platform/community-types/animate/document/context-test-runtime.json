@@ -8,6 +8,5 @@
   {"topic": "Document.setMobileSettings", "file": "community-types/animate/document/set-mobile-settings.md", "summary": "Open when looking up Document.setMobileSettings in Shared Adobe platform.", "keywords": ["Document.setMobileSettings"]},
   {"topic": "Document.setPlayerVersion", "file": "community-types/animate/document/set-player-version.md", "summary": "Open when looking up Document.setPlayerVersion in Shared Adobe platform.", "keywords": ["Document.setPlayerVersion"]},
   {"topic": "Document.testMovie", "file": "community-types/animate/document/test-movie.md", "summary": "Open when looking up Document.testMovie in Shared Adobe platform.", "keywords": ["Document.testMovie"]},
-  {"topic": "Document.testScene", "file": "community-types/animate/document/test-scene.md", "summary": "Open when looking up Document.testScene in Shared Adobe platform.", "keywords": ["Document.testScene"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.testScene", "file": "community-types/animate/document/test-scene.md", "summary": "Open when looking up Document.testScene in Shared Adobe platform.", "keywords": ["Document.testScene"]}
 ]}

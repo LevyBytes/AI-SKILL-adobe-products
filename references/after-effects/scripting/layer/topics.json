@@ -34,6 +34,5 @@
   {"topic": "Layer.time", "file": "scripting/layer/time.md", "summary": "Open when looking up Layer.time in After Effects.", "keywords": ["Layer.time"]},
   {"topic": "Light Layer Match Names - Layer", "file": "scripting/layer/light-layer-match-names-layer.md", "summary": "Open when looking up Light Layer Match Names - Layer in After Effects.", "keywords": ["Light Layer Match Names - Layer"]},
   {"topic": "Shape Layer Match Names - Layer", "file": "scripting/layer/shape-layer-match-names-layer.md", "summary": "Open when looking up Shape Layer Match Names - Layer in After Effects.", "keywords": ["Shape Layer Match Names - Layer"]},
-  {"topic": "Text Layer Match Names - Layer", "file": "scripting/layer/text-layer-match-names-layer.md", "summary": "Open when looking up Text Layer Match Names - Layer in After Effects.", "keywords": ["Text Layer Match Names - Layer"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text Layer Match Names - Layer", "file": "scripting/layer/text-layer-match-names-layer.md", "summary": "Open when looking up Text Layer Match Names - Layer in After Effects.", "keywords": ["Text Layer Match Names - Layer"]}
 ]}

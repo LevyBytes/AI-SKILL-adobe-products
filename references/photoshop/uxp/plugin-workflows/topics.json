@@ -6,6 +6,5 @@
   {"topic": "Package your plugins for distribution", "file": "uxp/plugin-workflows/package-your-plugins-for-distribution.md", "summary": "Open when looking up Package your plugins for distribution in Photoshop.", "keywords": ["Package your plugins for distribution"]},
   {"topic": "Reload plugin", "file": "uxp/plugin-workflows/reload-plugin.md", "summary": "Open when looking up Reload plugin in Photoshop.", "keywords": ["Reload plugin"]},
   {"topic": "Show plugin logs", "file": "uxp/plugin-workflows/show-plugin-logs.md", "summary": "Open when looking up Show plugin logs in Photoshop.", "keywords": ["Show plugin logs"]},
-  {"topic": "Watch plugin folder for changes", "file": "uxp/plugin-workflows/watch-plugin-folder-for-changes.md", "summary": "Open when looking up Watch plugin folder for changes in Photoshop.", "keywords": ["Watch plugin folder for changes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Watch plugin folder for changes", "file": "uxp/plugin-workflows/watch-plugin-folder-for-changes.md", "summary": "Open when looking up Watch plugin folder for changes in Photoshop.", "keywords": ["Watch plugin folder for changes"]}
 ]}

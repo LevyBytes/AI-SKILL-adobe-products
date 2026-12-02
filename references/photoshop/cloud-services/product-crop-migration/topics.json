@@ -13,6 +13,5 @@
   {"topic": "V1 API (Deprecated)", "file": "cloud-services/product-crop-migration/v1-api-deprecated.md", "summary": "Open when looking up V1 API (Deprecated) in Photoshop.", "keywords": ["V1 API (Deprecated)"]},
   {"topic": "V2 API (Current)", "file": "cloud-services/product-crop-migration/v2-api-current.md", "summary": "Open when looking up V2 API (Current) in Photoshop.", "keywords": ["V2 API (Current)"]},
   {"topic": "What this action does", "file": "cloud-services/product-crop-migration/what-this-action-does.md", "summary": "Open when looking up What this action does in Photoshop.", "keywords": ["What this action does"]},
-  {"topic": "With custom padding", "file": "cloud-services/product-crop-migration/with-custom-padding.md", "summary": "Open when looking up With custom padding in Photoshop.", "keywords": ["With custom padding"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "With custom padding", "file": "cloud-services/product-crop-migration/with-custom-padding.md", "summary": "Open when looking up With custom padding in Photoshop.", "keywords": ["With custom padding"]}
 ]}

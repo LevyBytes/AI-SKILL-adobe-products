@@ -43,6 +43,5 @@
   {"topic": "Layer.yPosition", "file": "community-types/aftereffects/layer/y-position.md", "summary": "Open when looking up Layer.yPosition in Shared Adobe platform.", "keywords": ["Layer.yPosition"]},
   {"topic": "Layer.yRotation", "file": "community-types/aftereffects/layer/y-rotation.md", "summary": "Open when looking up Layer.yRotation in Shared Adobe platform.", "keywords": ["Layer.yRotation"]},
   {"topic": "Layer.zPosition", "file": "community-types/aftereffects/layer/z-position.md", "summary": "Open when looking up Layer.zPosition in Shared Adobe platform.", "keywords": ["Layer.zPosition"]},
-  {"topic": "Layer.zRotation", "file": "community-types/aftereffects/layer/z-rotation.md", "summary": "Open when looking up Layer.zRotation in Shared Adobe platform.", "keywords": ["Layer.zRotation"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Layer.zRotation", "file": "community-types/aftereffects/layer/z-rotation.md", "summary": "Open when looking up Layer.zRotation in Shared Adobe platform.", "keywords": ["Layer.zRotation"]}
 ]}

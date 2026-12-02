@@ -7,6 +7,5 @@
   {"topic": "Creating more complex arrangements", "file": "scripting/automatic-layout-properties/creating-more-complex-arrangements.md", "summary": "Open when looking up Creating more complex arrangements in Shared Adobe platform.", "keywords": ["Creating more complex arrangements"]},
   {"topic": "Determining a preferred size", "file": "scripting/automatic-layout-properties/determining-a-preferred-size.md", "summary": "Open when looking up Determining a preferred size in Shared Adobe platform.", "keywords": ["Determining a preferred size"]},
   {"topic": "Setting margins", "file": "scripting/automatic-layout-properties/setting-margins.md", "summary": "Open when looking up Setting margins in Shared Adobe platform.", "keywords": ["Setting margins"]},
-  {"topic": "Spacing between children", "file": "scripting/automatic-layout-properties/spacing-between-children.md", "summary": "Open when looking up Spacing between children in Shared Adobe platform.", "keywords": ["Spacing between children"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Spacing between children", "file": "scripting/automatic-layout-properties/spacing-between-children.md", "summary": "Open when looking up Spacing between children in Shared Adobe platform.", "keywords": ["Spacing between children"]}
 ]}

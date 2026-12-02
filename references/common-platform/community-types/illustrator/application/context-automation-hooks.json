@@ -24,6 +24,5 @@
   {"topic": "Application.aATRemoveItem", "file": "community-types/illustrator/application/a-at-remove-item.md", "summary": "Open when looking up Application.aATRemoveItem in Shared Adobe platform.", "keywords": ["Application.aATRemoveItem"]},
   {"topic": "Application.aATReplaceItem", "file": "community-types/illustrator/application/a-at-replace-item.md", "summary": "Open when looking up Application.aATReplaceItem in Shared Adobe platform.", "keywords": ["Application.aATReplaceItem"]},
   {"topic": "Application.aATSaveAsSession", "file": "community-types/illustrator/application/a-at-save-as-session.md", "summary": "Open when looking up Application.aATSaveAsSession in Shared Adobe platform.", "keywords": ["Application.aATSaveAsSession"]},
-  {"topic": "Application.aATSaveSession", "file": "community-types/illustrator/application/a-at-save-session.md", "summary": "Open when looking up Application.aATSaveSession in Shared Adobe platform.", "keywords": ["Application.aATSaveSession"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.aATSaveSession", "file": "community-types/illustrator/application/a-at-save-session.md", "summary": "Open when looking up Application.aATSaveSession in Shared Adobe platform.", "keywords": ["Application.aATSaveSession"]}
 ]}

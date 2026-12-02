@@ -5,12 +5,12 @@ Open when working with border colors, styles and widths in InDesign - Properties
 Open when selecting an exact reference: [Topic catalog](context-box-borders.json).
 
 - Open when looking up border-bottom in InDesign [border-bottom](border-bottom.md).
-- Open when looking up border-bottom-color in InDesign [border-bottom-color](border-bottom-color.md).
-- Open when looking up border-bottom-color in InDesign [border-bottom-color references](border-bottom-color/reference-index.md).
-- Open when looking up border-bottom-style in InDesign [border-bottom-style](border-bottom-style.md).
-- Open when looking up border-bottom-style in InDesign [border-bottom-style references](border-bottom-style/reference-index.md).
-- Open when looking up border-bottom-width in InDesign [border-bottom-width](border-bottom-width.md).
-- Open when looking up border-bottom-width in InDesign [border-bottom-width references](border-bottom-width/reference-index.md).
+- Open when looking up border-bottom-color in InDesign: Applies the top border color for an element [border-bottom-color](border-bottom-color.md).
+- Open when choosing among the border-bottom-color topics in InDesign: Quirks and Exceptions [border-bottom-color references](border-bottom-color/reference-index.md).
+- Open when looking up border-bottom-style in InDesign: Chooses which style is used for the bottom border [border-bottom-style](border-bottom-style.md).
+- Open when choosing among the border-bottom-style topics in InDesign: Quirks and Exceptions [border-bottom-style references](border-bottom-style/reference-index.md).
+- Open when looking up border-bottom-width in InDesign: Controls the bottom border width [border-bottom-width](border-bottom-width.md).
+- Open when choosing among the border-bottom-width topics in InDesign: Quirks and Exceptions [border-bottom-width references](border-bottom-width/reference-index.md).
 - Open when looking up border-color in InDesign [border-color](border-color.md).
 - Open when looking up border-left in InDesign [border-left](border-left.md).
 - Open when looking up border-left-color in InDesign [border-left-color](border-left-color.md).

@@ -17,6 +17,5 @@
   {"topic": "Prerequisites", "file": "cep/network-requests-and-responses-with-fetch/prerequisites.md", "summary": "Open when looking up Prerequisites in Shared Adobe platform.", "keywords": ["Prerequisites"]},
   {"topic": "Request and display the weather for a city", "file": "cep/network-requests-and-responses-with-fetch/request-and-display-the-weather-for-a-city.md", "summary": "Open when looking up Request and display the weather for a city in Shared Adobe platform.", "keywords": ["Request and display the weather for a city"]},
   {"topic": "Set up the sample extension", "file": "cep/network-requests-and-responses-with-fetch/set-up-the-sample-extension.md", "summary": "Open when looking up Set up the sample extension in Shared Adobe platform.", "keywords": ["Set up the sample extension"]},
-  {"topic": "Technology Used", "file": "cep/network-requests-and-responses-with-fetch/technology-used.md", "summary": "Open when looking up Technology Used in Shared Adobe platform.", "keywords": ["Technology Used"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Technology Used", "file": "cep/network-requests-and-responses-with-fetch/technology-used.md", "summary": "Open when looking up Technology Used in Shared Adobe platform.", "keywords": ["Technology Used"]}
 ]}

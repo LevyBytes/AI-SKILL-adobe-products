@@ -6,6 +6,5 @@
   {"topic": "Notifications on Windows", "file": "desktop/get-started/preferences-and-settings/acrobat-notifications/notifications-on-windows.md", "summary": "Open when looking up Notifications on Windows in Acrobat.", "keywords": ["Notifications on Windows"]},
   {"topic": "Review workflow", "file": "desktop/get-started/preferences-and-settings/acrobat-notifications/review-workflow.md", "summary": "Open when looking up Review workflow in Acrobat.", "keywords": ["Review workflow"]},
   {"topic": "Share and track", "file": "desktop/get-started/preferences-and-settings/acrobat-notifications/share-and-track.md", "summary": "Open when looking up Share and track in Acrobat.", "keywords": ["Share and track"]},
-  {"topic": "Sign workflow", "file": "desktop/get-started/preferences-and-settings/acrobat-notifications/sign-workflow.md", "summary": "Open when looking up Sign workflow in Acrobat.", "keywords": ["Sign workflow"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Sign workflow", "file": "desktop/get-started/preferences-and-settings/acrobat-notifications/sign-workflow.md", "summary": "Open when looking up Sign workflow in Acrobat.", "keywords": ["Sign workflow"]}
 ]}

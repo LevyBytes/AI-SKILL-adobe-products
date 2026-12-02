@@ -15,6 +15,5 @@
   {"topic": "Text path properties", "file": "desktop/text/animation/animating-text/text-path-properties.md", "summary": "Open when looking up Text path properties in After Effects.", "keywords": ["Text path properties"]},
   {"topic": "Text selectors", "file": "desktop/text/animation/animating-text/text-selectors.md", "summary": "Open when looking up Text selectors in After Effects.", "keywords": ["Text selectors"]},
   {"topic": "Tips, notes, and caveats for text animation presets", "file": "desktop/text/animation/animating-text/tips-notes-and-caveats-for-text-animation-presets.md", "summary": "Open when looking up Tips, notes, and caveats for text animation presets in After Effects.", "keywords": ["Tips, notes, and caveats for text animation presets"]},
-  {"topic": "Wiggly selector properties", "file": "desktop/text/animation/animating-text/wiggly-selector-properties.md", "summary": "Open when looking up Wiggly selector properties in After Effects.", "keywords": ["Wiggly selector properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Wiggly selector properties", "file": "desktop/text/animation/animating-text/wiggly-selector-properties.md", "summary": "Open when looking up Wiggly selector properties in After Effects.", "keywords": ["Wiggly selector properties"]}
 ]}

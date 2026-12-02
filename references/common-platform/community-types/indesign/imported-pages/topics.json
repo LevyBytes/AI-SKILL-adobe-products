@@ -7,6 +7,5 @@
   {"topic": "ImportedPages.IndexSignature", "file": "community-types/indesign/imported-pages/index-signature.md", "summary": "Open when looking up ImportedPages.IndexSignature in Shared Adobe platform.", "keywords": ["ImportedPages.IndexSignature"]},
   {"topic": "ImportedPages.itemByRange", "file": "community-types/indesign/imported-pages/item-by-range.md", "summary": "Open when looking up ImportedPages.itemByRange in Shared Adobe platform.", "keywords": ["ImportedPages.itemByRange"]},
   {"topic": "ImportedPages.length", "file": "community-types/indesign/imported-pages/length.md", "summary": "Open when looking up ImportedPages.length in Shared Adobe platform.", "keywords": ["ImportedPages.length"]},
-  {"topic": "ImportedPages.toSource", "file": "community-types/indesign/imported-pages/to-source.md", "summary": "Open when looking up ImportedPages.toSource in Shared Adobe platform.", "keywords": ["ImportedPages.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ImportedPages.toSource", "file": "community-types/indesign/imported-pages/to-source.md", "summary": "Open when looking up ImportedPages.toSource in Shared Adobe platform.", "keywords": ["ImportedPages.toSource"]}
 ]}

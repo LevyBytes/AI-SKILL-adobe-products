@@ -8,6 +8,5 @@
   {"topic": "addXMLToBatch example", "file": "scripting/frontend-script-object/add-xml-to-batch-example.md", "summary": "Open when looking up addXMLToBatch example in Media Encoder.", "keywords": ["addXMLToBatch example"]},
   {"topic": "Adobe Media Encoder (AME) Scripting API Reference (A-Z) - FrontendScriptObject", "file": "scripting/frontend-script-object/frontend-script-object.md", "summary": "Open when looking up Adobe Media Encoder (AME) Scripting API Reference (A-Z) - FrontendScriptObject in Media Encoder.", "keywords": ["Adobe Media Encoder (AME) Scripting API Reference (A-Z) - FrontendScriptObject"]},
   {"topic": "getDLItemsAtRoot example", "file": "scripting/frontend-script-object/get-dl-items-at-root-example.md", "summary": "Open when looking up getDLItemsAtRoot example in Media Encoder.", "keywords": ["getDLItemsAtRoot example"]},
-  {"topic": "stitchFiles example", "file": "scripting/frontend-script-object/stitch-files-example.md", "summary": "Open when looking up stitchFiles example in Media Encoder.", "keywords": ["stitchFiles example"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "stitchFiles example", "file": "scripting/frontend-script-object/stitch-files-example.md", "summary": "Open when looking up stitchFiles example in Media Encoder.", "keywords": ["stitchFiles example"]}
 ]}

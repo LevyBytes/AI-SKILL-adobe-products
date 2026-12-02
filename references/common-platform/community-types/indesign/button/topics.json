@@ -44,6 +44,5 @@
   {"topic": "Button.submitFormBehaviors", "file": "community-types/indesign/button/submit-form-behaviors.md", "summary": "Open when looking up Button.submitFormBehaviors in Shared Adobe platform.", "keywords": ["Button.submitFormBehaviors"]},
   {"topic": "Button.textFrames", "file": "community-types/indesign/button/text-frames.md", "summary": "Open when looking up Button.textFrames in Shared Adobe platform.", "keywords": ["Button.textFrames"]},
   {"topic": "Button.viewZoomBehaviors", "file": "community-types/indesign/button/view-zoom-behaviors.md", "summary": "Open when looking up Button.viewZoomBehaviors in Shared Adobe platform.", "keywords": ["Button.viewZoomBehaviors"]},
-  {"topic": "Button.wmfs", "file": "community-types/indesign/button/wmfs.md", "summary": "Open when looking up Button.wmfs in Shared Adobe platform.", "keywords": ["Button.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Button.wmfs", "file": "community-types/indesign/button/wmfs.md", "summary": "Open when looking up Button.wmfs in Shared Adobe platform.", "keywords": ["Button.wmfs"]}
 ]}

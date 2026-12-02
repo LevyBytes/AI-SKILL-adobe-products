@@ -40,6 +40,5 @@
   {"topic": "UpdateLinkOptions", "file": "community-types/indesign/update-link-options.md", "summary": "Open when looking up UpdateLinkOptions in Shared Adobe platform.", "keywords": ["UpdateLinkOptions"]},
   {"topic": "UseSVGAsEnum", "file": "community-types/indesign/use-svg-as-enum.md", "summary": "Open when looking up UseSVGAsEnum in Shared Adobe platform.", "keywords": ["UseSVGAsEnum"]},
   {"topic": "WMF", "file": "community-types/indesign/wmf.md", "summary": "Open when looking up WMF in Shared Adobe platform.", "keywords": ["WMF"]},
-  {"topic": "WMFs references", "file": "community-types/indesign/wm-fs/reference-index.md", "summary": "Open when looking up WMFs in Shared Adobe platform.", "keywords": ["WMFs references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WMFs references", "file": "community-types/indesign/wm-fs/reference-index.md", "summary": "Open when looking up WMFs in Shared Adobe platform.", "keywords": ["WMFs references"]}
 ]}

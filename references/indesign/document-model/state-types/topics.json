@@ -7,6 +7,5 @@
   {"topic": "ROLLOVER_ON", "file": "document-model/state-types/rolloveron.md", "summary": "Open when looking up ROLLOVER_ON in InDesign.", "keywords": ["ROLLOVER_ON"]},
   {"topic": "UP", "file": "document-model/state-types/up.md", "summary": "Open when looking up UP in InDesign.", "keywords": ["UP"]},
   {"topic": "UP_OFF", "file": "document-model/state-types/upoff.md", "summary": "Open when looking up UP_OFF in InDesign.", "keywords": ["UP_OFF"]},
-  {"topic": "UP_ON", "file": "document-model/state-types/upon.md", "summary": "Open when looking up UP_ON in InDesign.", "keywords": ["UP_ON"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UP_ON", "file": "document-model/state-types/upon.md", "summary": "Open when looking up UP_ON in InDesign.", "keywords": ["UP_ON"]}
 ]}

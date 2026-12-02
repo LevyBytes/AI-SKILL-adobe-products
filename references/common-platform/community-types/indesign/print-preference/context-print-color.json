@@ -21,6 +21,5 @@
   {"topic": "PrintPreference.textAsBlack", "file": "community-types/indesign/print-preference/text-as-black.md", "summary": "Open when looking up PrintPreference.textAsBlack in Shared Adobe platform.", "keywords": ["PrintPreference.textAsBlack"]},
   {"topic": "PrintPreference.trapping", "file": "community-types/indesign/print-preference/trapping.md", "summary": "Open when looking up PrintPreference.trapping in Shared Adobe platform.", "keywords": ["PrintPreference.trapping"]},
   {"topic": "PrintPreference.yellowAngle", "file": "community-types/indesign/print-preference/yellow-angle.md", "summary": "Open when looking up PrintPreference.yellowAngle in Shared Adobe platform.", "keywords": ["PrintPreference.yellowAngle"]},
-  {"topic": "PrintPreference.yellowFrequency", "file": "community-types/indesign/print-preference/yellow-frequency.md", "summary": "Open when looking up PrintPreference.yellowFrequency in Shared Adobe platform.", "keywords": ["PrintPreference.yellowFrequency"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintPreference.yellowFrequency", "file": "community-types/indesign/print-preference/yellow-frequency.md", "summary": "Open when looking up PrintPreference.yellowFrequency in Shared Adobe platform.", "keywords": ["PrintPreference.yellowFrequency"]}
 ]}

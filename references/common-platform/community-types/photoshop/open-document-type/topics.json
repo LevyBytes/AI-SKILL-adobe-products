@@ -31,6 +31,5 @@
   {"topic": "OpenDocumentType.TARGA", "file": "community-types/photoshop/open-document-type/targa.md", "summary": "Open when looking up OpenDocumentType.TARGA in Shared Adobe platform.", "keywords": ["OpenDocumentType.TARGA"]},
   {"topic": "OpenDocumentType.TIFF", "file": "community-types/photoshop/open-document-type/tiff.md", "summary": "Open when looking up OpenDocumentType.TIFF in Shared Adobe platform.", "keywords": ["OpenDocumentType.TIFF"]},
   {"topic": "OpenDocumentType.WAVEFRONTRLA", "file": "community-types/photoshop/open-document-type/wavefrontrla.md", "summary": "Open when looking up OpenDocumentType.WAVEFRONTRLA in Shared Adobe platform.", "keywords": ["OpenDocumentType.WAVEFRONTRLA"]},
-  {"topic": "OpenDocumentType.WIRELESSBITMAP", "file": "community-types/photoshop/open-document-type/wirelessbitmap.md", "summary": "Open when looking up OpenDocumentType.WIRELESSBITMAP in Shared Adobe platform.", "keywords": ["OpenDocumentType.WIRELESSBITMAP"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "OpenDocumentType.WIRELESSBITMAP", "file": "community-types/photoshop/open-document-type/wirelessbitmap.md", "summary": "Open when looking up OpenDocumentType.WIRELESSBITMAP in Shared Adobe platform.", "keywords": ["OpenDocumentType.WIRELESSBITMAP"]}
 ]}

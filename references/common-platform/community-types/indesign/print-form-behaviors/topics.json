@@ -7,6 +7,5 @@
   {"topic": "PrintFormBehaviors.IndexSignature", "file": "community-types/indesign/print-form-behaviors/index-signature.md", "summary": "Open when looking up PrintFormBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["PrintFormBehaviors.IndexSignature"]},
   {"topic": "PrintFormBehaviors.itemByRange", "file": "community-types/indesign/print-form-behaviors/item-by-range.md", "summary": "Open when looking up PrintFormBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["PrintFormBehaviors.itemByRange"]},
   {"topic": "PrintFormBehaviors.length", "file": "community-types/indesign/print-form-behaviors/length.md", "summary": "Open when looking up PrintFormBehaviors.length in Shared Adobe platform.", "keywords": ["PrintFormBehaviors.length"]},
-  {"topic": "PrintFormBehaviors.toSource", "file": "community-types/indesign/print-form-behaviors/to-source.md", "summary": "Open when looking up PrintFormBehaviors.toSource in Shared Adobe platform.", "keywords": ["PrintFormBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintFormBehaviors.toSource", "file": "community-types/indesign/print-form-behaviors/to-source.md", "summary": "Open when looking up PrintFormBehaviors.toSource in Shared Adobe platform.", "keywords": ["PrintFormBehaviors.toSource"]}
 ]}

@@ -1,19 +1,19 @@
 # Illustrator - Cloud service APIs
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Authentication in Illustrator. [Authentication](authentication.md).
-- Open when looking up Authentication in Illustrator. [Authentication references](authentication/reference-index.md).
-- Open when looking up Custom Script Guide in Illustrator. [Custom Script Guide](custom-script-guide.md).
-- Open when looking up Custom Script Guide in Illustrator. [Custom Script Guide references](custom-script-guide/reference-index.md).
-- Open when looking up Illustrator API in Illustrator. [Illustrator API](illustrator-api.md).
-- Open when looking up Illustrator API Guides in Illustrator. [Illustrator API Guides](illustrator-api-guides.md).
-- Open when looking up Illustrator API Guides in Illustrator. [Illustrator API Guides references](illustrator-api-guides/reference-index.md).
-- Open when looking up Illustrator API Key Concepts in Illustrator. [Illustrator API Key Concepts](illustrator-api-key-concepts.md).
-- Open when looking up Illustrator API Key Concepts in Illustrator. [Illustrator API Key Concepts references](illustrator-api-key-concepts/reference-index.md).
-- Open when looking up Illustrator API in Illustrator. [Illustrator API references](illustrator-api/reference-index.md).
-- Open when looking up Image Trace Guide in Illustrator. [Image Trace Guide](image-trace-guide.md).
-- Open when looking up Image Trace Guide in Illustrator. [Image Trace Guide references](image-trace-guide/reference-index.md).
-- Open when looking up Technical usage notes in Illustrator. [Technical usage notes](technical-usage-notes.md).
-- Open when looking up Technical usage notes in Illustrator. [Technical usage notes references](technical-usage-notes/reference-index.md).
-- Open when looking up Template setup guide for Data Merge templates in Illustrator. [Template setup guide for Data Merge templates](template-setup-guide-for-data-merge-templates.md).
-- Open when looking up Template setup guide for Data Merge templates in Illustrator. [Template setup guide for Data Merge templates references](template-setup-guide-for-data-merge-templates/reference-index.md).
+- Open when looking up Authentication in Illustrator: Authentication for Illustrator API requests. [Authentication](authentication.md).
+- Open when choosing among the Authentication topics in Illustrator: Prerequisites and Retrieve an access token. [Authentication references](authentication/reference-index.md).
+- Open when looking up Custom Script Guide in Illustrator: Use this document as a guide for creating and executing files for the Illustrator Custom Scripts API. [Custom Script Guide](custom-script-guide.md).
+- Open when choosing among the 8 Custom Script Guide topics in Illustrator, such as Custom script ZIP structure, Execute a custom script and If an execution fails. [Custom Script Guide references](custom-script-guide/reference-index.md).
+- Open when looking up Illustrator API in Illustrator: Automate artwork scaling for many delivery contexts, from business cards and billboards to digital ads wherever your audience encounters them. [Illustrator API](illustrator-api.md).
+- Open when looking up Illustrator API Guides in Illustrator: For details that go beyond API reference or Getting Started, use these workflow guides. [Illustrator API Guides](illustrator-api-guides.md).
+- Open when choosing among the Illustrator API Guides topics in Illustrator: Custom Script Guide, Image Trace guide and Template setup for Data Merge. [Illustrator API Guides references](illustrator-api-guides/reference-index.md).
+- Open when looking up Illustrator API Key Concepts in Illustrator: Keep these core ideas in mind when working with Illustrator APIs. [Illustrator API Key Concepts](illustrator-api-key-concepts.md).
+- Open when choosing among the 10 Illustrator API Key Concepts topics in Illustrator, such as About custom script bundles, About Image Trace (beta) and API Capability Naming Rules. [Illustrator API Key Concepts references](illustrator-api-key-concepts/reference-index.md).
+- Open when choosing among the 7 Illustrator API topics in Illustrator, such as Custom Scripts (beta), Custom Scripts and Image Trace API (public beta) and Get started. [Illustrator API references](illustrator-api/reference-index.md).
+- Open when looking up Image Trace Guide in Illustrator: This guide explains how to submit Image Trace jobs through the Illustrator API and monitor them afterward. [Image Trace Guide](image-trace-guide.md).
+- Open when choosing among the 8 Image Trace Guide topics in Illustrator, such as Example request body, Request parameters and Required input for Image Trace. [Image Trace Guide references](image-trace-guide/reference-index.md).
+- Open when looking up Technical usage notes in Illustrator: Use this page to understand current Illustrator API support, limits, workarounds, and service boundaries so API implementations can be optimized. [Technical usage notes](technical-usage-notes.md).
+- Open when choosing among the 4 Technical usage notes topics in Illustrator, such as About auto-mapping for Data Merge, About retries and Illustrator API supported fonts. [Technical usage notes references](technical-usage-notes/reference-index.md).
+- Open when looking up Template setup guide for Data Merge templates in Illustrator: Use this guide while preparing the inputs for Data Merge jobs: an Adobe Illustrator (.ai) file, associated data, and the Illustrator API workflow. [Template setup guide for Data Merge templates](template-setup-guide-for-data-merge-templates.md).
+- Open when choosing among the 7 Template setup guide for Data Merge templates topics in Illustrator, such as Edit dynamic objects, Import data source files and Merge data. [Template setup guide for Data Merge templates references](template-setup-guide-for-data-merge-templates/reference-index.md).

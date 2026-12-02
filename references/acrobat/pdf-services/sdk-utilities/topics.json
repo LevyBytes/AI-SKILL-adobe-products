@@ -5,6 +5,5 @@
   {"topic": "Node.js", "file": "pdf-services/sdk-utilities/node-js.md", "summary": "Open when looking up Node.js in Acrobat.", "keywords": ["Node.js"]},
   {"topic": "Python", "file": "pdf-services/sdk-utilities/python.md", "summary": "Open when looking up Python in Acrobat.", "keywords": ["Python"]},
   {"topic": "Refresh Download URI", "file": "pdf-services/sdk-utilities/refresh-download-uri.md", "summary": "Open when looking up Refresh Download URI in Acrobat.", "keywords": ["Refresh Download URI"]},
-  {"topic": "refresh the download URI in case it expires or is null for the uploaded asset - Delete Asset", "file": "pdf-services/sdk-utilities/delete-asset.md", "summary": "Open when looking up refresh the download URI in case it expires or is null for the uploaded asset - Delete Asset in Acrobat.", "keywords": ["refresh the download URI in case it expires or is null for the uploaded asset - Delete Asset"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "refresh the download URI in case it expires or is null for the uploaded asset - Delete Asset", "file": "pdf-services/sdk-utilities/delete-asset.md", "summary": "Open when looking up refresh the download URI in case it expires or is null for the uploaded asset - Delete Asset in Acrobat.", "keywords": ["refresh the download URI in case it expires or is null for the uploaded asset - Delete Asset"]}
 ]}

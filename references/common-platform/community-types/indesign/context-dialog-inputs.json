@@ -33,6 +33,5 @@
   {"topic": "TextEditbox", "file": "community-types/indesign/text-editbox.md", "summary": "Open when looking up TextEditbox in Shared Adobe platform.", "keywords": ["TextEditbox"]},
   {"topic": "TextEditboxes references", "file": "community-types/indesign/text-editboxes/reference-index.md", "summary": "Open when looking up TextEditboxes in Shared Adobe platform.", "keywords": ["TextEditboxes references"]},
   {"topic": "Widget", "file": "community-types/indesign/widget.md", "summary": "Open when looking up Widget in Shared Adobe platform.", "keywords": ["Widget"]},
-  {"topic": "Widgets", "file": "community-types/indesign/widgets.md", "summary": "Open when looking up Widgets in Shared Adobe platform.", "keywords": ["Widgets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Widgets", "file": "community-types/indesign/widgets.md", "summary": "Open when looking up Widgets in Shared Adobe platform.", "keywords": ["Widgets"]}
 ]}

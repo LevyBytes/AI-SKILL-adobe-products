@@ -59,6 +59,5 @@
   {"topic": "PathItem.wrapOffset", "file": "scripting/path-item/wrap-offset.md", "summary": "Open when looking up PathItem.wrapOffset in Illustrator.", "keywords": ["PathItem.wrapOffset"]},
   {"topic": "PathItem.wrapped", "file": "scripting/path-item/wrapped.md", "summary": "Open when looking up PathItem.wrapped in Illustrator.", "keywords": ["PathItem.wrapped"]},
   {"topic": "PathItem.zOrder()", "file": "scripting/path-item/z-order.md", "summary": "Open when looking up PathItem.zOrder() in Illustrator.", "keywords": ["PathItem.zOrder()"]},
-  {"topic": "PathItem.zOrderPosition", "file": "scripting/path-item/z-order-position.md", "summary": "Open when looking up PathItem.zOrderPosition in Illustrator.", "keywords": ["PathItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PathItem.zOrderPosition", "file": "scripting/path-item/z-order-position.md", "summary": "Open when looking up PathItem.zOrderPosition in Illustrator.", "keywords": ["PathItem.zOrderPosition"]}
 ]}

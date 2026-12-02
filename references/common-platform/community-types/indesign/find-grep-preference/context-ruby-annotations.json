@@ -25,6 +25,5 @@
   {"topic": "FindGrepPreference.rubyXOffset", "file": "community-types/indesign/find-grep-preference/ruby-x-offset.md", "summary": "Open when looking up FindGrepPreference.rubyXOffset in Shared Adobe platform.", "keywords": ["FindGrepPreference.rubyXOffset"]},
   {"topic": "FindGrepPreference.rubyXScale", "file": "community-types/indesign/find-grep-preference/ruby-x-scale.md", "summary": "Open when looking up FindGrepPreference.rubyXScale in Shared Adobe platform.", "keywords": ["FindGrepPreference.rubyXScale"]},
   {"topic": "FindGrepPreference.rubyYOffset", "file": "community-types/indesign/find-grep-preference/ruby-y-offset.md", "summary": "Open when looking up FindGrepPreference.rubyYOffset in Shared Adobe platform.", "keywords": ["FindGrepPreference.rubyYOffset"]},
-  {"topic": "FindGrepPreference.rubyYScale", "file": "community-types/indesign/find-grep-preference/ruby-y-scale.md", "summary": "Open when looking up FindGrepPreference.rubyYScale in Shared Adobe platform.", "keywords": ["FindGrepPreference.rubyYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindGrepPreference.rubyYScale", "file": "community-types/indesign/find-grep-preference/ruby-y-scale.md", "summary": "Open when looking up FindGrepPreference.rubyYScale in Shared Adobe platform.", "keywords": ["FindGrepPreference.rubyYScale"]}
 ]}

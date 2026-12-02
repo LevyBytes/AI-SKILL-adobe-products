@@ -19,6 +19,5 @@
   {"topic": "paragraphShadingTopOrigin", "file": "document-model/text/paragraph-shading-top-origin.md", "summary": "Open when looking up paragraphShadingTopOrigin in InDesign.", "keywords": ["paragraphShadingTopOrigin"]},
   {"topic": "paragraphShadingTopRightCornerOption", "file": "document-model/text/paragraph-shading-top-right-corner-option.md", "summary": "Open when looking up paragraphShadingTopRightCornerOption in InDesign.", "keywords": ["paragraphShadingTopRightCornerOption"]},
   {"topic": "paragraphShadingTopRightCornerRadius", "file": "document-model/text/paragraph-shading-top-right-corner-radius.md", "summary": "Open when looking up paragraphShadingTopRightCornerRadius in InDesign.", "keywords": ["paragraphShadingTopRightCornerRadius"]},
-  {"topic": "paragraphShadingWidth", "file": "document-model/text/paragraph-shading-width.md", "summary": "Open when looking up paragraphShadingWidth in InDesign.", "keywords": ["paragraphShadingWidth"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "paragraphShadingWidth", "file": "document-model/text/paragraph-shading-width.md", "summary": "Open when looking up paragraphShadingWidth in InDesign.", "keywords": ["paragraphShadingWidth"]}
 ]}

@@ -77,6 +77,5 @@
   {"topic": "Vertex", "file": "community-types/animate/vertex.md", "summary": "Open when looking up Vertex in Shared Adobe platform.", "keywords": ["Vertex"]},
   {"topic": "VideoItem", "file": "community-types/animate/video-item.md", "summary": "Open when looking up VideoItem in Shared Adobe platform.", "keywords": ["VideoItem"]},
   {"topic": "XMLUI", "file": "community-types/animate/xmlui.md", "summary": "Open when looking up XMLUI in Shared Adobe platform.", "keywords": ["XMLUI"]},
-  {"topic": "XMLUIObj", "file": "community-types/animate/xmlui-obj.md", "summary": "Open when looking up XMLUIObj in Shared Adobe platform.", "keywords": ["XMLUIObj"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLUIObj", "file": "community-types/animate/xmlui-obj.md", "summary": "Open when looking up XMLUIObj in Shared Adobe platform.", "keywords": ["XMLUIObj"]}
 ]}

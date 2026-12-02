@@ -16,6 +16,5 @@
   {"topic": "PropertyBase.propertyIndex", "file": "scripting/property-base/property-index.md", "summary": "Open when looking up PropertyBase.propertyIndex in After Effects.", "keywords": ["PropertyBase.propertyIndex"]},
   {"topic": "PropertyBase.propertyType", "file": "scripting/property-base/property-type.md", "summary": "Open when looking up PropertyBase.propertyType in After Effects.", "keywords": ["PropertyBase.propertyType"]},
   {"topic": "PropertyBase.remove()", "file": "scripting/property-base/remove.md", "summary": "Open when looking up PropertyBase.remove() in After Effects.", "keywords": ["PropertyBase.remove()"]},
-  {"topic": "PropertyBase.selected", "file": "scripting/property-base/selected.md", "summary": "Open when looking up PropertyBase.selected in After Effects.", "keywords": ["PropertyBase.selected"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PropertyBase.selected", "file": "scripting/property-base/selected.md", "summary": "Open when looking up PropertyBase.selected in After Effects.", "keywords": ["PropertyBase.selected"]}
 ]}

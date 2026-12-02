@@ -34,6 +34,5 @@
   {"topic": "String.toSource", "file": "community-types/shared/string/to-source.md", "summary": "Open when looking up String.toSource in Shared Adobe platform.", "keywords": ["String.toSource"]},
   {"topic": "String.toString", "file": "community-types/shared/string/to-string.md", "summary": "Open when looking up String.toString in Shared Adobe platform.", "keywords": ["String.toString"]},
   {"topic": "String.toUpperCase", "file": "community-types/shared/string/to-upper-case.md", "summary": "Open when looking up String.toUpperCase in Shared Adobe platform.", "keywords": ["String.toUpperCase"]},
-  {"topic": "String.valueOf", "file": "community-types/shared/string/value-of.md", "summary": "Open when looking up String.valueOf in Shared Adobe platform.", "keywords": ["String.valueOf"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "String.valueOf", "file": "community-types/shared/string/value-of.md", "summary": "Open when looking up String.valueOf in Shared Adobe platform.", "keywords": ["String.valueOf"]}
 ]}

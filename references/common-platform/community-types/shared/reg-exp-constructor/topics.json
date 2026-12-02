@@ -19,6 +19,5 @@
   {"topic": "RegExpConstructor.leftContext", "file": "community-types/shared/reg-exp-constructor/left-context.md", "summary": "Open when looking up RegExpConstructor.leftContext in Shared Adobe platform.", "keywords": ["RegExpConstructor.leftContext"]},
   {"topic": "RegExpConstructor.multiline", "file": "community-types/shared/reg-exp-constructor/multiline.md", "summary": "Open when looking up RegExpConstructor.multiline in Shared Adobe platform.", "keywords": ["RegExpConstructor.multiline"]},
   {"topic": "RegExpConstructor.prototype", "file": "community-types/shared/reg-exp-constructor/prototype.md", "summary": "Open when looking up RegExpConstructor.prototype in Shared Adobe platform.", "keywords": ["RegExpConstructor.prototype"]},
-  {"topic": "RegExpConstructor.rightContext", "file": "community-types/shared/reg-exp-constructor/right-context.md", "summary": "Open when looking up RegExpConstructor.rightContext in Shared Adobe platform.", "keywords": ["RegExpConstructor.rightContext"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RegExpConstructor.rightContext", "file": "community-types/shared/reg-exp-constructor/right-context.md", "summary": "Open when looking up RegExpConstructor.rightContext in Shared Adobe platform.", "keywords": ["RegExpConstructor.rightContext"]}
 ]}

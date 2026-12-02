@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/firefly", "topics": [
-  {"topic": "Your stuff", "file": "web/app-integrations/figma/your-stuff.md", "summary": "Open when looking up Your stuff in Firefly.", "keywords": ["Your stuff"]},
-  {"topic": "Your stuff references", "file": "web/app-integrations/figma/your-stuff/reference-index.md", "summary": "Open when looking up Your stuff in Firefly.", "keywords": ["Your stuff references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Your stuff", "file": "web/app-integrations/figma/your-stuff.md", "summary": "Open when looking up Your stuff in Firefly: Learn how to keep generated assets and project files organized in the central workspace named Your stuff.", "keywords": ["Your stuff"]},
+  {"topic": "Your stuff references", "file": "web/app-integrations/figma/your-stuff/reference-index.md", "summary": "Open when choosing among the Your stuff topics in Firefly: Generation history and Projects.", "keywords": ["Your stuff references"]}
 ]}

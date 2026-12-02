@@ -4,6 +4,5 @@
   {"topic": "Column.gradientFillAngle", "file": "community-types/indesign/column/gradient-fill-angle.md", "summary": "Open when looking up Column.gradientFillAngle in Shared Adobe platform.", "keywords": ["Column.gradientFillAngle"]},
   {"topic": "Column.gradientFillLength", "file": "community-types/indesign/column/gradient-fill-length.md", "summary": "Open when looking up Column.gradientFillLength in Shared Adobe platform.", "keywords": ["Column.gradientFillLength"]},
   {"topic": "Column.gradientFillStart", "file": "community-types/indesign/column/gradient-fill-start.md", "summary": "Open when looking up Column.gradientFillStart in Shared Adobe platform.", "keywords": ["Column.gradientFillStart"]},
-  {"topic": "Column.overprintFill", "file": "community-types/indesign/column/overprint-fill.md", "summary": "Open when looking up Column.overprintFill in Shared Adobe platform.", "keywords": ["Column.overprintFill"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Column.overprintFill", "file": "community-types/indesign/column/overprint-fill.md", "summary": "Open when looking up Column.overprintFill in Shared Adobe platform.", "keywords": ["Column.overprintFill"]}
 ]}

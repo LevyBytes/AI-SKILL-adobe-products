@@ -15,6 +15,5 @@
   {"topic": "Document.undo", "file": "community-types/indesign/document/undo.md", "summary": "Open when looking up Document.undo in Shared Adobe platform.", "keywords": ["Document.undo"]},
   {"topic": "Document.undoHistory", "file": "community-types/indesign/document/undo-history.md", "summary": "Open when looking up Document.undoHistory in Shared Adobe platform.", "keywords": ["Document.undoHistory"]},
   {"topic": "Document.undoName", "file": "community-types/indesign/document/undo-name.md", "summary": "Open when looking up Document.undoName in Shared Adobe platform.", "keywords": ["Document.undoName"]},
-  {"topic": "Document.versionState", "file": "community-types/indesign/document/version-state.md", "summary": "Open when looking up Document.versionState in Shared Adobe platform.", "keywords": ["Document.versionState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.versionState", "file": "community-types/indesign/document/version-state.md", "summary": "Open when looking up Document.versionState in Shared Adobe platform.", "keywords": ["Document.versionState"]}
 ]}

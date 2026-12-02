@@ -16,6 +16,5 @@
   {"topic": "set", "file": "document-model/script-arg/set.md", "summary": "Open when looking up set in InDesign.", "keywords": ["set"]},
   {"topic": "setValue", "file": "document-model/script-arg/set-value.md", "summary": "Open when looking up setValue in InDesign.", "keywords": ["setValue"]},
   {"topic": "toSource", "file": "document-model/script-arg/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/script-arg/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/script-arg/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

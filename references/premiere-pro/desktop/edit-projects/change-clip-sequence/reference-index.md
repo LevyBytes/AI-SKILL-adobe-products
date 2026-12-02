@@ -7,22 +7,22 @@
 - Open when looking up Create a sequence in Premiere Pro. [Create a sequence](create-a-sequence.md).
 - Open when looking up Detect edit points using Scene Edit Detection in Premiere Pro. [Detect edit points using Scene Edit Detection](detect-edit-points-using-scene-edit-detection.md).
 - Open when looking up Different ways to move clips in Premiere Pro. [Different ways to move clips](different-ways-to-move-clips.md).
-- Open when looking up Edit track appearance in Premiere Pro. [Edit track appearance](edit-track-appearance.md).
-- Open when looking up Edit track appearance in Premiere Pro. [Edit track appearance references](edit-track-appearance/reference-index.md).
+- Open when looking up Edit track appearance in Premiere Pro: Review how Adobe Premiere handles track exclusion, track settings, expansion, and resizing. [Edit track appearance](edit-track-appearance.md).
+- Open when choosing among the 4 Edit track appearance topics in Premiere Pro, such as Exclude tracks in a sequence, Expand and resize a track and Resize the track header section. [Edit track appearance references](edit-track-appearance/reference-index.md).
 - Open when looking up Enable or disable a clip in Premiere Pro. [Enable or disable a clip](enable-or-disable-a-clip.md).
 - Open when looking up Find clips in a sequence in Premiere Pro. [Find clips in a sequence](find-clips-in-a-sequence.md).
 - Open when looking up Group clips in Premiere Pro. [Group clips](group-clips.md).
 - Open when looking up Lift and paste frames in Premiere Pro. [Lift and paste frames](lift-and-paste-frames.md).
-- Open when looking up Navigate sequences in the timeline in Premiere Pro. [Navigate sequences in the timeline](navigate-sequences-in-the-timeline.md).
-- Open when looking up Navigate sequences in the timeline in Premiere Pro. [Navigate sequences in the timeline references](navigate-sequences-in-the-timeline/reference-index.md).
-- Open when looking up Remove clips from a sequence in Premiere Pro. [Remove clips from a sequence](remove-clips-from-a-sequence.md).
-- Open when looking up Remove clips from a sequence in Premiere Pro. [Remove clips from a sequence references](remove-clips-from-a-sequence/reference-index.md).
+- Open when looking up Navigate sequences in the timeline in Premiere Pro: Navigate sequences efficiently in Adobe Premiere with the Timeline panel. [Navigate sequences in the timeline](navigate-sequences-in-the-timeline.md).
+- Open when choosing among the 6 Navigate sequences in the timeline topics in Premiere Pro, such as Open a sequence in the Timeline panel and Position playhead in the Timeline panel. [Navigate sequences in the timeline references](navigate-sequences-in-the-timeline/reference-index.md).
+- Open when looking up Remove clips from a sequence in Premiere Pro: Remove individual clips, close gaps, or use ripple delete in Adobe Premiere to keep timeline editing streamlined. [Remove clips from a sequence](remove-clips-from-a-sequence.md).
+- Open when choosing among the Remove clips from a sequence topics in Premiere Pro: Delete clips from the timeline and Remove clips and close gaps with ripple delete. [Remove clips from a sequence references](remove-clips-from-a-sequence/reference-index.md).
 - Open when looking up Rename tracks in Premiere Pro. [Rename tracks](rename-tracks.md).
 - Open when looking up Select clips in Premiere Pro. [Select clips](select-clips.md).
-- Open when looking up Sequence presets and settings in Premiere Pro. [Sequence presets and settings](sequence-presets-and-settings.md).
-- Open when looking up Sequence presets and settings in Premiere Pro. [Sequence presets and settings references](sequence-presets-and-settings/reference-index.md).
-- Open when looking up Sequence settings reference in Premiere Pro. [Sequence settings reference](sequence-settings-reference.md).
-- Open when looking up Sequence settings reference in Premiere Pro. [Sequence settings reference references](sequence-settings-reference/reference-index.md).
+- Open when looking up Sequence presets and settings in Premiere Pro: Use sequence presets and settings in Adobe Premiere so resolution, frame rate, and codec are correct from the start. [Sequence presets and settings](sequence-presets-and-settings.md).
+- Open when choosing among the Sequence presets and settings topics in Premiere Pro: Selecting a Sequence Presets, Sequence Presets options and Using multiple sequences. [Sequence presets and settings references](sequence-presets-and-settings/reference-index.md).
+- Open when looking up Sequence settings reference in Premiere Pro: Set Adobe Premiere sequence settings so they match the project's specific requirements. [Sequence settings reference](sequence-settings-reference.md).
+- Open when choosing among the 5 Sequence settings reference topics in Premiere Pro, such as Composite In linear color (requires GPU acceleration or max render quality), Editing Mode and Save Preset. [Sequence settings reference references](sequence-settings-reference/reference-index.md).
 - Open when looking up Simplify a sequence in Premiere Pro. [Simplify a sequence](simplify-a-sequence.md).
 - Open when looking up Snap clips in Premiere Pro. [Snap clips](snap-clips.md).
 - Open when looking up Sync Lock to prevent changes in Premiere Pro. [Sync Lock to prevent changes](sync-lock-to-prevent-changes.md).

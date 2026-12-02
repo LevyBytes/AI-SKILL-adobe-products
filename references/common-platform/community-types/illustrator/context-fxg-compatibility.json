@@ -5,6 +5,5 @@
   {"topic": "FiltersPreservePolicy", "file": "community-types/illustrator/filters-preserve-policy.md", "summary": "Open when looking up FiltersPreservePolicy in Shared Adobe platform.", "keywords": ["FiltersPreservePolicy"]},
   {"topic": "GradientsPreservePolicy", "file": "community-types/illustrator/gradients-preserve-policy.md", "summary": "Open when looking up GradientsPreservePolicy in Shared Adobe platform.", "keywords": ["GradientsPreservePolicy"]},
   {"topic": "TextPreservePolicy", "file": "community-types/illustrator/text-preserve-policy.md", "summary": "Open when looking up TextPreservePolicy in Shared Adobe platform.", "keywords": ["TextPreservePolicy"]},
-  {"topic": "OutputFlattening", "file": "community-types/illustrator/output-flattening.md", "summary": "Open when looking up OutputFlattening in Shared Adobe platform.", "keywords": ["OutputFlattening"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "OutputFlattening", "file": "community-types/illustrator/output-flattening.md", "summary": "Open when looking up OutputFlattening in Shared Adobe platform.", "keywords": ["OutputFlattening"]}
 ]}

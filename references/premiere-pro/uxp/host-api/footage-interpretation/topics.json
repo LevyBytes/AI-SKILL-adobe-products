@@ -23,6 +23,5 @@
   {"topic": "setVrConform", "file": "uxp/host-api/footage-interpretation/set-vr-conform.md", "summary": "Open when looking up setVrConform in Premiere Pro.", "keywords": ["setVrConform"]},
   {"topic": "setVrHorzView", "file": "uxp/host-api/footage-interpretation/set-vr-horz-view.md", "summary": "Open when looking up setVrHorzView in Premiere Pro.", "keywords": ["setVrHorzView"]},
   {"topic": "setVrLayout", "file": "uxp/host-api/footage-interpretation/set-vr-layout.md", "summary": "Open when looking up setVrLayout in Premiere Pro.", "keywords": ["setVrLayout"]},
-  {"topic": "setVrVertView", "file": "uxp/host-api/footage-interpretation/set-vr-vert-view.md", "summary": "Open when looking up setVrVertView in Premiere Pro.", "keywords": ["setVrVertView"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setVrVertView", "file": "uxp/host-api/footage-interpretation/set-vr-vert-view.md", "summary": "Open when looking up setVrVertView in Premiere Pro.", "keywords": ["setVrVertView"]}
 ]}

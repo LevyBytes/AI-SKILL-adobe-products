@@ -33,6 +33,5 @@
   {"topic": "PageTransitionOverrideOptions", "file": "community-types/indesign/page-transition-override-options.md", "summary": "Open when looking up PageTransitionOverrideOptions in Shared Adobe platform.", "keywords": ["PageTransitionOverrideOptions"]},
   {"topic": "PageTransitionTypeOptions", "file": "community-types/indesign/page-transition-type-options.md", "summary": "Open when looking up PageTransitionTypeOptions in Shared Adobe platform.", "keywords": ["PageTransitionTypeOptions"]},
   {"topic": "ViewZoomBehavior", "file": "community-types/indesign/view-zoom-behavior.md", "summary": "Open when looking up ViewZoomBehavior in Shared Adobe platform.", "keywords": ["ViewZoomBehavior"]},
-  {"topic": "ViewZoomBehaviors references", "file": "community-types/indesign/view-zoom-behaviors/reference-index.md", "summary": "Open when looking up ViewZoomBehaviors in Shared Adobe platform.", "keywords": ["ViewZoomBehaviors references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ViewZoomBehaviors references", "file": "community-types/indesign/view-zoom-behaviors/reference-index.md", "summary": "Open when looking up ViewZoomBehaviors in Shared Adobe platform.", "keywords": ["ViewZoomBehaviors references"]}
 ]}

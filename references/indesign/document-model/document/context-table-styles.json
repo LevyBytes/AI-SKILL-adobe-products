@@ -6,6 +6,5 @@
   {"topic": "cellStyles", "file": "document-model/document/cell-styles.md", "summary": "Open when looking up cellStyles in InDesign.", "keywords": ["cellStyles"]},
   {"topic": "tableStyleGroups", "file": "document-model/document/table-style-groups.md", "summary": "Open when looking up tableStyleGroups in InDesign.", "keywords": ["tableStyleGroups"]},
   {"topic": "tableStyleMappings", "file": "document-model/document/table-style-mappings.md", "summary": "Open when looking up tableStyleMappings in InDesign.", "keywords": ["tableStyleMappings"]},
-  {"topic": "tableStyles", "file": "document-model/document/table-styles.md", "summary": "Open when looking up tableStyles in InDesign.", "keywords": ["tableStyles"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "tableStyles", "file": "document-model/document/table-styles.md", "summary": "Open when looking up tableStyles in InDesign.", "keywords": ["tableStyles"]}
 ]}

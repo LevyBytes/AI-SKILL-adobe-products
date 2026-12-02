@@ -20,6 +20,5 @@
   {"topic": "Document.BEFORE_SAVE_A_COPY", "file": "community-types/indesign/document/beforesaveacopy.md", "summary": "Open when looking up Document.BEFORE_SAVE_A_COPY in Shared Adobe platform.", "keywords": ["Document.BEFORE_SAVE_A_COPY"]},
   {"topic": "Document.BEFORE_SAVE_AS", "file": "community-types/indesign/document/beforesaveas.md", "summary": "Open when looking up Document.BEFORE_SAVE_AS in Shared Adobe platform.", "keywords": ["Document.BEFORE_SAVE_AS"]},
   {"topic": "Document event listeners", "file": "community-types/indesign/document/event-listeners.md", "summary": "Open when looking up Document event listeners in Shared Adobe platform.", "keywords": ["Document event listeners"]},
-  {"topic": "Document.FAILED_EXPORT", "file": "community-types/indesign/document/failedexport.md", "summary": "Open when looking up Document.FAILED_EXPORT in Shared Adobe platform.", "keywords": ["Document.FAILED_EXPORT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.FAILED_EXPORT", "file": "community-types/indesign/document/failedexport.md", "summary": "Open when looking up Document.FAILED_EXPORT in Shared Adobe platform.", "keywords": ["Document.FAILED_EXPORT"]}
 ]}

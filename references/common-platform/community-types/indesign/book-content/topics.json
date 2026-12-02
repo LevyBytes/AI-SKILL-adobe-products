@@ -14,6 +14,5 @@
   {"topic": "BookContent.replace", "file": "community-types/indesign/book-content/replace.md", "summary": "Open when looking up BookContent.replace in Shared Adobe platform.", "keywords": ["BookContent.replace"]},
   {"topic": "BookContent.size", "file": "community-types/indesign/book-content/size.md", "summary": "Open when looking up BookContent.size in Shared Adobe platform.", "keywords": ["BookContent.size"]},
   {"topic": "BookContent.status", "file": "community-types/indesign/book-content/status.md", "summary": "Open when looking up BookContent.status in Shared Adobe platform.", "keywords": ["BookContent.status"]},
-  {"topic": "BookContent.synchronize", "file": "community-types/indesign/book-content/synchronize.md", "summary": "Open when looking up BookContent.synchronize in Shared Adobe platform.", "keywords": ["BookContent.synchronize"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BookContent.synchronize", "file": "community-types/indesign/book-content/synchronize.md", "summary": "Open when looking up BookContent.synchronize in Shared Adobe platform.", "keywords": ["BookContent.synchronize"]}
 ]}

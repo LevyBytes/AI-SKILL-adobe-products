@@ -25,6 +25,5 @@
   {"topic": "CharacterStyle.rubyXOffset", "file": "community-types/indesign/character-style/ruby-x-offset.md", "summary": "Open when looking up CharacterStyle.rubyXOffset in Shared Adobe platform.", "keywords": ["CharacterStyle.rubyXOffset"]},
   {"topic": "CharacterStyle.rubyXScale", "file": "community-types/indesign/character-style/ruby-x-scale.md", "summary": "Open when looking up CharacterStyle.rubyXScale in Shared Adobe platform.", "keywords": ["CharacterStyle.rubyXScale"]},
   {"topic": "CharacterStyle.rubyYOffset", "file": "community-types/indesign/character-style/ruby-y-offset.md", "summary": "Open when looking up CharacterStyle.rubyYOffset in Shared Adobe platform.", "keywords": ["CharacterStyle.rubyYOffset"]},
-  {"topic": "CharacterStyle.rubyYScale", "file": "community-types/indesign/character-style/ruby-y-scale.md", "summary": "Open when looking up CharacterStyle.rubyYScale in Shared Adobe platform.", "keywords": ["CharacterStyle.rubyYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.rubyYScale", "file": "community-types/indesign/character-style/ruby-y-scale.md", "summary": "Open when looking up CharacterStyle.rubyYScale in Shared Adobe platform.", "keywords": ["CharacterStyle.rubyYScale"]}
 ]}

@@ -14,6 +14,5 @@
   {"topic": "Other Resources", "file": "cep/exporting-files-from-the-host-app/other-resources.md", "summary": "Open when looking up Other Resources in Shared Adobe platform.", "keywords": ["Other Resources"]},
   {"topic": "Prerequisites", "file": "cep/exporting-files-from-the-host-app/prerequisites.md", "summary": "Open when looking up Prerequisites in Shared Adobe platform.", "keywords": ["Prerequisites"]},
   {"topic": "Set up the sample extension", "file": "cep/exporting-files-from-the-host-app/set-up-the-sample-extension.md", "summary": "Open when looking up Set up the sample extension in Shared Adobe platform.", "keywords": ["Set up the sample extension"]},
-  {"topic": "Technology Used", "file": "cep/exporting-files-from-the-host-app/technology-used.md", "summary": "Open when looking up Technology Used in Shared Adobe platform.", "keywords": ["Technology Used"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Technology Used", "file": "cep/exporting-files-from-the-host-app/technology-used.md", "summary": "Open when looking up Technology Used in Shared Adobe platform.", "keywords": ["Technology Used"]}
 ]}

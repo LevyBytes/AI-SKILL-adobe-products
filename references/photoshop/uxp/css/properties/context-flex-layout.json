@@ -8,6 +8,5 @@
   {"topic": "flex-grow", "file": "uxp/css/properties/flex-grow.md", "summary": "Open when looking up flex-grow in Photoshop.", "keywords": ["flex-grow"]},
   {"topic": "flex-shrink", "file": "uxp/css/properties/flex-shrink.md", "summary": "Open when looking up flex-shrink in Photoshop.", "keywords": ["flex-shrink"]},
   {"topic": "flex-wrap", "file": "uxp/css/properties/flex-wrap.md", "summary": "Open when looking up flex-wrap in Photoshop.", "keywords": ["flex-wrap"]},
-  {"topic": "justify-content", "file": "uxp/css/properties/justify-content.md", "summary": "Open when looking up justify-content in Photoshop.", "keywords": ["justify-content"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "justify-content", "file": "uxp/css/properties/justify-content.md", "summary": "Open when looking up justify-content in Photoshop.", "keywords": ["justify-content"]}
 ]}

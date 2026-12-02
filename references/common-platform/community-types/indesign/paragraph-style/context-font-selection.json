@@ -28,6 +28,5 @@
   {"topic": "ParagraphStyle.otfTitling", "file": "community-types/indesign/paragraph-style/otf-titling.md", "summary": "Open when looking up ParagraphStyle.otfTitling in Shared Adobe platform.", "keywords": ["ParagraphStyle.otfTitling"]},
   {"topic": "ParagraphStyle.pointSize", "file": "community-types/indesign/paragraph-style/point-size.md", "summary": "Open when looking up ParagraphStyle.pointSize in Shared Adobe platform.", "keywords": ["ParagraphStyle.pointSize"]},
   {"topic": "ParagraphStyle.positionalForm", "file": "community-types/indesign/paragraph-style/positional-form.md", "summary": "Open when looking up ParagraphStyle.positionalForm in Shared Adobe platform.", "keywords": ["ParagraphStyle.positionalForm"]},
-  {"topic": "ParagraphStyle.setNthDesignAxis", "file": "community-types/indesign/paragraph-style/set-nth-design-axis.md", "summary": "Open when looking up ParagraphStyle.setNthDesignAxis in Shared Adobe platform.", "keywords": ["ParagraphStyle.setNthDesignAxis"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.setNthDesignAxis", "file": "community-types/indesign/paragraph-style/set-nth-design-axis.md", "summary": "Open when looking up ParagraphStyle.setNthDesignAxis in Shared Adobe platform.", "keywords": ["ParagraphStyle.setNthDesignAxis"]}
 ]}

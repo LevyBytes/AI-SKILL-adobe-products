@@ -10,6 +10,5 @@
   {"topic": "Plugin communication", "file": "uxp/uxp-manifest-v5/plugin-communication.md", "summary": "Open when looking up Plugin communication in Photoshop.", "keywords": ["Plugin communication"]},
   {"topic": "Plugin Permissions", "file": "uxp/uxp-manifest-v5/plugin-permissions.md", "summary": "Open when looking up Plugin Permissions in Photoshop.", "keywords": ["Plugin Permissions"]},
   {"topic": "Updates to Entrypoints methods", "file": "uxp/uxp-manifest-v5/updates-to-entrypoints-methods.md", "summary": "Open when looking up Updates to Entrypoints methods in Photoshop.", "keywords": ["Updates to Entrypoints methods"]},
-  {"topic": "WebViews", "file": "uxp/uxp-manifest-v5/web-views.md", "summary": "Open when looking up WebViews in Photoshop.", "keywords": ["WebViews"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WebViews", "file": "uxp/uxp-manifest-v5/web-views.md", "summary": "Open when looking up WebViews in Photoshop.", "keywords": ["WebViews"]}
 ]}

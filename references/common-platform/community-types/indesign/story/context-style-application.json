@@ -7,6 +7,5 @@
   {"topic": "Story.nestedLineStyles", "file": "community-types/indesign/story/nested-line-styles.md", "summary": "Open when looking up Story.nestedLineStyles in Shared Adobe platform.", "keywords": ["Story.nestedLineStyles"]},
   {"topic": "Story.nestedStyles", "file": "community-types/indesign/story/nested-styles.md", "summary": "Open when looking up Story.nestedStyles in Shared Adobe platform.", "keywords": ["Story.nestedStyles"]},
   {"topic": "Story.paraStyleMappings", "file": "community-types/indesign/story/para-style-mappings.md", "summary": "Open when looking up Story.paraStyleMappings in Shared Adobe platform.", "keywords": ["Story.paraStyleMappings"]},
-  {"topic": "Story.styleOverridden", "file": "community-types/indesign/story/style-overridden.md", "summary": "Open when looking up Story.styleOverridden in Shared Adobe platform.", "keywords": ["Story.styleOverridden"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.styleOverridden", "file": "community-types/indesign/story/style-overridden.md", "summary": "Open when looking up Story.styleOverridden in Shared Adobe platform.", "keywords": ["Story.styleOverridden"]}
 ]}

@@ -28,6 +28,5 @@
   {"topic": "CharacterStyle.otfTitling", "file": "community-types/indesign/character-style/otf-titling.md", "summary": "Open when looking up CharacterStyle.otfTitling in Shared Adobe platform.", "keywords": ["CharacterStyle.otfTitling"]},
   {"topic": "CharacterStyle.pointSize", "file": "community-types/indesign/character-style/point-size.md", "summary": "Open when looking up CharacterStyle.pointSize in Shared Adobe platform.", "keywords": ["CharacterStyle.pointSize"]},
   {"topic": "CharacterStyle.positionalForm", "file": "community-types/indesign/character-style/positional-form.md", "summary": "Open when looking up CharacterStyle.positionalForm in Shared Adobe platform.", "keywords": ["CharacterStyle.positionalForm"]},
-  {"topic": "CharacterStyle.setNthDesignAxis", "file": "community-types/indesign/character-style/set-nth-design-axis.md", "summary": "Open when looking up CharacterStyle.setNthDesignAxis in Shared Adobe platform.", "keywords": ["CharacterStyle.setNthDesignAxis"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.setNthDesignAxis", "file": "community-types/indesign/character-style/set-nth-design-axis.md", "summary": "Open when looking up CharacterStyle.setNthDesignAxis in Shared Adobe platform.", "keywords": ["CharacterStyle.setNthDesignAxis"]}
 ]}

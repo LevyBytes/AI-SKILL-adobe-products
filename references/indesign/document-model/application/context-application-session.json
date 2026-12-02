@@ -21,6 +21,5 @@
   {"topic": "userColor", "file": "document-model/application/user-color.md", "summary": "Open when looking up userColor in InDesign.", "keywords": ["userColor"]},
   {"topic": "userGuid", "file": "document-model/application/user-guid.md", "summary": "Open when looking up userGuid in InDesign.", "keywords": ["userGuid"]},
   {"topic": "userName", "file": "document-model/application/user-name.md", "summary": "Open when looking up userName in InDesign.", "keywords": ["userName"]},
-  {"topic": "version", "file": "document-model/application/version.md", "summary": "Open when looking up version in InDesign.", "keywords": ["version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "version", "file": "document-model/application/version.md", "summary": "Open when looking up version in InDesign.", "keywords": ["version"]}
 ]}

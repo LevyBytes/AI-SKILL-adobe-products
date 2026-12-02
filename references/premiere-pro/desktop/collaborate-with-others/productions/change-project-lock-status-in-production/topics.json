@@ -3,6 +3,5 @@
   {"topic": "Closed", "file": "desktop/collaborate-with-others/productions/change-project-lock-status-in-production/closed.md", "summary": "Open when looking up Closed in Premiere Pro.", "keywords": ["Closed"]},
   {"topic": "Open, Read Only", "file": "desktop/collaborate-with-others/productions/change-project-lock-status-in-production/open-read-only.md", "summary": "Open when looking up Open, Read Only in Premiere Pro.", "keywords": ["Open, Read Only"]},
   {"topic": "Open, Read/Write", "file": "desktop/collaborate-with-others/productions/change-project-lock-status-in-production/open-read-write.md", "summary": "Open when looking up Open, Read/Write in Premiere Pro.", "keywords": ["Open, Read/Write"]},
-  {"topic": "Project lock status", "file": "desktop/collaborate-with-others/productions/change-project-lock-status-in-production/project-lock-status.md", "summary": "Open when looking up Project lock status in Premiere Pro.", "keywords": ["Project lock status"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Project lock status", "file": "desktop/collaborate-with-others/productions/change-project-lock-status-in-production/project-lock-status.md", "summary": "Open when looking up Project lock status in Premiere Pro.", "keywords": ["Project lock status"]}
 ]}

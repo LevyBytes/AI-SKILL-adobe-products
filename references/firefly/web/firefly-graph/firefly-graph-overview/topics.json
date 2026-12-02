@@ -7,6 +7,5 @@
   {"topic": "Key capabilities", "file": "web/firefly-graph/firefly-graph-overview/key-capabilities.md", "summary": "Open when looking up Key capabilities in Firefly.", "keywords": ["Key capabilities"]},
   {"topic": "Nodes", "file": "web/firefly-graph/firefly-graph-overview/nodes.md", "summary": "Open when looking up Nodes in Firefly.", "keywords": ["Nodes"]},
   {"topic": "Subgraphs and capsules", "file": "web/firefly-graph/firefly-graph-overview/subgraphs-and-capsules.md", "summary": "Open when looking up Subgraphs and capsules in Firefly.", "keywords": ["Subgraphs and capsules"]},
-  {"topic": "Who Firefly Graph is for", "file": "web/firefly-graph/firefly-graph-overview/who-firefly-graph-is-for.md", "summary": "Open when looking up Who Firefly Graph is for in Firefly.", "keywords": ["Who Firefly Graph is for"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Who Firefly Graph is for", "file": "web/firefly-graph/firefly-graph-overview/who-firefly-graph-is-for.md", "summary": "Open when looking up Who Firefly Graph is for in Firefly.", "keywords": ["Who Firefly Graph is for"]}
 ]}

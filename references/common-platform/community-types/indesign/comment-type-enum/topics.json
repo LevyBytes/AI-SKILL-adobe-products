@@ -19,6 +19,5 @@
   {"topic": "CommentTypeEnum.TEXT_BOX_TYPE", "file": "community-types/indesign/comment-type-enum/textboxtype.md", "summary": "Open when looking up CommentTypeEnum.TEXT_BOX_TYPE in Shared Adobe platform.", "keywords": ["CommentTypeEnum.TEXT_BOX_TYPE"]},
   {"topic": "CommentTypeEnum.TEXT_CALLOUT_TYPE", "file": "community-types/indesign/comment-type-enum/textcallouttype.md", "summary": "Open when looking up CommentTypeEnum.TEXT_CALLOUT_TYPE in Shared Adobe platform.", "keywords": ["CommentTypeEnum.TEXT_CALLOUT_TYPE"]},
   {"topic": "CommentTypeEnum.TEXT_TYPEWRITER_TYPE", "file": "community-types/indesign/comment-type-enum/texttypewritertype.md", "summary": "Open when looking up CommentTypeEnum.TEXT_TYPEWRITER_TYPE in Shared Adobe platform.", "keywords": ["CommentTypeEnum.TEXT_TYPEWRITER_TYPE"]},
-  {"topic": "CommentTypeEnum.UNDERLINE_TEXT_TYPE", "file": "community-types/indesign/comment-type-enum/underlinetexttype.md", "summary": "Open when looking up CommentTypeEnum.UNDERLINE_TEXT_TYPE in Shared Adobe platform.", "keywords": ["CommentTypeEnum.UNDERLINE_TEXT_TYPE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CommentTypeEnum.UNDERLINE_TEXT_TYPE", "file": "community-types/indesign/comment-type-enum/underlinetexttype.md", "summary": "Open when looking up CommentTypeEnum.UNDERLINE_TEXT_TYPE in Shared Adobe platform.", "keywords": ["CommentTypeEnum.UNDERLINE_TEXT_TYPE"]}
 ]}

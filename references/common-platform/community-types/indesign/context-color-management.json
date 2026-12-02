@@ -7,6 +7,5 @@
   {"topic": "Profile", "file": "community-types/indesign/profile.md", "summary": "Open when looking up Profile in Shared Adobe platform.", "keywords": ["Profile"]},
   {"topic": "ProofingType", "file": "community-types/indesign/proofing-type.md", "summary": "Open when looking up ProofingType in Shared Adobe platform.", "keywords": ["ProofingType"]},
   {"topic": "RenderingIntent", "file": "community-types/indesign/rendering-intent.md", "summary": "Open when looking up RenderingIntent in Shared Adobe platform.", "keywords": ["RenderingIntent"]},
-  {"topic": "SourceSpaces", "file": "community-types/indesign/source-spaces.md", "summary": "Open when looking up SourceSpaces in Shared Adobe platform.", "keywords": ["SourceSpaces"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SourceSpaces", "file": "community-types/indesign/source-spaces.md", "summary": "Open when looking up SourceSpaces in Shared Adobe platform.", "keywords": ["SourceSpaces"]}
 ]}

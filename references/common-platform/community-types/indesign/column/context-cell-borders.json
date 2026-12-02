@@ -57,6 +57,5 @@
   {"topic": "Column.topEdgeStrokeType", "file": "community-types/indesign/column/top-edge-stroke-type.md", "summary": "Open when looking up Column.topEdgeStrokeType in Shared Adobe platform.", "keywords": ["Column.topEdgeStrokeType"]},
   {"topic": "Column.topEdgeStrokeWeight", "file": "community-types/indesign/column/top-edge-stroke-weight.md", "summary": "Open when looking up Column.topEdgeStrokeWeight in Shared Adobe platform.", "keywords": ["Column.topEdgeStrokeWeight"]},
   {"topic": "Column.topLeftDiagonalLine", "file": "community-types/indesign/column/top-left-diagonal-line.md", "summary": "Open when looking up Column.topLeftDiagonalLine in Shared Adobe platform.", "keywords": ["Column.topLeftDiagonalLine"]},
-  {"topic": "Column.topRightDiagonalLine", "file": "community-types/indesign/column/top-right-diagonal-line.md", "summary": "Open when looking up Column.topRightDiagonalLine in Shared Adobe platform.", "keywords": ["Column.topRightDiagonalLine"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Column.topRightDiagonalLine", "file": "community-types/indesign/column/top-right-diagonal-line.md", "summary": "Open when looking up Column.topRightDiagonalLine in Shared Adobe platform.", "keywords": ["Column.topRightDiagonalLine"]}
 ]}

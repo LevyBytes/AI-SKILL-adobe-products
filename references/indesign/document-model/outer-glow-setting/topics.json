@@ -16,6 +16,5 @@
   {"topic": "spread", "file": "document-model/outer-glow-setting/spread.md", "summary": "Open when looking up spread in InDesign.", "keywords": ["spread"]},
   {"topic": "technique", "file": "document-model/outer-glow-setting/technique.md", "summary": "Open when looking up technique in InDesign.", "keywords": ["technique"]},
   {"topic": "toSource", "file": "document-model/outer-glow-setting/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/outer-glow-setting/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/outer-glow-setting/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

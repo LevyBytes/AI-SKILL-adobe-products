@@ -53,6 +53,5 @@
   {"topic": "ungroupRemembersLayers", "file": "document-model/general-preference/ungroup-remembers-layers.md", "summary": "Open when looking up ungroupRemembersLayers in InDesign.", "keywords": ["ungroupRemembersLayers"]},
   {"topic": "useApplicationFrame", "file": "document-model/general-preference/use-application-frame.md", "summary": "Open when looking up useApplicationFrame in InDesign.", "keywords": ["useApplicationFrame"]},
   {"topic": "useCustomMonitorResolution", "file": "document-model/general-preference/use-custom-monitor-resolution.md", "summary": "Open when looking up useCustomMonitorResolution in InDesign.", "keywords": ["useCustomMonitorResolution"]},
-  {"topic": "useIncomingSpotUponConflict", "file": "document-model/general-preference/use-incoming-spot-upon-conflict.md", "summary": "Open when looking up useIncomingSpotUponConflict in InDesign.", "keywords": ["useIncomingSpotUponConflict"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "useIncomingSpotUponConflict", "file": "document-model/general-preference/use-incoming-spot-upon-conflict.md", "summary": "Open when looking up useIncomingSpotUponConflict in InDesign.", "keywords": ["useIncomingSpotUponConflict"]}
 ]}

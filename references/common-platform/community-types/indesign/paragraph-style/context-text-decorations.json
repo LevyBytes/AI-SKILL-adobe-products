@@ -18,6 +18,5 @@
   {"topic": "ParagraphStyle.underlineOverprint", "file": "community-types/indesign/paragraph-style/underline-overprint.md", "summary": "Open when looking up ParagraphStyle.underlineOverprint in Shared Adobe platform.", "keywords": ["ParagraphStyle.underlineOverprint"]},
   {"topic": "ParagraphStyle.underlineTint", "file": "community-types/indesign/paragraph-style/underline-tint.md", "summary": "Open when looking up ParagraphStyle.underlineTint in Shared Adobe platform.", "keywords": ["ParagraphStyle.underlineTint"]},
   {"topic": "ParagraphStyle.underlineType", "file": "community-types/indesign/paragraph-style/underline-type.md", "summary": "Open when looking up ParagraphStyle.underlineType in Shared Adobe platform.", "keywords": ["ParagraphStyle.underlineType"]},
-  {"topic": "ParagraphStyle.underlineWeight", "file": "community-types/indesign/paragraph-style/underline-weight.md", "summary": "Open when looking up ParagraphStyle.underlineWeight in Shared Adobe platform.", "keywords": ["ParagraphStyle.underlineWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.underlineWeight", "file": "community-types/indesign/paragraph-style/underline-weight.md", "summary": "Open when looking up ParagraphStyle.underlineWeight in Shared Adobe platform.", "keywords": ["ParagraphStyle.underlineWeight"]}
 ]}

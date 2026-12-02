@@ -27,6 +27,5 @@
   {"topic": "Generated Download example setup", "file": "api-examples/node/generated-download-setup.md", "summary": "Open when looking up Generated Download example setup in Firefly.", "keywords": ["Generated Download example setup"]},
   {"topic": "Localized Image example setup", "file": "api-examples/node/localized-image-setup.md", "summary": "Open when looking up Localized Image example setup in Firefly.", "keywords": ["Localized Image example setup"]},
   {"topic": "Social Image example setup", "file": "api-examples/node/social-image-setup.md", "summary": "Open when looking up Social Image example setup in Firefly.", "keywords": ["Social Image example setup"]},
-  {"topic": "update-employee-backgrounds.cjs", "file": "api-examples/node/update-employee-backgrounds.cjs", "summary": "Open when looking up update-employee-backgrounds.cjs in Firefly.", "keywords": ["update-employee-backgrounds.cjs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "update-employee-backgrounds.cjs", "file": "api-examples/node/update-employee-backgrounds.cjs", "summary": "Open when looking up update-employee-backgrounds.cjs in Firefly.", "keywords": ["update-employee-backgrounds.cjs"]}
 ]}

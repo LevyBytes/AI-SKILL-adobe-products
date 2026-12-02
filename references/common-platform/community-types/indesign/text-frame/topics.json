@@ -69,6 +69,5 @@
   {"topic": "TextFrame.texts", "file": "community-types/indesign/text-frame/texts.md", "summary": "Open when looking up TextFrame.texts in Shared Adobe platform.", "keywords": ["TextFrame.texts"]},
   {"topic": "TextFrame.textStyleRanges", "file": "community-types/indesign/text-frame/text-style-ranges.md", "summary": "Open when looking up TextFrame.textStyleRanges in Shared Adobe platform.", "keywords": ["TextFrame.textStyleRanges"]},
   {"topic": "TextFrame.textVariableInstances", "file": "community-types/indesign/text-frame/text-variable-instances.md", "summary": "Open when looking up TextFrame.textVariableInstances in Shared Adobe platform.", "keywords": ["TextFrame.textVariableInstances"]},
-  {"topic": "TextFrame.words", "file": "community-types/indesign/text-frame/words.md", "summary": "Open when looking up TextFrame.words in Shared Adobe platform.", "keywords": ["TextFrame.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextFrame.words", "file": "community-types/indesign/text-frame/words.md", "summary": "Open when looking up TextFrame.words in Shared Adobe platform.", "keywords": ["TextFrame.words"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "Document.mojikumiSet", "file": "community-types/illustrator/document/mojikumi-set.md", "summary": "Open when looking up Document.mojikumiSet in Shared Adobe platform.", "keywords": ["Document.mojikumiSet"]},
   {"topic": "Document.paragraphStyles", "file": "community-types/illustrator/document/paragraph-styles.md", "summary": "Open when looking up Document.paragraphStyles in Shared Adobe platform.", "keywords": ["Document.paragraphStyles"]},
   {"topic": "Document.stories", "file": "community-types/illustrator/document/stories.md", "summary": "Open when looking up Document.stories in Shared Adobe platform.", "keywords": ["Document.stories"]},
-  {"topic": "Document.textFrames", "file": "community-types/illustrator/document/text-frames.md", "summary": "Open when looking up Document.textFrames in Shared Adobe platform.", "keywords": ["Document.textFrames"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.textFrames", "file": "community-types/illustrator/document/text-frames.md", "summary": "Open when looking up Document.textFrames in Shared Adobe platform.", "keywords": ["Document.textFrames"]}
 ]}

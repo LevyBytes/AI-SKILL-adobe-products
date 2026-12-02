@@ -15,6 +15,5 @@
   {"topic": "printMagenta", "file": "document-model/print-booklet-print-preference/print-magenta.md", "summary": "Open when looking up printMagenta in InDesign.", "keywords": ["printMagenta"]},
   {"topic": "printNonprinting", "file": "document-model/print-booklet-print-preference/print-nonprinting.md", "summary": "Open when looking up printNonprinting in InDesign.", "keywords": ["printNonprinting"]},
   {"topic": "printYellow", "file": "document-model/print-booklet-print-preference/print-yellow.md", "summary": "Open when looking up printYellow in InDesign.", "keywords": ["printYellow"]},
-  {"topic": "reverseOrder", "file": "document-model/print-booklet-print-preference/reverse-order.md", "summary": "Open when looking up reverseOrder in InDesign.", "keywords": ["reverseOrder"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "reverseOrder", "file": "document-model/print-booklet-print-preference/reverse-order.md", "summary": "Open when looking up reverseOrder in InDesign.", "keywords": ["reverseOrder"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "Reverb effect", "file": "desktop/effects/reverb-effects/reverb-effect.md", "summary": "Open when looking up Reverb effect in Audition.", "keywords": ["Reverb effect"]},
   {"topic": "Reverb Settings", "file": "desktop/effects/reverb-effects/reverb-settings.md", "summary": "Open when looking up Reverb Settings in Audition.", "keywords": ["Reverb Settings"]},
   {"topic": "Studio Reverb effect", "file": "desktop/effects/reverb-effects/studio-reverb-effect.md", "summary": "Open when looking up Studio Reverb effect in Audition.", "keywords": ["Studio Reverb effect"]},
-  {"topic": "Surround Reverb effect", "file": "desktop/effects/reverb-effects/surround-reverb-effect.md", "summary": "Open when looking up Surround Reverb effect in Audition.", "keywords": ["Surround Reverb effect"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Surround Reverb effect", "file": "desktop/effects/reverb-effects/surround-reverb-effect.md", "summary": "Open when looking up Surround Reverb effect in Audition.", "keywords": ["Surround Reverb effect"]}
 ]}

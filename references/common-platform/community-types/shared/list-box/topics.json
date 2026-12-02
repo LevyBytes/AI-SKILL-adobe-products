@@ -18,6 +18,5 @@
   {"topic": "ListBox.remove", "file": "community-types/shared/list-box/remove.md", "summary": "Open when looking up ListBox.remove in Shared Adobe platform.", "keywords": ["ListBox.remove"]},
   {"topic": "ListBox.removeAll", "file": "community-types/shared/list-box/remove-all.md", "summary": "Open when looking up ListBox.removeAll in Shared Adobe platform.", "keywords": ["ListBox.removeAll"]},
   {"topic": "ListBox.selection", "file": "community-types/shared/list-box/selection.md", "summary": "Open when looking up ListBox.selection in Shared Adobe platform.", "keywords": ["ListBox.selection"]},
-  {"topic": "ListBox.shortcutKey", "file": "community-types/shared/list-box/shortcut-key.md", "summary": "Open when looking up ListBox.shortcutKey in Shared Adobe platform.", "keywords": ["ListBox.shortcutKey"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ListBox.shortcutKey", "file": "community-types/shared/list-box/shortcut-key.md", "summary": "Open when looking up ListBox.shortcutKey in Shared Adobe platform.", "keywords": ["ListBox.shortcutKey"]}
 ]}

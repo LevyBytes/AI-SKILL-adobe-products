@@ -7,6 +7,5 @@
   {"topic": "TABLE_AND_CELL_STYLES_FORMAT", "file": "document-model/import-format/tableandcellstylesformat.md", "summary": "Open when looking up TABLE_AND_CELL_STYLES_FORMAT in InDesign.", "keywords": ["TABLE_AND_CELL_STYLES_FORMAT"]},
   {"topic": "TABLE_STYLES_FORMAT", "file": "document-model/import-format/tablestylesformat.md", "summary": "Open when looking up TABLE_STYLES_FORMAT in InDesign.", "keywords": ["TABLE_STYLES_FORMAT"]},
   {"topic": "TEXT_STYLES_FORMAT", "file": "document-model/import-format/textstylesformat.md", "summary": "Open when looking up TEXT_STYLES_FORMAT in InDesign.", "keywords": ["TEXT_STYLES_FORMAT"]},
-  {"topic": "TOC_STYLES_FORMAT", "file": "document-model/import-format/tocstylesformat.md", "summary": "Open when looking up TOC_STYLES_FORMAT in InDesign.", "keywords": ["TOC_STYLES_FORMAT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TOC_STYLES_FORMAT", "file": "document-model/import-format/tocstylesformat.md", "summary": "Open when looking up TOC_STYLES_FORMAT in InDesign.", "keywords": ["TOC_STYLES_FORMAT"]}
 ]}

@@ -20,6 +20,5 @@
   {"topic": "Window.restore", "file": "community-types/indesign/window/restore.md", "summary": "Open when looking up Window.restore in Shared Adobe platform.", "keywords": ["Window.restore"]},
   {"topic": "Window.select", "file": "community-types/indesign/window/select.md", "summary": "Open when looking up Window.select in Shared Adobe platform.", "keywords": ["Window.select"]},
   {"topic": "Window.selection", "file": "community-types/indesign/window/selection.md", "summary": "Open when looking up Window.selection in Shared Adobe platform.", "keywords": ["Window.selection"]},
-  {"topic": "Window.selectionKeyObject", "file": "community-types/indesign/window/selection-key-object.md", "summary": "Open when looking up Window.selectionKeyObject in Shared Adobe platform.", "keywords": ["Window.selectionKeyObject"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Window.selectionKeyObject", "file": "community-types/indesign/window/selection-key-object.md", "summary": "Open when looking up Window.selectionKeyObject in Shared Adobe platform.", "keywords": ["Window.selectionKeyObject"]}
 ]}

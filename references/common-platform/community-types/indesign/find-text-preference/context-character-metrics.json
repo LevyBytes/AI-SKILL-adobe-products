@@ -11,6 +11,5 @@
   {"topic": "FindTextPreference.scaleAffectsLineHeight", "file": "community-types/indesign/find-text-preference/scale-affects-line-height.md", "summary": "Open when looking up FindTextPreference.scaleAffectsLineHeight in Shared Adobe platform.", "keywords": ["FindTextPreference.scaleAffectsLineHeight"]},
   {"topic": "FindTextPreference.skew", "file": "community-types/indesign/find-text-preference/skew.md", "summary": "Open when looking up FindTextPreference.skew in Shared Adobe platform.", "keywords": ["FindTextPreference.skew"]},
   {"topic": "FindTextPreference.tracking", "file": "community-types/indesign/find-text-preference/tracking.md", "summary": "Open when looking up FindTextPreference.tracking in Shared Adobe platform.", "keywords": ["FindTextPreference.tracking"]},
-  {"topic": "FindTextPreference.verticalScale", "file": "community-types/indesign/find-text-preference/vertical-scale.md", "summary": "Open when looking up FindTextPreference.verticalScale in Shared Adobe platform.", "keywords": ["FindTextPreference.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindTextPreference.verticalScale", "file": "community-types/indesign/find-text-preference/vertical-scale.md", "summary": "Open when looking up FindTextPreference.verticalScale in Shared Adobe platform.", "keywords": ["FindTextPreference.verticalScale"]}
 ]}

@@ -35,6 +35,5 @@
   {"topic": "PageItem.wrapOffset", "file": "scripting/page-item/wrap-offset.md", "summary": "Open when looking up PageItem.wrapOffset in Illustrator.", "keywords": ["PageItem.wrapOffset"]},
   {"topic": "PageItem.wrapped", "file": "scripting/page-item/wrapped.md", "summary": "Open when looking up PageItem.wrapped in Illustrator.", "keywords": ["PageItem.wrapped"]},
   {"topic": "PageItem.zOrder()", "file": "scripting/page-item/z-order.md", "summary": "Open when looking up PageItem.zOrder() in Illustrator.", "keywords": ["PageItem.zOrder()"]},
-  {"topic": "PageItem.zOrderPosition", "file": "scripting/page-item/z-order-position.md", "summary": "Open when looking up PageItem.zOrderPosition in Illustrator.", "keywords": ["PageItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PageItem.zOrderPosition", "file": "scripting/page-item/z-order-position.md", "summary": "Open when looking up PageItem.zOrderPosition in Illustrator.", "keywords": ["PageItem.zOrderPosition"]}
 ]}

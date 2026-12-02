@@ -31,6 +31,5 @@
   {"topic": "setStructField(schemaNS, structName, fieldNS, fieldName, fieldValue, [options])", "file": "uxp/xmp/xmp-meta/set-struct-field.md", "summary": "Open when looking up setStructField(schemaNS, structName, fieldNS, fieldName, fieldValue, [options]) in Photoshop.", "keywords": ["setStructField(schemaNS, structName, fieldNS, fieldName, fieldValue, [options])"]},
   {"topic": "sort()", "file": "uxp/xmp/xmp-meta/sort.md", "summary": "Open when looking up sort() in Photoshop.", "keywords": ["sort()"]},
   {"topic": "Xmp Meta", "file": "uxp/xmp/xmp-meta/xmp-meta.md", "summary": "Open when looking up Xmp Meta in Photoshop.", "keywords": ["Xmp Meta"]},
-  {"topic": "XMPMeta(packet, buffer)", "file": "uxp/xmp/xmp-meta/constructor.md", "summary": "Open when looking up XMPMeta(packet, buffer) in Photoshop.", "keywords": ["XMPMeta(packet, buffer)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMPMeta(packet, buffer)", "file": "uxp/xmp/xmp-meta/constructor.md", "summary": "Open when looking up XMPMeta(packet, buffer) in Photoshop.", "keywords": ["XMPMeta(packet, buffer)"]}
 ]}

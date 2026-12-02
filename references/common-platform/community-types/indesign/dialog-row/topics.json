@@ -22,6 +22,5 @@
   {"topic": "DialogRow.realEditboxes", "file": "community-types/indesign/dialog-row/real-editboxes.md", "summary": "Open when looking up DialogRow.realEditboxes in Shared Adobe platform.", "keywords": ["DialogRow.realEditboxes"]},
   {"topic": "DialogRow.staticTexts", "file": "community-types/indesign/dialog-row/static-texts.md", "summary": "Open when looking up DialogRow.staticTexts in Shared Adobe platform.", "keywords": ["DialogRow.staticTexts"]},
   {"topic": "DialogRow.textEditboxes", "file": "community-types/indesign/dialog-row/text-editboxes.md", "summary": "Open when looking up DialogRow.textEditboxes in Shared Adobe platform.", "keywords": ["DialogRow.textEditboxes"]},
-  {"topic": "DialogRow.widgets", "file": "community-types/indesign/dialog-row/widgets.md", "summary": "Open when looking up DialogRow.widgets in Shared Adobe platform.", "keywords": ["DialogRow.widgets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DialogRow.widgets", "file": "community-types/indesign/dialog-row/widgets.md", "summary": "Open when looking up DialogRow.widgets in Shared Adobe platform.", "keywords": ["DialogRow.widgets"]}
 ]}

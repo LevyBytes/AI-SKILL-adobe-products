@@ -24,6 +24,5 @@
   {"topic": "toSource", "file": "document-model/change/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/change/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "userName", "file": "document-model/change/user-name.md", "summary": "Open when looking up userName in InDesign.", "keywords": ["userName"]},
-  {"topic": "words", "file": "document-model/change/words.md", "summary": "Open when looking up words in InDesign.", "keywords": ["words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "words", "file": "document-model/change/words.md", "summary": "Open when looking up words in InDesign.", "keywords": ["words"]}
 ]}

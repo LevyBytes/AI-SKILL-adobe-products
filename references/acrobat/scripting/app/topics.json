@@ -74,6 +74,5 @@
   {"topic": "trustPropagatorFunction", "file": "scripting/app/trust-propagator-function.md", "summary": "Open when looking up trustPropagatorFunction in Acrobat.", "keywords": ["trustPropagatorFunction"]},
   {"topic": "viewerType", "file": "scripting/app/viewer-type.md", "summary": "Open when looking up viewerType in Acrobat.", "keywords": ["viewerType"]},
   {"topic": "viewerVariation", "file": "scripting/app/viewer-variation.md", "summary": "Open when looking up viewerVariation in Acrobat.", "keywords": ["viewerVariation"]},
-  {"topic": "viewerVersion", "file": "scripting/app/viewer-version.md", "summary": "Open when looking up viewerVersion in Acrobat.", "keywords": ["viewerVersion"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "viewerVersion", "file": "scripting/app/viewer-version.md", "summary": "Open when looking up viewerVersion in Acrobat.", "keywords": ["viewerVersion"]}
 ]}

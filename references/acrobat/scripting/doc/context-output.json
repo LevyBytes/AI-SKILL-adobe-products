@@ -7,6 +7,5 @@
   {"topic": "preflight", "file": "scripting/doc/preflight.md", "summary": "Open when looking up preflight in Acrobat.", "keywords": ["preflight"]},
   {"topic": "print", "file": "scripting/doc/print.md", "summary": "Open when looking up print in Acrobat.", "keywords": ["print"]},
   {"topic": "removePreflightAuditTrail", "file": "scripting/doc/remove-preflight-audit-trail.md", "summary": "Open when looking up removePreflightAuditTrail in Acrobat.", "keywords": ["removePreflightAuditTrail"]},
-  {"topic": "validatePreflightAuditTrail", "file": "scripting/doc/validate-preflight-audit-trail.md", "summary": "Open when looking up validatePreflightAuditTrail in Acrobat.", "keywords": ["validatePreflightAuditTrail"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "validatePreflightAuditTrail", "file": "scripting/doc/validate-preflight-audit-trail.md", "summary": "Open when looking up validatePreflightAuditTrail in Acrobat.", "keywords": ["validatePreflightAuditTrail"]}
 ]}

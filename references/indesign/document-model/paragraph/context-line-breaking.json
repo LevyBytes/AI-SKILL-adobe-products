@@ -20,6 +20,5 @@
   {"topic": "keepWithPrevious", "file": "document-model/paragraph/keep-with-previous.md", "summary": "Open when looking up keepWithPrevious in InDesign.", "keywords": ["keepWithPrevious"]},
   {"topic": "noBreak", "file": "document-model/paragraph/no-break.md", "summary": "Open when looking up noBreak in InDesign.", "keywords": ["noBreak"]},
   {"topic": "providerHyphenationStyle", "file": "document-model/paragraph/provider-hyphenation-style.md", "summary": "Open when looking up providerHyphenationStyle in InDesign.", "keywords": ["providerHyphenationStyle"]},
-  {"topic": "startParagraph", "file": "document-model/paragraph/start-paragraph.md", "summary": "Open when looking up startParagraph in InDesign.", "keywords": ["startParagraph"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "startParagraph", "file": "document-model/paragraph/start-paragraph.md", "summary": "Open when looking up startParagraph in InDesign.", "keywords": ["startParagraph"]}
 ]}

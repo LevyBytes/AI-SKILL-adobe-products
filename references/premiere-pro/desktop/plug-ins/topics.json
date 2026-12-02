@@ -28,6 +28,5 @@
   {"topic": "Titles and closed captioning", "file": "desktop/plug-ins/titles-and-closed-captioning.md", "summary": "Open when looking up Titles and closed captioning in Premiere Pro.", "keywords": ["Titles and closed captioning"]},
   {"topic": "Vision III Imaging", "file": "desktop/plug-ins/vision-iii-imaging.md", "summary": "Open when looking up Vision III Imaging in Premiere Pro.", "keywords": ["Vision III Imaging"]},
   {"topic": "Workflow tools", "file": "desktop/plug-ins/workflow-tools.md", "summary": "Open when looking up Workflow tools in Premiere Pro.", "keywords": ["Workflow tools"]},
-  {"topic": "Yanobox", "file": "desktop/plug-ins/yanobox.md", "summary": "Open when looking up Yanobox in Premiere Pro.", "keywords": ["Yanobox"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Yanobox", "file": "desktop/plug-ins/yanobox.md", "summary": "Open when looking up Yanobox in Premiere Pro.", "keywords": ["Yanobox"]}
 ]}

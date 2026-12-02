@@ -29,6 +29,5 @@
   {"topic": "onScript", "file": "scripting/event-listener/on-script.md", "summary": "Open when looking up onScript in Acrobat.", "keywords": ["onScript"]},
   {"topic": "onSeek", "file": "scripting/event-listener/on-seek.md", "summary": "Open when looking up onSeek in Acrobat.", "keywords": ["onSeek"]},
   {"topic": "onStatus", "file": "scripting/event-listener/on-status.md", "summary": "Open when looking up onStatus in Acrobat.", "keywords": ["onStatus"]},
-  {"topic": "onStop", "file": "scripting/event-listener/on-stop.md", "summary": "Open when looking up onStop in Acrobat.", "keywords": ["onStop"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "onStop", "file": "scripting/event-listener/on-stop.md", "summary": "Open when looking up onStop in Acrobat.", "keywords": ["onStop"]}
 ]}

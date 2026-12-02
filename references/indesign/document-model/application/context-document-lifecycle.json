@@ -9,6 +9,5 @@
   {"topic": "removeFileFromRecentFiles", "file": "document-model/application/remove-file-from-recent-files.md", "summary": "Open when looking up removeFileFromRecentFiles in InDesign.", "keywords": ["removeFileFromRecentFiles"]},
   {"topic": "undo", "file": "document-model/application/undo.md", "summary": "Open when looking up undo in InDesign.", "keywords": ["undo"]},
   {"topic": "undoHistory", "file": "document-model/application/undo-history.md", "summary": "Open when looking up undoHistory in InDesign.", "keywords": ["undoHistory"]},
-  {"topic": "undoName", "file": "document-model/application/undo-name.md", "summary": "Open when looking up undoName in InDesign.", "keywords": ["undoName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "undoName", "file": "document-model/application/undo-name.md", "summary": "Open when looking up undoName in InDesign.", "keywords": ["undoName"]}
 ]}

@@ -25,6 +25,5 @@
   {"topic": "ParagraphStyle.rubyXOffset", "file": "community-types/indesign/paragraph-style/ruby-x-offset.md", "summary": "Open when looking up ParagraphStyle.rubyXOffset in Shared Adobe platform.", "keywords": ["ParagraphStyle.rubyXOffset"]},
   {"topic": "ParagraphStyle.rubyXScale", "file": "community-types/indesign/paragraph-style/ruby-x-scale.md", "summary": "Open when looking up ParagraphStyle.rubyXScale in Shared Adobe platform.", "keywords": ["ParagraphStyle.rubyXScale"]},
   {"topic": "ParagraphStyle.rubyYOffset", "file": "community-types/indesign/paragraph-style/ruby-y-offset.md", "summary": "Open when looking up ParagraphStyle.rubyYOffset in Shared Adobe platform.", "keywords": ["ParagraphStyle.rubyYOffset"]},
-  {"topic": "ParagraphStyle.rubyYScale", "file": "community-types/indesign/paragraph-style/ruby-y-scale.md", "summary": "Open when looking up ParagraphStyle.rubyYScale in Shared Adobe platform.", "keywords": ["ParagraphStyle.rubyYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.rubyYScale", "file": "community-types/indesign/paragraph-style/ruby-y-scale.md", "summary": "Open when looking up ParagraphStyle.rubyYScale in Shared Adobe platform.", "keywords": ["ParagraphStyle.rubyYScale"]}
 ]}

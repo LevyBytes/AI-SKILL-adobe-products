@@ -10,6 +10,5 @@
   {"topic": "Language.properties", "file": "community-types/indesign/language/properties.md", "summary": "Open when looking up Language.properties in Shared Adobe platform.", "keywords": ["Language.properties"]},
   {"topic": "Language.singleQuotes", "file": "community-types/indesign/language/single-quotes.md", "summary": "Open when looking up Language.singleQuotes in Shared Adobe platform.", "keywords": ["Language.singleQuotes"]},
   {"topic": "Language.spellingVendor", "file": "community-types/indesign/language/spelling-vendor.md", "summary": "Open when looking up Language.spellingVendor in Shared Adobe platform.", "keywords": ["Language.spellingVendor"]},
-  {"topic": "Language.untranslatedName", "file": "community-types/indesign/language/untranslated-name.md", "summary": "Open when looking up Language.untranslatedName in Shared Adobe platform.", "keywords": ["Language.untranslatedName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Language.untranslatedName", "file": "community-types/indesign/language/untranslated-name.md", "summary": "Open when looking up Language.untranslatedName in Shared Adobe platform.", "keywords": ["Language.untranslatedName"]}
 ]}

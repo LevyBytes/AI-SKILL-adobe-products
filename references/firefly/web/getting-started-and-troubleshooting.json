@@ -4,6 +4,5 @@
   {"topic": "What s new references", "file": "web/what-s-new/reference-index.md", "summary": "Open when looking up What s new in Firefly.", "keywords": ["What s new references"]},
   {"topic": "Known limitations in firefly references", "file": "web/known-limitations-in-firefly/reference-index.md", "summary": "Open when looking up Known limitations in firefly in Firefly.", "keywords": ["Known limitations in firefly references"]},
   {"topic": "Troubleshoot references", "file": "web/troubleshoot/reference-index.md", "summary": "Open when looking up Troubleshoot in Firefly.", "keywords": ["Troubleshoot references"]},
-  {"topic": "Firefly ai assistant references", "file": "web/firefly-ai-assistant/reference-index.md", "summary": "Open when looking up Firefly ai assistant in Firefly.", "keywords": ["Firefly ai assistant references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Firefly ai assistant references", "file": "web/firefly-ai-assistant/reference-index.md", "summary": "Open when looking up Firefly ai assistant in Firefly.", "keywords": ["Firefly ai assistant references"]}
 ]}

@@ -12,6 +12,5 @@
   {"topic": "Record audio clips in the Multitrack Editor", "file": "desktop/importing-recording-and-playing/recording-audio/record-audio-clips-in-the-multitrack-editor.md", "summary": "Open when looking up Record audio clips in the Multitrack Editor in Audition.", "keywords": ["Record audio clips in the Multitrack Editor"]},
   {"topic": "Record audio in the Waveform Editor", "file": "desktop/importing-recording-and-playing/recording-audio/record-audio-in-the-waveform-editor.md", "summary": "Open when looking up Record audio in the Waveform Editor in Audition.", "keywords": ["Record audio in the Waveform Editor"]},
   {"topic": "Smart monitoring", "file": "desktop/importing-recording-and-playing/recording-audio/smart-monitoring.md", "summary": "Open when looking up Smart monitoring in Audition.", "keywords": ["Smart monitoring"]},
-  {"topic": "Timed Record Mode", "file": "desktop/importing-recording-and-playing/recording-audio/timed-record-mode.md", "summary": "Open when looking up Timed Record Mode in Audition.", "keywords": ["Timed Record Mode"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Timed Record Mode", "file": "desktop/importing-recording-and-playing/recording-audio/timed-record-mode.md", "summary": "Open when looking up Timed Record Mode in Audition.", "keywords": ["Timed Record Mode"]}
 ]}

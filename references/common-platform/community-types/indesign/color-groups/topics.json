@@ -7,6 +7,5 @@
   {"topic": "ColorGroups.IndexSignature", "file": "community-types/indesign/color-groups/index-signature.md", "summary": "Open when looking up ColorGroups.IndexSignature in Shared Adobe platform.", "keywords": ["ColorGroups.IndexSignature"]},
   {"topic": "ColorGroups.itemByRange", "file": "community-types/indesign/color-groups/item-by-range.md", "summary": "Open when looking up ColorGroups.itemByRange in Shared Adobe platform.", "keywords": ["ColorGroups.itemByRange"]},
   {"topic": "ColorGroups.length", "file": "community-types/indesign/color-groups/length.md", "summary": "Open when looking up ColorGroups.length in Shared Adobe platform.", "keywords": ["ColorGroups.length"]},
-  {"topic": "ColorGroups.toSource", "file": "community-types/indesign/color-groups/to-source.md", "summary": "Open when looking up ColorGroups.toSource in Shared Adobe platform.", "keywords": ["ColorGroups.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ColorGroups.toSource", "file": "community-types/indesign/color-groups/to-source.md", "summary": "Open when looking up ColorGroups.toSource in Shared Adobe platform.", "keywords": ["ColorGroups.toSource"]}
 ]}

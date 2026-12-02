@@ -4,6 +4,5 @@
   {"topic": "ExternalObject.search()", "file": "scripting/external-object/search.md", "summary": "Open when looking up ExternalObject.search() in Shared Adobe platform.", "keywords": ["ExternalObject.search()"]},
   {"topic": "ExternalObject.searchFolders", "file": "scripting/external-object/search-folders.md", "summary": "Open when looking up ExternalObject.searchFolders in Shared Adobe platform.", "keywords": ["ExternalObject.searchFolders"]},
   {"topic": "ExternalObject.terminate()", "file": "scripting/external-object/terminate.md", "summary": "Open when looking up ExternalObject.terminate() in Shared Adobe platform.", "keywords": ["ExternalObject.terminate()"]},
-  {"topic": "ExternalObject.version", "file": "scripting/external-object/version.md", "summary": "Open when looking up ExternalObject.version in Shared Adobe platform.", "keywords": ["ExternalObject.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ExternalObject.version", "file": "scripting/external-object/version.md", "summary": "Open when looking up ExternalObject.version in Shared Adobe platform.", "keywords": ["ExternalObject.version"]}
 ]}

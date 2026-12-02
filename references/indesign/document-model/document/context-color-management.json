@@ -10,6 +10,5 @@
   {"topic": "rgbProfileList", "file": "document-model/document/rgb-profile-list.md", "summary": "Open when looking up rgbProfileList in InDesign.", "keywords": ["rgbProfileList"]},
   {"topic": "solidColorIntent", "file": "document-model/document/solid-color-intent.md", "summary": "Open when looking up solidColorIntent in InDesign.", "keywords": ["solidColorIntent"]},
   {"topic": "transparencyPreferences", "file": "document-model/document/transparency-preferences.md", "summary": "Open when looking up transparencyPreferences in InDesign.", "keywords": ["transparencyPreferences"]},
-  {"topic": "trapPresets", "file": "document-model/document/trap-presets.md", "summary": "Open when looking up trapPresets in InDesign.", "keywords": ["trapPresets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "trapPresets", "file": "document-model/document/trap-presets.md", "summary": "Open when looking up trapPresets in InDesign.", "keywords": ["trapPresets"]}
 ]}

@@ -11,6 +11,5 @@
   {"topic": "Application.textDefaults", "file": "community-types/indesign/application/text-defaults.md", "summary": "Open when looking up Application.textDefaults in Shared Adobe platform.", "keywords": ["Application.textDefaults"]},
   {"topic": "Application.textEditingPreferences", "file": "community-types/indesign/application/text-editing-preferences.md", "summary": "Open when looking up Application.textEditingPreferences in Shared Adobe platform.", "keywords": ["Application.textEditingPreferences"]},
   {"topic": "Application.textPreferences", "file": "community-types/indesign/application/text-preferences.md", "summary": "Open when looking up Application.textPreferences in Shared Adobe platform.", "keywords": ["Application.textPreferences"]},
-  {"topic": "Application.textVariables", "file": "community-types/indesign/application/text-variables.md", "summary": "Open when looking up Application.textVariables in Shared Adobe platform.", "keywords": ["Application.textVariables"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.textVariables", "file": "community-types/indesign/application/text-variables.md", "summary": "Open when looking up Application.textVariables in Shared Adobe platform.", "keywords": ["Application.textVariables"]}
 ]}

@@ -22,4 +22,4 @@ Acrobat 8.0 also restricts [app.execMenuItem](../app/exec-menu-item.md) to safe 
 | SeedValue | New flags: `legalAttestations`, `shouldAddRevInfo`, `digestMethod`. New properties: `digestMethod`, `shouldAddRevInfo`. Changed `reasons` behavior and `version` wording. |
 | SignatureInfo | Property: `digestMethod`. |
 
-For existing APIs whose behavior changed, open [Modified in Acrobat 8.0](modified-in-acrobat-8-0.md).
+For existing APIs whose behavior changed, open [Modified in Acrobat 8.0](acrobat-8-0-modified.md).

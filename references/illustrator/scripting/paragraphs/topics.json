@@ -5,6 +5,5 @@
   {"topic": "Paragraphs.length", "file": "scripting/paragraphs/length.md", "summary": "Open when looking up Paragraphs.length in Illustrator.", "keywords": ["Paragraphs.length"]},
   {"topic": "Paragraphs.parent", "file": "scripting/paragraphs/parent.md", "summary": "Open when looking up Paragraphs.parent in Illustrator.", "keywords": ["Paragraphs.parent"]},
   {"topic": "Paragraphs.removeAll()", "file": "scripting/paragraphs/remove-all.md", "summary": "Open when looking up Paragraphs.removeAll() in Illustrator.", "keywords": ["Paragraphs.removeAll()"]},
-  {"topic": "Paragraphs.typename", "file": "scripting/paragraphs/typename.md", "summary": "Open when looking up Paragraphs.typename in Illustrator.", "keywords": ["Paragraphs.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Paragraphs.typename", "file": "scripting/paragraphs/typename.md", "summary": "Open when looking up Paragraphs.typename in Illustrator.", "keywords": ["Paragraphs.typename"]}
 ]}

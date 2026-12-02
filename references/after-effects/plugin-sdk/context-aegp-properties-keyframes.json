@@ -7,6 +7,5 @@
   {"topic": "AEGP_MaskSuite6 references", "file": "plugin-sdk/aegp-mask-suite6/reference-index.md", "summary": "Open when looking up AEGP_MaskSuite6 in After Effects.", "keywords": ["AEGP_MaskSuite6 references"]},
   {"topic": "AEGP_StreamSuite5 references", "file": "plugin-sdk/aegp-stream-suite5/reference-index.md", "summary": "Open when looking up AEGP_StreamSuite5 in After Effects.", "keywords": ["AEGP_StreamSuite5 references"]},
   {"topic": "AEGP_TextDocumentSuite1 references", "file": "plugin-sdk/aegp-text-document-suite1/reference-index.md", "summary": "Open when looking up AEGP_TextDocumentSuite1 in After Effects.", "keywords": ["AEGP_TextDocumentSuite1 references"]},
-  {"topic": "AEGP_TextLayerSuite1 references", "file": "plugin-sdk/aegp-text-layer-suite1/reference-index.md", "summary": "Open when looking up AEGP_TextLayerSuite1 in After Effects.", "keywords": ["AEGP_TextLayerSuite1 references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_TextLayerSuite1 references", "file": "plugin-sdk/aegp-text-layer-suite1/reference-index.md", "summary": "Open when looking up AEGP_TextLayerSuite1 in After Effects.", "keywords": ["AEGP_TextLayerSuite1 references"]}
 ]}

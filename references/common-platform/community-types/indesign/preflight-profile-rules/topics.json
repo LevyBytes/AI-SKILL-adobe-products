@@ -7,6 +7,5 @@
   {"topic": "PreflightProfileRules.IndexSignature", "file": "community-types/indesign/preflight-profile-rules/index-signature.md", "summary": "Open when looking up PreflightProfileRules.IndexSignature in Shared Adobe platform.", "keywords": ["PreflightProfileRules.IndexSignature"]},
   {"topic": "PreflightProfileRules.itemByRange", "file": "community-types/indesign/preflight-profile-rules/item-by-range.md", "summary": "Open when looking up PreflightProfileRules.itemByRange in Shared Adobe platform.", "keywords": ["PreflightProfileRules.itemByRange"]},
   {"topic": "PreflightProfileRules.length", "file": "community-types/indesign/preflight-profile-rules/length.md", "summary": "Open when looking up PreflightProfileRules.length in Shared Adobe platform.", "keywords": ["PreflightProfileRules.length"]},
-  {"topic": "PreflightProfileRules.toSource", "file": "community-types/indesign/preflight-profile-rules/to-source.md", "summary": "Open when looking up PreflightProfileRules.toSource in Shared Adobe platform.", "keywords": ["PreflightProfileRules.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PreflightProfileRules.toSource", "file": "community-types/indesign/preflight-profile-rules/to-source.md", "summary": "Open when looking up PreflightProfileRules.toSource in Shared Adobe platform.", "keywords": ["PreflightProfileRules.toSource"]}
 ]}

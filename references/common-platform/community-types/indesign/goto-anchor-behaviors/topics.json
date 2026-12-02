@@ -7,6 +7,5 @@
   {"topic": "GotoAnchorBehaviors.IndexSignature", "file": "community-types/indesign/goto-anchor-behaviors/index-signature.md", "summary": "Open when looking up GotoAnchorBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["GotoAnchorBehaviors.IndexSignature"]},
   {"topic": "GotoAnchorBehaviors.itemByRange", "file": "community-types/indesign/goto-anchor-behaviors/item-by-range.md", "summary": "Open when looking up GotoAnchorBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["GotoAnchorBehaviors.itemByRange"]},
   {"topic": "GotoAnchorBehaviors.length", "file": "community-types/indesign/goto-anchor-behaviors/length.md", "summary": "Open when looking up GotoAnchorBehaviors.length in Shared Adobe platform.", "keywords": ["GotoAnchorBehaviors.length"]},
-  {"topic": "GotoAnchorBehaviors.toSource", "file": "community-types/indesign/goto-anchor-behaviors/to-source.md", "summary": "Open when looking up GotoAnchorBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoAnchorBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GotoAnchorBehaviors.toSource", "file": "community-types/indesign/goto-anchor-behaviors/to-source.md", "summary": "Open when looking up GotoAnchorBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoAnchorBehaviors.toSource"]}
 ]}

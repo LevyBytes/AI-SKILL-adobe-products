@@ -20,6 +20,5 @@
   {"topic": "ParagraphStyle.keepWithPrevious", "file": "community-types/indesign/paragraph-style/keep-with-previous.md", "summary": "Open when looking up ParagraphStyle.keepWithPrevious in Shared Adobe platform.", "keywords": ["ParagraphStyle.keepWithPrevious"]},
   {"topic": "ParagraphStyle.noBreak", "file": "community-types/indesign/paragraph-style/no-break.md", "summary": "Open when looking up ParagraphStyle.noBreak in Shared Adobe platform.", "keywords": ["ParagraphStyle.noBreak"]},
   {"topic": "ParagraphStyle.providerHyphenationStyle", "file": "community-types/indesign/paragraph-style/provider-hyphenation-style.md", "summary": "Open when looking up ParagraphStyle.providerHyphenationStyle in Shared Adobe platform.", "keywords": ["ParagraphStyle.providerHyphenationStyle"]},
-  {"topic": "ParagraphStyle.startParagraph", "file": "community-types/indesign/paragraph-style/start-paragraph.md", "summary": "Open when looking up ParagraphStyle.startParagraph in Shared Adobe platform.", "keywords": ["ParagraphStyle.startParagraph"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.startParagraph", "file": "community-types/indesign/paragraph-style/start-paragraph.md", "summary": "Open when looking up ParagraphStyle.startParagraph in Shared Adobe platform.", "keywords": ["ParagraphStyle.startParagraph"]}
 ]}

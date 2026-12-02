@@ -9,6 +9,5 @@
   {"topic": "PathPoint.pointType", "file": "community-types/indesign/path-point/point-type.md", "summary": "Open when looking up PathPoint.pointType in Shared Adobe platform.", "keywords": ["PathPoint.pointType"]},
   {"topic": "PathPoint.properties", "file": "community-types/indesign/path-point/properties.md", "summary": "Open when looking up PathPoint.properties in Shared Adobe platform.", "keywords": ["PathPoint.properties"]},
   {"topic": "PathPoint.remove", "file": "community-types/indesign/path-point/remove.md", "summary": "Open when looking up PathPoint.remove in Shared Adobe platform.", "keywords": ["PathPoint.remove"]},
-  {"topic": "PathPoint.rightDirection", "file": "community-types/indesign/path-point/right-direction.md", "summary": "Open when looking up PathPoint.rightDirection in Shared Adobe platform.", "keywords": ["PathPoint.rightDirection"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PathPoint.rightDirection", "file": "community-types/indesign/path-point/right-direction.md", "summary": "Open when looking up PathPoint.rightDirection in Shared Adobe platform.", "keywords": ["PathPoint.rightDirection"]}
 ]}

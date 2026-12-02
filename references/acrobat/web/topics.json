@@ -48,6 +48,5 @@
   {"topic": "Upload files references", "file": "web/upload-files/reference-index.md", "summary": "Open when looking up Upload files in Acrobat.", "keywords": ["Upload files references"]},
   {"topic": "Use acrobat ai references", "file": "web/use-acrobat-ai/reference-index.md", "summary": "Open when looking up Use acrobat ai in Acrobat.", "keywords": ["Use acrobat ai references"]},
   {"topic": "View files references", "file": "web/view-files/reference-index.md", "summary": "Open when looking up View files in Acrobat.", "keywords": ["View files references"]},
-  {"topic": "What s new references", "file": "web/what-s-new/reference-index.md", "summary": "Open when looking up What s new in Acrobat.", "keywords": ["What s new references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What s new references", "file": "web/what-s-new/reference-index.md", "summary": "Open when looking up What s new in Acrobat.", "keywords": ["What s new references"]}
 ]}

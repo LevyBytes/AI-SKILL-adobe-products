@@ -1,21 +1,21 @@
 # InDesign - Add graphics and media
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add and edit graphics in InDesign. [Add and edit graphics](add-and-edit-graphics.md).
-- Open when looking up Add and edit graphics in InDesign. [Add and edit graphics references](add-and-edit-graphics/reference-index.md).
-- Open when looking up Animation in InDesign. [Animation](animation.md).
-- Open when looking up Animation in InDesign. [Animation references](animation/reference-index.md).
-- Open when looking up Manage frames and objects in InDesign. [Manage frames and objects](manage-frames-and-objects.md).
-- Open when looking up Manage frames and objects in InDesign. [Manage frames and objects references](manage-frames-and-objects/reference-index.md).
-- Open when looking up Manage links in InDesign. [Manage links](manage-links.md).
-- Open when looking up Manage links in InDesign. [Manage links references](manage-links/reference-index.md).
-- Open when looking up Manage object styles in InDesign. [Manage object styles](manage-object-styles.md).
-- Open when looking up Manage object styles in InDesign. [Manage object styles references](manage-object-styles/reference-index.md).
-- Open when looking up Movies and sound in InDesign. [Movies and sound](movies-and-sound.md).
-- Open when looking up Movies and sound in InDesign. [Movies and sound references](movies-and-sound/reference-index.md).
-- Open when looking up Object libraries and snippets in InDesign. [Object libraries and snippets](object-libraries-and-snippets.md).
-- Open when looking up Object libraries and snippets in InDesign. [Object libraries and snippets references](object-libraries-and-snippets/reference-index.md).
-- Open when looking up Page transitions in InDesign. [Page transitions](page-transitions.md).
-- Open when looking up Page transitions in InDesign. [Page transitions references](page-transitions/reference-index.md).
-- Open when looking up Transform and arrange objects in InDesign. [Transform and arrange objects](transform-and-arrange-objects.md).
-- Open when looking up Transform and arrange objects in InDesign. [Transform and arrange objects references](object-transforms/reference-index.md).
+- Open when looking up Add and edit graphics in InDesign: Generate images with text prompts. [Add and edit graphics](add-and-edit-graphics.md).
+- Open when choosing among the 12 Add and edit graphics topics in InDesign, such as Add and manage graphics from CC libraries, Add images to documents and Create contact sheets. [Add and edit graphics references](add-and-edit-graphics/reference-index.md).
+- Open when looking up Animation in InDesign: Animate objects. [Animation](animation.md).
+- Open when choosing among the 5 Animation topics in InDesign, such as Animate objects, Change animation order and Edit motion paths. [Animation references](animation/reference-index.md).
+- Open when looking up Manage frames and objects in InDesign: Convert frames and paths. [Manage frames and objects](manage-frames-and-objects.md).
+- Open when choosing among the 10 Manage frames and objects topics in InDesign, such as Add a border or background to a graphic frame, Apply object export options and Arrange objects in a stack. [Manage frames and objects references](manage-frames-and-objects/reference-index.md).
+- Open when looking up Manage links in InDesign: Links panel overview. [Manage links](manage-links.md).
+- Open when choosing among the 4 Manage links topics in InDesign, such as Edit original artwork, Embed or unembed an image within the document and Links panel overview. [Manage links references](manage-links/reference-index.md).
+- Open when looking up Manage object styles in InDesign: About object styles. [Manage object styles](manage-object-styles.md).
+- Open when choosing among the 4 Manage object styles topics in InDesign, such as About object styles, Create, import, and apply object styles and Edit and manage object styles. [Manage object styles references](manage-object-styles/reference-index.md).
+- Open when looking up Movies and sound in InDesign: Add movie and sound files. [Movies and sound](movies-and-sound.md).
+- Open when choosing among the 5 Movies and sound topics in InDesign, such as Add movie and sound files, Change media settings for interactive PDF files and Change movie settings. [Movies and sound references](movies-and-sound/reference-index.md).
+- Open when looking up Object libraries and snippets in InDesign: Create and add snippets. [Object libraries and snippets](object-libraries-and-snippets.md).
+- Open when choosing among the 6 Object libraries and snippets topics in InDesign, such as Add and use objects in libraries, Create and add snippets and Create object libraries. [Object libraries and snippets references](object-libraries-and-snippets/reference-index.md).
+- Open when looking up Page transitions in InDesign: Apply page transitions. [Page transitions](page-transitions.md).
+- Open when choosing among the Page transitions topics in InDesign: Apply page transitions, Clear page transitions and View page transitions in PDFs. [Page transitions references](page-transitions/reference-index.md).
+- Open when looking up Transform and arrange objects in InDesign: Move, scale, rotate, shear, and flip objects. [Transform and arrange objects](transform-and-arrange-objects.md).
+- Open when choosing among the 10 Transform and arrange objects topics in InDesign, such as About anchored objects, Align or distribute objects and Create and position anchored objects. [Transform and arrange objects references](object-transforms/reference-index.md).

@@ -16,6 +16,5 @@
   {"topic": "stripReturnsBetweenParagraphs", "file": "document-model/text-import-preference/strip-returns-between-paragraphs.md", "summary": "Open when looking up stripReturnsBetweenParagraphs in InDesign.", "keywords": ["stripReturnsBetweenParagraphs"]},
   {"topic": "toSource", "file": "document-model/text-import-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/text-import-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "useTypographersQuotes", "file": "document-model/text-import-preference/use-typographers-quotes.md", "summary": "Open when looking up useTypographersQuotes in InDesign.", "keywords": ["useTypographersQuotes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "useTypographersQuotes", "file": "document-model/text-import-preference/use-typographers-quotes.md", "summary": "Open when looking up useTypographersQuotes in InDesign.", "keywords": ["useTypographersQuotes"]}
 ]}

@@ -3,6 +3,5 @@
   {"topic": "AEGP_GetCameraFilmSize", "file": "plugin-sdk/aegp-camera-suite2/aegp-get-camera-film-size.md", "summary": "Open when looking up AEGP_GetCameraFilmSize in After Effects.", "keywords": ["AEGP_GetCameraFilmSize"]},
   {"topic": "AEGP_GetCameraType", "file": "plugin-sdk/aegp-camera-suite2/aegp-get-camera-type.md", "summary": "Open when looking up AEGP_GetCameraType in After Effects.", "keywords": ["AEGP_GetCameraType"]},
   {"topic": "AEGP_GetDefaultCameraDistanceToImagePlane", "file": "plugin-sdk/aegp-camera-suite2/aegp-get-default-camera-distance-to-image-plane.md", "summary": "Open when looking up AEGP_GetDefaultCameraDistanceToImagePlane in After Effects.", "keywords": ["AEGP_GetDefaultCameraDistanceToImagePlane"]},
-  {"topic": "AEGP_SetCameraFilmSize", "file": "plugin-sdk/aegp-camera-suite2/aegp-set-camera-film-size.md", "summary": "Open when looking up AEGP_SetCameraFilmSize in After Effects.", "keywords": ["AEGP_SetCameraFilmSize"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetCameraFilmSize", "file": "plugin-sdk/aegp-camera-suite2/aegp-set-camera-film-size.md", "summary": "Open when looking up AEGP_SetCameraFilmSize in After Effects.", "keywords": ["AEGP_SetCameraFilmSize"]}
 ]}

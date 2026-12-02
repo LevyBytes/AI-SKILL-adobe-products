@@ -5,6 +5,5 @@
   {"topic": "CONTENT_TO_FRAME", "file": "document-model/fit-options/contenttoframe.md", "summary": "Open when looking up CONTENT_TO_FRAME in InDesign.", "keywords": ["CONTENT_TO_FRAME"]},
   {"topic": "FILL_PROPORTIONALLY", "file": "document-model/fit-options/fillproportionally.md", "summary": "Open when looking up FILL_PROPORTIONALLY in InDesign.", "keywords": ["FILL_PROPORTIONALLY"]},
   {"topic": "FRAME_TO_CONTENT", "file": "document-model/fit-options/frametocontent.md", "summary": "Open when looking up FRAME_TO_CONTENT in InDesign.", "keywords": ["FRAME_TO_CONTENT"]},
-  {"topic": "PROPORTIONALLY", "file": "document-model/fit-options/proportionally.md", "summary": "Open when looking up PROPORTIONALLY in InDesign.", "keywords": ["PROPORTIONALLY"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PROPORTIONALLY", "file": "document-model/fit-options/proportionally.md", "summary": "Open when looking up PROPORTIONALLY in InDesign.", "keywords": ["PROPORTIONALLY"]}
 ]}

@@ -9,6 +9,5 @@
   {"topic": "TimingGroup.playsLoop", "file": "community-types/indesign/timing-group/plays-loop.md", "summary": "Open when looking up TimingGroup.playsLoop in Shared Adobe platform.", "keywords": ["TimingGroup.playsLoop"]},
   {"topic": "TimingGroup.properties", "file": "community-types/indesign/timing-group/properties.md", "summary": "Open when looking up TimingGroup.properties in Shared Adobe platform.", "keywords": ["TimingGroup.properties"]},
   {"topic": "TimingGroup.timingTargets", "file": "community-types/indesign/timing-group/timing-targets.md", "summary": "Open when looking up TimingGroup.timingTargets in Shared Adobe platform.", "keywords": ["TimingGroup.timingTargets"]},
-  {"topic": "TimingGroup.unlink", "file": "community-types/indesign/timing-group/unlink.md", "summary": "Open when looking up TimingGroup.unlink in Shared Adobe platform.", "keywords": ["TimingGroup.unlink"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TimingGroup.unlink", "file": "community-types/indesign/timing-group/unlink.md", "summary": "Open when looking up TimingGroup.unlink in Shared Adobe platform.", "keywords": ["TimingGroup.unlink"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "Projects", "file": "web/manage-files/your-stuff-overview/projects.md", "summary": "Open when looking up Projects in Firefly.", "keywords": ["Projects"]},
   {"topic": "Shared with you", "file": "web/manage-files/your-stuff-overview/shared-with-you.md", "summary": "Open when looking up Shared with you in Firefly.", "keywords": ["Shared with you"]},
   {"topic": "Style kits", "file": "web/manage-files/your-stuff-overview/style-kits.md", "summary": "Open when looking up Style kits in Firefly.", "keywords": ["Style kits"]},
-  {"topic": "Your files", "file": "web/manage-files/your-stuff-overview/your-files.md", "summary": "Open when looking up Your files in Firefly.", "keywords": ["Your files"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Your files", "file": "web/manage-files/your-stuff-overview/your-files.md", "summary": "Open when looking up Your files in Firefly.", "keywords": ["Your files"]}
 ]}

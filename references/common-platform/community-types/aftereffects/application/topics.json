@@ -42,6 +42,5 @@
   {"topic": "Application.setTimeout", "file": "community-types/aftereffects/application/set-timeout.md", "summary": "Open when looking up Application.setTimeout in Shared Adobe platform.", "keywords": ["Application.setTimeout"]},
   {"topic": "Application.settings", "file": "community-types/aftereffects/application/settings.md", "summary": "Open when looking up Application.settings in Shared Adobe platform.", "keywords": ["Application.settings"]},
   {"topic": "Application.version", "file": "community-types/aftereffects/application/version.md", "summary": "Open when looking up Application.version in Shared Adobe platform.", "keywords": ["Application.version"]},
-  {"topic": "Application.watchFolder", "file": "community-types/aftereffects/application/watch-folder.md", "summary": "Open when looking up Application.watchFolder in Shared Adobe platform.", "keywords": ["Application.watchFolder"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.watchFolder", "file": "community-types/aftereffects/application/watch-folder.md", "summary": "Open when looking up Application.watchFolder in Shared Adobe platform.", "keywords": ["Application.watchFolder"]}
 ]}

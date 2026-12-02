@@ -17,6 +17,5 @@
   {"topic": "Window object attributes references", "file": "scripting/window-object-attributes/reference-index.md", "summary": "Open when looking up Window object attributes in Shared Adobe platform.", "keywords": ["Window object attributes references"]},
   {"topic": "Window object constructor references", "file": "scripting/window-object-constructor/reference-index.md", "summary": "Open when looking up Window object constructor in Shared Adobe platform.", "keywords": ["Window object constructor references"]},
   {"topic": "Window object methods references", "file": "scripting/window-object-methods/reference-index.md", "summary": "Open when looking up Window object methods in Shared Adobe platform.", "keywords": ["Window object methods references"]},
-  {"topic": "Window references", "file": "scripting/window/reference-index.md", "summary": "Open when looking up Window in Shared Adobe platform.", "keywords": ["Window references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Window references", "file": "scripting/window/reference-index.md", "summary": "Open when looking up Window in Shared Adobe platform.", "keywords": ["Window references"]}
 ]}

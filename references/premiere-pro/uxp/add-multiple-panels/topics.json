@@ -13,6 +13,5 @@
   {"topic": "main.js", "file": "uxp/add-multiple-panels/main-js.md", "summary": "Open when looking up main.js in Premiere Pro.", "keywords": ["main.js"]},
   {"topic": "second-panel.html", "file": "uxp/add-multiple-panels/second-panel-html.md", "summary": "Open when looking up second-panel.html in Premiere Pro.", "keywords": ["second-panel.html"]},
   {"topic": "Summary", "file": "uxp/add-multiple-panels/summary.md", "summary": "Open when looking up Summary in Premiere Pro.", "keywords": ["Summary"]},
-  {"topic": "Use multiple HTML files", "file": "uxp/add-multiple-panels/use-multiple-html-files.md", "summary": "Open when looking up Use multiple HTML files in Premiere Pro.", "keywords": ["Use multiple HTML files"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Use multiple HTML files", "file": "uxp/add-multiple-panels/use-multiple-html-files.md", "summary": "Open when looking up Use multiple HTML files in Premiere Pro.", "keywords": ["Use multiple HTML files"]}
 ]}

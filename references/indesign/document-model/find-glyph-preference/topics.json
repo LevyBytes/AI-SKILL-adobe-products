@@ -15,6 +15,5 @@
   {"topic": "rosFontGroup", "file": "document-model/find-glyph-preference/ros-font-group.md", "summary": "Open when looking up rosFontGroup in InDesign.", "keywords": ["rosFontGroup"]},
   {"topic": "setNthDesignAxis", "file": "document-model/find-glyph-preference/set-nth-design-axis.md", "summary": "Open when looking up setNthDesignAxis in InDesign.", "keywords": ["setNthDesignAxis"]},
   {"topic": "toSource", "file": "document-model/find-glyph-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/find-glyph-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/find-glyph-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

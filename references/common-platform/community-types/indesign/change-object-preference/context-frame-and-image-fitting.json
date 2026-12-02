@@ -7,6 +7,5 @@
   {"topic": "ChangeObjectPreference.inverse", "file": "community-types/indesign/change-object-preference/inverse.md", "summary": "Open when looking up ChangeObjectPreference.inverse in Shared Adobe platform.", "keywords": ["ChangeObjectPreference.inverse"]},
   {"topic": "ChangeObjectPreference.leftCrop", "file": "community-types/indesign/change-object-preference/left-crop.md", "summary": "Open when looking up ChangeObjectPreference.leftCrop in Shared Adobe platform.", "keywords": ["ChangeObjectPreference.leftCrop"]},
   {"topic": "ChangeObjectPreference.rightCrop", "file": "community-types/indesign/change-object-preference/right-crop.md", "summary": "Open when looking up ChangeObjectPreference.rightCrop in Shared Adobe platform.", "keywords": ["ChangeObjectPreference.rightCrop"]},
-  {"topic": "ChangeObjectPreference.topCrop", "file": "community-types/indesign/change-object-preference/top-crop.md", "summary": "Open when looking up ChangeObjectPreference.topCrop in Shared Adobe platform.", "keywords": ["ChangeObjectPreference.topCrop"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ChangeObjectPreference.topCrop", "file": "community-types/indesign/change-object-preference/top-crop.md", "summary": "Open when looking up ChangeObjectPreference.topCrop in Shared Adobe platform.", "keywords": ["ChangeObjectPreference.topCrop"]}
 ]}

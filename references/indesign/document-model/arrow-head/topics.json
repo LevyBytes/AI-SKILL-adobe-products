@@ -10,6 +10,5 @@
   {"topic": "SQUARE_ARROW_HEAD", "file": "document-model/arrow-head/squarearrowhead.md", "summary": "Open when looking up SQUARE_ARROW_HEAD in InDesign.", "keywords": ["SQUARE_ARROW_HEAD"]},
   {"topic": "SQUARE_SOLID_ARROW_HEAD", "file": "document-model/arrow-head/squaresolidarrowhead.md", "summary": "Open when looking up SQUARE_SOLID_ARROW_HEAD in InDesign.", "keywords": ["SQUARE_SOLID_ARROW_HEAD"]},
   {"topic": "TRIANGLE_ARROW_HEAD", "file": "document-model/arrow-head/trianglearrowhead.md", "summary": "Open when looking up TRIANGLE_ARROW_HEAD in InDesign.", "keywords": ["TRIANGLE_ARROW_HEAD"]},
-  {"topic": "TRIANGLE_WIDE_ARROW_HEAD", "file": "document-model/arrow-head/trianglewidearrowhead.md", "summary": "Open when looking up TRIANGLE_WIDE_ARROW_HEAD in InDesign.", "keywords": ["TRIANGLE_WIDE_ARROW_HEAD"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TRIANGLE_WIDE_ARROW_HEAD", "file": "document-model/arrow-head/trianglewidearrowhead.md", "summary": "Open when looking up TRIANGLE_WIDE_ARROW_HEAD in InDesign.", "keywords": ["TRIANGLE_WIDE_ARROW_HEAD"]}
 ]}

@@ -6,76 +6,76 @@ Open when selecting an exact reference: [Topic catalog](context-paint-resources.
 
 - Open when looking up Art styles in Illustrator [Art styles references](art-styles/reference-index.md).
 - Open when looking up Graphic style example in Illustrator [Graphic style example references](graphic-style-example/reference-index.md).
-- Open when looking up GraphicStyle in Illustrator [GraphicStyle](graphic-style.md).
-- Open when looking up GraphicStyle in Illustrator [GraphicStyle references](graphic-style/reference-index.md).
+- Open when looking up GraphicStyle in Illustrator: A GraphicStyle stores appearance attributes that can be applied to page items without destructive changes [GraphicStyle](graphic-style.md).
+- Open when choosing among the 6 GraphicStyle topics in Illustrator, such as GraphicStyle.applyTo(), GraphicStyle.mergeTo() and GraphicStyle.name [GraphicStyle references](graphic-style/reference-index.md).
 - Open when looking up Graphic styles example in Illustrator [Graphic styles example references](graphic-styles-example/reference-index.md).
-- Open when looking up GraphicStyles in Illustrator [GraphicStyles](graphic-styles.md).
-- Open when looking up GraphicStyles in Illustrator [GraphicStyles references](graphic-styles/reference-index.md).
-- Open when looking up Brush in Illustrator [Brush](brush.md).
+- Open when looking up GraphicStyles in Illustrator: This document-level collection contains GraphicStyle objects [GraphicStyles](graphic-styles.md).
+- Open when choosing among the 6 GraphicStyles topics in Illustrator, such as GraphicStyles.getByName(), GraphicStyles.index() and GraphicStyles.length [GraphicStyles references](graphic-styles/reference-index.md).
+- Open when looking up Brush in Illustrator: Represents a brush in an Illustrator document [Brush](brush.md).
 - Open when looking up Brush example in Illustrator [Brush example references](brush-example/reference-index.md).
-- Open when looking up Brush in Illustrator [Brush references](brush/reference-index.md).
-- Open when looking up Brushes in Illustrator [Brushes](brushes.md).
+- Open when choosing among the 4 Brush topics in Illustrator, such as Brush.applyTo(), Brush.name and Brush.parent [Brush references](brush/reference-index.md).
+- Open when looking up Brushes in Illustrator: A document-level collection of Brush objects [Brushes](brushes.md).
 - Open when looking up Brushes example in Illustrator [Brushes example references](brushes-example/reference-index.md).
-- Open when looking up Brushes in Illustrator [Brushes references](brushes/reference-index.md).
-- Open when applying a CMYK fill to the first path [Setting a CMYK color](cmyk-color.md#setting-a-cmyk-color).
-- Open when looking up CMYKColor in Illustrator [CMYKColor](cmyk-color.md).
+- Open when choosing among the 5 Brushes topics in Illustrator, such as Brushes.getByName(), Brushes.index() and Brushes.length [Brushes references](brushes/reference-index.md).
+- Open when constructing a CMYKColor, checking its cyan, magenta, yellow and black components or applying a CMYK fill to the first path in Illustrator [CMYKColor](cmyk-color.md).
+  - [Setting a CMYK color](cmyk-color.md#setting-a-cmyk-color)
 - Open when choosing among Illustrator color classes [Illustrator color classes](color-classes.md).
 - Open when looking up Gray color example in Illustrator [Gray color example references](gray-color-example/reference-index.md).
-- Open when looking up GrayColor in Illustrator [GrayColor](gray-color.md).
-- Open when looking up GrayColor in Illustrator [GrayColor references](gray-color/reference-index.md).
-- Open when looking up LabColor in Illustrator [LabColor](lab-color.md).
-- Open when looking up LabColor in Illustrator [LabColor references](lab-color/reference-index.md).
+- Open when looking up GrayColor in Illustrator: Use this grayscale color specification wherever a Color object is expected [GrayColor](gray-color.md).
+- Open when choosing among the GrayColor members in Illustrator: GrayColor.gray and GrayColor.typename [GrayColor references](gray-color/reference-index.md).
+- Open when looking up LabColor in Illustrator: CIE Lab color-space specification for places that require a Color object [LabColor](lab-color.md).
+- Open when choosing among the LabColor files in Illustrator: LabColor.a, LabColor.b and LabColor.l [LabColor references](lab-color/reference-index.md).
 - Open when looking up Rgb color example in Illustrator [Rgb color example references](rgb-color-example/reference-index.md).
-- Open when looking up RGBColor in Illustrator [RGBColor](rgb-color.md).
-- Open when looking up RGBColor in Illustrator [RGBColor references](rgb-color/reference-index.md).
+- Open when looking up RGBColor in Illustrator: An RGB Color specification for assigning RGB color to a layer or art item [RGBColor](rgb-color.md).
+- Open when choosing among the 4 RGBColor topics in Illustrator, such as RGBColor.blue, RGBColor.green and RGBColor.red [RGBColor references](rgb-color/reference-index.md).
 - Open when looking up No color example in Illustrator [No color example references](no-color-example/reference-index.md).
-- Open when looking up NoColor in Illustrator [NoColor](no-color.md).
-- Open when looking up NoColor in Illustrator [NoColor references](no-color/reference-index.md).
+- Open when looking up NoColor in Illustrator: Represents the Color object whose value is "none" [NoColor](no-color.md).
+- Open when choosing among the NoColor members in Illustrator: NoColor.typename [NoColor references](no-color/reference-index.md).
 - Open when looking up Color objects in Illustrator [Color objects references](color-objects/reference-index.md).
 - Open when looking up Color type in Illustrator [Color type references](color-type/reference-index.md).
 - Open when looking up Color model in Illustrator [Color model references](color-model/reference-index.md).
-- Open when looking up Gradient in Illustrator [Gradient](gradient.md).
+- Open when looking up Gradient in Illustrator: Represents a gradient definition stored in a document [Gradient](gradient.md).
 - Open when looking up Gradient example in Illustrator [Gradient example references](gradient-example/reference-index.md).
-- Open when looking up Gradient in Illustrator [Gradient references](gradient/reference-index.md).
+- Open when choosing among the 6 Gradient topics in Illustrator, such as Gradient.gradientStops, Gradient.name and Gradient.parent [Gradient references](gradient/reference-index.md).
 - Open when looking up Gradient color example in Illustrator [Gradient color example references](gradient-color-example/reference-index.md).
-- Open when looking up GradientColor in Illustrator [GradientColor](gradient-color.md).
-- Open when looking up GradientColor in Illustrator [GradientColor references](gradient-color/reference-index.md).
-- Open when looking up Gradients in Illustrator [Gradients](gradients.md).
+- Open when looking up GradientColor in Illustrator: Describes a gradient color specification within a Gradient object [GradientColor](gradient-color.md).
+- Open when choosing among the 8 GradientColor members in Illustrator, such as GradientColor.angle, GradientColor.gradient and GradientColor.hiliteAngle [GradientColor references](gradient-color/reference-index.md).
+- Open when looking up Gradients in Illustrator: A document's collection of Gradient objects [Gradients](gradients.md).
 - Open when looking up Gradients example in Illustrator [Gradients example references](gradients-example/reference-index.md).
-- Open when looking up Gradients in Illustrator [Gradients references](gradients/reference-index.md).
-- Open when looking up GradientStop in Illustrator [GradientStop](gradient-stop.md).
-- Open when looking up GradientStop in Illustrator [GradientStop references](gradient-stop/reference-index.md).
+- Open when choosing among the 7 Gradients topics in Illustrator, such as Gradients.add(), Gradients.getByName() and Gradients.index() [Gradients references](gradients/reference-index.md).
+- Open when looking up GradientStop in Illustrator: Represents a gradient stop at a point on a specific document gradient [GradientStop](gradient-stop.md).
+- Open when choosing among the 7 GradientStop topics in Illustrator, such as GradientStop.color, GradientStop.midPoint and GradientStop.opacity [GradientStop references](gradient-stop/reference-index.md).
 - Open when looking up Gradient stops example in Illustrator [Gradient stops example references](gradient-stops-example/reference-index.md).
-- Open when looking up GradientStops in Illustrator [GradientStops](gradient-stops.md).
-- Open when looking up GradientStops in Illustrator [GradientStops references](gradient-stops/reference-index.md).
+- Open when looking up GradientStops in Illustrator: This collection holds the GradientStop objects for one gradient [GradientStops](gradient-stops.md).
+- Open when choosing among the 7 GradientStops topics in Illustrator, such as GradientStops.add(), GradientStops.getByName() and GradientStops.index() [GradientStops references](gradient-stops/reference-index.md).
 - Open when looking up Gradient type in Illustrator [Gradient type references](gradient-type/reference-index.md).
-- Open when looking up Pattern in Illustrator [Pattern](pattern.md).
-- Open when looking up Pattern in Illustrator [Pattern references](pattern/reference-index.md).
+- Open when looking up Pattern in Illustrator: An Illustrator document can contain this pattern definition [Pattern](pattern.md).
+- Open when choosing among the 5 Pattern topics in Illustrator, such as Pattern.name, Pattern.parent and Pattern.remove() [Pattern references](pattern/reference-index.md).
 - Open when looking up Pattern color example in Illustrator [Pattern color example references](pattern-color-example/reference-index.md).
-- Open when looking up PatternColor in Illustrator [PatternColor](pattern-color.md).
-- Open when looking up PatternColor in Illustrator [PatternColor references](pattern-color/reference-index.md).
-- Open when looking up Patterns in Illustrator [Patterns](patterns.md).
+- Open when looking up PatternColor in Illustrator: A PatternColor value specifies a pattern-based color [PatternColor](pattern-color.md).
+- Open when choosing among the 11 PatternColor members in Illustrator, such as PatternColor.matrix, PatternColor.pattern and PatternColor.reflect [PatternColor references](pattern-color/reference-index.md).
+- Open when looking up Patterns in Illustrator: Collection containing the document's Pattern objects [Patterns](patterns.md).
 - Open when looking up Patterns example in Illustrator [Patterns example references](patterns-example/reference-index.md).
-- Open when looking up Patterns in Illustrator [Patterns references](patterns/reference-index.md).
-- Open when looking up Spot in Illustrator [Spot](spot.md).
+- Open when choosing among the 7 Patterns topics in Illustrator, such as Patterns.add(), Patterns.getByName() and Patterns.index() [Patterns references](patterns/reference-index.md).
+- Open when looking up Spot in Illustrator: A SpotColor object can hold a user-defined color definition [Spot](spot.md).
 - Open when looking up Spot example in Illustrator [Spot example references](spot-example/reference-index.md).
-- Open when looking up Spot in Illustrator [Spot references](spot/reference-index.md).
-- Open when looking up SpotColor in Illustrator [SpotColor](spot-color.md).
-- Open when looking up SpotColor in Illustrator [SpotColor references](spot-color/reference-index.md).
+- Open when choosing among the 8 Spot topics in Illustrator, such as Spot.color, Spot.colorType and Spot.getInternalColor() [Spot references](spot/reference-index.md).
+- Open when looking up SpotColor in Illustrator: Class for applying a spot's color value at a chosen tint [SpotColor](spot-color.md).
+- Open when choosing among the SpotColor members in Illustrator: SpotColor.spot, SpotColor.tint and SpotColor.typename [SpotColor references](spot-color/reference-index.md).
 - Open when looking up Spot color kind in Illustrator [Spot color kind references](spot-color-kind/reference-index.md).
-- Open when looking up Spots in Illustrator [Spots](spots.md).
+- Open when looking up Spots in Illustrator: Document-level collection containing SpotColor objects [Spots](spots.md).
 - Open when looking up Spots example in Illustrator [Spots example references](spots-example/reference-index.md).
-- Open when looking up Spots in Illustrator [Spots references](spots/reference-index.md).
-- Open when looking up Swatch in Illustrator [Swatch](swatch.md).
+- Open when choosing among the 7 Spots topics in Illustrator, such as Spots.add(), Spots.getByName() and Spots.index() [Spots references](spots/reference-index.md).
+- Open when looking up Swatch in Illustrator: A document can contain a color swatch definition, and Illustrator shows those swatches in its Swatches palette [Swatch](swatch.md).
 - Open when looking up Swatch example in Illustrator [Swatch example references](swatch-example/reference-index.md).
-- Open when looking up Swatch in Illustrator [Swatch references](swatch/reference-index.md).
-- Open when looking up Swatches in Illustrator [Swatches](swatches.md).
+- Open when choosing among the 5 Swatch topics in Illustrator, such as Swatch.color, Swatch.name and Swatch.parent [Swatch references](swatch/reference-index.md).
+- Open when looking up Swatches in Illustrator: This document-level collection contains Swatch objects [Swatches](swatches.md).
 - Open when looking up Swatches example in Illustrator [Swatches example references](swatches-example/reference-index.md).
-- Open when looking up Swatches in Illustrator [Swatches references](swatches/reference-index.md).
-- Open when looking up SwatchGroup in Illustrator [SwatchGroup](swatch-group.md).
-- Open when looking up SwatchGroup in Illustrator [SwatchGroup references](swatch-group/reference-index.md).
-- Open when looking up SwatchGroups in Illustrator [SwatchGroups](swatch-groups.md).
-- Open when looking up SwatchGroups in Illustrator [SwatchGroups references](swatch-groups/reference-index.md).
+- Open when choosing among the 8 Swatches topics in Illustrator, such as Swatches.add(), Swatches.getByName() and Swatches.getSelected() [Swatches references](swatches/reference-index.md).
+- Open when looking up SwatchGroup in Illustrator: A Swatch object set grouped together [SwatchGroup](swatch-group.md).
+- Open when choosing among the 8 SwatchGroup topics in Illustrator, such as SwatchGroup.addSpot(), SwatchGroup.addSwatch() and SwatchGroup.getAllSwatches() [SwatchGroup references](swatch-group/reference-index.md).
+- Open when looking up SwatchGroups in Illustrator: A collection made up of SwatchGroup objects [SwatchGroups](swatch-groups.md).
+- Open when choosing among the 6 SwatchGroups topics in Illustrator, such as SwatchGroups.add(), SwatchGroups.getByName() and SwatchGroups.length [SwatchGroups references](swatch-groups/reference-index.md).
 - Open when looking up Library type in Illustrator [Library type references](library-type/reference-index.md).
 
 [Context index](reference-index.md)

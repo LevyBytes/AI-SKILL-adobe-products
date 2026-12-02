@@ -9,6 +9,5 @@
   {"topic": "Topic.properties", "file": "community-types/indesign/topic/properties.md", "summary": "Open when looking up Topic.properties in Shared Adobe platform.", "keywords": ["Topic.properties"]},
   {"topic": "Topic.remove", "file": "community-types/indesign/topic/remove.md", "summary": "Open when looking up Topic.remove in Shared Adobe platform.", "keywords": ["Topic.remove"]},
   {"topic": "Topic.sortOrder", "file": "community-types/indesign/topic/sort-order.md", "summary": "Open when looking up Topic.sortOrder in Shared Adobe platform.", "keywords": ["Topic.sortOrder"]},
-  {"topic": "Topic.topics", "file": "community-types/indesign/topic/topics.md", "summary": "Open when looking up Topic.topics in Shared Adobe platform.", "keywords": ["Topic.topics"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Topic.topics", "file": "community-types/indesign/topic/topics.md", "summary": "Open when looking up Topic.topics in Shared Adobe platform.", "keywords": ["Topic.topics"]}
 ]}

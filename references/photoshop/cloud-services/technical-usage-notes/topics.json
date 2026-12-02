@@ -6,6 +6,5 @@
   {"topic": "Masking service limits", "file": "cloud-services/technical-usage-notes/masking-service-limits.md", "summary": "Open when looking up Masking service limits in Photoshop.", "keywords": ["Masking service limits"]},
   {"topic": "Photoshop API supported fonts", "file": "cloud-services/technical-usage-notes/photoshop-api-supported-fonts.md", "summary": "Open when looking up Photoshop API supported fonts in Photoshop.", "keywords": ["Photoshop API supported fonts"]},
   {"topic": "Rate limits", "file": "cloud-services/technical-usage-notes/rate-limits.md", "summary": "Open when looking up Rate limits in Photoshop.", "keywords": ["Rate limits"]},
-  {"topic": "Remove background service limits", "file": "cloud-services/technical-usage-notes/remove-background-service-limits.md", "summary": "Open when looking up Remove background service limits in Photoshop.", "keywords": ["Remove background service limits"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Remove background service limits", "file": "cloud-services/technical-usage-notes/remove-background-service-limits.md", "summary": "Open when looking up Remove background service limits in Photoshop.", "keywords": ["Remove background service limits"]}
 ]}

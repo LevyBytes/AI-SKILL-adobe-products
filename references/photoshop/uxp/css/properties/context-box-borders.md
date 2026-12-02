@@ -5,12 +5,12 @@ Open when working with border colors, styles and widths in Photoshop - Propertie
 Open when selecting an exact reference: [Topic catalog](context-box-borders.json).
 
 - Open when looking up border-bottom in Photoshop [border-bottom](border-bottom.md).
-- Open when looking up border-bottom-color in Photoshop [border-bottom-color](border-bottom-color.md).
-- Open when looking up border-bottom-color in Photoshop [border-bottom-color references](border-bottom-color/reference-index.md).
-- Open when looking up border-bottom-style in Photoshop [border-bottom-style](border-bottom-style.md).
-- Open when looking up border-bottom-style in Photoshop [border-bottom-style references](border-bottom-style/reference-index.md).
-- Open when looking up border-bottom-width in Photoshop [border-bottom-width](border-bottom-width.md).
-- Open when looking up border-bottom-width in Photoshop [border-bottom-width references](border-bottom-width/reference-index.md).
+- Open when looking up border-bottom-color in Photoshop: For an element, this defines the top border color [border-bottom-color](border-bottom-color.md).
+- Open when choosing among the border-bottom-color topics in Photoshop: Quirks and Exceptions [border-bottom-color references](border-bottom-color/reference-index.md).
+- Open when looking up border-bottom-style in Photoshop: Use this to choose the bottom border style that gets rendered [border-bottom-style](border-bottom-style.md).
+- Open when choosing among the border-bottom-style topics in Photoshop: Quirks and Exceptions [border-bottom-style references](border-bottom-style/reference-index.md).
+- Open when looking up border-bottom-width in Photoshop: Controls how wide the bottom border is [border-bottom-width](border-bottom-width.md).
+- Open when choosing among the border-bottom-width topics in Photoshop: Quirks and Exceptions [border-bottom-width references](border-bottom-width/reference-index.md).
 - Open when looking up border-color in Photoshop [border-color](border-color.md).
 - Open when looking up border-left in Photoshop [border-left](border-left.md).
 - Open when looking up border-left-color in Photoshop [border-left-color](border-left-color.md).

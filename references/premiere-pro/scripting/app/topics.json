@@ -37,6 +37,5 @@
   {"topic": "app.sourceMonitor", "file": "scripting/app/source-monitor.md", "summary": "Open when looking up app.sourceMonitor in Premiere Pro.", "keywords": ["app.sourceMonitor"]},
   {"topic": "app.trace()", "file": "scripting/app/trace.md", "summary": "Open when looking up app.trace() in Premiere Pro.", "keywords": ["app.trace()"]},
   {"topic": "app.userGuid", "file": "scripting/app/user-guid.md", "summary": "Open when looking up app.userGuid in Premiere Pro.", "keywords": ["app.userGuid"]},
-  {"topic": "app.version", "file": "scripting/app/version.md", "summary": "Open when looking up app.version in Premiere Pro.", "keywords": ["app.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "app.version", "file": "scripting/app/version.md", "summary": "Open when looking up app.version in Premiere Pro.", "keywords": ["app.version"]}
 ]}

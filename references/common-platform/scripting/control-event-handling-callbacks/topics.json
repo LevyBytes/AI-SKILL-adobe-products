@@ -10,6 +10,5 @@
   {"topic": "onDraw", "file": "scripting/control-event-handling-callbacks/on-draw.md", "summary": "Open when looking up onDraw in Shared Adobe platform.", "keywords": ["onDraw"]},
   {"topic": "onEnterKey", "file": "scripting/control-event-handling-callbacks/on-enter-key.md", "summary": "Open when looking up onEnterKey in Shared Adobe platform.", "keywords": ["onEnterKey"]},
   {"topic": "onExpand", "file": "scripting/control-event-handling-callbacks/on-expand.md", "summary": "Open when looking up onExpand in Shared Adobe platform.", "keywords": ["onExpand"]},
-  {"topic": "onShortcutKey", "file": "scripting/control-event-handling-callbacks/on-shortcut-key.md", "summary": "Open when looking up onShortcutKey in Shared Adobe platform.", "keywords": ["onShortcutKey"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "onShortcutKey", "file": "scripting/control-event-handling-callbacks/on-shortcut-key.md", "summary": "Open when looking up onShortcutKey in Shared Adobe platform.", "keywords": ["onShortcutKey"]}
 ]}

@@ -5,6 +5,5 @@
   {"topic": "XMLItem object resolution", "file": "community-types/indesign/xml-item/object-resolution.md", "summary": "Open when looking up XMLItem object resolution in Shared Adobe platform.", "keywords": ["XMLItem object resolution"]},
   {"topic": "XMLItem.select", "file": "community-types/indesign/xml-item/select.md", "summary": "Open when looking up XMLItem.select in Shared Adobe platform.", "keywords": ["XMLItem.select"]},
   {"topic": "XMLItem object lifecycle", "file": "community-types/indesign/xml-item/object-lifecycle.md", "summary": "Open when looking up XMLItem object lifecycle in Shared Adobe platform.", "keywords": ["XMLItem object lifecycle"]},
-  {"topic": "XMLItem event listeners", "file": "community-types/indesign/xml-item/event-listeners.md", "summary": "Open when looking up XMLItem event listeners in Shared Adobe platform.", "keywords": ["XMLItem event listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLItem event listeners", "file": "community-types/indesign/xml-item/event-listeners.md", "summary": "Open when looking up XMLItem event listeners in Shared Adobe platform.", "keywords": ["XMLItem event listeners"]}
 ]}

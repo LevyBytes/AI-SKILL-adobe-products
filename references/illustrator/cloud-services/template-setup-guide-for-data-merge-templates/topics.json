@@ -5,6 +5,5 @@
   {"topic": "Set up data source files", "file": "cloud-services/template-setup-guide-for-data-merge-templates/set-up-data-source-files.md", "summary": "Open when looking up Set up data source files in Illustrator.", "keywords": ["Set up data source files"]},
   {"topic": "Variable panel overview", "file": "cloud-services/template-setup-guide-for-data-merge-templates/variable-panel-overview.md", "summary": "Open when looking up Variable panel overview in Illustrator.", "keywords": ["Variable panel overview"]},
   {"topic": "When do API users need these instructions?", "file": "cloud-services/template-setup-guide-for-data-merge-templates/when-do-api-users-need-these-instructions.md", "summary": "Open when looking up When do API users need these instructions? in Illustrator.", "keywords": ["When do API users need these instructions?"]},
-  {"topic": "Work with variables", "file": "cloud-services/template-setup-guide-for-data-merge-templates/work-with-variables.md", "summary": "Open when looking up Work with variables in Illustrator.", "keywords": ["Work with variables"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Work with variables", "file": "cloud-services/template-setup-guide-for-data-merge-templates/work-with-variables.md", "summary": "Open when looking up Work with variables in Illustrator.", "keywords": ["Work with variables"]}
 ]}

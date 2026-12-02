@@ -47,6 +47,5 @@
   {"topic": "SplineItem.textBoxes", "file": "community-types/indesign/spline-item/text-boxes.md", "summary": "Open when looking up SplineItem.textBoxes in Shared Adobe platform.", "keywords": ["SplineItem.textBoxes"]},
   {"topic": "SplineItem.textFrames", "file": "community-types/indesign/spline-item/text-frames.md", "summary": "Open when looking up SplineItem.textFrames in Shared Adobe platform.", "keywords": ["SplineItem.textFrames"]},
   {"topic": "SplineItem.textPaths", "file": "community-types/indesign/spline-item/text-paths.md", "summary": "Open when looking up SplineItem.textPaths in Shared Adobe platform.", "keywords": ["SplineItem.textPaths"]},
-  {"topic": "SplineItem.wmfs", "file": "community-types/indesign/spline-item/wmfs.md", "summary": "Open when looking up SplineItem.wmfs in Shared Adobe platform.", "keywords": ["SplineItem.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SplineItem.wmfs", "file": "community-types/indesign/spline-item/wmfs.md", "summary": "Open when looking up SplineItem.wmfs in Shared Adobe platform.", "keywords": ["SplineItem.wmfs"]}
 ]}

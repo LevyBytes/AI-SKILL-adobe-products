@@ -40,6 +40,5 @@
   {"topic": "File.toString", "file": "community-types/shared/file/to-string.md", "summary": "Open when looking up File.toString in Shared Adobe platform.", "keywords": ["File.toString"]},
   {"topic": "File.type", "file": "community-types/shared/file/type.md", "summary": "Open when looking up File.type in Shared Adobe platform.", "keywords": ["File.type"]},
   {"topic": "File.write", "file": "community-types/shared/file/write.md", "summary": "Open when looking up File.write in Shared Adobe platform.", "keywords": ["File.write"]},
-  {"topic": "File.writeln", "file": "community-types/shared/file/writeln.md", "summary": "Open when looking up File.writeln in Shared Adobe platform.", "keywords": ["File.writeln"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "File.writeln", "file": "community-types/shared/file/writeln.md", "summary": "Open when looking up File.writeln in Shared Adobe platform.", "keywords": ["File.writeln"]}
 ]}

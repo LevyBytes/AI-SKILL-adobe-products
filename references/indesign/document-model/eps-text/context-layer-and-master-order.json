@@ -14,6 +14,5 @@
   {"topic": "select", "file": "document-model/eps-text/select.md", "summary": "Open when looking up select in InDesign.", "keywords": ["select"]},
   {"topic": "sendBackward", "file": "document-model/eps-text/send-backward.md", "summary": "Open when looking up sendBackward in InDesign.", "keywords": ["sendBackward"]},
   {"topic": "sendToBack", "file": "document-model/eps-text/send-to-back.md", "summary": "Open when looking up sendToBack in InDesign.", "keywords": ["sendToBack"]},
-  {"topic": "visible", "file": "document-model/eps-text/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "visible", "file": "document-model/eps-text/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]}
 ]}

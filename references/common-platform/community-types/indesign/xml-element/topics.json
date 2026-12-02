@@ -57,6 +57,5 @@
   {"topic": "XMLElement.xmlContent", "file": "community-types/indesign/xml-element/xml-content.md", "summary": "Open when looking up XMLElement.xmlContent in Shared Adobe platform.", "keywords": ["XMLElement.xmlContent"]},
   {"topic": "XMLElement.xmlElements", "file": "community-types/indesign/xml-element/xml-elements.md", "summary": "Open when looking up XMLElement.xmlElements in Shared Adobe platform.", "keywords": ["XMLElement.xmlElements"]},
   {"topic": "XMLElement.xmlInstructions", "file": "community-types/indesign/xml-element/xml-instructions.md", "summary": "Open when looking up XMLElement.xmlInstructions in Shared Adobe platform.", "keywords": ["XMLElement.xmlInstructions"]},
-  {"topic": "XMLElement.xmlItems", "file": "community-types/indesign/xml-element/xml-items.md", "summary": "Open when looking up XMLElement.xmlItems in Shared Adobe platform.", "keywords": ["XMLElement.xmlItems"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLElement.xmlItems", "file": "community-types/indesign/xml-element/xml-items.md", "summary": "Open when looking up XMLElement.xmlItems in Shared Adobe platform.", "keywords": ["XMLElement.xmlItems"]}
 ]}

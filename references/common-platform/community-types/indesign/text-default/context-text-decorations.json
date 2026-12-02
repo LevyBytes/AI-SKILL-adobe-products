@@ -18,6 +18,5 @@
   {"topic": "TextDefault.underlineOverprint", "file": "community-types/indesign/text-default/underline-overprint.md", "summary": "Open when looking up TextDefault.underlineOverprint in Shared Adobe platform.", "keywords": ["TextDefault.underlineOverprint"]},
   {"topic": "TextDefault.underlineTint", "file": "community-types/indesign/text-default/underline-tint.md", "summary": "Open when looking up TextDefault.underlineTint in Shared Adobe platform.", "keywords": ["TextDefault.underlineTint"]},
   {"topic": "TextDefault.underlineType", "file": "community-types/indesign/text-default/underline-type.md", "summary": "Open when looking up TextDefault.underlineType in Shared Adobe platform.", "keywords": ["TextDefault.underlineType"]},
-  {"topic": "TextDefault.underlineWeight", "file": "community-types/indesign/text-default/underline-weight.md", "summary": "Open when looking up TextDefault.underlineWeight in Shared Adobe platform.", "keywords": ["TextDefault.underlineWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.underlineWeight", "file": "community-types/indesign/text-default/underline-weight.md", "summary": "Open when looking up TextDefault.underlineWeight in Shared Adobe platform.", "keywords": ["TextDefault.underlineWeight"]}
 ]}

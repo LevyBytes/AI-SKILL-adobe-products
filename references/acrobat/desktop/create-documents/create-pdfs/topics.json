@@ -20,6 +20,5 @@
   {"topic": "Supported file formats for PDF conversion", "file": "desktop/create-documents/create-pdfs/supported-file-formats-for-pdf-conversion.md", "summary": "Open when looking up Supported file formats for PDF conversion in Acrobat.", "keywords": ["Supported file formats for PDF conversion"]},
   {"topic": "Text settings", "file": "desktop/create-documents/create-pdfs/text-settings.md", "summary": "Open when looking up Text settings in Acrobat.", "keywords": ["Text settings"]},
   {"topic": "Web page conversion settings", "file": "desktop/create-documents/create-pdfs/web-page-conversion-settings.md", "summary": "Open when looking up Web page conversion settings in Acrobat.", "keywords": ["Web page conversion settings"]},
-  {"topic": "Windows", "file": "desktop/create-documents/create-pdfs/windows.md", "summary": "Open when looking up Windows in Acrobat.", "keywords": ["Windows"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Windows", "file": "desktop/create-documents/create-pdfs/windows.md", "summary": "Open when looking up Windows in Acrobat.", "keywords": ["Windows"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "CTScript.CT_MANDAIC_SCRIPT", "file": "community-types/aftereffects/ct-script/ctmandaicscript.md", "summary": "Open when looking up CTScript.CT_MANDAIC_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_MANDAIC_SCRIPT"]},
   {"topic": "CTScript.CT_PERSIAN_SCRIPT", "file": "community-types/aftereffects/ct-script/ctpersianscript.md", "summary": "Open when looking up CTScript.CT_PERSIAN_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_PERSIAN_SCRIPT"]},
   {"topic": "CTScript.CT_ROHINGYA_SCRIPT", "file": "community-types/aftereffects/ct-script/ctrohingyascript.md", "summary": "Open when looking up CTScript.CT_ROHINGYA_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_ROHINGYA_SCRIPT"]},
-  {"topic": "CTScript.CT_SYRIAC_SCRIPT", "file": "community-types/aftereffects/ct-script/ctsyriacscript.md", "summary": "Open when looking up CTScript.CT_SYRIAC_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_SYRIAC_SCRIPT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CTScript.CT_SYRIAC_SCRIPT", "file": "community-types/aftereffects/ct-script/ctsyriacscript.md", "summary": "Open when looking up CTScript.CT_SYRIAC_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_SYRIAC_SCRIPT"]}
 ]}

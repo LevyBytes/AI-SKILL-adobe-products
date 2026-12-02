@@ -20,6 +20,5 @@
   {"topic": "numberingLevel", "file": "document-model/paragraph/numbering-level.md", "summary": "Open when looking up numberingLevel in InDesign.", "keywords": ["numberingLevel"]},
   {"topic": "numberingRestartPolicies", "file": "document-model/paragraph/numbering-restart-policies.md", "summary": "Open when looking up numberingRestartPolicies in InDesign.", "keywords": ["numberingRestartPolicies"]},
   {"topic": "numberingResultNumber", "file": "document-model/paragraph/numbering-result-number.md", "summary": "Open when looking up numberingResultNumber in InDesign.", "keywords": ["numberingResultNumber"]},
-  {"topic": "numberingStartAt", "file": "document-model/paragraph/numbering-start-at.md", "summary": "Open when looking up numberingStartAt in InDesign.", "keywords": ["numberingStartAt"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "numberingStartAt", "file": "document-model/paragraph/numbering-start-at.md", "summary": "Open when looking up numberingStartAt in InDesign.", "keywords": ["numberingStartAt"]}
 ]}

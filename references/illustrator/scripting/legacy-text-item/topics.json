@@ -37,6 +37,5 @@
   {"topic": "LegacyTextItem.wrapOffset", "file": "scripting/legacy-text-item/wrap-offset.md", "summary": "Open when looking up LegacyTextItem.wrapOffset in Illustrator.", "keywords": ["LegacyTextItem.wrapOffset"]},
   {"topic": "LegacyTextItem.wrapped", "file": "scripting/legacy-text-item/wrapped.md", "summary": "Open when looking up LegacyTextItem.wrapped in Illustrator.", "keywords": ["LegacyTextItem.wrapped"]},
   {"topic": "LegacyTextItem.zOrder()", "file": "scripting/legacy-text-item/z-order.md", "summary": "Open when looking up LegacyTextItem.zOrder() in Illustrator.", "keywords": ["LegacyTextItem.zOrder()"]},
-  {"topic": "LegacyTextItem.zOrderPosition", "file": "scripting/legacy-text-item/z-order-position.md", "summary": "Open when looking up LegacyTextItem.zOrderPosition in Illustrator.", "keywords": ["LegacyTextItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "LegacyTextItem.zOrderPosition", "file": "scripting/legacy-text-item/z-order-position.md", "summary": "Open when looking up LegacyTextItem.zOrderPosition in Illustrator.", "keywords": ["LegacyTextItem.zOrderPosition"]}
 ]}

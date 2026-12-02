@@ -7,6 +7,5 @@
   {"topic": "moveTo(x, y)", "file": "uxp/path2-d/move-to.md", "summary": "Open when looking up moveTo(x, y) in InDesign.", "keywords": ["moveTo(x, y)"]},
   {"topic": "Path2D(path)", "file": "uxp/path2-d/path2-d.md", "summary": "Open when looking up Path2D(path) in InDesign.", "keywords": ["Path2D(path)"]},
   {"topic": "quadraticCurveTo(cpx, cpy, x, y)", "file": "uxp/path2-d/quadratic-curve-to.md", "summary": "Open when looking up quadraticCurveTo(cpx, cpy, x, y) in InDesign.", "keywords": ["quadraticCurveTo(cpx, cpy, x, y)"]},
-  {"topic": "window.Path2D", "file": "uxp/path2-d/overview.md", "summary": "Open when looking up window.Path2D in InDesign.", "keywords": ["window.Path2D"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Path2D", "file": "uxp/path2-d/overview.md", "summary": "Open when looking up window.Path2D in InDesign.", "keywords": ["window.Path2D"]}
 ]}

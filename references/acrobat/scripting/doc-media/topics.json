@@ -6,6 +6,5 @@
   {"topic": "getAnnots", "file": "scripting/doc-media/get-annots.md", "summary": "Open when looking up getAnnots in Acrobat.", "keywords": ["getAnnots"]},
   {"topic": "getOpenPlayers", "file": "scripting/doc-media/get-open-players.md", "summary": "Open when looking up getOpenPlayers in Acrobat.", "keywords": ["getOpenPlayers"]},
   {"topic": "getRendition", "file": "scripting/doc-media/get-rendition.md", "summary": "Open when looking up getRendition in Acrobat.", "keywords": ["getRendition"]},
-  {"topic": "newPlayer", "file": "scripting/doc-media/new-player.md", "summary": "Open when looking up newPlayer in Acrobat.", "keywords": ["newPlayer"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "newPlayer", "file": "scripting/doc-media/new-player.md", "summary": "Open when looking up newPlayer in Acrobat.", "keywords": ["newPlayer"]}
 ]}

@@ -15,6 +15,5 @@
   {"topic": "Project panel", "file": "desktop/default-keyboard-shortcuts/project-panel.md", "summary": "Open when looking up Project panel in Premiere Pro.", "keywords": ["Project panel"]},
   {"topic": "Sequence menu", "file": "desktop/default-keyboard-shortcuts/sequence-menu.md", "summary": "Open when looking up Sequence menu in Premiere Pro.", "keywords": ["Sequence menu"]},
   {"topic": "Timeline panel", "file": "desktop/default-keyboard-shortcuts/timeline-panel.md", "summary": "Open when looking up Timeline panel in Premiere Pro.", "keywords": ["Timeline panel"]},
-  {"topic": "Window menu", "file": "desktop/default-keyboard-shortcuts/window-menu.md", "summary": "Open when looking up Window menu in Premiere Pro.", "keywords": ["Window menu"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Window menu", "file": "desktop/default-keyboard-shortcuts/window-menu.md", "summary": "Open when looking up Window menu in Premiere Pro.", "keywords": ["Window menu"]}
 ]}

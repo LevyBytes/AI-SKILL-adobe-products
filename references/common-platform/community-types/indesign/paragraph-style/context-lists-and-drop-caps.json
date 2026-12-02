@@ -18,6 +18,5 @@
   {"topic": "ParagraphStyle.numberingFormat", "file": "community-types/indesign/paragraph-style/numbering-format.md", "summary": "Open when looking up ParagraphStyle.numberingFormat in Shared Adobe platform.", "keywords": ["ParagraphStyle.numberingFormat"]},
   {"topic": "ParagraphStyle.numberingLevel", "file": "community-types/indesign/paragraph-style/numbering-level.md", "summary": "Open when looking up ParagraphStyle.numberingLevel in Shared Adobe platform.", "keywords": ["ParagraphStyle.numberingLevel"]},
   {"topic": "ParagraphStyle.numberingRestartPolicies", "file": "community-types/indesign/paragraph-style/numbering-restart-policies.md", "summary": "Open when looking up ParagraphStyle.numberingRestartPolicies in Shared Adobe platform.", "keywords": ["ParagraphStyle.numberingRestartPolicies"]},
-  {"topic": "ParagraphStyle.numberingStartAt", "file": "community-types/indesign/paragraph-style/numbering-start-at.md", "summary": "Open when looking up ParagraphStyle.numberingStartAt in Shared Adobe platform.", "keywords": ["ParagraphStyle.numberingStartAt"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.numberingStartAt", "file": "community-types/indesign/paragraph-style/numbering-start-at.md", "summary": "Open when looking up ParagraphStyle.numberingStartAt in Shared Adobe platform.", "keywords": ["ParagraphStyle.numberingStartAt"]}
 ]}

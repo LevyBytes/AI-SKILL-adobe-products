@@ -7,6 +7,5 @@
   {"topic": "Libraries.IndexSignature", "file": "community-types/indesign/libraries/index-signature.md", "summary": "Open when looking up Libraries.IndexSignature in Shared Adobe platform.", "keywords": ["Libraries.IndexSignature"]},
   {"topic": "Libraries.itemByRange", "file": "community-types/indesign/libraries/item-by-range.md", "summary": "Open when looking up Libraries.itemByRange in Shared Adobe platform.", "keywords": ["Libraries.itemByRange"]},
   {"topic": "Libraries.length", "file": "community-types/indesign/libraries/length.md", "summary": "Open when looking up Libraries.length in Shared Adobe platform.", "keywords": ["Libraries.length"]},
-  {"topic": "Libraries.toSource", "file": "community-types/indesign/libraries/to-source.md", "summary": "Open when looking up Libraries.toSource in Shared Adobe platform.", "keywords": ["Libraries.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Libraries.toSource", "file": "community-types/indesign/libraries/to-source.md", "summary": "Open when looking up Libraries.toSource in Shared Adobe platform.", "keywords": ["Libraries.toSource"]}
 ]}

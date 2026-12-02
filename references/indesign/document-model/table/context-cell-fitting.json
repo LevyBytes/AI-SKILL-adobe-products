@@ -10,6 +10,5 @@
   {"topic": "textLeftInset", "file": "document-model/table/text-left-inset.md", "summary": "Open when looking up textLeftInset in InDesign.", "keywords": ["textLeftInset"]},
   {"topic": "textRightInset", "file": "document-model/table/text-right-inset.md", "summary": "Open when looking up textRightInset in InDesign.", "keywords": ["textRightInset"]},
   {"topic": "textTopInset", "file": "document-model/table/text-top-inset.md", "summary": "Open when looking up textTopInset in InDesign.", "keywords": ["textTopInset"]},
-  {"topic": "width", "file": "document-model/table/width.md", "summary": "Open when looking up width in InDesign.", "keywords": ["width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "width", "file": "document-model/table/width.md", "summary": "Open when looking up width in InDesign.", "keywords": ["width"]}
 ]}

@@ -10,6 +10,5 @@
   {"topic": "Table.textLeftInset", "file": "community-types/indesign/table/text-left-inset.md", "summary": "Open when looking up Table.textLeftInset in Shared Adobe platform.", "keywords": ["Table.textLeftInset"]},
   {"topic": "Table.textRightInset", "file": "community-types/indesign/table/text-right-inset.md", "summary": "Open when looking up Table.textRightInset in Shared Adobe platform.", "keywords": ["Table.textRightInset"]},
   {"topic": "Table.textTopInset", "file": "community-types/indesign/table/text-top-inset.md", "summary": "Open when looking up Table.textTopInset in Shared Adobe platform.", "keywords": ["Table.textTopInset"]},
-  {"topic": "Table.width", "file": "community-types/indesign/table/width.md", "summary": "Open when looking up Table.width in Shared Adobe platform.", "keywords": ["Table.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Table.width", "file": "community-types/indesign/table/width.md", "summary": "Open when looking up Table.width in Shared Adobe platform.", "keywords": ["Table.width"]}
 ]}

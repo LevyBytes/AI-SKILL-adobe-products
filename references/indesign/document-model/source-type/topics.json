@@ -6,6 +6,5 @@
   {"topic": "SOURCE_XMP_EXTENDED_DESCRIPTION", "file": "document-model/source-type/sourcexmpextendeddescription.md", "summary": "Open when looking up SOURCE_XMP_EXTENDED_DESCRIPTION in InDesign.", "keywords": ["SOURCE_XMP_EXTENDED_DESCRIPTION"]},
   {"topic": "SOURCE_XMP_HEADLINE", "file": "document-model/source-type/sourcexmpheadline.md", "summary": "Open when looking up SOURCE_XMP_HEADLINE in InDesign.", "keywords": ["SOURCE_XMP_HEADLINE"]},
   {"topic": "SOURCE_XMP_OTHER", "file": "document-model/source-type/sourcexmpother.md", "summary": "Open when looking up SOURCE_XMP_OTHER in InDesign.", "keywords": ["SOURCE_XMP_OTHER"]},
-  {"topic": "SOURCE_XMP_TITLE", "file": "document-model/source-type/sourcexmptitle.md", "summary": "Open when looking up SOURCE_XMP_TITLE in InDesign.", "keywords": ["SOURCE_XMP_TITLE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SOURCE_XMP_TITLE", "file": "document-model/source-type/sourcexmptitle.md", "summary": "Open when looking up SOURCE_XMP_TITLE in InDesign.", "keywords": ["SOURCE_XMP_TITLE"]}
 ]}

@@ -3,20 +3,20 @@
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up ::after in Premiere Pro. [::after](after.md).
 - Open when looking up ::before in Premiere Pro. [::before](before.md).
-- Open when looking up :active in Premiere Pro. [:active](active.md).
-- Open when looking up :active in Premiere Pro. [:active references](active/reference-index.md).
-- Open when looking up :checked in Premiere Pro. [:checked](checked.md).
-- Open when looking up :checked in Premiere Pro. [:checked references](checked/reference-index.md).
-- Open when looking up :defined in Premiere Pro. [:defined](defined.md).
-- Open when looking up :defined in Premiere Pro. [:defined references](defined/reference-index.md).
-- Open when looking up :disabled in Premiere Pro. [:disabled](disabled.md).
-- Open when looking up :disabled in Premiere Pro. [:disabled references](disabled/reference-index.md).
+- Open when looking up :active in Premiere Pro: The :active pseudo-class applies during an active interaction with the chosen element. [:active](active.md).
+- Open when choosing among the :active topics in Premiere Pro: Quirks and Exceptions. [:active references](active/reference-index.md).
+- Open when looking up :checked in Premiere Pro: This pseudo-class targets elements in the checked state. [:checked](checked.md).
+- Open when choosing among the :checked topics in Premiere Pro: Quirks and Exceptions. [:checked references](checked/reference-index.md).
+- Open when looking up :defined in Premiere Pro: Targets every element after its definition is available. [:defined](defined.md).
+- Open when choosing among the :defined members in Premiere Pro: CSS and HTML. [:defined references](defined/reference-index.md).
+- Open when looking up :disabled in Premiere Pro: Disabled elements are selected by this pseudo-class. [:disabled](disabled.md).
+- Open when choosing among the :disabled topics in Premiere Pro: Quirks and Exceptions. [:disabled references](disabled/reference-index.md).
 - Open when looking up :empty in Premiere Pro. [:empty](empty.md).
-- Open when looking up :enabled in Premiere Pro. [:enabled](enabled.md).
-- Open when looking up :enabled in Premiere Pro. [:enabled references](enabled/reference-index.md).
+- Open when looking up :enabled in Premiere Pro: Enabled elements are selected by this pseudo-class. [:enabled](enabled.md).
+- Open when choosing among the :enabled topics in Premiere Pro: Quirks and Exceptions. [:enabled references](enabled/reference-index.md).
 - Open when looking up :first-child in Premiere Pro. [:first-child](first-child.md).
-- Open when looking up :focus in Premiere Pro. [:focus](focus.md).
-- Open when looking up :focus in Premiere Pro. [:focus references](focus/reference-index.md).
+- Open when looking up :focus in Premiere Pro: Applies to the selected element while it has focus; in practice, keyboard focus is currently on that element. [:focus](focus.md).
+- Open when choosing among the :focus topics in Premiere Pro: Quirks and Exceptions. [:focus references](focus/reference-index.md).
 - Open when looking up :hover in Premiere Pro. [:hover](hover.md).
 - Open when looking up :last-child in Premiere Pro. [:last-child](last-child.md).
 - Open when looking up :nth-child in Premiere Pro. [:nth-child](nth-child.md).
@@ -27,20 +27,20 @@
 - Open when looking up :root in Premiere Pro. [:root](root.md).
 - Open when looking up Adjacent Sibling combinator in Premiere Pro. [Adjacent Sibling combinator](adjacent-sibling-combinator.md).
 - Open when looking up Attribute selector in Premiere Pro. [Attribute selector](attribute-selector.md).
-- Open when looking up calc in Premiere Pro. [calc](calc.md).
-- Open when looking up calc in Premiere Pro. [calc references](calc/reference-index.md).
+- Open when looking up calc in Premiere Pro: Within CSS style rules, calc can evaluate arbitrary expressions. [calc](calc.md).
+- Open when choosing among the calc topics in Premiere Pro: Quirks and Exceptions. [calc references](calc/reference-index.md).
 - Open when looking up Child combinator in Premiere Pro. [Child combinator](child-combinator.md).
 - Open when looking up Class selector in Premiere Pro. [Class selector](class-selector.md).
-- Open when looking up CSS Reference in Premiere Pro. [CSS Reference](css-reference.md).
-- Open when looking up CSS Reference in Premiere Pro. [CSS Reference references](css-reference/reference-index.md).
+- Open when looking up CSS Reference in Premiere Pro: Technical reference for the CSS style categories and feature support available in UXP. [CSS Reference](css-reference.md).
+- Open when choosing among the CSS Reference topics in Premiere Pro: Pages in this section. [CSS Reference references](css-reference/reference-index.md).
 - Open when looking up CSS Units in Premiere Pro. [CSS Units](css-units.md).
 - Open when looking up CSS Variables in Premiere Pro. [CSS Variables](css-variables.md).
 - Open when looking up Descendant combinator in Premiere Pro. [Descendant combinator](descendant-combinator.md).
 - Open when looking up General in Premiere Pro. [General](css-feature-overview.md).
 - Open when looking up General Sibling combinator in Premiere Pro. [General Sibling combinator](general-sibling-combinator.md).
 - Open when looking up Identifier selector in Premiere Pro. [Identifier selector](identifier-selector.md).
-- Open when looking up Media Queries in Premiere Pro. [Media Queries](media-queries.md).
-- Open when looking up Media Queries in Premiere Pro. [Media Queries references](media-queries/reference-index.md).
+- Open when looking up Media Queries in Premiere Pro: links to height, prefers-color-scheme and width. [Media Queries](media-queries.md).
+- Open when choosing among the Media Queries topics in Premiere Pro: height, prefers-color-scheme and width. [Media Queries references](media-queries/reference-index.md).
 - Open when looking up Properties in Premiere Pro. [Properties references](properties/reference-index.md).
 - Open when looking up Pseudo-classes in Premiere Pro. [Pseudo-classes](pseudo-classes.md).
 - Open when looking up Pseudo-elements in Premiere Pro. [Pseudo-elements](pseudo-elements.md).

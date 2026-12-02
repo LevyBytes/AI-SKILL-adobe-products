@@ -9,6 +9,5 @@
   {"topic": "InDesign", "file": "references/indesign/INDEX.md", "summary": "Open when the task concerns InDesign workflows, APIs or integrations.", "keywords": ["InDesign"]},
   {"topic": "Media Encoder", "file": "references/media-encoder/INDEX.md", "summary": "Open when the task concerns Media Encoder workflows, APIs or integrations.", "keywords": ["Media Encoder"]},
   {"topic": "Photoshop", "file": "references/photoshop/INDEX.md", "summary": "Open when the task concerns Photoshop workflows, APIs or integrations.", "keywords": ["Photoshop"]},
-  {"topic": "Premiere Pro", "file": "references/premiere-pro/INDEX.md", "summary": "Open when the task concerns Premiere Pro workflows, APIs or integrations.", "keywords": ["Premiere Pro"]},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Premiere Pro", "file": "references/premiere-pro/INDEX.md", "summary": "Open when the task concerns Premiere Pro workflows, APIs or integrations.", "keywords": ["Premiere Pro"]}
 ]}

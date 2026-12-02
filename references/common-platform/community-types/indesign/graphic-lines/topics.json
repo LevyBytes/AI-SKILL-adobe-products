@@ -7,6 +7,5 @@
   {"topic": "GraphicLines.IndexSignature", "file": "community-types/indesign/graphic-lines/index-signature.md", "summary": "Open when looking up GraphicLines.IndexSignature in Shared Adobe platform.", "keywords": ["GraphicLines.IndexSignature"]},
   {"topic": "GraphicLines.itemByRange", "file": "community-types/indesign/graphic-lines/item-by-range.md", "summary": "Open when looking up GraphicLines.itemByRange in Shared Adobe platform.", "keywords": ["GraphicLines.itemByRange"]},
   {"topic": "GraphicLines.length", "file": "community-types/indesign/graphic-lines/length.md", "summary": "Open when looking up GraphicLines.length in Shared Adobe platform.", "keywords": ["GraphicLines.length"]},
-  {"topic": "GraphicLines.toSource", "file": "community-types/indesign/graphic-lines/to-source.md", "summary": "Open when looking up GraphicLines.toSource in Shared Adobe platform.", "keywords": ["GraphicLines.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GraphicLines.toSource", "file": "community-types/indesign/graphic-lines/to-source.md", "summary": "Open when looking up GraphicLines.toSource in Shared Adobe platform.", "keywords": ["GraphicLines.toSource"]}
 ]}

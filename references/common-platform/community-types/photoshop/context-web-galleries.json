@@ -11,6 +11,5 @@
   {"topic": "GallerySecurityTextRotateType", "file": "community-types/photoshop/gallery-security-text-rotate-type.md", "summary": "Open when looking up GallerySecurityTextRotateType in Shared Adobe platform.", "keywords": ["GallerySecurityTextRotateType"]},
   {"topic": "GallerySecurityType", "file": "community-types/photoshop/gallery-security-type.md", "summary": "Open when looking up GallerySecurityType in Shared Adobe platform.", "keywords": ["GallerySecurityType"]},
   {"topic": "GalleryThumbnailOptions", "file": "community-types/photoshop/gallery-thumbnail-options.md", "summary": "Open when looking up GalleryThumbnailOptions in Shared Adobe platform.", "keywords": ["GalleryThumbnailOptions"]},
-  {"topic": "GalleryThumbSizeType", "file": "community-types/photoshop/gallery-thumb-size-type.md", "summary": "Open when looking up GalleryThumbSizeType in Shared Adobe platform.", "keywords": ["GalleryThumbSizeType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GalleryThumbSizeType", "file": "community-types/photoshop/gallery-thumb-size-type.md", "summary": "Open when looking up GalleryThumbSizeType in Shared Adobe platform.", "keywords": ["GalleryThumbSizeType"]}
 ]}

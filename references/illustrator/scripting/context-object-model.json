@@ -15,6 +15,5 @@
   {"topic": "Working with methods in JavaScript", "file": "scripting/working-with-methods-in-java-script.md", "summary": "Open when looking up Working with methods in JavaScript in Illustrator.", "keywords": ["Working with methods in JavaScript"]},
   {"topic": "Working with enumeration values", "file": "scripting/working-with-enumeration-values.md", "summary": "Open when looking up Working with enumeration values in Illustrator.", "keywords": ["Working with enumeration values"]},
   {"topic": "Scripting Constants", "file": "scripting/scripting-constants.md", "summary": "Open when looking up Scripting Constants in Illustrator.", "keywords": ["Scripting Constants"]},
-  {"topic": "Object references", "file": "scripting/object-references.md", "summary": "Open when looking up Object references in Illustrator.", "keywords": ["Object references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Object references", "file": "scripting/object-references.md", "summary": "Open when looking up Object references in Illustrator.", "keywords": ["Object references"]}
 ]}

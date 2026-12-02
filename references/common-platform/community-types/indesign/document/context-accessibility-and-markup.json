@@ -19,6 +19,5 @@
   {"topic": "Document.xmlPreferences", "file": "community-types/indesign/document/xml-preferences.md", "summary": "Open when looking up Document.xmlPreferences in Shared Adobe platform.", "keywords": ["Document.xmlPreferences"]},
   {"topic": "Document.xmlStories", "file": "community-types/indesign/document/xml-stories.md", "summary": "Open when looking up Document.xmlStories in Shared Adobe platform.", "keywords": ["Document.xmlStories"]},
   {"topic": "Document.xmlTags", "file": "community-types/indesign/document/xml-tags.md", "summary": "Open when looking up Document.xmlTags in Shared Adobe platform.", "keywords": ["Document.xmlTags"]},
-  {"topic": "Document.xmlViewPreferences", "file": "community-types/indesign/document/xml-view-preferences.md", "summary": "Open when looking up Document.xmlViewPreferences in Shared Adobe platform.", "keywords": ["Document.xmlViewPreferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.xmlViewPreferences", "file": "community-types/indesign/document/xml-view-preferences.md", "summary": "Open when looking up Document.xmlViewPreferences in Shared Adobe platform.", "keywords": ["Document.xmlViewPreferences"]}
 ]}

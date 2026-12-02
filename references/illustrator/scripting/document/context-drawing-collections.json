@@ -8,6 +8,5 @@
   {"topic": "Document.pageItems", "file": "scripting/document/page-items.md", "summary": "Open when looking up Document.pageItems in Illustrator.", "keywords": ["Document.pageItems"]},
   {"topic": "Document.pathItems", "file": "scripting/document/path-items.md", "summary": "Open when looking up Document.pathItems in Illustrator.", "keywords": ["Document.pathItems"]},
   {"topic": "Document.pluginItems", "file": "scripting/document/plugin-items.md", "summary": "Open when looking up Document.pluginItems in Illustrator.", "keywords": ["Document.pluginItems"]},
-  {"topic": "Document.getPageItemFromUuid()", "file": "scripting/document/get-page-item-from-uuid.md", "summary": "Open when looking up Document.getPageItemFromUuid() in Illustrator.", "keywords": ["Document.getPageItemFromUuid()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.getPageItemFromUuid()", "file": "scripting/document/get-page-item-from-uuid.md", "summary": "Open when looking up Document.getPageItemFromUuid() in Illustrator.", "keywords": ["Document.getPageItemFromUuid()"]}
 ]}

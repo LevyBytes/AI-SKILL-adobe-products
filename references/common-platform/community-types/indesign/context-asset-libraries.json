@@ -6,6 +6,5 @@
   {"topic": "Library references", "file": "community-types/indesign/library/reference-index.md", "summary": "Open when looking up Library in Shared Adobe platform.", "keywords": ["Library references"]},
   {"topic": "Snippet references", "file": "community-types/indesign/snippet/reference-index.md", "summary": "Open when looking up Snippet in Shared Adobe platform.", "keywords": ["Snippet references"]},
   {"topic": "Snippets references", "file": "community-types/indesign/snippets/reference-index.md", "summary": "Open when looking up Snippets in Shared Adobe platform.", "keywords": ["Snippets references"]},
-  {"topic": "SortAssets", "file": "community-types/indesign/sort-assets.md", "summary": "Open when looking up SortAssets in Shared Adobe platform.", "keywords": ["SortAssets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SortAssets", "file": "community-types/indesign/sort-assets.md", "summary": "Open when looking up SortAssets in Shared Adobe platform.", "keywords": ["SortAssets"]}
 ]}

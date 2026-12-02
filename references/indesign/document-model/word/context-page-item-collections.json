@@ -8,6 +8,5 @@
   {"topic": "pageItems", "file": "document-model/word/page-items.md", "summary": "Open when looking up pageItems in InDesign.", "keywords": ["pageItems"]},
   {"topic": "polygons", "file": "document-model/word/polygons.md", "summary": "Open when looking up polygons in InDesign.", "keywords": ["polygons"]},
   {"topic": "rectangles", "file": "document-model/word/rectangles.md", "summary": "Open when looking up rectangles in InDesign.", "keywords": ["rectangles"]},
-  {"topic": "splineItems", "file": "document-model/word/spline-items.md", "summary": "Open when looking up splineItems in InDesign.", "keywords": ["splineItems"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "splineItems", "file": "document-model/word/spline-items.md", "summary": "Open when looking up splineItems in InDesign.", "keywords": ["splineItems"]}
 ]}

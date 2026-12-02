@@ -6,6 +6,5 @@
   {"topic": "WMFs.IndexSignature", "file": "community-types/indesign/wm-fs/index-signature.md", "summary": "Open when looking up WMFs.IndexSignature in Shared Adobe platform.", "keywords": ["WMFs.IndexSignature"]},
   {"topic": "WMFs.itemByRange", "file": "community-types/indesign/wm-fs/item-by-range.md", "summary": "Open when looking up WMFs.itemByRange in Shared Adobe platform.", "keywords": ["WMFs.itemByRange"]},
   {"topic": "WMFs.length", "file": "community-types/indesign/wm-fs/length.md", "summary": "Open when looking up WMFs.length in Shared Adobe platform.", "keywords": ["WMFs.length"]},
-  {"topic": "WMFs.toSource", "file": "community-types/indesign/wm-fs/to-source.md", "summary": "Open when looking up WMFs.toSource in Shared Adobe platform.", "keywords": ["WMFs.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WMFs.toSource", "file": "community-types/indesign/wm-fs/to-source.md", "summary": "Open when looking up WMFs.toSource in Shared Adobe platform.", "keywords": ["WMFs.toSource"]}
 ]}

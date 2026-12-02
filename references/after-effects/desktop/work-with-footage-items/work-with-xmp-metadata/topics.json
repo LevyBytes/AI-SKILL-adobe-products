@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "XMP metadata", "file": "desktop/work-with-footage-items/work-with-xmp-metadata/xmp-metadata.md", "summary": "Open when looking up XMP metadata in After Effects.", "keywords": ["XMP metadata"]},
-  {"topic": "XMP metadata references", "file": "desktop/work-with-footage-items/work-with-xmp-metadata/xmp-metadata/reference-index.md", "summary": "Open when looking up XMP metadata in After Effects.", "keywords": ["XMP metadata references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMP metadata", "file": "desktop/work-with-footage-items/work-with-xmp-metadata/xmp-metadata.md", "summary": "Open when looking up XMP metadata in After Effects: Working with XMP metadata in Adobe After Effects lets you read, change, and pass asset information between Adobe applications.", "keywords": ["XMP metadata"]},
+  {"topic": "XMP metadata references", "file": "desktop/work-with-footage-items/work-with-xmp-metadata/xmp-metadata/reference-index.md", "summary": "Open when choosing among the 13 XMP metadata topics in After Effects, such as About file, clip, and project XMP metadata and Conversion of XMP metadata to layer markers.", "keywords": ["XMP metadata references"]}
 ]}

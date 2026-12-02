@@ -25,6 +25,5 @@
   {"topic": "removeEventListener", "file": "document-model/section/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]},
   {"topic": "sectionPrefix", "file": "document-model/section/section-prefix.md", "summary": "Open when looking up sectionPrefix in InDesign.", "keywords": ["sectionPrefix"]},
   {"topic": "toSource", "file": "document-model/section/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/section/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/section/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

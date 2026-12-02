@@ -10,6 +10,5 @@
   {"topic": "Sample: multi-layer export", "file": "cloud-services/export-layers-migration-guide/sample-multi-layer-export.md", "summary": "Open when looking up Sample: multi-layer export in Photoshop.", "keywords": ["Sample: multi-layer export"]},
   {"topic": "Sample: single-layer export", "file": "cloud-services/export-layers-migration-guide/sample-single-layer-export.md", "summary": "Open when looking up Sample: single-layer export in Photoshop.", "keywords": ["Sample: single-layer export"]},
   {"topic": "V1 example", "file": "cloud-services/export-layers-migration-guide/v1-example.md", "summary": "Open when looking up V1 example in Photoshop.", "keywords": ["V1 example"]},
-  {"topic": "V2 example", "file": "cloud-services/export-layers-migration-guide/v2-example.md", "summary": "Open when looking up V2 example in Photoshop.", "keywords": ["V2 example"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "V2 example", "file": "cloud-services/export-layers-migration-guide/v2-example.md", "summary": "Open when looking up V2 example in Photoshop.", "keywords": ["V2 example"]}
 ]}

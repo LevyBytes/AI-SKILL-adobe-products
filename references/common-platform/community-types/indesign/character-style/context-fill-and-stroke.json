@@ -14,6 +14,5 @@
   {"topic": "CharacterStyle.strokeAlignment", "file": "community-types/indesign/character-style/stroke-alignment.md", "summary": "Open when looking up CharacterStyle.strokeAlignment in Shared Adobe platform.", "keywords": ["CharacterStyle.strokeAlignment"]},
   {"topic": "CharacterStyle.strokeColor", "file": "community-types/indesign/character-style/stroke-color.md", "summary": "Open when looking up CharacterStyle.strokeColor in Shared Adobe platform.", "keywords": ["CharacterStyle.strokeColor"]},
   {"topic": "CharacterStyle.strokeTint", "file": "community-types/indesign/character-style/stroke-tint.md", "summary": "Open when looking up CharacterStyle.strokeTint in Shared Adobe platform.", "keywords": ["CharacterStyle.strokeTint"]},
-  {"topic": "CharacterStyle.strokeWeight", "file": "community-types/indesign/character-style/stroke-weight.md", "summary": "Open when looking up CharacterStyle.strokeWeight in Shared Adobe platform.", "keywords": ["CharacterStyle.strokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.strokeWeight", "file": "community-types/indesign/character-style/stroke-weight.md", "summary": "Open when looking up CharacterStyle.strokeWeight in Shared Adobe platform.", "keywords": ["CharacterStyle.strokeWeight"]}
 ]}

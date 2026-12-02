@@ -9,6 +9,5 @@
   {"topic": "previousSibling()", "file": "uxp/dom/tree-walker/previous-sibling.md", "summary": "Open when looking up previousSibling() in Photoshop.", "keywords": ["previousSibling()"]},
   {"topic": "root : Node", "file": "uxp/dom/tree-walker/root-node.md", "summary": "Open when looking up root : Node in Photoshop.", "keywords": ["root : Node"]},
   {"topic": "whatToShow : Number", "file": "uxp/dom/tree-walker/what-to-show-number.md", "summary": "Open when looking up whatToShow : Number in Photoshop.", "keywords": ["whatToShow : Number"]},
-  {"topic": "window.TreeWalker", "file": "uxp/dom/tree-walker/overview.md", "summary": "Open when looking up window.TreeWalker in Photoshop.", "keywords": ["window.TreeWalker"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.TreeWalker", "file": "uxp/dom/tree-walker/overview.md", "summary": "Open when looking up window.TreeWalker in Photoshop.", "keywords": ["window.TreeWalker"]}
 ]}

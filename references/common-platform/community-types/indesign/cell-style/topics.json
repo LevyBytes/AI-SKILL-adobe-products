@@ -76,6 +76,5 @@
   {"topic": "CellStyle.topInset", "file": "community-types/indesign/cell-style/top-inset.md", "summary": "Open when looking up CellStyle.topInset in Shared Adobe platform.", "keywords": ["CellStyle.topInset"]},
   {"topic": "CellStyle.topLeftDiagonalLine", "file": "community-types/indesign/cell-style/top-left-diagonal-line.md", "summary": "Open when looking up CellStyle.topLeftDiagonalLine in Shared Adobe platform.", "keywords": ["CellStyle.topLeftDiagonalLine"]},
   {"topic": "CellStyle.topRightDiagonalLine", "file": "community-types/indesign/cell-style/top-right-diagonal-line.md", "summary": "Open when looking up CellStyle.topRightDiagonalLine in Shared Adobe platform.", "keywords": ["CellStyle.topRightDiagonalLine"]},
-  {"topic": "CellStyle.verticalJustification", "file": "community-types/indesign/cell-style/vertical-justification.md", "summary": "Open when looking up CellStyle.verticalJustification in Shared Adobe platform.", "keywords": ["CellStyle.verticalJustification"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CellStyle.verticalJustification", "file": "community-types/indesign/cell-style/vertical-justification.md", "summary": "Open when looking up CellStyle.verticalJustification in Shared Adobe platform.", "keywords": ["CellStyle.verticalJustification"]}
 ]}

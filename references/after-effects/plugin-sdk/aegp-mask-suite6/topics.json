@@ -21,6 +21,5 @@
   {"topic": "AEGP_SetMaskLockState", "file": "plugin-sdk/aegp-mask-suite6/aegp-set-mask-lock-state.md", "summary": "Open when looking up AEGP_SetMaskLockState in After Effects.", "keywords": ["AEGP_SetMaskLockState"]},
   {"topic": "AEGP_SetMaskMode", "file": "plugin-sdk/aegp-mask-suite6/aegp-set-mask-mode.md", "summary": "Open when looking up AEGP_SetMaskMode in After Effects.", "keywords": ["AEGP_SetMaskMode"]},
   {"topic": "AEGP_SetMaskMotionBlurState", "file": "plugin-sdk/aegp-mask-suite6/aegp-set-mask-motion-blur-state.md", "summary": "Open when looking up AEGP_SetMaskMotionBlurState in After Effects.", "keywords": ["AEGP_SetMaskMotionBlurState"]},
-  {"topic": "AEGP_SetMaskName", "file": "plugin-sdk/aegp-mask-suite6/aegp-set-mask-name.md", "summary": "Open when looking up AEGP_SetMaskName in After Effects.", "keywords": ["AEGP_SetMaskName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetMaskName", "file": "plugin-sdk/aegp-mask-suite6/aegp-set-mask-name.md", "summary": "Open when looking up AEGP_SetMaskName in After Effects.", "keywords": ["AEGP_SetMaskName"]}
 ]}

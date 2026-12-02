@@ -5,6 +5,5 @@
   {"topic": "Headers references", "file": "uxp/network-and-data/headers/reference-index.md", "summary": "Open when looking up Headers in Premiere Pro.", "keywords": ["Headers references"]},
   {"topic": "Request references", "file": "uxp/network-and-data/request/reference-index.md", "summary": "Open when looking up Request in Premiere Pro.", "keywords": ["Request references"]},
   {"topic": "Web socket references", "file": "uxp/network-and-data/web-socket/reference-index.md", "summary": "Open when looking up Web socket in Premiere Pro.", "keywords": ["Web socket references"]},
-  {"topic": "Window references", "file": "uxp/network-and-data/window/reference-index.md", "summary": "Open when looking up Window in Premiere Pro.", "keywords": ["Window references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Window references", "file": "uxp/network-and-data/window/reference-index.md", "summary": "Open when looking up Window in Premiere Pro.", "keywords": ["Window references"]}
 ]}

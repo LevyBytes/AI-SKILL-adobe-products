@@ -5,6 +5,5 @@
   {"topic": "RUBY_FULL_JUSTIFY", "file": "document-model/ruby-alignments/rubyfulljustify.md", "summary": "Open when looking up RUBY_FULL_JUSTIFY in InDesign.", "keywords": ["RUBY_FULL_JUSTIFY"]},
   {"topic": "RUBY_JIS", "file": "document-model/ruby-alignments/rubyjis.md", "summary": "Open when looking up RUBY_JIS in InDesign.", "keywords": ["RUBY_JIS"]},
   {"topic": "RUBY_LEFT", "file": "document-model/ruby-alignments/rubyleft.md", "summary": "Open when looking up RUBY_LEFT in InDesign.", "keywords": ["RUBY_LEFT"]},
-  {"topic": "RUBY_RIGHT", "file": "document-model/ruby-alignments/rubyright.md", "summary": "Open when looking up RUBY_RIGHT in InDesign.", "keywords": ["RUBY_RIGHT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RUBY_RIGHT", "file": "document-model/ruby-alignments/rubyright.md", "summary": "Open when looking up RUBY_RIGHT in InDesign.", "keywords": ["RUBY_RIGHT"]}
 ]}

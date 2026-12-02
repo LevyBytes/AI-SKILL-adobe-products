@@ -11,6 +11,5 @@
   {"topic": "keepWithNext", "file": "document-model/find-grep-preference/keep-with-next.md", "summary": "Open when looking up keepWithNext in InDesign.", "keywords": ["keepWithNext"]},
   {"topic": "keepWithPrevious", "file": "document-model/find-grep-preference/keep-with-previous.md", "summary": "Open when looking up keepWithPrevious in InDesign.", "keywords": ["keepWithPrevious"]},
   {"topic": "noBreak", "file": "document-model/find-grep-preference/no-break.md", "summary": "Open when looking up noBreak in InDesign.", "keywords": ["noBreak"]},
-  {"topic": "startParagraph", "file": "document-model/find-grep-preference/start-paragraph.md", "summary": "Open when looking up startParagraph in InDesign.", "keywords": ["startParagraph"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "startParagraph", "file": "document-model/find-grep-preference/start-paragraph.md", "summary": "Open when looking up startParagraph in InDesign.", "keywords": ["startParagraph"]}
 ]}

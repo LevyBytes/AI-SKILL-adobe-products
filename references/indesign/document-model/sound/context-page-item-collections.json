@@ -4,6 +4,5 @@
   {"topic": "graphics", "file": "document-model/sound/graphics.md", "summary": "Open when looking up graphics in InDesign.", "keywords": ["graphics"]},
   {"topic": "images", "file": "document-model/sound/images.md", "summary": "Open when looking up images in InDesign.", "keywords": ["images"]},
   {"topic": "pageItems", "file": "document-model/sound/page-items.md", "summary": "Open when looking up pageItems in InDesign.", "keywords": ["pageItems"]},
-  {"topic": "svgs", "file": "document-model/sound/svgs.md", "summary": "Open when looking up svgs in InDesign.", "keywords": ["svgs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "svgs", "file": "document-model/sound/svgs.md", "summary": "Open when looking up svgs in InDesign.", "keywords": ["svgs"]}
 ]}

@@ -65,6 +65,5 @@
   {"topic": "toggleNoView", "file": "scripting/annotation/toggle-no-view.md", "summary": "Open when looking up toggleNoView in Acrobat.", "keywords": ["toggleNoView"]},
   {"topic": "transitionToState", "file": "scripting/annotation/transition-to-state.md", "summary": "Open when looking up transitionToState in Acrobat.", "keywords": ["transitionToState"]},
   {"topic": "vertices", "file": "scripting/annotation/vertices.md", "summary": "Open when looking up vertices in Acrobat.", "keywords": ["vertices"]},
-  {"topic": "width", "file": "scripting/annotation/width.md", "summary": "Open when looking up width in Acrobat.", "keywords": ["width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "width", "file": "scripting/annotation/width.md", "summary": "Open when looking up width in Acrobat.", "keywords": ["width"]}
 ]}

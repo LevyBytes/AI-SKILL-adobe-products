@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/acrobat", "topics": [
-  {"topic": "Get PDF Properties", "file": "pdf-services/get-pdf-properties.md", "summary": "Open when looking up Get PDF Properties in Acrobat.", "keywords": ["Get PDF Properties"]},
-  {"topic": "Get PDF Properties references", "file": "pdf-services/get-pdf-properties/reference-index.md", "summary": "Open when looking up Get PDF Properties in Acrobat.", "keywords": ["Get PDF Properties references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Get PDF Properties", "file": "pdf-services/get-pdf-properties.md", "summary": "Open when looking up Get PDF Properties in Acrobat: Call this service when you need a PDF's metadata returned for downstream handling.", "keywords": ["Get PDF Properties"]},
+  {"topic": "Get PDF Properties references", "file": "pdf-services/get-pdf-properties/reference-index.md", "summary": "Open when choosing among the 6 Get PDF Properties topics in Acrobat, such as .NET, Fetch PDF Properties and Java.", "keywords": ["Get PDF Properties references"]}
 ]}

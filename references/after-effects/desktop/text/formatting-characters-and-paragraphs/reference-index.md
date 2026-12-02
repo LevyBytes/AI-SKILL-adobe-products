@@ -1,7 +1,7 @@
 # After Effects - Formatting characters and paragraphs
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Formatting characters and the Character panel in After Effects. [Formatting characters and the Character panel](formatting-characters-and-the-character-panel.md).
-- Open when looking up Formatting characters and the Character panel in After Effects. [Formatting characters and the Character panel references](character-panel/reference-index.md).
-- Open when looking up Formatting paragraphs and the Paragraph panel in After Effects. [Formatting paragraphs and the Paragraph panel](formatting-paragraphs-and-the-paragraph-panel.md).
-- Open when looking up Formatting paragraphs and the Paragraph panel in After Effects. [Formatting paragraphs and the Paragraph panel references](formatting-paragraphs-and-the-paragraph-panel/reference-index.md).
+- Open when looking up Formatting characters and the Character panel in After Effects: Get to know the After Effects Character panel and put it to work tailoring text properties, among them font, size, kerning, leading, and color. [Formatting characters and the Character panel](formatting-characters-and-the-character-panel.md).
+- Open when choosing among the 26 Formatting characters and the Character panel topics in After Effects, such as Add a stroke (outline) to text, Adjust tsume and Blend overlapping characters in a text layer. [Formatting characters and the Character panel references](character-panel/reference-index.md).
+- Open when looking up Formatting paragraphs and the Paragraph panel in After Effects: Learn how to format and align text in Adobe After Effects using the Paragraph panel to control spacing, alignment, and layout for clear, readable compositions. [Formatting paragraphs and the Paragraph panel](formatting-paragraphs-and-the-paragraph-panel.md).
+- Open when choosing among the 4 Formatting paragraphs and the Paragraph panel topics in After Effects, such as Align and justify text, Hanging punctuation for Roman fonts and Indent and space paragraphs. [Formatting paragraphs and the Paragraph panel references](formatting-paragraphs-and-the-paragraph-panel/reference-index.md).

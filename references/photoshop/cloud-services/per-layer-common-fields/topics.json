@@ -5,6 +5,5 @@
   {"topic": "Fields removed in V2", "file": "cloud-services/per-layer-common-fields/fields-removed-in-v2.md", "summary": "Open when looking up Fields removed in V2 in Photoshop.", "keywords": ["Fields removed in V2"]},
   {"topic": "New fields in V2 only", "file": "cloud-services/per-layer-common-fields/new-fields-in-v2-only.md", "summary": "Open when looking up New fields in V2 only in Photoshop.", "keywords": ["New fields in V2 only"]},
   {"topic": "pixelMask - CHANGED (was mask)", "file": "cloud-services/per-layer-common-fields/pixel-mask-changed-was-mask.md", "summary": "Open when looking up pixelMask - CHANGED (was mask) in Photoshop.", "keywords": ["pixelMask - CHANGED (was mask)"]},
-  {"topic": "thumbnail - CHANGED object shape", "file": "cloud-services/per-layer-common-fields/thumbnail-changed-object-shape.md", "summary": "Open when looking up thumbnail - CHANGED object shape in Photoshop.", "keywords": ["thumbnail - CHANGED object shape"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "thumbnail - CHANGED object shape", "file": "cloud-services/per-layer-common-fields/thumbnail-changed-object-shape.md", "summary": "Open when looking up thumbnail - CHANGED object shape in Photoshop.", "keywords": ["thumbnail - CHANGED object shape"]}
 ]}

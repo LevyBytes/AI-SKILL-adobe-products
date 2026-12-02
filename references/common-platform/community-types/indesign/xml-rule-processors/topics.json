@@ -7,6 +7,5 @@
   {"topic": "XMLRuleProcessors.IndexSignature", "file": "community-types/indesign/xml-rule-processors/index-signature.md", "summary": "Open when looking up XMLRuleProcessors.IndexSignature in Shared Adobe platform.", "keywords": ["XMLRuleProcessors.IndexSignature"]},
   {"topic": "XMLRuleProcessors.itemByRange", "file": "community-types/indesign/xml-rule-processors/item-by-range.md", "summary": "Open when looking up XMLRuleProcessors.itemByRange in Shared Adobe platform.", "keywords": ["XMLRuleProcessors.itemByRange"]},
   {"topic": "XMLRuleProcessors.length", "file": "community-types/indesign/xml-rule-processors/length.md", "summary": "Open when looking up XMLRuleProcessors.length in Shared Adobe platform.", "keywords": ["XMLRuleProcessors.length"]},
-  {"topic": "XMLRuleProcessors.toSource", "file": "community-types/indesign/xml-rule-processors/to-source.md", "summary": "Open when looking up XMLRuleProcessors.toSource in Shared Adobe platform.", "keywords": ["XMLRuleProcessors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLRuleProcessors.toSource", "file": "community-types/indesign/xml-rule-processors/to-source.md", "summary": "Open when looking up XMLRuleProcessors.toSource in Shared Adobe platform.", "keywords": ["XMLRuleProcessors.toSource"]}
 ]}

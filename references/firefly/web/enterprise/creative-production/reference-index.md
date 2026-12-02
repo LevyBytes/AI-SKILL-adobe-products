@@ -1,40 +1,40 @@
 # Firefly - Creative Production
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add and connect nodes in Firefly. [Add and connect nodes](add-and-connect-nodes.md).
-- Open when looking up Add and connect nodes in Firefly. [Add and connect nodes references](add-and-connect-nodes/reference-index.md).
+- Open when looking up Add and connect nodes in Firefly: Learn to build automated creative tasks by adding and connecting input, output, and processing nodes. [Add and connect nodes](add-and-connect-nodes.md).
+- Open when choosing among the Add and connect nodes topics in Firefly: Build a workflow canvas. [Add and connect nodes references](add-and-connect-nodes/reference-index.md).
 - Open when looking up Adobe Firefly Creative Production for Enterprise FAQ in Firefly. [Adobe Firefly Creative Production for Enterprise FAQ](adobe-firefly-creative-production-for-enterprise-faq.md).
-- Open when looking up Apply masks in compositing workflows in Firefly. [Apply masks in compositing workflows](apply-masks-in-compositing-workflows.md).
-- Open when looking up Apply masks in compositing workflows in Firefly. [Apply masks in compositing workflows references](apply-masks-in-compositing-workflows/reference-index.md).
-- Open when looking up Best practices for background removal in Creative Production in Firefly. [Best practices for background removal in Creative Production](best-practices-for-background-removal-in-creative-production.md).
-- Open when looking up Best practices for background removal in Creative Production in Firefly. [Best practices for background removal in Creative Production references](background-removal-practices/reference-index.md).
-- Open when looking up Best practices for Reframe Videos in Creative Production in Firefly. [Best practices for Reframe Videos in Creative Production](best-practices-for-reframe-videos-in-creative-production.md).
-- Open when looking up Best practices for Reframe Videos in Creative Production in Firefly. [Best practices for Reframe Videos in Creative Production references](video-reframing-practices/reference-index.md).
-- Open when looking up Bulk Actions Overview in Firefly. [Bulk Actions Overview](bulk-actions-overview.md).
-- Open when looking up Bulk Actions Overview in Firefly. [Bulk Actions Overview references](bulk-actions-overview/reference-index.md).
-- Open when looking up Color grade multiple images simultaneously in Firefly. [Color grade multiple images simultaneously](color-grade-multiple-images-simultaneously.md).
-- Open when looking up Color grade multiple images simultaneously in Firefly. [Color grade multiple images simultaneously references](color-grade-multiple-images-simultaneously/reference-index.md).
+- Open when looking up Apply masks in compositing workflows in Firefly: Learn to use masks in composite workflows so only part of an image is edited. [Apply masks in compositing workflows](apply-masks-in-compositing-workflows.md).
+- Open when choosing among the 5 Apply masks in compositing workflows topics in Firefly, such as Binary mask interpretation, Connect masks in the graph and Create masks in external apps. [Apply masks in compositing workflows references](apply-masks-in-compositing-workflows/reference-index.md).
+- Open when looking up Best practices for background removal in Creative Production in Firefly: Ways to use Firefly Creative Production's background removal feature for optimal results. [Best practices for background removal in Creative Production](best-practices-for-background-removal-in-creative-production.md).
+- Open when choosing among the 11 Best practices for background removal in Creative Production topics in Firefly, such as Complex backgrounds, Complex details and Examples of images following the recommended best practices. [Best practices for background removal in Creative Production references](background-removal-practices/reference-index.md).
+- Open when looking up Best practices for Reframe Videos in Creative Production in Firefly: Use Firefly Creative Production's video resize and reframe preset workflow effectively for better output results. [Best practices for Reframe Videos in Creative Production](best-practices-for-reframe-videos-in-creative-production.md).
+- Open when choosing among the 4 Best practices for Reframe Videos in Creative Production topics in Firefly, such as Other considerations, Videos with a single subject and Videos with graphics and text. [Best practices for Reframe Videos in Creative Production references](video-reframing-practices/reference-index.md).
+- Open when looking up Bulk Actions Overview in Firefly: Learn to run bulk actions in Firefly Creative Production, including background removal, image color grading, and video reframing. [Bulk Actions Overview](bulk-actions-overview.md).
+- Open when choosing among the Bulk Actions Overview topics in Firefly: Creative Production preset workflows. [Bulk Actions Overview references](bulk-actions-overview/reference-index.md).
+- Open when looking up Color grade multiple images simultaneously in Firefly: Color grade multiple image files at the same time for a consistent visual result. [Color grade multiple images simultaneously](color-grade-multiple-images-simultaneously.md).
+- Open when choosing among the Color grade multiple images simultaneously topics in Firefly: View Color grade job status and details. [Color grade multiple images simultaneously references](color-grade-multiple-images-simultaneously/reference-index.md).
 - Open when looking up Crop multiple images simultaneously in Firefly. [Crop multiple images simultaneously](crop-multiple-images-simultaneously.md).
-- Open when looking up Firefly Creative Production for Enterprise overview in Firefly. [Firefly Creative Production for Enterprise overview](firefly-creative-production-for-enterprise-overview.md).
-- Open when looking up Firefly Creative Production for Enterprise overview in Firefly. [Firefly Creative Production for Enterprise overview references](enterprise-overview/reference-index.md).
-- Open when looking up Merge InDesign data in Firefly. [Merge InDesign data](merge-in-design-data.md).
-- Open when looking up Merge InDesign data in Firefly. [Merge InDesign data references](merge-in-design-data/reference-index.md).
-- Open when looking up Merge Photoshop data in Firefly. [Merge Photoshop data](merge-photoshop-data.md).
-- Open when looking up Merge Photoshop data in Firefly. [Merge Photoshop data references](merge-photoshop-data/reference-index.md).
-- Open when looking up Partner models in Firefly Creative Production for Enterprise in Firefly. [Partner models in Firefly Creative Production for Enterprise](partner-models-in-firefly-creative-production-for-enterprise.md).
-- Open when looking up Partner models in Firefly Creative Production for Enterprise in Firefly. [Partner models in Firefly Creative Production for Enterprise references](partner-models-in-firefly-creative-production-for-enterprise/reference-index.md).
-- Open when looking up Publish workflows in Firefly. [Publish workflows](publish-workflows.md).
-- Open when looking up Publish workflows in Firefly. [Publish workflows references](publish-workflows/reference-index.md).
+- Open when looking up Firefly Creative Production for Enterprise overview in Firefly: How Firefly Creative Production for Enterprise supports automation, scaling, and governance for high-volume content workflows across the full content supply chain. [Firefly Creative Production for Enterprise overview](firefly-creative-production-for-enterprise-overview.md).
+- Open when choosing among the 8 Firefly Creative Production for Enterprise overview topics in Firefly, such as How does pricing work? and What is Firefly Creative Production for Enterprise?. [Firefly Creative Production for Enterprise overview references](enterprise-overview/reference-index.md).
+- Open when looking up Merge InDesign data in Firefly: Set up templates with merge fields, then attach data sources to create personalized documents in volume. [Merge InDesign data](merge-in-design-data.md).
+- Open when choosing among the 10 Merge InDesign data topics in Firefly, such as Before you begin, Build the InDesign template and Configure parameters and connect your workflow. [Merge InDesign data references](merge-in-design-data/reference-index.md).
+- Open when looking up Merge Photoshop data in Firefly: Prepare an Adobe Photoshop (.psd) template with Data Merge tags, then upload it to the Merge Photoshop data node. [Merge Photoshop data](merge-photoshop-data.md).
+- Open when choosing among the 10 Merge Photoshop data topics in Firefly, such as Before you begin, Build the Photoshop template and Configure parameters and connect your workflow. [Merge Photoshop data references](merge-photoshop-data/reference-index.md).
+- Open when looking up Partner models in Firefly Creative Production for Enterprise in Firefly: Review third-party AI models available in Firefly Creative Production for Enterprise, along with their capabilities and access controls. [Partner models in Firefly Creative Production for Enterprise](partner-models-in-firefly-creative-production-for-enterprise.md).
+- Open when choosing among the 5 Partner models in Firefly Creative Production for Enterprise topics in Firefly, such as Access control in Adobe Admin Console, Available partner models and Custom role creation. [Partner models in Firefly Creative Production for Enterprise references](partner-models-in-firefly-creative-production-for-enterprise/reference-index.md).
+- Open when looking up Publish workflows in Firefly: Use test runs to validate node execution, investigate failures, and publish workflows for production use. [Publish workflows](publish-workflows.md).
+- Open when choosing among the Publish workflows topics in Firefly: Publish your workflows after running them. [Publish workflows references](publish-workflows/reference-index.md).
 - Open when looking up Reframe multiple videos simultaneously in Firefly. [Reframe multiple videos simultaneously](reframe-multiple-videos-simultaneously.md).
-- Open when looking up Remove or replace backgrounds on multiple images in Firefly. [Remove or replace backgrounds on multiple images](remove-or-replace-backgrounds-on-multiple-images.md).
-- Open when looking up Remove or replace backgrounds on multiple images in Firefly. [Remove or replace backgrounds on multiple images references](remove-or-replace-backgrounds-on-multiple-images/reference-index.md).
+- Open when looking up Remove or replace backgrounds on multiple images in Firefly: Bulk-remove image backgrounds and replace them with another image or with a colored background. [Remove or replace backgrounds on multiple images](remove-or-replace-backgrounds-on-multiple-images.md).
+- Open when choosing among the Remove or replace backgrounds on multiple images topics in Firefly: PSD as output file type. [Remove or replace backgrounds on multiple images references](remove-or-replace-backgrounds-on-multiple-images/reference-index.md).
 - Open when looking up Resize multiple images simultaneously in Firefly. [Resize multiple images simultaneously](resize-multiple-images-simultaneously.md).
-- Open when looking up Run workflows in Firefly. [Run workflows](run-workflows.md).
-- Open when looking up Run workflows in Firefly. [Run workflows references](run-workflows/reference-index.md).
+- Open when looking up Run workflows in Firefly: Use test runs to validate node execution, troubleshoot failures, and publish workflows for production use. [Run workflows](run-workflows.md).
+- Open when choosing among the Run workflows topics in Firefly: Test your workflow with sample data. [Run workflows references](run-workflows/reference-index.md).
 - Open when looking up Technical specifications for Creative Production preset workflows in Firefly. [Technical specifications for Creative Production preset workflows](creative-production-workflow-specifications.md).
-- Open when looking up Use 3D digital twin workflows in Firefly. [Use 3D digital twin workflows](use-3-d-digital-twin-workflows.md).
-- Open when looking up Use 3D digital twin workflows in Firefly. [Use 3D digital twin workflows references](use-3-d-digital-twin-workflows/reference-index.md).
-- Open when looking up Use input and output nodes in Firefly. [Use input and output nodes](use-input-and-output-nodes.md).
-- Open when looking up Use input and output nodes in Firefly. [Use input and output nodes references](use-input-and-output-nodes/reference-index.md).
-- Open when looking up Use template and data merge nodes in Firefly. [Use template and data merge nodes](use-template-and-data-merge-nodes.md).
-- Open when looking up Use template and data merge nodes in Firefly. [Use template and data merge nodes references](use-template-and-data-merge-nodes/reference-index.md).
+- Open when looking up Use 3D digital twin workflows in Firefly: Use cloud workflows with 3D product models to create marketing assets without arranging physical photoshoots. [Use 3D digital twin workflows](use-3-d-digital-twin-workflows.md).
+- Open when choosing among the 8 Use 3D digital twin workflows topics in Firefly, such as 3D Digital Twin workflows, 3D Viewer and Building Standardized Packshots (3D) workflow. [Use 3D digital twin workflows references](use-3-d-digital-twin-workflows/reference-index.md).
+- Open when looking up Use input and output nodes in Firefly: Understand input and output nodes, how they operate, and how to use them. [Use input and output nodes](use-input-and-output-nodes.md).
+- Open when choosing among the 5 Use input and output nodes topics in Firefly, such as How input and output nodes work, Providing inputs programmatically (API) and When to use which. [Use input and output nodes references](use-input-and-output-nodes/reference-index.md).
+- Open when looking up Use template and data merge nodes in Firefly: Templates can be uploaded so repeatable workflows get mappable ports for data insertion. [Use template and data merge nodes](use-template-and-data-merge-nodes.md).
+- Open when choosing among the 4 Use template and data merge nodes topics in Firefly, such as Authoring templates in external applications and How template nodes differ from simple inputs. [Use template and data merge nodes references](use-template-and-data-merge-nodes/reference-index.md).

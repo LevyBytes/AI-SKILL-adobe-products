@@ -10,6 +10,5 @@
   {"topic": "disallowPlaintextMetadata", "file": "document-model/pdf-export-preference/disallow-plaintext-metadata.md", "summary": "Open when looking up disallowPlaintextMetadata in InDesign.", "keywords": ["disallowPlaintextMetadata"]},
   {"topic": "disallowPrinting", "file": "document-model/pdf-export-preference/disallow-printing.md", "summary": "Open when looking up disallowPrinting in InDesign.", "keywords": ["disallowPrinting"]},
   {"topic": "openDocumentPassword", "file": "document-model/pdf-export-preference/open-document-password.md", "summary": "Open when looking up openDocumentPassword in InDesign.", "keywords": ["openDocumentPassword"]},
-  {"topic": "useSecurity", "file": "document-model/pdf-export-preference/use-security.md", "summary": "Open when looking up useSecurity in InDesign.", "keywords": ["useSecurity"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "useSecurity", "file": "document-model/pdf-export-preference/use-security.md", "summary": "Open when looking up useSecurity in InDesign.", "keywords": ["useSecurity"]}
 ]}

@@ -1,5 +1,5 @@
 # Firefly - Firefly graph
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Firefly Graph Overview in Firefly. [Firefly Graph Overview](firefly-graph-overview.md).
-- Open when looking up Firefly Graph Overview in Firefly. [Firefly Graph Overview references](firefly-graph-overview/reference-index.md).
+- Open when looking up Firefly Graph Overview in Firefly: Covers: Firefly Graph; Firefly Graph overview. [Firefly Graph Overview](firefly-graph-overview.md).
+- Open when choosing among the 9 Firefly Graph Overview topics in Firefly, such as Common use cases, Connections and lists and Firefly Graph. [Firefly Graph Overview references](firefly-graph-overview/reference-index.md).

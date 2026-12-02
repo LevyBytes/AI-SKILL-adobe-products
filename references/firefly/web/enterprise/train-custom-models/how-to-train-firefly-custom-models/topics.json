@@ -4,6 +4,5 @@
   {"topic": "Publish and share", "file": "web/enterprise/train-custom-models/how-to-train-firefly-custom-models/publish-and-share.md", "summary": "Open when looking up Publish and share in Firefly.", "keywords": ["Publish and share"]},
   {"topic": "Review and edit information", "file": "web/enterprise/train-custom-models/how-to-train-firefly-custom-models/review-and-edit-information.md", "summary": "Open when looking up Review and edit information in Firefly.", "keywords": ["Review and edit information"]},
   {"topic": "Train", "file": "web/enterprise/train-custom-models/how-to-train-firefly-custom-models/train.md", "summary": "Open when looking up Train in Firefly.", "keywords": ["Train"]},
-  {"topic": "Upload images", "file": "web/enterprise/train-custom-models/how-to-train-firefly-custom-models/upload-images.md", "summary": "Open when looking up Upload images in Firefly.", "keywords": ["Upload images"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Upload images", "file": "web/enterprise/train-custom-models/how-to-train-firefly-custom-models/upload-images.md", "summary": "Open when looking up Upload images in Firefly.", "keywords": ["Upload images"]}
 ]}

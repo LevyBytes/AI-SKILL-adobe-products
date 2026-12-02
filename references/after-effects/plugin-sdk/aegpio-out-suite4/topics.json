@@ -30,6 +30,5 @@
   {"topic": "AEGP_SetOutSpecSoundChannels", "file": "plugin-sdk/aegpio-out-suite4/aegp-set-out-spec-sound-channels.md", "summary": "Open when looking up AEGP_SetOutSpecSoundChannels in After Effects.", "keywords": ["AEGP_SetOutSpecSoundChannels"]},
   {"topic": "AEGP_SetOutSpecSoundEncoding", "file": "plugin-sdk/aegpio-out-suite4/aegp-set-out-spec-sound-encoding.md", "summary": "Open when looking up AEGP_SetOutSpecSoundEncoding in After Effects.", "keywords": ["AEGP_SetOutSpecSoundEncoding"]},
   {"topic": "AEGP_SetOutSpecSoundRate", "file": "plugin-sdk/aegpio-out-suite4/aegp-set-out-spec-sound-rate.md", "summary": "Open when looking up AEGP_SetOutSpecSoundRate in After Effects.", "keywords": ["AEGP_SetOutSpecSoundRate"]},
-  {"topic": "AEGP_SetOutSpecSoundSampleSize", "file": "plugin-sdk/aegpio-out-suite4/aegp-set-out-spec-sound-sample-size.md", "summary": "Open when looking up AEGP_SetOutSpecSoundSampleSize in After Effects.", "keywords": ["AEGP_SetOutSpecSoundSampleSize"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetOutSpecSoundSampleSize", "file": "plugin-sdk/aegpio-out-suite4/aegp-set-out-spec-sound-sample-size.md", "summary": "Open when looking up AEGP_SetOutSpecSoundSampleSize in After Effects.", "keywords": ["AEGP_SetOutSpecSoundSampleSize"]}
 ]}

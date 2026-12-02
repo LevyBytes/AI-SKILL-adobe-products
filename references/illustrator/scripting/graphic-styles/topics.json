@@ -4,6 +4,5 @@
   {"topic": "GraphicStyles.length", "file": "scripting/graphic-styles/length.md", "summary": "Open when looking up GraphicStyles.length in Illustrator.", "keywords": ["GraphicStyles.length"]},
   {"topic": "GraphicStyles.parent", "file": "scripting/graphic-styles/parent.md", "summary": "Open when looking up GraphicStyles.parent in Illustrator.", "keywords": ["GraphicStyles.parent"]},
   {"topic": "GraphicStyles.removeAll()", "file": "scripting/graphic-styles/remove-all.md", "summary": "Open when looking up GraphicStyles.removeAll() in Illustrator.", "keywords": ["GraphicStyles.removeAll()"]},
-  {"topic": "GraphicStyles.typename", "file": "scripting/graphic-styles/typename.md", "summary": "Open when looking up GraphicStyles.typename in Illustrator.", "keywords": ["GraphicStyles.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GraphicStyles.typename", "file": "scripting/graphic-styles/typename.md", "summary": "Open when looking up GraphicStyles.typename in Illustrator.", "keywords": ["GraphicStyles.typename"]}
 ]}

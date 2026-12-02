@@ -8,6 +8,5 @@
   {"topic": "Timeline panel", "file": "web/firefly-video-editor-beta/set-up-your-project/panels-in-firefly-video-editor/timeline-panel.md", "summary": "Open when looking up Timeline panel in Firefly.", "keywords": ["Timeline panel"]},
   {"topic": "Transitions panel", "file": "web/firefly-video-editor-beta/set-up-your-project/panels-in-firefly-video-editor/transitions-panel.md", "summary": "Open when looking up Transitions panel in Firefly.", "keywords": ["Transitions panel"]},
   {"topic": "Viewer", "file": "web/firefly-video-editor-beta/set-up-your-project/panels-in-firefly-video-editor/viewer.md", "summary": "Open when looking up Viewer in Firefly.", "keywords": ["Viewer"]},
-  {"topic": "Your media panel", "file": "web/firefly-video-editor-beta/set-up-your-project/panels-in-firefly-video-editor/your-media-panel.md", "summary": "Open when looking up Your media panel in Firefly.", "keywords": ["Your media panel"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Your media panel", "file": "web/firefly-video-editor-beta/set-up-your-project/panels-in-firefly-video-editor/your-media-panel.md", "summary": "Open when looking up Your media panel in Firefly.", "keywords": ["Your media panel"]}
 ]}

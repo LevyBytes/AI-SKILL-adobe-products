@@ -10,6 +10,5 @@
   {"topic": "ToolType", "file": "community-types/aftereffects/tool-type.md", "summary": "Open when looking up ToolType in Shared Adobe platform.", "keywords": ["ToolType"]},
   {"topic": "CloseOptions", "file": "community-types/aftereffects/close-options.md", "summary": "Open when looking up CloseOptions in Shared Adobe platform.", "keywords": ["CloseOptions"]},
   {"topic": "Language", "file": "community-types/aftereffects/language.md", "summary": "Open when looking up Language in Shared Adobe platform.", "keywords": ["Language"]},
-  {"topic": "LogType", "file": "community-types/aftereffects/log-type.md", "summary": "Open when looking up LogType in Shared Adobe platform.", "keywords": ["LogType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "LogType", "file": "community-types/aftereffects/log-type.md", "summary": "Open when looking up LogType in Shared Adobe platform.", "keywords": ["LogType"]}
 ]}

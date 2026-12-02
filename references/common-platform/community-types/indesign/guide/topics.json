@@ -25,6 +25,5 @@
   {"topic": "Guide.resolve", "file": "community-types/indesign/guide/resolve.md", "summary": "Open when looking up Guide.resolve in Shared Adobe platform.", "keywords": ["Guide.resolve"]},
   {"topic": "Guide.select", "file": "community-types/indesign/guide/select.md", "summary": "Open when looking up Guide.select in Shared Adobe platform.", "keywords": ["Guide.select"]},
   {"topic": "Guide.transformValuesOf", "file": "community-types/indesign/guide/transform-values-of.md", "summary": "Open when looking up Guide.transformValuesOf in Shared Adobe platform.", "keywords": ["Guide.transformValuesOf"]},
-  {"topic": "Guide.viewThreshold", "file": "community-types/indesign/guide/view-threshold.md", "summary": "Open when looking up Guide.viewThreshold in Shared Adobe platform.", "keywords": ["Guide.viewThreshold"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Guide.viewThreshold", "file": "community-types/indesign/guide/view-threshold.md", "summary": "Open when looking up Guide.viewThreshold in Shared Adobe platform.", "keywords": ["Guide.viewThreshold"]}
 ]}

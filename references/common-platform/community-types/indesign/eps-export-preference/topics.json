@@ -17,6 +17,5 @@
   {"topic": "EPSExportPreference.opiImageReplacement", "file": "community-types/indesign/eps-export-preference/opi-image-replacement.md", "summary": "Open when looking up EPSExportPreference.opiImageReplacement in Shared Adobe platform.", "keywords": ["EPSExportPreference.opiImageReplacement"]},
   {"topic": "EPSExportPreference.pageRange", "file": "community-types/indesign/eps-export-preference/page-range.md", "summary": "Open when looking up EPSExportPreference.pageRange in Shared Adobe platform.", "keywords": ["EPSExportPreference.pageRange"]},
   {"topic": "EPSExportPreference.postscriptLevel", "file": "community-types/indesign/eps-export-preference/postscript-level.md", "summary": "Open when looking up EPSExportPreference.postscriptLevel in Shared Adobe platform.", "keywords": ["EPSExportPreference.postscriptLevel"]},
-  {"topic": "EPSExportPreference.preview", "file": "community-types/indesign/eps-export-preference/preview.md", "summary": "Open when looking up EPSExportPreference.preview in Shared Adobe platform.", "keywords": ["EPSExportPreference.preview"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EPSExportPreference.preview", "file": "community-types/indesign/eps-export-preference/preview.md", "summary": "Open when looking up EPSExportPreference.preview in Shared Adobe platform.", "keywords": ["EPSExportPreference.preview"]}
 ]}

@@ -16,6 +16,5 @@
   {"topic": "Document.setTransformationPoint", "file": "community-types/animate/document/set-transformation-point.md", "summary": "Open when looking up Document.setTransformationPoint in Shared Adobe platform.", "keywords": ["Document.setTransformationPoint"]},
   {"topic": "Document.skewSelection", "file": "community-types/animate/document/skew-selection.md", "summary": "Open when looking up Document.skewSelection in Shared Adobe platform.", "keywords": ["Document.skewSelection"]},
   {"topic": "Document.space", "file": "community-types/animate/document/space.md", "summary": "Open when looking up Document.space in Shared Adobe platform.", "keywords": ["Document.space"]},
-  {"topic": "Document.transformSelection", "file": "community-types/animate/document/transform-selection.md", "summary": "Open when looking up Document.transformSelection in Shared Adobe platform.", "keywords": ["Document.transformSelection"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.transformSelection", "file": "community-types/animate/document/transform-selection.md", "summary": "Open when looking up Document.transformSelection in Shared Adobe platform.", "keywords": ["Document.transformSelection"]}
 ]}

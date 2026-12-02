@@ -14,6 +14,5 @@
   {"topic": "Story.strokeAlignment", "file": "community-types/indesign/story/stroke-alignment.md", "summary": "Open when looking up Story.strokeAlignment in Shared Adobe platform.", "keywords": ["Story.strokeAlignment"]},
   {"topic": "Story.strokeColor", "file": "community-types/indesign/story/stroke-color.md", "summary": "Open when looking up Story.strokeColor in Shared Adobe platform.", "keywords": ["Story.strokeColor"]},
   {"topic": "Story.strokeTint", "file": "community-types/indesign/story/stroke-tint.md", "summary": "Open when looking up Story.strokeTint in Shared Adobe platform.", "keywords": ["Story.strokeTint"]},
-  {"topic": "Story.strokeWeight", "file": "community-types/indesign/story/stroke-weight.md", "summary": "Open when looking up Story.strokeWeight in Shared Adobe platform.", "keywords": ["Story.strokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.strokeWeight", "file": "community-types/indesign/story/stroke-weight.md", "summary": "Open when looking up Story.strokeWeight in Shared Adobe platform.", "keywords": ["Story.strokeWeight"]}
 ]}

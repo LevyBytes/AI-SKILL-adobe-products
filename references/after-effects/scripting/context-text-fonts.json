@@ -10,6 +10,5 @@
   {"topic": "Paragraph range references", "file": "scripting/paragraph-range/reference-index.md", "summary": "Open when looking up Paragraph range in After Effects.", "keywords": ["Paragraph range references"]},
   {"topic": "Text document object references", "file": "scripting/text-document-object/reference-index.md", "summary": "Open when looking up Text document object in After Effects.", "keywords": ["Text document object references"]},
   {"topic": "Text document references", "file": "scripting/text-document/reference-index.md", "summary": "Open when looking up Text document in After Effects.", "keywords": ["Text document references"]},
-  {"topic": "Text references", "file": "scripting/text/reference-index.md", "summary": "Open when looking up Text in After Effects.", "keywords": ["Text references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text references", "file": "scripting/text/reference-index.md", "summary": "Open when looking up Text in After Effects.", "keywords": ["Text references"]}
 ]}

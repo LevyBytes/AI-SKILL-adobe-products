@@ -7,6 +7,5 @@
   {"topic": "Anywhere.isProductionOpen()", "file": "scripting/anywhere/is-production-open.md", "summary": "Open when looking up Anywhere.isProductionOpen() in Premiere Pro.", "keywords": ["Anywhere.isProductionOpen()"]},
   {"topic": "Anywhere.listProductions()", "file": "scripting/anywhere/list-productions.md", "summary": "Open when looking up Anywhere.listProductions() in Premiere Pro.", "keywords": ["Anywhere.listProductions()"]},
   {"topic": "Anywhere.openProduction()", "file": "scripting/anywhere/open-production.md", "summary": "Open when looking up Anywhere.openProduction() in Premiere Pro.", "keywords": ["Anywhere.openProduction()"]},
-  {"topic": "Anywhere.setAuthenticationToken()", "file": "scripting/anywhere/set-authentication-token.md", "summary": "Open when looking up Anywhere.setAuthenticationToken() in Premiere Pro.", "keywords": ["Anywhere.setAuthenticationToken()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Anywhere.setAuthenticationToken()", "file": "scripting/anywhere/set-authentication-token.md", "summary": "Open when looking up Anywhere.setAuthenticationToken() in Premiere Pro.", "keywords": ["Anywhere.setAuthenticationToken()"]}
 ]}

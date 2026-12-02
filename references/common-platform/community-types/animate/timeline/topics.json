@@ -50,6 +50,5 @@
   {"topic": "Timeline.setSelectedLayers", "file": "community-types/animate/timeline/set-selected-layers.md", "summary": "Open when looking up Timeline.setSelectedLayers in Shared Adobe platform.", "keywords": ["Timeline.setSelectedLayers"]},
   {"topic": "Timeline.showLayerMasking", "file": "community-types/animate/timeline/show-layer-masking.md", "summary": "Open when looking up Timeline.showLayerMasking in Shared Adobe platform.", "keywords": ["Timeline.showLayerMasking"]},
   {"topic": "Timeline.startPlayback", "file": "community-types/animate/timeline/start-playback.md", "summary": "Open when looking up Timeline.startPlayback in Shared Adobe platform.", "keywords": ["Timeline.startPlayback"]},
-  {"topic": "Timeline.stopPlayback", "file": "community-types/animate/timeline/stop-playback.md", "summary": "Open when looking up Timeline.stopPlayback in Shared Adobe platform.", "keywords": ["Timeline.stopPlayback"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Timeline.stopPlayback", "file": "community-types/animate/timeline/stop-playback.md", "summary": "Open when looking up Timeline.stopPlayback in Shared Adobe platform.", "keywords": ["Timeline.stopPlayback"]}
 ]}

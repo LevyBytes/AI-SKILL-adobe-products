@@ -15,6 +15,5 @@
   {"topic": "ToolType.PENCIL", "file": "community-types/photoshop/tool-type/pencil.md", "summary": "Open when looking up ToolType.PENCIL in Shared Adobe platform.", "keywords": ["ToolType.PENCIL"]},
   {"topic": "ToolType.SHARPEN", "file": "community-types/photoshop/tool-type/sharpen.md", "summary": "Open when looking up ToolType.SHARPEN in Shared Adobe platform.", "keywords": ["ToolType.SHARPEN"]},
   {"topic": "ToolType.SMUDGE", "file": "community-types/photoshop/tool-type/smudge.md", "summary": "Open when looking up ToolType.SMUDGE in Shared Adobe platform.", "keywords": ["ToolType.SMUDGE"]},
-  {"topic": "ToolType.SPONGE", "file": "community-types/photoshop/tool-type/sponge.md", "summary": "Open when looking up ToolType.SPONGE in Shared Adobe platform.", "keywords": ["ToolType.SPONGE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ToolType.SPONGE", "file": "community-types/photoshop/tool-type/sponge.md", "summary": "Open when looking up ToolType.SPONGE in Shared Adobe platform.", "keywords": ["ToolType.SPONGE"]}
 ]}

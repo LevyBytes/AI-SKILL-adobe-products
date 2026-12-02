@@ -6,6 +6,5 @@
   {"topic": "Lightbox embed mode", "file": "pdf-embed/embed-modes/lightbox-embed-mode.md", "summary": "Open when looking up Lightbox embed mode in Acrobat.", "keywords": ["Lightbox embed mode"]},
   {"topic": "Sized container embed mode", "file": "pdf-embed/embed-modes/sized-container-embed-mode.md", "summary": "Open when looking up Sized container embed mode in Acrobat.", "keywords": ["Sized container embed mode"]},
   {"topic": "Toggling full screen", "file": "pdf-embed/embed-modes/toggling-full-screen.md", "summary": "Open when looking up Toggling full screen in Acrobat.", "keywords": ["Toggling full screen"]},
-  {"topic": "Unsupported form fields", "file": "pdf-embed/embed-modes/unsupported-form-fields.md", "summary": "Open when looking up Unsupported form fields in Acrobat.", "keywords": ["Unsupported form fields"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Unsupported form fields", "file": "pdf-embed/embed-modes/unsupported-form-fields.md", "summary": "Open when looking up Unsupported form fields in Acrobat.", "keywords": ["Unsupported form fields"]}
 ]}

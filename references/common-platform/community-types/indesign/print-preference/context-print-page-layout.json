@@ -16,6 +16,5 @@
   {"topic": "PrintPreference.thumbnailsPerPage", "file": "community-types/indesign/print-preference/thumbnails-per-page.md", "summary": "Open when looking up PrintPreference.thumbnailsPerPage in Shared Adobe platform.", "keywords": ["PrintPreference.thumbnailsPerPage"]},
   {"topic": "PrintPreference.tile", "file": "community-types/indesign/print-preference/tile.md", "summary": "Open when looking up PrintPreference.tile in Shared Adobe platform.", "keywords": ["PrintPreference.tile"]},
   {"topic": "PrintPreference.tilingOverlap", "file": "community-types/indesign/print-preference/tiling-overlap.md", "summary": "Open when looking up PrintPreference.tilingOverlap in Shared Adobe platform.", "keywords": ["PrintPreference.tilingOverlap"]},
-  {"topic": "PrintPreference.tilingType", "file": "community-types/indesign/print-preference/tiling-type.md", "summary": "Open when looking up PrintPreference.tilingType in Shared Adobe platform.", "keywords": ["PrintPreference.tilingType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintPreference.tilingType", "file": "community-types/indesign/print-preference/tiling-type.md", "summary": "Open when looking up PrintPreference.tilingType in Shared Adobe platform.", "keywords": ["PrintPreference.tilingType"]}
 ]}

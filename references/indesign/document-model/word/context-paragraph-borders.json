@@ -29,6 +29,5 @@
   {"topic": "paragraphBorderTopRightCornerOption", "file": "document-model/word/paragraph-border-top-right-corner-option.md", "summary": "Open when looking up paragraphBorderTopRightCornerOption in InDesign.", "keywords": ["paragraphBorderTopRightCornerOption"]},
   {"topic": "paragraphBorderTopRightCornerRadius", "file": "document-model/word/paragraph-border-top-right-corner-radius.md", "summary": "Open when looking up paragraphBorderTopRightCornerRadius in InDesign.", "keywords": ["paragraphBorderTopRightCornerRadius"]},
   {"topic": "paragraphBorderType", "file": "document-model/word/paragraph-border-type.md", "summary": "Open when looking up paragraphBorderType in InDesign.", "keywords": ["paragraphBorderType"]},
-  {"topic": "paragraphBorderWidth", "file": "document-model/word/paragraph-border-width.md", "summary": "Open when looking up paragraphBorderWidth in InDesign.", "keywords": ["paragraphBorderWidth"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "paragraphBorderWidth", "file": "document-model/word/paragraph-border-width.md", "summary": "Open when looking up paragraphBorderWidth in InDesign.", "keywords": ["paragraphBorderWidth"]}
 ]}

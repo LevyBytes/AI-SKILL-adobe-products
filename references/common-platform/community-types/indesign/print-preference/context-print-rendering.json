@@ -12,6 +12,5 @@
   {"topic": "PrintPreference.opiImageReplacement", "file": "community-types/indesign/print-preference/opi-image-replacement.md", "summary": "Open when looking up PrintPreference.opiImageReplacement in Shared Adobe platform.", "keywords": ["PrintPreference.opiImageReplacement"]},
   {"topic": "PrintPreference.pdfPassthrough", "file": "community-types/indesign/print-preference/pdf-passthrough.md", "summary": "Open when looking up PrintPreference.pdfPassthrough in Shared Adobe platform.", "keywords": ["PrintPreference.pdfPassthrough"]},
   {"topic": "PrintPreference.postscriptLevel", "file": "community-types/indesign/print-preference/postscript-level.md", "summary": "Open when looking up PrintPreference.postscriptLevel in Shared Adobe platform.", "keywords": ["PrintPreference.postscriptLevel"]},
-  {"topic": "PrintPreference.sendImageData", "file": "community-types/indesign/print-preference/send-image-data.md", "summary": "Open when looking up PrintPreference.sendImageData in Shared Adobe platform.", "keywords": ["PrintPreference.sendImageData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintPreference.sendImageData", "file": "community-types/indesign/print-preference/send-image-data.md", "summary": "Open when looking up PrintPreference.sendImageData in Shared Adobe platform.", "keywords": ["PrintPreference.sendImageData"]}
 ]}

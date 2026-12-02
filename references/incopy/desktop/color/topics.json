@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/incopy", "topics": [
-  {"topic": "Swatches", "file": "desktop/color/swatches.md", "summary": "Open when looking up Swatches in InCopy.", "keywords": ["Swatches"]},
-  {"topic": "Swatches references", "file": "desktop/color/swatches/reference-index.md", "summary": "Open when looking up Swatches in InCopy.", "keywords": ["Swatches references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Swatches", "file": "desktop/color/swatches.md", "summary": "Open when looking up Swatches in InCopy: Use the Swatches panel (Window > Swatches) to define, name, and apply colors, gradients, or tints in a document.", "keywords": ["Swatches"]},
+  {"topic": "Swatches references", "file": "desktop/color/swatches/reference-index.md", "summary": "Open when choosing among the 16 Swatches topics in InCopy, such as Swatch types, Create color swatches and Create a new color swatch.", "keywords": ["Swatches references"]}
 ]}

@@ -42,6 +42,5 @@
   {"topic": "useNoLineBreaksForAutoSizing", "file": "document-model/text-frame-preference/use-no-line-breaks-for-auto-sizing.md", "summary": "Open when looking up useNoLineBreaksForAutoSizing in InDesign.", "keywords": ["useNoLineBreaksForAutoSizing"]},
   {"topic": "verticalBalanceColumns", "file": "document-model/text-frame-preference/vertical-balance-columns.md", "summary": "Open when looking up verticalBalanceColumns in InDesign.", "keywords": ["verticalBalanceColumns"]},
   {"topic": "verticalJustification", "file": "document-model/text-frame-preference/vertical-justification.md", "summary": "Open when looking up verticalJustification in InDesign.", "keywords": ["verticalJustification"]},
-  {"topic": "verticalThreshold", "file": "document-model/text-frame-preference/vertical-threshold.md", "summary": "Open when looking up verticalThreshold in InDesign.", "keywords": ["verticalThreshold"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "verticalThreshold", "file": "document-model/text-frame-preference/vertical-threshold.md", "summary": "Open when looking up verticalThreshold in InDesign.", "keywords": ["verticalThreshold"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "TextEditboxes.IndexSignature", "file": "community-types/indesign/text-editboxes/index-signature.md", "summary": "Open when looking up TextEditboxes.IndexSignature in Shared Adobe platform.", "keywords": ["TextEditboxes.IndexSignature"]},
   {"topic": "TextEditboxes.itemByRange", "file": "community-types/indesign/text-editboxes/item-by-range.md", "summary": "Open when looking up TextEditboxes.itemByRange in Shared Adobe platform.", "keywords": ["TextEditboxes.itemByRange"]},
   {"topic": "TextEditboxes.length", "file": "community-types/indesign/text-editboxes/length.md", "summary": "Open when looking up TextEditboxes.length in Shared Adobe platform.", "keywords": ["TextEditboxes.length"]},
-  {"topic": "TextEditboxes.toSource", "file": "community-types/indesign/text-editboxes/to-source.md", "summary": "Open when looking up TextEditboxes.toSource in Shared Adobe platform.", "keywords": ["TextEditboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextEditboxes.toSource", "file": "community-types/indesign/text-editboxes/to-source.md", "summary": "Open when looking up TextEditboxes.toSource in Shared Adobe platform.", "keywords": ["TextEditboxes.toSource"]}
 ]}

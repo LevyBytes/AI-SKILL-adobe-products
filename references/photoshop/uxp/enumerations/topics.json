@@ -10,6 +10,5 @@
   {"topic": "Filter and effect controls", "file": "uxp/enumerations/context-effects.md", "summary": "Open when working with filter and effect controls in Photoshop - Enumerations.", "keywords": ["Filter and effect controls"]},
   {"topic": "Save and export formats", "file": "uxp/enumerations/context-save-export.md", "summary": "Open when working with save and export formats in Photoshop - Enumerations.", "keywords": ["Save and export formats"]},
   {"topic": "Application, tools and history logs", "file": "uxp/enumerations/context-application-tools.md", "summary": "Open when working with application, tools and history logs in Photoshop - Enumerations.", "keywords": ["Application, tools and history logs"]},
-  {"topic": "Generative upscale models", "file": "uxp/enumerations/context-generative-upscale.md", "summary": "Open when working with generative upscale models in Photoshop - Enumerations.", "keywords": ["Generative upscale models"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Generative upscale models", "file": "uxp/enumerations/context-generative-upscale.md", "summary": "Open when working with generative upscale models in Photoshop - Enumerations.", "keywords": ["Generative upscale models"]}
 ]}

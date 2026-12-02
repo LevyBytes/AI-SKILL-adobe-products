@@ -29,6 +29,5 @@
   {"topic": "Text.otfTitling", "file": "community-types/indesign/text/otf-titling.md", "summary": "Open when looking up Text.otfTitling in Shared Adobe platform.", "keywords": ["Text.otfTitling"]},
   {"topic": "Text.pointSize", "file": "community-types/indesign/text/point-size.md", "summary": "Open when looking up Text.pointSize in Shared Adobe platform.", "keywords": ["Text.pointSize"]},
   {"topic": "Text.positionalForm", "file": "community-types/indesign/text/positional-form.md", "summary": "Open when looking up Text.positionalForm in Shared Adobe platform.", "keywords": ["Text.positionalForm"]},
-  {"topic": "Text.setNthDesignAxis", "file": "community-types/indesign/text/set-nth-design-axis.md", "summary": "Open when looking up Text.setNthDesignAxis in Shared Adobe platform.", "keywords": ["Text.setNthDesignAxis"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text.setNthDesignAxis", "file": "community-types/indesign/text/set-nth-design-axis.md", "summary": "Open when looking up Text.setNthDesignAxis in Shared Adobe platform.", "keywords": ["Text.setNthDesignAxis"]}
 ]}

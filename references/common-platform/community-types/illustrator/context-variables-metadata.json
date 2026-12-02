@@ -5,6 +5,5 @@
   {"topic": "Tags", "file": "community-types/illustrator/tags.md", "summary": "Open when looking up Tags in Shared Adobe platform.", "keywords": ["Tags"]},
   {"topic": "Variable", "file": "community-types/illustrator/variable.md", "summary": "Open when looking up Variable in Shared Adobe platform.", "keywords": ["Variable"]},
   {"topic": "VariableKind", "file": "community-types/illustrator/variable-kind.md", "summary": "Open when looking up VariableKind in Shared Adobe platform.", "keywords": ["VariableKind"]},
-  {"topic": "Variables", "file": "community-types/illustrator/variables.md", "summary": "Open when looking up Variables in Shared Adobe platform.", "keywords": ["Variables"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Variables", "file": "community-types/illustrator/variables.md", "summary": "Open when looking up Variables in Shared Adobe platform.", "keywords": ["Variables"]}
 ]}

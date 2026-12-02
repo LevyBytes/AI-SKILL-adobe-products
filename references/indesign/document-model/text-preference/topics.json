@@ -42,6 +42,5 @@
   {"topic": "useNewVerticalScaling", "file": "document-model/text-preference/use-new-vertical-scaling.md", "summary": "Open when looking up useNewVerticalScaling in InDesign.", "keywords": ["useNewVerticalScaling"]},
   {"topic": "useOpticalSize", "file": "document-model/text-preference/use-optical-size.md", "summary": "Open when looking up useOpticalSize in InDesign.", "keywords": ["useOpticalSize"]},
   {"topic": "useParagraphLeading", "file": "document-model/text-preference/use-paragraph-leading.md", "summary": "Open when looking up useParagraphLeading in InDesign.", "keywords": ["useParagraphLeading"]},
-  {"topic": "zOrderTextWrap", "file": "document-model/text-preference/z-order-text-wrap.md", "summary": "Open when looking up zOrderTextWrap in InDesign.", "keywords": ["zOrderTextWrap"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "zOrderTextWrap", "file": "document-model/text-preference/z-order-text-wrap.md", "summary": "Open when looking up zOrderTextWrap in InDesign.", "keywords": ["zOrderTextWrap"]}
 ]}

@@ -19,6 +19,5 @@
   {"topic": "_Control.type", "file": "community-types/shared/control/type.md", "summary": "Open when looking up _Control.type in Shared Adobe platform.", "keywords": ["_Control.type"]},
   {"topic": "_Control.visible", "file": "community-types/shared/control/visible.md", "summary": "Open when looking up _Control.visible in Shared Adobe platform.", "keywords": ["_Control.visible"]},
   {"topic": "_Control.window", "file": "community-types/shared/control/window.md", "summary": "Open when looking up _Control.window in Shared Adobe platform.", "keywords": ["_Control.window"]},
-  {"topic": "_Control.windowBounds", "file": "community-types/shared/control/window-bounds.md", "summary": "Open when looking up _Control.windowBounds in Shared Adobe platform.", "keywords": ["_Control.windowBounds"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_Control.windowBounds", "file": "community-types/shared/control/window-bounds.md", "summary": "Open when looking up _Control.windowBounds in Shared Adobe platform.", "keywords": ["_Control.windowBounds"]}
 ]}

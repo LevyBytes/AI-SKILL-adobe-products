@@ -20,6 +20,5 @@
   {"topic": "SecurityHandler", "file": "scripting/release-history/introduced-in-acrobat-5-0/security-handler.md", "summary": "Open when looking up SecurityHandler in Acrobat.", "keywords": ["SecurityHandler"]},
   {"topic": "spell", "file": "scripting/release-history/introduced-in-acrobat-5-0/spell.md", "summary": "Open when looking up spell in Acrobat.", "keywords": ["spell"]},
   {"topic": "TableInfo", "file": "scripting/release-history/introduced-in-acrobat-5-0/table-info.md", "summary": "Open when looking up TableInfo in Acrobat.", "keywords": ["TableInfo"]},
-  {"topic": "Template", "file": "scripting/release-history/introduced-in-acrobat-5-0/template.md", "summary": "Open when looking up Template in Acrobat.", "keywords": ["Template"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Template", "file": "scripting/release-history/introduced-in-acrobat-5-0/template.md", "summary": "Open when looking up Template in Acrobat.", "keywords": ["Template"]}
 ]}

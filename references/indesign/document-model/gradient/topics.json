@@ -20,6 +20,5 @@
   {"topic": "removeEventListener", "file": "document-model/gradient/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]},
   {"topic": "toSource", "file": "document-model/gradient/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/gradient/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "type", "file": "document-model/gradient/type.md", "summary": "Open when looking up type in InDesign.", "keywords": ["type"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "type", "file": "document-model/gradient/type.md", "summary": "Open when looking up type in InDesign.", "keywords": ["type"]}
 ]}

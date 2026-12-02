@@ -26,6 +26,5 @@
   {"topic": "ShadowMode", "file": "community-types/indesign/shadow-mode.md", "summary": "Open when looking up ShadowMode in Shared Adobe platform.", "keywords": ["ShadowMode"]},
   {"topic": "SnapshotBlendingModes", "file": "community-types/indesign/snapshot-blending-modes.md", "summary": "Open when looking up SnapshotBlendingModes in Shared Adobe platform.", "keywords": ["SnapshotBlendingModes"]},
   {"topic": "TransparencyPreference", "file": "community-types/indesign/transparency-preference.md", "summary": "Open when looking up TransparencyPreference in Shared Adobe platform.", "keywords": ["TransparencyPreference"]},
-  {"topic": "TransparencySetting", "file": "community-types/indesign/transparency-setting.md", "summary": "Open when looking up TransparencySetting in Shared Adobe platform.", "keywords": ["TransparencySetting"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TransparencySetting", "file": "community-types/indesign/transparency-setting.md", "summary": "Open when looking up TransparencySetting in Shared Adobe platform.", "keywords": ["TransparencySetting"]}
 ]}

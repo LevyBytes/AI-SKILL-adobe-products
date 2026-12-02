@@ -22,6 +22,5 @@
   {"topic": "toSpecifier", "file": "document-model/drop-shadow-setting/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "useGlobalLight", "file": "document-model/drop-shadow-setting/use-global-light.md", "summary": "Open when looking up useGlobalLight in InDesign.", "keywords": ["useGlobalLight"]},
   {"topic": "xOffset", "file": "document-model/drop-shadow-setting/x-offset.md", "summary": "Open when looking up xOffset in InDesign.", "keywords": ["xOffset"]},
-  {"topic": "yOffset", "file": "document-model/drop-shadow-setting/y-offset.md", "summary": "Open when looking up yOffset in InDesign.", "keywords": ["yOffset"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "yOffset", "file": "document-model/drop-shadow-setting/y-offset.md", "summary": "Open when looking up yOffset in InDesign.", "keywords": ["yOffset"]}
 ]}

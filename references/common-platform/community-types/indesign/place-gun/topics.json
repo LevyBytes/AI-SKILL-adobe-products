@@ -30,6 +30,5 @@
   {"topic": "PlaceGun.svgs", "file": "community-types/indesign/place-gun/svgs.md", "summary": "Open when looking up PlaceGun.svgs in Shared Adobe platform.", "keywords": ["PlaceGun.svgs"]},
   {"topic": "PlaceGun.textBoxes", "file": "community-types/indesign/place-gun/text-boxes.md", "summary": "Open when looking up PlaceGun.textBoxes in Shared Adobe platform.", "keywords": ["PlaceGun.textBoxes"]},
   {"topic": "PlaceGun.textFrames", "file": "community-types/indesign/place-gun/text-frames.md", "summary": "Open when looking up PlaceGun.textFrames in Shared Adobe platform.", "keywords": ["PlaceGun.textFrames"]},
-  {"topic": "PlaceGun.wmfs", "file": "community-types/indesign/place-gun/wmfs.md", "summary": "Open when looking up PlaceGun.wmfs in Shared Adobe platform.", "keywords": ["PlaceGun.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PlaceGun.wmfs", "file": "community-types/indesign/place-gun/wmfs.md", "summary": "Open when looking up PlaceGun.wmfs in Shared Adobe platform.", "keywords": ["PlaceGun.wmfs"]}
 ]}

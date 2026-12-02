@@ -5,6 +5,5 @@
   {"topic": "devicePixelContentBoxSize : Array<ResizeObserverSize>", "file": "uxp/dom/resize-observer-entry/device-pixel-content-box-size-array-resize-observer-size.md", "summary": "Open when looking up devicePixelContentBoxSize : Array<ResizeObserverSize> in Photoshop.", "keywords": ["devicePixelContentBoxSize : Array<ResizeObserverSize>"]},
   {"topic": "ResizeObserverEntry(target)", "file": "uxp/dom/resize-observer-entry/resize-observer-entry.md", "summary": "Open when looking up ResizeObserverEntry(target) in Photoshop.", "keywords": ["ResizeObserverEntry(target)"]},
   {"topic": "target : Element", "file": "uxp/dom/resize-observer-entry/target-element.md", "summary": "Open when looking up target : Element in Photoshop.", "keywords": ["target : Element"]},
-  {"topic": "window.ResizeObserverEntry", "file": "uxp/dom/resize-observer-entry/overview.md", "summary": "Open when looking up window.ResizeObserverEntry in Photoshop.", "keywords": ["window.ResizeObserverEntry"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.ResizeObserverEntry", "file": "uxp/dom/resize-observer-entry/overview.md", "summary": "Open when looking up window.ResizeObserverEntry in Photoshop.", "keywords": ["window.ResizeObserverEntry"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "KinsokuTables.IndexSignature", "file": "community-types/indesign/kinsoku-tables/index-signature.md", "summary": "Open when looking up KinsokuTables.IndexSignature in Shared Adobe platform.", "keywords": ["KinsokuTables.IndexSignature"]},
   {"topic": "KinsokuTables.itemByRange", "file": "community-types/indesign/kinsoku-tables/item-by-range.md", "summary": "Open when looking up KinsokuTables.itemByRange in Shared Adobe platform.", "keywords": ["KinsokuTables.itemByRange"]},
   {"topic": "KinsokuTables.length", "file": "community-types/indesign/kinsoku-tables/length.md", "summary": "Open when looking up KinsokuTables.length in Shared Adobe platform.", "keywords": ["KinsokuTables.length"]},
-  {"topic": "KinsokuTables.toSource", "file": "community-types/indesign/kinsoku-tables/to-source.md", "summary": "Open when looking up KinsokuTables.toSource in Shared Adobe platform.", "keywords": ["KinsokuTables.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "KinsokuTables.toSource", "file": "community-types/indesign/kinsoku-tables/to-source.md", "summary": "Open when looking up KinsokuTables.toSource in Shared Adobe platform.", "keywords": ["KinsokuTables.toSource"]}
 ]}

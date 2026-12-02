@@ -39,6 +39,5 @@
   {"topic": "app.setSavePreferencesOnQuit()", "file": "scripting/app/set-save-preferences-on-quit.md", "summary": "Open when looking up app.setSavePreferencesOnQuit() in After Effects.", "keywords": ["app.setSavePreferencesOnQuit()"]},
   {"topic": "app.settings", "file": "scripting/app/settings.md", "summary": "Open when looking up app.settings in After Effects.", "keywords": ["app.settings"]},
   {"topic": "app.version", "file": "scripting/app/version.md", "summary": "Open when looking up app.version in After Effects.", "keywords": ["app.version"]},
-  {"topic": "app.watchFolder()", "file": "scripting/app/watch-folder.md", "summary": "Open when looking up app.watchFolder() in After Effects.", "keywords": ["app.watchFolder()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "app.watchFolder()", "file": "scripting/app/watch-folder.md", "summary": "Open when looking up app.watchFolder() in After Effects.", "keywords": ["app.watchFolder()"]}
 ]}

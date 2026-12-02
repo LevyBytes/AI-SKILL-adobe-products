@@ -15,6 +15,5 @@
   {"topic": "numberingExpression", "file": "document-model/find-transliterate-preference/numbering-expression.md", "summary": "Open when looking up numberingExpression in InDesign.", "keywords": ["numberingExpression"]},
   {"topic": "numberingFormat", "file": "document-model/find-transliterate-preference/numbering-format.md", "summary": "Open when looking up numberingFormat in InDesign.", "keywords": ["numberingFormat"]},
   {"topic": "numberingLevel", "file": "document-model/find-transliterate-preference/numbering-level.md", "summary": "Open when looking up numberingLevel in InDesign.", "keywords": ["numberingLevel"]},
-  {"topic": "numberingStartAt", "file": "document-model/find-transliterate-preference/numbering-start-at.md", "summary": "Open when looking up numberingStartAt in InDesign.", "keywords": ["numberingStartAt"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "numberingStartAt", "file": "document-model/find-transliterate-preference/numbering-start-at.md", "summary": "Open when looking up numberingStartAt in InDesign.", "keywords": ["numberingStartAt"]}
 ]}

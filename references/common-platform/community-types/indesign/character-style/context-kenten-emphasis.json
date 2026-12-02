@@ -16,6 +16,5 @@
   {"topic": "CharacterStyle.kentenTint", "file": "community-types/indesign/character-style/kenten-tint.md", "summary": "Open when looking up CharacterStyle.kentenTint in Shared Adobe platform.", "keywords": ["CharacterStyle.kentenTint"]},
   {"topic": "CharacterStyle.kentenWeight", "file": "community-types/indesign/character-style/kenten-weight.md", "summary": "Open when looking up CharacterStyle.kentenWeight in Shared Adobe platform.", "keywords": ["CharacterStyle.kentenWeight"]},
   {"topic": "CharacterStyle.kentenXScale", "file": "community-types/indesign/character-style/kenten-x-scale.md", "summary": "Open when looking up CharacterStyle.kentenXScale in Shared Adobe platform.", "keywords": ["CharacterStyle.kentenXScale"]},
-  {"topic": "CharacterStyle.kentenYScale", "file": "community-types/indesign/character-style/kenten-y-scale.md", "summary": "Open when looking up CharacterStyle.kentenYScale in Shared Adobe platform.", "keywords": ["CharacterStyle.kentenYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.kentenYScale", "file": "community-types/indesign/character-style/kenten-y-scale.md", "summary": "Open when looking up CharacterStyle.kentenYScale in Shared Adobe platform.", "keywords": ["CharacterStyle.kentenYScale"]}
 ]}

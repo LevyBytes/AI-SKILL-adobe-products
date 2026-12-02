@@ -12,6 +12,5 @@
   {"topic": "Troubleshoot Common Issues", "file": "uxp/network-operations/troubleshoot-common-issues.md", "summary": "Open when looking up Troubleshoot Common Issues in Premiere Pro.", "keywords": ["Troubleshoot Common Issues"]},
   {"topic": "Using fetch()", "file": "uxp/network-operations/using-fetch.md", "summary": "Open when looking up Using fetch() in Premiere Pro.", "keywords": ["Using fetch()"]},
   {"topic": "Using WebSocket", "file": "uxp/network-operations/using-web-socket.md", "summary": "Open when looking up Using WebSocket in Premiere Pro.", "keywords": ["Using WebSocket"]},
-  {"topic": "Using XMLHttpRequest (XHR)", "file": "uxp/network-operations/using-xml-http-request-xhr.md", "summary": "Open when looking up Using XMLHttpRequest (XHR) in Premiere Pro.", "keywords": ["Using XMLHttpRequest (XHR)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Using XMLHttpRequest (XHR)", "file": "uxp/network-operations/using-xml-http-request-xhr.md", "summary": "Open when looking up Using XMLHttpRequest (XHR) in Premiere Pro.", "keywords": ["Using XMLHttpRequest (XHR)"]}
 ]}

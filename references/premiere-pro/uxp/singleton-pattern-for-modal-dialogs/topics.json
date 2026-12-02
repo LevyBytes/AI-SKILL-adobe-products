@@ -11,6 +11,5 @@
   {"topic": "Manifest: manifest.json", "file": "uxp/singleton-pattern-for-modal-dialogs/manifest-manifest-json.md", "summary": "Open when looking up Manifest: manifest.json in Premiere Pro.", "keywords": ["Manifest: manifest.json"]},
   {"topic": "Panel UI: index.html and styles.css", "file": "uxp/singleton-pattern-for-modal-dialogs/panel-ui-index-html-and-styles-css.md", "summary": "Open when looking up Panel UI: index.html and styles.css in Premiere Pro.", "keywords": ["Panel UI: index.html and styles.css"]},
   {"topic": "runDialog()", "file": "uxp/singleton-pattern-for-modal-dialogs/run-dialog.md", "summary": "Open when looking up runDialog() in Premiere Pro.", "keywords": ["runDialog()"]},
-  {"topic": "Singleton Pattern", "file": "uxp/singleton-pattern-for-modal-dialogs/singleton-pattern.md", "summary": "Open when looking up Singleton Pattern in Premiere Pro.", "keywords": ["Singleton Pattern"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Singleton Pattern", "file": "uxp/singleton-pattern-for-modal-dialogs/singleton-pattern.md", "summary": "Open when looking up Singleton Pattern in Premiere Pro.", "keywords": ["Singleton Pattern"]}
 ]}

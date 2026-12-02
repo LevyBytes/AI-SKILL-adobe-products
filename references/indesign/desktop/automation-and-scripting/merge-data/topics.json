@@ -29,6 +29,5 @@
   {"topic": "Text data considerations", "file": "desktop/automation-and-scripting/merge-data/text-data-considerations.md", "summary": "Open when looking up Text data considerations in InDesign.", "keywords": ["Text data considerations"]},
   {"topic": "Update an existing data source", "file": "desktop/automation-and-scripting/merge-data/update-an-existing-data-source.md", "summary": "Open when looking up Update an existing data source in InDesign.", "keywords": ["Update an existing data source"]},
   {"topic": "Update data fields", "file": "desktop/automation-and-scripting/merge-data/update-data-fields.md", "summary": "Open when looking up Update data fields in InDesign.", "keywords": ["Update data fields"]},
-  {"topic": "Update, remove, or replace data source files", "file": "desktop/automation-and-scripting/merge-data/update-remove-or-replace-data-source-files.md", "summary": "Open when looking up Update, remove, or replace data source files in InDesign.", "keywords": ["Update, remove, or replace data source files"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Update, remove, or replace data source files", "file": "desktop/automation-and-scripting/merge-data/update-remove-or-replace-data-source-files.md", "summary": "Open when looking up Update, remove, or replace data source files in InDesign.", "keywords": ["Update, remove, or replace data source files"]}
 ]}

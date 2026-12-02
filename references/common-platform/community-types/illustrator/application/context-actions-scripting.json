@@ -8,6 +8,5 @@
   {"topic": "Application.loadAction", "file": "community-types/illustrator/application/load-action.md", "summary": "Open when looking up Application.loadAction in Shared Adobe platform.", "keywords": ["Application.loadAction"]},
   {"topic": "Application.reflectCSAW", "file": "community-types/illustrator/application/reflect-csaw.md", "summary": "Open when looking up Application.reflectCSAW in Shared Adobe platform.", "keywords": ["Application.reflectCSAW"]},
   {"topic": "Application.sendScriptMessage", "file": "community-types/illustrator/application/send-script-message.md", "summary": "Open when looking up Application.sendScriptMessage in Shared Adobe platform.", "keywords": ["Application.sendScriptMessage"]},
-  {"topic": "Application.unloadAction", "file": "community-types/illustrator/application/unload-action.md", "summary": "Open when looking up Application.unloadAction in Shared Adobe platform.", "keywords": ["Application.unloadAction"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.unloadAction", "file": "community-types/illustrator/application/unload-action.md", "summary": "Open when looking up Application.unloadAction in Shared Adobe platform.", "keywords": ["Application.unloadAction"]}
 ]}

@@ -24,6 +24,5 @@
   {"topic": "AEGP_ReorderStream", "file": "plugin-sdk/aegp-dynamic-stream-suite4/aegp-reorder-stream.md", "summary": "Open when looking up AEGP_ReorderStream in After Effects.", "keywords": ["AEGP_ReorderStream"]},
   {"topic": "AEGP_SetDimensionsSeparated", "file": "plugin-sdk/aegp-dynamic-stream-suite4/aegp-set-dimensions-separated.md", "summary": "Open when looking up AEGP_SetDimensionsSeparated in After Effects.", "keywords": ["AEGP_SetDimensionsSeparated"]},
   {"topic": "AEGP_SetDynamicStreamFlag", "file": "plugin-sdk/aegp-dynamic-stream-suite4/aegp-set-dynamic-stream-flag.md", "summary": "Open when looking up AEGP_SetDynamicStreamFlag in After Effects.", "keywords": ["AEGP_SetDynamicStreamFlag"]},
-  {"topic": "AEGP_SetStreamName", "file": "plugin-sdk/aegp-dynamic-stream-suite4/aegp-set-stream-name.md", "summary": "Open when looking up AEGP_SetStreamName in After Effects.", "keywords": ["AEGP_SetStreamName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetStreamName", "file": "plugin-sdk/aegp-dynamic-stream-suite4/aegp-set-stream-name.md", "summary": "Open when looking up AEGP_SetStreamName in After Effects.", "keywords": ["AEGP_SetStreamName"]}
 ]}

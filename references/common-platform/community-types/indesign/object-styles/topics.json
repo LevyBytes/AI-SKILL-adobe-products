@@ -7,6 +7,5 @@
   {"topic": "ObjectStyles.IndexSignature", "file": "community-types/indesign/object-styles/index-signature.md", "summary": "Open when looking up ObjectStyles.IndexSignature in Shared Adobe platform.", "keywords": ["ObjectStyles.IndexSignature"]},
   {"topic": "ObjectStyles.itemByRange", "file": "community-types/indesign/object-styles/item-by-range.md", "summary": "Open when looking up ObjectStyles.itemByRange in Shared Adobe platform.", "keywords": ["ObjectStyles.itemByRange"]},
   {"topic": "ObjectStyles.length", "file": "community-types/indesign/object-styles/length.md", "summary": "Open when looking up ObjectStyles.length in Shared Adobe platform.", "keywords": ["ObjectStyles.length"]},
-  {"topic": "ObjectStyles.toSource", "file": "community-types/indesign/object-styles/to-source.md", "summary": "Open when looking up ObjectStyles.toSource in Shared Adobe platform.", "keywords": ["ObjectStyles.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ObjectStyles.toSource", "file": "community-types/indesign/object-styles/to-source.md", "summary": "Open when looking up ObjectStyles.toSource in Shared Adobe platform.", "keywords": ["ObjectStyles.toSource"]}
 ]}

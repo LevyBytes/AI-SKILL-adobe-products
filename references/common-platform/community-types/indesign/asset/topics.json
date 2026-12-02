@@ -10,6 +10,5 @@
   {"topic": "Asset.placeAsset", "file": "community-types/indesign/asset/place-asset.md", "summary": "Open when looking up Asset.placeAsset in Shared Adobe platform.", "keywords": ["Asset.placeAsset"]},
   {"topic": "Asset.properties", "file": "community-types/indesign/asset/properties.md", "summary": "Open when looking up Asset.properties in Shared Adobe platform.", "keywords": ["Asset.properties"]},
   {"topic": "Asset.remove", "file": "community-types/indesign/asset/remove.md", "summary": "Open when looking up Asset.remove in Shared Adobe platform.", "keywords": ["Asset.remove"]},
-  {"topic": "Asset.select", "file": "community-types/indesign/asset/select.md", "summary": "Open when looking up Asset.select in Shared Adobe platform.", "keywords": ["Asset.select"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Asset.select", "file": "community-types/indesign/asset/select.md", "summary": "Open when looking up Asset.select in Shared Adobe platform.", "keywords": ["Asset.select"]}
 ]}

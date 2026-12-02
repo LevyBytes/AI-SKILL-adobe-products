@@ -7,6 +7,5 @@
   {"topic": "Buttons.IndexSignature", "file": "community-types/indesign/buttons/index-signature.md", "summary": "Open when looking up Buttons.IndexSignature in Shared Adobe platform.", "keywords": ["Buttons.IndexSignature"]},
   {"topic": "Buttons.itemByRange", "file": "community-types/indesign/buttons/item-by-range.md", "summary": "Open when looking up Buttons.itemByRange in Shared Adobe platform.", "keywords": ["Buttons.itemByRange"]},
   {"topic": "Buttons.length", "file": "community-types/indesign/buttons/length.md", "summary": "Open when looking up Buttons.length in Shared Adobe platform.", "keywords": ["Buttons.length"]},
-  {"topic": "Buttons.toSource", "file": "community-types/indesign/buttons/to-source.md", "summary": "Open when looking up Buttons.toSource in Shared Adobe platform.", "keywords": ["Buttons.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Buttons.toSource", "file": "community-types/indesign/buttons/to-source.md", "summary": "Open when looking up Buttons.toSource in Shared Adobe platform.", "keywords": ["Buttons.toSource"]}
 ]}

@@ -17,6 +17,5 @@
   {"topic": "PrinterInfo.minPaperWidthOffset", "file": "community-types/illustrator/printer-info/min-paper-width-offset.md", "summary": "Open when looking up PrinterInfo.minPaperWidthOffset in Shared Adobe platform.", "keywords": ["PrinterInfo.minPaperWidthOffset"]},
   {"topic": "PrinterInfo.paperSizes", "file": "community-types/illustrator/printer-info/paper-sizes.md", "summary": "Open when looking up PrinterInfo.paperSizes in Shared Adobe platform.", "keywords": ["PrinterInfo.paperSizes"]},
   {"topic": "PrinterInfo.postScriptLevel", "file": "community-types/illustrator/printer-info/post-script-level.md", "summary": "Open when looking up PrinterInfo.postScriptLevel in Shared Adobe platform.", "keywords": ["PrinterInfo.postScriptLevel"]},
-  {"topic": "PrinterInfo.printerType", "file": "community-types/illustrator/printer-info/printer-type.md", "summary": "Open when looking up PrinterInfo.printerType in Shared Adobe platform.", "keywords": ["PrinterInfo.printerType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrinterInfo.printerType", "file": "community-types/illustrator/printer-info/printer-type.md", "summary": "Open when looking up PrinterInfo.printerType in Shared Adobe platform.", "keywords": ["PrinterInfo.printerType"]}
 ]}

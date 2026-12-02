@@ -33,6 +33,5 @@
   {"topic": "FindTextPreference references", "file": "community-types/indesign/find-text-preference/reference-index.md", "summary": "Open when looking up FindTextPreference in Shared Adobe platform.", "keywords": ["FindTextPreference references"]},
   {"topic": "FindTransliteratePreference references", "file": "community-types/indesign/find-transliterate-preference/reference-index.md", "summary": "Open when looking up FindTransliteratePreference in Shared Adobe platform.", "keywords": ["FindTransliteratePreference references"]},
   {"topic": "SearchModes", "file": "community-types/indesign/search-modes.md", "summary": "Open when looking up SearchModes in Shared Adobe platform.", "keywords": ["SearchModes"]},
-  {"topic": "SearchStrategies", "file": "community-types/indesign/search-strategies.md", "summary": "Open when looking up SearchStrategies in Shared Adobe platform.", "keywords": ["SearchStrategies"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SearchStrategies", "file": "community-types/indesign/search-strategies.md", "summary": "Open when looking up SearchStrategies in Shared Adobe platform.", "keywords": ["SearchStrategies"]}
 ]}

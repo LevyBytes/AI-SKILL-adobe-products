@@ -54,6 +54,5 @@
   {"topic": "toSpecifier", "file": "document-model/book/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "updateAllCrossReferences", "file": "document-model/book/update-all-cross-references.md", "summary": "Open when looking up updateAllCrossReferences in InDesign.", "keywords": ["updateAllCrossReferences"]},
   {"topic": "updateAllNumbers", "file": "document-model/book/update-all-numbers.md", "summary": "Open when looking up updateAllNumbers in InDesign.", "keywords": ["updateAllNumbers"]},
-  {"topic": "updateChapterAndParagraphNumbers", "file": "document-model/book/update-chapter-and-paragraph-numbers.md", "summary": "Open when looking up updateChapterAndParagraphNumbers in InDesign.", "keywords": ["updateChapterAndParagraphNumbers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "updateChapterAndParagraphNumbers", "file": "document-model/book/update-chapter-and-paragraph-numbers.md", "summary": "Open when looking up updateChapterAndParagraphNumbers in InDesign.", "keywords": ["updateChapterAndParagraphNumbers"]}
 ]}

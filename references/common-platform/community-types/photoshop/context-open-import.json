@@ -7,6 +7,5 @@
   {"topic": "DICOMOpenOptions", "file": "community-types/photoshop/dicom-open-options.md", "summary": "Open when looking up DICOMOpenOptions in Shared Adobe platform.", "keywords": ["DICOMOpenOptions"]},
   {"topic": "PhotoCDColorSpace", "file": "community-types/photoshop/photo-cd-color-space.md", "summary": "Open when looking up PhotoCDColorSpace in Shared Adobe platform.", "keywords": ["PhotoCDColorSpace"]},
   {"topic": "PhotoCDOpenOptions", "file": "community-types/photoshop/photo-cd-open-options.md", "summary": "Open when looking up PhotoCDOpenOptions in Shared Adobe platform.", "keywords": ["PhotoCDOpenOptions"]},
-  {"topic": "PhotoCDSize", "file": "community-types/photoshop/photo-cd-size.md", "summary": "Open when looking up PhotoCDSize in Shared Adobe platform.", "keywords": ["PhotoCDSize"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PhotoCDSize", "file": "community-types/photoshop/photo-cd-size.md", "summary": "Open when looking up PhotoCDSize in Shared Adobe platform.", "keywords": ["PhotoCDSize"]}
 ]}

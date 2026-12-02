@@ -29,6 +29,5 @@
   {"topic": "SymbolInstance.tintColor", "file": "community-types/animate/symbol-instance/tint-color.md", "summary": "Open when looking up SymbolInstance.tintColor in Shared Adobe platform.", "keywords": ["SymbolInstance.tintColor"]},
   {"topic": "SymbolInstance.tintPercent", "file": "community-types/animate/symbol-instance/tint-percent.md", "summary": "Open when looking up SymbolInstance.tintPercent in Shared Adobe platform.", "keywords": ["SymbolInstance.tintPercent"]},
   {"topic": "SymbolInstance.useBackgroundColor", "file": "community-types/animate/symbol-instance/use-background-color.md", "summary": "Open when looking up SymbolInstance.useBackgroundColor in Shared Adobe platform.", "keywords": ["SymbolInstance.useBackgroundColor"]},
-  {"topic": "SymbolInstance.visible", "file": "community-types/animate/symbol-instance/visible.md", "summary": "Open when looking up SymbolInstance.visible in Shared Adobe platform.", "keywords": ["SymbolInstance.visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SymbolInstance.visible", "file": "community-types/animate/symbol-instance/visible.md", "summary": "Open when looking up SymbolInstance.visible in Shared Adobe platform.", "keywords": ["SymbolInstance.visible"]}
 ]}

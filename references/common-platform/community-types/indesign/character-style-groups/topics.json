@@ -7,6 +7,5 @@
   {"topic": "CharacterStyleGroups.IndexSignature", "file": "community-types/indesign/character-style-groups/index-signature.md", "summary": "Open when looking up CharacterStyleGroups.IndexSignature in Shared Adobe platform.", "keywords": ["CharacterStyleGroups.IndexSignature"]},
   {"topic": "CharacterStyleGroups.itemByRange", "file": "community-types/indesign/character-style-groups/item-by-range.md", "summary": "Open when looking up CharacterStyleGroups.itemByRange in Shared Adobe platform.", "keywords": ["CharacterStyleGroups.itemByRange"]},
   {"topic": "CharacterStyleGroups.length", "file": "community-types/indesign/character-style-groups/length.md", "summary": "Open when looking up CharacterStyleGroups.length in Shared Adobe platform.", "keywords": ["CharacterStyleGroups.length"]},
-  {"topic": "CharacterStyleGroups.toSource", "file": "community-types/indesign/character-style-groups/to-source.md", "summary": "Open when looking up CharacterStyleGroups.toSource in Shared Adobe platform.", "keywords": ["CharacterStyleGroups.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyleGroups.toSource", "file": "community-types/indesign/character-style-groups/to-source.md", "summary": "Open when looking up CharacterStyleGroups.toSource in Shared Adobe platform.", "keywords": ["CharacterStyleGroups.toSource"]}
 ]}

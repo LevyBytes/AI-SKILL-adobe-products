@@ -22,6 +22,5 @@
   {"topic": "Sequences", "file": "community-types/indesign/sequences.md", "summary": "Open when looking up Sequences in Shared Adobe platform.", "keywords": ["Sequences"]},
   {"topic": "SignatureSizeOptions", "file": "community-types/indesign/signature-size-options.md", "summary": "Open when looking up SignatureSizeOptions in Shared Adobe platform.", "keywords": ["SignatureSizeOptions"]},
   {"topic": "ThumbsPerPage", "file": "community-types/indesign/thumbs-per-page.md", "summary": "Open when looking up ThumbsPerPage in Shared Adobe platform.", "keywords": ["ThumbsPerPage"]},
-  {"topic": "TilingTypes", "file": "community-types/indesign/tiling-types.md", "summary": "Open when looking up TilingTypes in Shared Adobe platform.", "keywords": ["TilingTypes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TilingTypes", "file": "community-types/indesign/tiling-types.md", "summary": "Open when looking up TilingTypes in Shared Adobe platform.", "keywords": ["TilingTypes"]}
 ]}

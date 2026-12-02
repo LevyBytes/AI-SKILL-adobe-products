@@ -60,6 +60,5 @@
   {"topic": "Page.textBoxes", "file": "community-types/indesign/page/text-boxes.md", "summary": "Open when looking up Page.textBoxes in Shared Adobe platform.", "keywords": ["Page.textBoxes"]},
   {"topic": "Page.textFrames", "file": "community-types/indesign/page/text-frames.md", "summary": "Open when looking up Page.textFrames in Shared Adobe platform.", "keywords": ["Page.textFrames"]},
   {"topic": "Page.transform", "file": "community-types/indesign/page/transform.md", "summary": "Open when looking up Page.transform in Shared Adobe platform.", "keywords": ["Page.transform"]},
-  {"topic": "Page.transformValuesOf", "file": "community-types/indesign/page/transform-values-of.md", "summary": "Open when looking up Page.transformValuesOf in Shared Adobe platform.", "keywords": ["Page.transformValuesOf"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Page.transformValuesOf", "file": "community-types/indesign/page/transform-values-of.md", "summary": "Open when looking up Page.transformValuesOf in Shared Adobe platform.", "keywords": ["Page.transformValuesOf"]}
 ]}

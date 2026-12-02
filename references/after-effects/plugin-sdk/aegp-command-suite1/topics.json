@@ -6,6 +6,5 @@
   {"topic": "AEGP_GetUniqueCommand", "file": "plugin-sdk/aegp-command-suite1/aegp-get-unique-command.md", "summary": "Open when looking up AEGP_GetUniqueCommand in After Effects.", "keywords": ["AEGP_GetUniqueCommand"]},
   {"topic": "AEGP_InsertMenuCommand", "file": "plugin-sdk/aegp-command-suite1/aegp-insert-menu-command.md", "summary": "Open when looking up AEGP_InsertMenuCommand in After Effects.", "keywords": ["AEGP_InsertMenuCommand"]},
   {"topic": "AEGP_RemoveMenuCommand", "file": "plugin-sdk/aegp-command-suite1/aegp-remove-menu-command.md", "summary": "Open when looking up AEGP_RemoveMenuCommand in After Effects.", "keywords": ["AEGP_RemoveMenuCommand"]},
-  {"topic": "AEGP_SetMenuCommandName", "file": "plugin-sdk/aegp-command-suite1/aegp-set-menu-command-name.md", "summary": "Open when looking up AEGP_SetMenuCommandName in After Effects.", "keywords": ["AEGP_SetMenuCommandName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetMenuCommandName", "file": "plugin-sdk/aegp-command-suite1/aegp-set-menu-command-name.md", "summary": "Open when looking up AEGP_SetMenuCommandName in After Effects.", "keywords": ["AEGP_SetMenuCommandName"]}
 ]}

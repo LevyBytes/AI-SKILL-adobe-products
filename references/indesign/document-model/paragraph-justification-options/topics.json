@@ -5,6 +5,5 @@
   {"topic": "NASKH_KASHIDA_JUSTIFICATION", "file": "document-model/paragraph-justification-options/naskhkashidajustification.md", "summary": "Open when looking up NASKH_KASHIDA_JUSTIFICATION in InDesign.", "keywords": ["NASKH_KASHIDA_JUSTIFICATION"]},
   {"topic": "NASKH_KASHIDA_JUSTIFICATION_FRAC", "file": "document-model/paragraph-justification-options/naskhkashidajustificationfrac.md", "summary": "Open when looking up NASKH_KASHIDA_JUSTIFICATION_FRAC in InDesign.", "keywords": ["NASKH_KASHIDA_JUSTIFICATION_FRAC"]},
   {"topic": "NASKH_TATWEEL_JUSTIFICATION", "file": "document-model/paragraph-justification-options/naskhtatweeljustification.md", "summary": "Open when looking up NASKH_TATWEEL_JUSTIFICATION in InDesign.", "keywords": ["NASKH_TATWEEL_JUSTIFICATION"]},
-  {"topic": "NASKH_TATWEEL_JUSTIFICATION_FRAC", "file": "document-model/paragraph-justification-options/naskhtatweeljustificationfrac.md", "summary": "Open when looking up NASKH_TATWEEL_JUSTIFICATION_FRAC in InDesign.", "keywords": ["NASKH_TATWEEL_JUSTIFICATION_FRAC"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NASKH_TATWEEL_JUSTIFICATION_FRAC", "file": "document-model/paragraph-justification-options/naskhtatweeljustificationfrac.md", "summary": "Open when looking up NASKH_TATWEEL_JUSTIFICATION_FRAC in InDesign.", "keywords": ["NASKH_TATWEEL_JUSTIFICATION_FRAC"]}
 ]}

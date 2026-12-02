@@ -9,6 +9,5 @@
   {"topic": "Using a Frame.io account", "file": "cloud-services/storage-solutions/using-a-frame-io-account.md", "summary": "Open when looking up Using a Frame.io account in Photoshop.", "keywords": ["Using a Frame.io account"]},
   {"topic": "Using Amazon S3 buckets", "file": "cloud-services/storage-solutions/using-amazon-s3-buckets.md", "summary": "Open when looking up Using Amazon S3 buckets in Photoshop.", "keywords": ["Using Amazon S3 buckets"]},
   {"topic": "Using Frame.io Developer API", "file": "cloud-services/storage-solutions/using-frame-io-developer-api.md", "summary": "Open when looking up Using Frame.io Developer API in Photoshop.", "keywords": ["Using Frame.io Developer API"]},
-  {"topic": "Using Google's direct link service", "file": "cloud-services/storage-solutions/using-google-s-direct-link-service.md", "summary": "Open when looking up Using Google's direct link service in Photoshop.", "keywords": ["Using Google's direct link service"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Using Google's direct link service", "file": "cloud-services/storage-solutions/using-google-s-direct-link-service.md", "summary": "Open when looking up Using Google's direct link service in Photoshop.", "keywords": ["Using Google's direct link service"]}
 ]}

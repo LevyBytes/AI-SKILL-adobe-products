@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Animating Puppet Tools", "file": "desktop/animation/puppet-tools/animating-puppet-tools.md", "summary": "Open when looking up Animating Puppet Tools in After Effects.", "keywords": ["Animating Puppet Tools"]},
-  {"topic": "Animating Puppet Tools references", "file": "desktop/animation/puppet-tools/animating-puppet-tools/reference-index.md", "summary": "Open when looking up Animating Puppet Tools in After Effects.", "keywords": ["Animating Puppet Tools references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Animating Puppet Tools", "file": "desktop/animation/puppet-tools/animating-puppet-tools.md", "summary": "Open when looking up Animating Puppet Tools in After Effects: Bring characters and artwork to life in After Effects, using the Puppet tools' pins and deformation controls for supple, lifelike motion.", "keywords": ["Animating Puppet Tools"]},
+  {"topic": "Animating Puppet Tools references", "file": "desktop/animation/puppet-tools/animating-puppet-tools/reference-index.md", "summary": "Open when choosing among the 13 Animating Puppet Tools topics in After Effects, such as Basics of Advanced Puppet Tool and Basics of Legacy Puppet tool.", "keywords": ["Animating Puppet Tools references"]}
 ]}

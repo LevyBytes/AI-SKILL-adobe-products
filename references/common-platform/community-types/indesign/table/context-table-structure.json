@@ -13,6 +13,5 @@
   {"topic": "Table.skipFirstHeader", "file": "community-types/indesign/table/skip-first-header.md", "summary": "Open when looking up Table.skipFirstHeader in Shared Adobe platform.", "keywords": ["Table.skipFirstHeader"]},
   {"topic": "Table.skipLastFooter", "file": "community-types/indesign/table/skip-last-footer.md", "summary": "Open when looking up Table.skipLastFooter in Shared Adobe platform.", "keywords": ["Table.skipLastFooter"]},
   {"topic": "Table.tableDirection", "file": "community-types/indesign/table/table-direction.md", "summary": "Open when looking up Table.tableDirection in Shared Adobe platform.", "keywords": ["Table.tableDirection"]},
-  {"topic": "Table.unmerge", "file": "community-types/indesign/table/unmerge.md", "summary": "Open when looking up Table.unmerge in Shared Adobe platform.", "keywords": ["Table.unmerge"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Table.unmerge", "file": "community-types/indesign/table/unmerge.md", "summary": "Open when looking up Table.unmerge in Shared Adobe platform.", "keywords": ["Table.unmerge"]}
 ]}

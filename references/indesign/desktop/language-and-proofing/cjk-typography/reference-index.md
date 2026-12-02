@@ -1,33 +1,33 @@
 # InDesign - Chinese, Japanese, and Korean
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About Mojikumi and Yakumono in Japanese layout in InDesign. [About Mojikumi and Yakumono in Japanese layout](about-mojikumi-and-yakumono-in-japanese-layout.md).
-- Open when looking up About Mojikumi and Yakumono in Japanese layout in InDesign. [About Mojikumi and Yakumono in Japanese layout references](about-mojikumi-and-yakumono-in-japanese-layout/reference-index.md).
-- Open when looking up Add and format Ruby text annotations in InDesign. [Add and format Ruby text annotations](add-and-format-ruby-text-annotations.md).
-- Open when looking up Add and format Ruby text annotations in InDesign. [Add and format Ruby text annotations references](add-and-format-ruby-text-annotations/reference-index.md).
-- Open when looking up Add and update Warichu options in InDesign. [Add and update Warichu options](add-and-update-warichu-options.md).
-- Open when looking up Add and update Warichu options in InDesign. [Add and update Warichu options references](add-and-update-warichu-options/reference-index.md).
+- Open when looking up About Mojikumi and Yakumono in Japanese layout in InDesign: Japanese layout depends on character-spacing rules that shape text composition and punctuation behavior. [About Mojikumi and Yakumono in Japanese layout](about-mojikumi-and-yakumono-in-japanese-layout.md).
+- Open when choosing among the 4 About Mojikumi and Yakumono in Japanese layout topics in InDesign, such as Mojikumi and text composition, Mojikumi spacing controls and Spacing values. [About Mojikumi and Yakumono in Japanese layout references](about-mojikumi-and-yakumono-in-japanese-layout/reference-index.md).
+- Open when looking up Add and format Ruby text annotations in InDesign: Use Adobe InDesign Ruby annotations to show readings for Japanese kanji, Chinese characters, or other complex text. [Add and format Ruby text annotations](add-and-format-ruby-text-annotations.md).
+- Open when choosing among the 7 Add and format Ruby text annotations topics in InDesign, such as Add Ruby to selected text, Apply color and effects to Ruby and Configure Ruby placement and alignment. [Add and format Ruby text annotations references](add-and-format-ruby-text-annotations/reference-index.md).
+- Open when looking up Add and update Warichu options in InDesign: Use Adobe InDesign to enable Warichu and set up inline annotation formatting. [Add and update Warichu options](add-and-update-warichu-options.md).
+- Open when choosing among the Add and update Warichu options topics in InDesign: Configure Warichu formatting options and Turn Warichu on or off. [Add and update Warichu options references](add-and-update-warichu-options/reference-index.md).
 - Open when looking up Adjust aki before and after characters in InDesign. [Adjust aki before and after characters](adjust-aki-before-and-after-characters.md).
-- Open when looking up Adjust spacing around Japanese punctuation in InDesign. [Adjust spacing around Japanese punctuation](adjust-spacing-around-japanese-punctuation.md).
-- Open when looking up Adjust spacing around Japanese punctuation in InDesign. [Adjust spacing around Japanese punctuation references](adjust-spacing-around-japanese-punctuation/reference-index.md).
-- Open when looking up Apply Kenten to text in InDesign. [Apply Kenten to text](apply-kenten-to-text.md).
-- Open when looking up Apply Kenten to text in InDesign. [Apply Kenten to text references](apply-kenten-to-text/reference-index.md).
+- Open when looking up Adjust spacing around Japanese punctuation in InDesign: Use Yakumono options in Mojikumi to set the space before and after Japanese punctuation in Adobe InDesign. [Adjust spacing around Japanese punctuation](adjust-spacing-around-japanese-punctuation.md).
+- Open when choosing among the Adjust spacing around Japanese punctuation topics in InDesign: Access detailed Mojikumi settings and Configure spacing for punctuation characters. [Adjust spacing around Japanese punctuation references](adjust-spacing-around-japanese-punctuation/reference-index.md).
+- Open when looking up Apply Kenten to text in InDesign: Use Adobe InDesign Kenten marks to emphasize selected Japanese text characters. [Apply Kenten to text](apply-kenten-to-text.md).
+- Open when choosing among the Apply Kenten to text topics in InDesign: Change Kenten color, Customize Kenten appearance and Select a Kenten style. [Apply Kenten to text references](apply-kenten-to-text/reference-index.md).
 - Open when looking up Apply Shatai to text in InDesign. [Apply Shatai to text](apply-shatai-to-text.md).
-- Open when looking up Apply Tate‑chu‑yoko in vertical text in InDesign. [Apply Tate‑chu‑yoko in vertical text](apply-tate-chu-yoko-in-vertical-text.md).
-- Open when looking up Apply Tate‑chu‑yoko in vertical text in InDesign. [Apply Tate‑chu‑yoko in vertical text references](apply-tate-chu-yoko-in-vertical-text/reference-index.md).
-- Open when looking up Apply Yakumono character types in layout in InDesign. [Apply Yakumono character types in layout](apply-yakumono-character-types-in-layout.md).
-- Open when looking up Apply Yakumono character types in layout in InDesign. [Apply Yakumono character types in layout references](apply-yakumono-character-types-in-layout/reference-index.md).
-- Open when looking up Customize Mojikumi spacing sets in InDesign. [Customize Mojikumi spacing sets](customize-mojikumi-spacing-sets.md).
-- Open when looking up Customize Mojikumi spacing sets in InDesign. [Customize Mojikumi spacing sets references](customize-mojikumi-spacing-sets/reference-index.md).
-- Open when looking up Format CJK text in InDesign. [Format CJK text](format-cjk-text.md).
-- Open when looking up Format CJK text in InDesign. [Format CJK text references](format-cjk-text/reference-index.md).
-- Open when looking up Rotate characters in East Asian text in InDesign. [Rotate characters in East Asian text](rotate-characters-in-east-asian-text.md).
-- Open when looking up Rotate characters in East Asian text in InDesign. [Rotate characters in East Asian text references](rotate-characters-in-east-asian-text/reference-index.md).
+- Open when looking up Apply Tate‑chu‑yoko in vertical text in InDesign: Use Adobe InDesign to keep half-width characters horizontal inside vertical text frames when that improves readability. [Apply Tate‑chu‑yoko in vertical text](apply-tate-chu-yoko-in-vertical-text.md).
+- Open when choosing among the 4 Apply Tate‑chu‑yoko in vertical text topics in InDesign, such as Apply Tate-chu-yoko to selected text, Clear auto Tate-chu-yoko and Remove Tate-chu-yoko formatting. [Apply Tate‑chu‑yoko in vertical text references](apply-tate-chu-yoko-in-vertical-text/reference-index.md).
+- Open when looking up Apply Yakumono character types in layout in InDesign: Use Okoshi, Uke, and Nakatsuki settings in Adobe InDesign to manage punctuation spacing in CJK text. [Apply Yakumono character types in layout](apply-yakumono-character-types-in-layout.md).
+- Open when choosing among the Apply Yakumono character types in layout topics in InDesign: Adjust spacing for specific punctuation and Configure Yakumono spacing in Mojikumi sets. [Apply Yakumono character types in layout references](apply-yakumono-character-types-in-layout/reference-index.md).
+- Open when looking up Customize Mojikumi spacing sets in InDesign: Create and edit Mojikumi sets in Adobe InDesign to apply detailed character-spacing rules for CJK text composition. [Customize Mojikumi spacing sets](customize-mojikumi-spacing-sets.md).
+- Open when choosing among the 5 Customize Mojikumi spacing sets topics in InDesign, such as Access detailed Mojikumi options, Apply custom Mojikumi sets and Common parentheses settings:. [Customize Mojikumi spacing sets references](customize-mojikumi-spacing-sets/reference-index.md).
+- Open when looking up Format CJK text in InDesign: Apply composition settings in Adobe InDesign to manage line breaks, spacing, and character rotation for Chinese, Japanese, and Korean typography. [Format CJK text](format-cjk-text.md).
+- Open when choosing among the 5 Format CJK text topics in InDesign, such as Ideographic space adjustments at line start and end and Keep characters together across lines with Bunri-kinshi. [Format CJK text references](format-cjk-text/reference-index.md).
+- Open when looking up Rotate characters in East Asian text in InDesign: Use Adobe InDesign character rotation to change the orientation of selected individual characters. [Rotate characters in East Asian text](rotate-characters-in-east-asian-text.md).
+- Open when choosing among the Rotate characters in East Asian text topics in InDesign: Combining rotation with other East Asian features and Common rotation values and their effects. [Rotate characters in East Asian text references](rotate-characters-in-east-asian-text/reference-index.md).
 - Open when looking up Set Character Alignment for East Asian text in InDesign. [Set Character Alignment for East Asian text](set-character-alignment-for-east-asian-text.md).
 - Open when looking up Set Gyoudori for Japanese text in InDesign. [Set Gyoudori for Japanese text](set-gyoudori-for-japanese-text.md).
-- Open when looking up Set spacing priorities in Mojikumi character classes in InDesign. [Set spacing priorities in Mojikumi character classes](set-spacing-priorities-in-mojikumi-character-classes.md).
-- Open when looking up Set spacing priorities in Mojikumi character classes in InDesign. [Set spacing priorities in Mojikumi character classes references](mojikumi-spacing-priorities/reference-index.md).
-- Open when looking up Spacing classes and Yakumono types in InDesign. [Spacing classes and Yakumono types](spacing-classes-and-yakumono-types.md).
-- Open when looking up Spacing classes and Yakumono types in InDesign. [Spacing classes and Yakumono types references](spacing-classes-and-yakumono-types/reference-index.md).
-- Open when looking up Use Kinsoku settings in InDesign. [Use Kinsoku settings](use-kinsoku-settings.md).
-- Open when looking up Use Kinsoku settings in InDesign. [Use Kinsoku settings references](use-kinsoku-settings/reference-index.md).
+- Open when looking up Set spacing priorities in Mojikumi character classes in InDesign: Define the compression sequence and spacing values for Japanese character classes so Adobe InDesign composes text with the behavior you want. [Set spacing priorities in Mojikumi character classes](set-spacing-priorities-in-mojikumi-character-classes.md).
+- Open when choosing among the Set spacing priorities in Mojikumi character classes topics in InDesign: Configure spacing priority for character classes and Set priority for detailed character types. [Set spacing priorities in Mojikumi character classes references](mojikumi-spacing-priorities/reference-index.md).
+- Open when looking up Spacing classes and Yakumono types in InDesign: Review the Japanese character classes and aki spacing values used for Mojikumi composition in Adobe InDesign. [Spacing classes and Yakumono types](spacing-classes-and-yakumono-types.md).
+- Open when choosing among the 10 Spacing classes and Yakumono types topics in InDesign, such as Accessing spacing settings, Aki value interpretation and Between CJK and Roman. [Spacing classes and Yakumono types references](spacing-classes-and-yakumono-types/reference-index.md).
+- Open when looking up Use Kinsoku settings in InDesign: Apply line-break rules for Asian text by using built-in or custom Kinsoku character sets in Adobe InDesign. [Use Kinsoku settings](use-kinsoku-settings.md).
+- Open when choosing among the 6 Use Kinsoku settings topics in InDesign, such as Apply Kinsoku hanging, Control Kinsoku break behavior and Create a custom Kinsoku set. [Use Kinsoku settings references](use-kinsoku-settings/reference-index.md).

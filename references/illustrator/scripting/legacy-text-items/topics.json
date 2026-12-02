@@ -5,6 +5,5 @@
   {"topic": "LegacyTextItems.length", "file": "scripting/legacy-text-items/length.md", "summary": "Open when looking up LegacyTextItems.length in Illustrator.", "keywords": ["LegacyTextItems.length"]},
   {"topic": "LegacyTextItems.parent", "file": "scripting/legacy-text-items/parent.md", "summary": "Open when looking up LegacyTextItems.parent in Illustrator.", "keywords": ["LegacyTextItems.parent"]},
   {"topic": "LegacyTextItems.removeAll()", "file": "scripting/legacy-text-items/remove-all.md", "summary": "Open when looking up LegacyTextItems.removeAll() in Illustrator.", "keywords": ["LegacyTextItems.removeAll()"]},
-  {"topic": "LegacyTextItems.typename", "file": "scripting/legacy-text-items/typename.md", "summary": "Open when looking up LegacyTextItems.typename in Illustrator.", "keywords": ["LegacyTextItems.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "LegacyTextItems.typename", "file": "scripting/legacy-text-items/typename.md", "summary": "Open when looking up LegacyTextItems.typename in Illustrator.", "keywords": ["LegacyTextItems.typename"]}
 ]}

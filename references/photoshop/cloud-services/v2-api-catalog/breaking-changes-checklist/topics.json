@@ -5,6 +5,5 @@
   {"topic": "Layer operation requests", "file": "cloud-services/v2-api-catalog/breaking-changes-checklist/layer-operation-requests.md", "summary": "Open when looking up Layer operation requests in Photoshop.", "keywords": ["Layer operation requests"]},
   {"topic": "Manifest response parsing", "file": "cloud-services/v2-api-catalog/breaking-changes-checklist/manifest-response-parsing.md", "summary": "Open when looking up Manifest response parsing in Photoshop.", "keywords": ["Manifest response parsing"]},
   {"topic": "Output format", "file": "cloud-services/v2-api-catalog/breaking-changes-checklist/output-format.md", "summary": "Open when looking up Output format in Photoshop.", "keywords": ["Output format"]},
-  {"topic": "Request structure", "file": "cloud-services/v2-api-catalog/breaking-changes-checklist/request-structure.md", "summary": "Open when looking up Request structure in Photoshop.", "keywords": ["Request structure"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Request structure", "file": "cloud-services/v2-api-catalog/breaking-changes-checklist/request-structure.md", "summary": "Open when looking up Request structure in Photoshop.", "keywords": ["Request structure"]}
 ]}

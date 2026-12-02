@@ -7,6 +7,5 @@
   {"topic": "UserDictionary.addWord", "file": "community-types/indesign/user-dictionary/add-word.md", "summary": "Open when looking up UserDictionary.addWord in Shared Adobe platform.", "keywords": ["UserDictionary.addWord"]},
   {"topic": "UserDictionary.properties", "file": "community-types/indesign/user-dictionary/properties.md", "summary": "Open when looking up UserDictionary.properties in Shared Adobe platform.", "keywords": ["UserDictionary.properties"]},
   {"topic": "UserDictionary.removedWords", "file": "community-types/indesign/user-dictionary/removed-words.md", "summary": "Open when looking up UserDictionary.removedWords in Shared Adobe platform.", "keywords": ["UserDictionary.removedWords"]},
-  {"topic": "UserDictionary.removeWord", "file": "community-types/indesign/user-dictionary/remove-word.md", "summary": "Open when looking up UserDictionary.removeWord in Shared Adobe platform.", "keywords": ["UserDictionary.removeWord"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UserDictionary.removeWord", "file": "community-types/indesign/user-dictionary/remove-word.md", "summary": "Open when looking up UserDictionary.removeWord in Shared Adobe platform.", "keywords": ["UserDictionary.removeWord"]}
 ]}

@@ -1,7 +1,6 @@
 {"schema_version": 1, "owner": "references/photoshop", "topics": [
-  {"topic": "Create animation frames", "file": "desktop/add-video-and-animation/create-animation-frames.md", "summary": "Open when looking up Create animation frames in Photoshop.", "keywords": ["Create animation frames"]},
-  {"topic": "Create animation frames references", "file": "desktop/add-video-and-animation/create-animation-frames/reference-index.md", "summary": "Open when looking up Create animation frames in Photoshop.", "keywords": ["Create animation frames references"]},
-  {"topic": "Use keyframes", "file": "desktop/add-video-and-animation/use-keyframes.md", "summary": "Open when looking up Use keyframes in Photoshop.", "keywords": ["Use keyframes"]},
-  {"topic": "Use keyframes references", "file": "desktop/add-video-and-animation/use-keyframes/reference-index.md", "summary": "Open when looking up Use keyframes in Photoshop.", "keywords": ["Use keyframes references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Create animation frames", "file": "desktop/add-video-and-animation/create-animation-frames.md", "summary": "Open when looking up Create animation frames in Photoshop: Create frame-based animations.", "keywords": ["Create animation frames"]},
+  {"topic": "Create animation frames references", "file": "desktop/add-video-and-animation/create-animation-frames/reference-index.md", "summary": "Open when choosing among the 12 Create animation frames topics in Photoshop, such as Add frames to animations, Choose a frame disposal method and Copy frames with layer properties.", "keywords": ["Create animation frames references"]},
+  {"topic": "Use keyframes", "file": "desktop/add-video-and-animation/use-keyframes.md", "summary": "Open when looking up Use keyframes in Photoshop: Create a timeline animation workflow.", "keywords": ["Use keyframes"]},
+  {"topic": "Use keyframes references", "file": "desktop/add-video-and-animation/use-keyframes/reference-index.md", "summary": "Open when choosing among the Use keyframes topics in Photoshop: Create a timeline animation workflow and Overview of animating layer properties.", "keywords": ["Use keyframes references"]}
 ]}

@@ -5,6 +5,5 @@
   {"topic": "Known limitations", "file": "cloud-services/edit-text/known-limitations.md", "summary": "Open when looking up Known limitations in Photoshop.", "keywords": ["Known limitations"]},
   {"topic": "Supported fonts", "file": "cloud-services/edit-text/supported-fonts.md", "summary": "Open when looking up Supported fonts in Photoshop.", "keywords": ["Supported fonts"]},
   {"topic": "Text layer update request", "file": "cloud-services/edit-text/text-layer-update-request.md", "summary": "Open when looking up Text layer update request in Photoshop.", "keywords": ["Text layer update request"]},
-  {"topic": "Updating paired text layers", "file": "cloud-services/edit-text/updating-paired-text-layers.md", "summary": "Open when looking up Updating paired text layers in Photoshop.", "keywords": ["Updating paired text layers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Updating paired text layers", "file": "cloud-services/edit-text/updating-paired-text-layers.md", "summary": "Open when looking up Updating paired text layers in Photoshop.", "keywords": ["Updating paired text layers"]}
 ]}

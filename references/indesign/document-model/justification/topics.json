@@ -7,6 +7,5 @@
   {"topic": "LEFT_JUSTIFIED", "file": "document-model/justification/leftjustified.md", "summary": "Open when looking up LEFT_JUSTIFIED in InDesign.", "keywords": ["LEFT_JUSTIFIED"]},
   {"topic": "RIGHT_ALIGN", "file": "document-model/justification/rightalign.md", "summary": "Open when looking up RIGHT_ALIGN in InDesign.", "keywords": ["RIGHT_ALIGN"]},
   {"topic": "RIGHT_JUSTIFIED", "file": "document-model/justification/rightjustified.md", "summary": "Open when looking up RIGHT_JUSTIFIED in InDesign.", "keywords": ["RIGHT_JUSTIFIED"]},
-  {"topic": "TO_BINDING_SIDE", "file": "document-model/justification/tobindingside.md", "summary": "Open when looking up TO_BINDING_SIDE in InDesign.", "keywords": ["TO_BINDING_SIDE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TO_BINDING_SIDE", "file": "document-model/justification/tobindingside.md", "summary": "Open when looking up TO_BINDING_SIDE in InDesign.", "keywords": ["TO_BINDING_SIDE"]}
 ]}

@@ -3,6 +3,5 @@
   {"topic": "CSS", "file": "uxp/css-styling/css.md", "summary": "Open when looking up CSS in InDesign.", "keywords": ["CSS"]},
   {"topic": "HTML", "file": "uxp/css-styling/html.md", "summary": "Open when looking up HTML in InDesign.", "keywords": ["HTML"]},
   {"topic": "JavaScript", "file": "uxp/css-styling/java-script.md", "summary": "Open when looking up JavaScript in InDesign.", "keywords": ["JavaScript"]},
-  {"topic": "Reference material", "file": "uxp/css-styling/reference-material.md", "summary": "Open when looking up Reference material in InDesign.", "keywords": ["Reference material"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Reference material", "file": "uxp/css-styling/reference-material.md", "summary": "Open when looking up Reference material in InDesign.", "keywords": ["Reference material"]}
 ]}

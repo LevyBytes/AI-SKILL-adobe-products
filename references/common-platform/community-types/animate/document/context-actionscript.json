@@ -8,6 +8,5 @@
   {"topic": "Document.docClass", "file": "community-types/animate/document/doc-class.md", "summary": "Open when looking up Document.docClass in Shared Adobe platform.", "keywords": ["Document.docClass"]},
   {"topic": "Document.externalLibraryPath", "file": "community-types/animate/document/external-library-path.md", "summary": "Open when looking up Document.externalLibraryPath in Shared Adobe platform.", "keywords": ["Document.externalLibraryPath"]},
   {"topic": "Document.libraryPath", "file": "community-types/animate/document/library-path.md", "summary": "Open when looking up Document.libraryPath in Shared Adobe platform.", "keywords": ["Document.libraryPath"]},
-  {"topic": "Document.sourcePath", "file": "community-types/animate/document/source-path.md", "summary": "Open when looking up Document.sourcePath in Shared Adobe platform.", "keywords": ["Document.sourcePath"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.sourcePath", "file": "community-types/animate/document/source-path.md", "summary": "Open when looking up Document.sourcePath in Shared Adobe platform.", "keywords": ["Document.sourcePath"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "RIGHT_EDGES", "file": "document-model/distribute-options/rightedges.md", "summary": "Open when looking up RIGHT_EDGES in InDesign.", "keywords": ["RIGHT_EDGES"]},
   {"topic": "TOP_EDGES", "file": "document-model/distribute-options/topedges.md", "summary": "Open when looking up TOP_EDGES in InDesign.", "keywords": ["TOP_EDGES"]},
   {"topic": "VERTICAL_CENTERS", "file": "document-model/distribute-options/verticalcenters.md", "summary": "Open when looking up VERTICAL_CENTERS in InDesign.", "keywords": ["VERTICAL_CENTERS"]},
-  {"topic": "VERTICAL_SPACE", "file": "document-model/distribute-options/verticalspace.md", "summary": "Open when looking up VERTICAL_SPACE in InDesign.", "keywords": ["VERTICAL_SPACE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VERTICAL_SPACE", "file": "document-model/distribute-options/verticalspace.md", "summary": "Open when looking up VERTICAL_SPACE in InDesign.", "keywords": ["VERTICAL_SPACE"]}
 ]}

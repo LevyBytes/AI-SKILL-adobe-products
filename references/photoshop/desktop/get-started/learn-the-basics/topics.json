@@ -34,6 +34,5 @@
   {"topic": "Switch workspaces", "file": "desktop/get-started/learn-the-basics/switch-workspaces.md", "summary": "Open when looking up Switch workspaces in Photoshop.", "keywords": ["Switch workspaces"]},
   {"topic": "Technical requirements and installation", "file": "desktop/get-started/learn-the-basics/technical-requirements-and-installation.md", "summary": "Open when looking up Technical requirements and installation in Photoshop.", "keywords": ["Technical requirements and installation"]},
   {"topic": "Use simple math in number fields", "file": "desktop/get-started/learn-the-basics/use-simple-math-in-number-fields.md", "summary": "Open when looking up Use simple math in number fields in Photoshop.", "keywords": ["Use simple math in number fields"]},
-  {"topic": "Workspace overview", "file": "desktop/get-started/learn-the-basics/workspace-overview.md", "summary": "Open when looking up Workspace overview in Photoshop.", "keywords": ["Workspace overview"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Workspace overview", "file": "desktop/get-started/learn-the-basics/workspace-overview.md", "summary": "Open when looking up Workspace overview in Photoshop.", "keywords": ["Workspace overview"]}
 ]}

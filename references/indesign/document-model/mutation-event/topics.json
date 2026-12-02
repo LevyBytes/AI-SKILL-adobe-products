@@ -20,6 +20,5 @@
   {"topic": "target", "file": "document-model/mutation-event/target.md", "summary": "Open when looking up target in InDesign.", "keywords": ["target"]},
   {"topic": "timeStamp", "file": "document-model/mutation-event/time-stamp.md", "summary": "Open when looking up timeStamp in InDesign.", "keywords": ["timeStamp"]},
   {"topic": "toSource", "file": "document-model/mutation-event/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/mutation-event/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/mutation-event/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

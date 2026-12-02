@@ -10,6 +10,5 @@
   {"topic": "AEGP_IsRenderedFrameSufficient", "file": "plugin-sdk/aegp-render-suite4/aegp-is-rendered-frame-sufficient.md", "summary": "Open when looking up AEGP_IsRenderedFrameSufficient in After Effects.", "keywords": ["AEGP_IsRenderedFrameSufficient"]},
   {"topic": "AEGP_RenderAndCheckoutFrame", "file": "plugin-sdk/aegp-render-suite4/aegp-render-and-checkout-frame.md", "summary": "Open when looking up AEGP_RenderAndCheckoutFrame in After Effects.", "keywords": ["AEGP_RenderAndCheckoutFrame"]},
   {"topic": "AEGP_RenderAndCheckoutLayerFrame", "file": "plugin-sdk/aegp-render-suite4/aegp-render-and-checkout-layer-frame.md", "summary": "Open when looking up AEGP_RenderAndCheckoutLayerFrame in After Effects.", "keywords": ["AEGP_RenderAndCheckoutLayerFrame"]},
-  {"topic": "AEGP_RenderNewItemSoundData", "file": "plugin-sdk/aegp-render-suite4/aegp-render-new-item-sound-data.md", "summary": "Open when looking up AEGP_RenderNewItemSoundData in After Effects.", "keywords": ["AEGP_RenderNewItemSoundData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_RenderNewItemSoundData", "file": "plugin-sdk/aegp-render-suite4/aegp-render-new-item-sound-data.md", "summary": "Open when looking up AEGP_RenderNewItemSoundData in After Effects.", "keywords": ["AEGP_RenderNewItemSoundData"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "PAGE_TYPE", "file": "document-model/asset-type/pagetype.md", "summary": "Open when looking up PAGE_TYPE in InDesign.", "keywords": ["PAGE_TYPE"]},
   {"topic": "PDF_TYPE", "file": "document-model/asset-type/pdftype.md", "summary": "Open when looking up PDF_TYPE in InDesign.", "keywords": ["PDF_TYPE"]},
   {"topic": "STRUCTURE_TYPE", "file": "document-model/asset-type/structuretype.md", "summary": "Open when looking up STRUCTURE_TYPE in InDesign.", "keywords": ["STRUCTURE_TYPE"]},
-  {"topic": "TEXT_TYPE", "file": "document-model/asset-type/texttype.md", "summary": "Open when looking up TEXT_TYPE in InDesign.", "keywords": ["TEXT_TYPE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TEXT_TYPE", "file": "document-model/asset-type/texttype.md", "summary": "Open when looking up TEXT_TYPE in InDesign.", "keywords": ["TEXT_TYPE"]}
 ]}

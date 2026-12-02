@@ -6,6 +6,5 @@
   {"topic": "FIT640X480", "file": "document-model/fit-dimension/fit640-x480.md", "summary": "Open when looking up FIT640X480 in InDesign.", "keywords": ["FIT640X480"]},
   {"topic": "FIT760X420", "file": "document-model/fit-dimension/fit760-x420.md", "summary": "Open when looking up FIT760X420 in InDesign.", "keywords": ["FIT760X420"]},
   {"topic": "FIT800X600", "file": "document-model/fit-dimension/fit800-x600.md", "summary": "Open when looking up FIT800X600 in InDesign.", "keywords": ["FIT800X600"]},
-  {"topic": "FIT984X588", "file": "document-model/fit-dimension/fit984-x588.md", "summary": "Open when looking up FIT984X588 in InDesign.", "keywords": ["FIT984X588"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FIT984X588", "file": "document-model/fit-dimension/fit984-x588.md", "summary": "Open when looking up FIT984X588 in InDesign.", "keywords": ["FIT984X588"]}
 ]}

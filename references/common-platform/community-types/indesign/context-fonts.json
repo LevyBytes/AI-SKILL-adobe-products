@@ -15,6 +15,5 @@
   {"topic": "FontTypes", "file": "community-types/indesign/font-types.md", "summary": "Open when looking up FontTypes in Shared Adobe platform.", "keywords": ["FontTypes"]},
   {"topic": "OpenTypeFeature references", "file": "community-types/indesign/open-type-feature/reference-index.md", "summary": "Open when looking up OpenTypeFeature in Shared Adobe platform.", "keywords": ["OpenTypeFeature references"]},
   {"topic": "OTFFigureStyle", "file": "community-types/indesign/otf-figure-style.md", "summary": "Open when looking up OTFFigureStyle in Shared Adobe platform.", "keywords": ["OTFFigureStyle"]},
-  {"topic": "PositionalForms", "file": "community-types/indesign/positional-forms.md", "summary": "Open when looking up PositionalForms in Shared Adobe platform.", "keywords": ["PositionalForms"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PositionalForms", "file": "community-types/indesign/positional-forms.md", "summary": "Open when looking up PositionalForms in Shared Adobe platform.", "keywords": ["PositionalForms"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "Keyframes", "file": "desktop/animation/animation-basics/keyframes.md", "summary": "Open when looking up Keyframes in After Effects.", "keywords": ["Keyframes"]},
   {"topic": "Pan and zoom in the Graph Editor", "file": "desktop/animation/animation-basics/pan-and-zoom-in-the-graph-editor.md", "summary": "Open when looking up Pan and zoom in the Graph Editor in After Effects.", "keywords": ["Pan and zoom in the Graph Editor"]},
   {"topic": "Specify which properties are shown in the Graph Editor", "file": "desktop/animation/animation-basics/specify-which-properties-are-shown-in-the-graph-editor.md", "summary": "Open when looking up Specify which properties are shown in the Graph Editor in After Effects.", "keywords": ["Specify which properties are shown in the Graph Editor"]},
-  {"topic": "The Graph Editor", "file": "desktop/animation/animation-basics/the-graph-editor.md", "summary": "Open when looking up The Graph Editor in After Effects.", "keywords": ["The Graph Editor"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "The Graph Editor", "file": "desktop/animation/animation-basics/the-graph-editor.md", "summary": "Open when looking up The Graph Editor in After Effects.", "keywords": ["The Graph Editor"]}
 ]}

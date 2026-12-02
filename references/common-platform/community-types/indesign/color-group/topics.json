@@ -7,6 +7,5 @@
   {"topic": "ColorGroup object resolution", "file": "community-types/indesign/color-group/object-resolution.md", "summary": "Open when looking up ColorGroup object resolution in Shared Adobe platform.", "keywords": ["ColorGroup object resolution"]},
   {"topic": "ColorGroup.colorGroupSwatches", "file": "community-types/indesign/color-group/color-group-swatches.md", "summary": "Open when looking up ColorGroup.colorGroupSwatches in Shared Adobe platform.", "keywords": ["ColorGroup.colorGroupSwatches"]},
   {"topic": "ColorGroup.properties", "file": "community-types/indesign/color-group/properties.md", "summary": "Open when looking up ColorGroup.properties in Shared Adobe platform.", "keywords": ["ColorGroup.properties"]},
-  {"topic": "ColorGroup.ungroup", "file": "community-types/indesign/color-group/ungroup.md", "summary": "Open when looking up ColorGroup.ungroup in Shared Adobe platform.", "keywords": ["ColorGroup.ungroup"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ColorGroup.ungroup", "file": "community-types/indesign/color-group/ungroup.md", "summary": "Open when looking up ColorGroup.ungroup in Shared Adobe platform.", "keywords": ["ColorGroup.ungroup"]}
 ]}

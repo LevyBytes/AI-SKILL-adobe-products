@@ -4,92 +4,92 @@ Open when working with workspace, windows and menus in InDesign - InDesign docum
 
 Open when selecting an exact reference: [Topic catalog](context-workspace.json).
 
-- Open when looking up CharacterCountLocation in InDesign [CharacterCountLocation](character-count-location.md).
-- Open when looking up CharacterCountLocation in InDesign [CharacterCountLocation references](character-count-location/reference-index.md).
+- Open when looking up CharacterCountLocation in InDesign: Options controlling where character counts appear [CharacterCountLocation](character-count-location.md).
+- Open when choosing among the 5 CharacterCountLocation members in InDesign, such as BOTTOM_ALIGN, LEFT_ALIGN and NONE [CharacterCountLocation references](character-count-location/reference-index.md).
 - Open when looking up Cursor types in InDesign [Cursor types references](cursor-types/reference-index.md).
-- Open when looking up DisplayPerformancePreference in InDesign [DisplayPerformancePreference](display-performance-preference.md).
-- Open when looking up DisplayPerformancePreference in InDesign [DisplayPerformancePreference references](display-performance-preference/reference-index.md).
-- Open when looking up DisplaySetting in InDesign [DisplaySetting](display-setting.md).
-- Open when looking up DisplaySetting in InDesign [DisplaySetting references](display-setting/reference-index.md).
-- Open when looking up DisplaySettingOptions in InDesign [DisplaySettingOptions](display-setting-options.md).
-- Open when looking up DisplaySettingOptions in InDesign [DisplaySettingOptions references](display-setting-options/reference-index.md).
-- Open when looking up DisplaySettings in InDesign [DisplaySettings](display-settings.md).
-- Open when looking up DisplaySettings in InDesign [DisplaySettings references](display-settings/reference-index.md).
-- Open when looking up GpuPerformancePreference in InDesign [GpuPerformancePreference](gpu-performance-preference.md).
-- Open when looking up GpuPerformancePreference in InDesign [GpuPerformancePreference references](gpu-performance-preference/reference-index.md).
+- Open when looking up DisplayPerformancePreference in InDesign: Application defaults for display performance [DisplayPerformancePreference](display-performance-preference.md).
+- Open when choosing among the 13 DisplayPerformancePreference members in InDesign, such as defaultDisplaySettings, ignoreLocalSettings and persistLocalSettings [DisplayPerformancePreference references](display-performance-preference/reference-index.md).
+- Open when looking up DisplaySetting in InDesign: Display settings applied at the object level [DisplaySetting](display-setting.md).
+- Open when choosing among the 16 DisplaySetting members in InDesign, such as antialiasing, greekBelow and raster [DisplaySetting references](display-setting/reference-index.md).
+- Open when looking up DisplaySettingOptions in InDesign: Options for display performance [DisplaySettingOptions](display-setting-options.md).
+- Open when choosing among the 4 DisplaySettingOptions members in InDesign, such as DEFAULT_VALUE, HIGH_QUALITY and OPTIMIZED [DisplaySettingOptions references](display-setting-options/reference-index.md).
+- Open when looking up DisplaySettings in InDesign: Properties for display settings [DisplaySettings](display-settings.md).
+- Open when choosing among the 12 DisplaySettings members in InDesign, such as anyItem, count and everyItem [DisplaySettings references](display-settings/reference-index.md).
+- Open when looking up GpuPerformancePreference in InDesign: Application GPU performance preference settings [GpuPerformancePreference](gpu-performance-preference.md).
+- Open when choosing among the 12 GpuPerformancePreference members in InDesign, such as enableAnimatedZoom and enableGpuPerformance [GpuPerformancePreference references](gpu-performance-preference/reference-index.md).
 - Open when looking up Grabber preference in InDesign [Grabber preference references](grabber-preference/reference-index.md).
-- Open when looking up IconSizes in InDesign [IconSizes](icon-sizes.md).
-- Open when looking up IconSizes in InDesign [IconSizes references](icon-sizes/reference-index.md).
-- Open when looking up InCopyUIColors in InDesign [InCopyUIColors](in-copy-ui-colors.md).
-- Open when looking up InCopyUIColors in InDesign [InCopyUIColors references](in-copy-ui-colors/reference-index.md).
-- Open when looking up LayoutWindow in InDesign [LayoutWindow](layout-window.md).
-- Open when looking up LayoutWindow in InDesign [LayoutWindow references](layout-window/reference-index.md).
-- Open when looking up LayoutWindows in InDesign [LayoutWindows](layout-windows.md).
-- Open when looking up LayoutWindows in InDesign [LayoutWindows references](layout-windows/reference-index.md).
+- Open when looking up IconSizes in InDesign: Options for icon sizing [IconSizes](icon-sizes.md).
+- Open when choosing among the 6 IconSizes members in InDesign, such as EXTRA_LARGE_ICON, EXTRA_SMALL_ICON and JUMBO_ICON [IconSizes references](icon-sizes/reference-index.md).
+- Open when looking up InCopyUIColors in InDesign: UI color constants for InCopy [InCopyUIColors](in-copy-ui-colors.md).
+- Open when choosing among the 65 InCopyUIColors members in InDesign, such as AMBER, AQUA and BLACK [InCopyUIColors references](in-copy-ui-colors/reference-index.md).
+- Open when looking up LayoutWindow in InDesign: Layout window object [LayoutWindow](layout-window.md).
+- Open when choosing among the 42 LayoutWindow members in InDesign, such as activeLayer, activePage and activeSpread [LayoutWindow references](layout-window/reference-index.md).
+- Open when looking up LayoutWindows in InDesign: Collection containing layout windows [LayoutWindows](layout-windows.md).
+- Open when choosing among the 13 LayoutWindows members in InDesign, such as anyItem, count and everyItem [LayoutWindows references](layout-windows/reference-index.md).
 - Open when looking up Library panel in InDesign [Library panel references](library-panel/reference-index.md).
-- Open when looking up LibraryPanelViews in InDesign [LibraryPanelViews](library-panel-views.md).
-- Open when looking up LibraryPanelViews in InDesign [LibraryPanelViews references](library-panel-views/reference-index.md).
-- Open when looking up LiveDrawingOptions in InDesign [LiveDrawingOptions](live-drawing-options.md).
-- Open when looking up LiveDrawingOptions in InDesign [LiveDrawingOptions references](live-drawing-options/reference-index.md).
+- Open when looking up LibraryPanelViews in InDesign: Library panel view modes [LibraryPanelViews](library-panel-views.md).
+- Open when choosing among the LibraryPanelViews members in InDesign: LARGE_THUMBNAIL_VIEW, LIST_VIEW and THUMBNAIL_VIEW [LibraryPanelViews references](library-panel-views/reference-index.md).
+- Open when looking up LiveDrawingOptions in InDesign: Options for live drawing when mouse interaction causes page items to be redrawn on screen as the action happens [LiveDrawingOptions](live-drawing-options.md).
+- Open when choosing among the LiveDrawingOptions members in InDesign: DELAYED, IMMEDIATELY and NEVER [LiveDrawingOptions references](live-drawing-options/reference-index.md).
 - Open when looking up Menu in InDesign [Menu references](menu/reference-index.md).
-- Open when looking up MenuAction in InDesign [MenuAction](menu-action.md).
-- Open when looking up MenuAction in InDesign [MenuAction references](menu-action/reference-index.md).
-- Open when looking up MenuActions in InDesign [MenuActions](menu-actions.md).
-- Open when looking up MenuActions in InDesign [MenuActions references](menu-actions/reference-index.md).
-- Open when looking up MenuElement in InDesign [MenuElement](menu-element.md).
-- Open when looking up MenuElement in InDesign [MenuElement references](menu-element/reference-index.md).
-- Open when looking up MenuElements in InDesign [MenuElements](menu-elements.md).
-- Open when looking up MenuElements in InDesign [MenuElements references](menu-elements/reference-index.md).
-- Open when looking up MenuItem in InDesign [MenuItem](menu-item.md).
-- Open when looking up MenuItem in InDesign [MenuItem references](menu-item/reference-index.md).
-- Open when looking up MenuItems in InDesign [MenuItems](menu-items.md).
-- Open when looking up MenuItems in InDesign [MenuItems references](menu-items/reference-index.md).
-- Open when looking up Menus in InDesign [Menus](menus.md).
-- Open when looking up Menus in InDesign [Menus references](menus/reference-index.md).
-- Open when looking up MenuSeparator in InDesign [MenuSeparator](menu-separator.md).
-- Open when looking up MenuSeparator in InDesign [MenuSeparator references](menu-separator/reference-index.md).
-- Open when looking up MenuSeparators in InDesign [MenuSeparators](menu-separators.md).
-- Open when looking up MenuSeparators in InDesign [MenuSeparators references](menu-separators/reference-index.md).
-- Open when looking up Panel in InDesign [Panel](panel.md).
-- Open when looking up Panel in InDesign [Panel references](panel/reference-index.md).
-- Open when looking up PanelLayoutResize in InDesign [PanelLayoutResize](panel-layout-resize.md).
-- Open when looking up PanelLayoutResize in InDesign [PanelLayoutResize references](panel-layout-resize/reference-index.md).
-- Open when looking up Panels in InDesign [Panels](panels.md).
-- Open when looking up Panels in InDesign [Panels references](panels/reference-index.md).
-- Open when looking up PanningTypes in InDesign [PanningTypes](panning-types.md).
-- Open when looking up PanningTypes in InDesign [PanningTypes references](panning-types/reference-index.md).
-- Open when looking up ScreenModeOptions in InDesign [ScreenModeOptions](screen-mode-options.md).
-- Open when looking up ScreenModeOptions in InDesign [ScreenModeOptions references](screen-mode-options/reference-index.md).
-- Open when looking up SmoothScrollingOptions in InDesign [SmoothScrollingOptions](smooth-scrolling-options.md).
-- Open when looking up SmoothScrollingOptions in InDesign [SmoothScrollingOptions references](smooth-scrolling-options/reference-index.md).
-- Open when looking up StoryWindow in InDesign [StoryWindow](story-window.md).
-- Open when looking up StoryWindow in InDesign [StoryWindow references](story-window/reference-index.md).
-- Open when looking up StoryWindows in InDesign [StoryWindows](story-windows.md).
-- Open when looking up StoryWindows in InDesign [StoryWindows references](story-windows/reference-index.md).
+- Open when looking up MenuAction in InDesign: A menu action [MenuAction](menu-action.md).
+- Open when choosing among the 23 MenuAction members in InDesign, such as AFTER_INVOKE, area and BEFORE_INVOKE [MenuAction references](menu-action/reference-index.md).
+- Open when looking up MenuActions in InDesign: Represents a collection containing menu actions [MenuActions](menu-actions.md).
+- Open when choosing among the 14 MenuActions members in InDesign, such as anyItem, count and everyItem [MenuActions references](menu-actions/reference-index.md).
+- Open when looking up MenuElement in InDesign: Represents menu elements [MenuElement](menu-element.md).
+- Open when choosing among the 12 MenuElement members in InDesign, such as addEventListener, eventListeners and events [MenuElement references](menu-element/reference-index.md).
+- Open when looking up MenuElements in InDesign: Represents a collection containing menu elements [MenuElements](menu-elements.md).
+- Open when choosing among the 12 MenuElements members in InDesign, such as anyItem, count and everyItem [MenuElements references](menu-elements/reference-index.md).
+- Open when looking up MenuItem in InDesign: Represents a menu item [MenuItem](menu-item.md).
+- Open when choosing among the 19 MenuItem members in InDesign, such as associatedMenuAction, checked and enabled [MenuItem references](menu-item/reference-index.md).
+- Open when looking up MenuItems in InDesign: Represents a collection containing menu items [MenuItems](menu-items.md).
+- Open when choosing among the 15 MenuItems members in InDesign, such as add, anyItem and count [MenuItems references](menu-items/reference-index.md).
+- Open when looking up Menus in InDesign: Represents a collection containing menus [Menus](menus.md).
+- Open when choosing among the 13 Menus members in InDesign, such as anyItem, count and everyItem [Menus references](menus/reference-index.md).
+- Open when looking up MenuSeparator in InDesign: Represents a menu separator [MenuSeparator](menu-separator.md).
+- Open when choosing among the 13 MenuSeparator members in InDesign, such as addEventListener, eventListeners and events [MenuSeparator references](menu-separator/reference-index.md).
+- Open when looking up MenuSeparators in InDesign: Represents a collection containing menu separators [MenuSeparators](menu-separators.md).
+- Open when choosing among the 14 MenuSeparators members in InDesign, such as add, anyItem and count [MenuSeparators references](menu-separators/reference-index.md).
+- Open when looking up Panel in InDesign: A panel, possibly contained by a panel group [Panel](panel.md).
+- Open when choosing among the 13 Panel members in InDesign, such as visible [Panel references](panel/reference-index.md).
+- Open when looking up PanelLayoutResize in InDesign: Options controlling how palette layout areas resize [PanelLayoutResize](panel-layout-resize.md).
+- Open when choosing among the PanelLayoutResize members in InDesign: MASTERS_FIXED, PAGES_FIXED and PROPORTIONAL_RESIZE [PanelLayoutResize references](panel-layout-resize/reference-index.md).
+- Open when looking up Panels in InDesign: Collection object for panels [Panels](panels.md).
+- Open when choosing among the 13 Panels members in InDesign, such as anyItem, count and everyItem [Panels references](panels/reference-index.md).
+- Open when looking up PanningTypes in InDesign: Display-performance choice used during scrolling [PanningTypes](panning-types.md).
+- Open when choosing among the PanningTypes members in InDesign: GREEK_IMAGES, GREEK_IMAGES_AND_TEXT and NO_GREEKING [PanningTypes references](panning-types/reference-index.md).
+- Open when looking up ScreenModeOptions in InDesign: Screen mode choices [ScreenModeOptions](screen-mode-options.md).
+- Open when choosing among the 5 ScreenModeOptions members in InDesign, such as PRESENTATION_PREVIEW, PREVIEW_OFF and PREVIEW_TO_BLEED [ScreenModeOptions references](screen-mode-options/reference-index.md).
+- Open when looking up SmoothScrollingOptions in InDesign: Option controlling smooth scrolling [SmoothScrollingOptions](smooth-scrolling-options.md).
+- Open when choosing among the 4 SmoothScrollingOptions members in InDesign, such as HORIZONTAL, NO_SMOOTH_SCROLL and VERTICAL [SmoothScrollingOptions references](smooth-scrolling-options/reference-index.md).
+- Open when looking up StoryWindow in InDesign: A story window [StoryWindow](story-window.md).
+- Open when choosing among the 29 StoryWindow members in InDesign, such as AFTER_ACTIVATE, AFTER_ATTRIBUTE_CHANGED and AFTER_CLOSE [StoryWindow references](story-window/reference-index.md).
+- Open when looking up StoryWindows in InDesign: A collection containing StoryWindow objects [StoryWindows](story-windows.md).
+- Open when choosing among the 13 StoryWindows members in InDesign, such as anyItem, count and everyItem [StoryWindows references](story-windows/reference-index.md).
 - Open when looking up Submenu in InDesign [Submenu references](submenu/reference-index.md).
-- Open when looking up Submenus in InDesign [Submenus](submenus.md).
-- Open when looking up Submenus in InDesign [Submenus references](submenus/reference-index.md).
-- Open when looking up ToolBox in InDesign [ToolBox](tool-box.md).
-- Open when looking up ToolBox in InDesign [ToolBox references](tool-box/reference-index.md).
-- Open when looking up ToolsPanelOptions in InDesign [ToolsPanelOptions](tools-panel-options.md).
-- Open when looking up ToolsPanelOptions in InDesign [ToolsPanelOptions references](tools-panel-options/reference-index.md).
-- Open when looking up ToolTipOptions in InDesign [ToolTipOptions](tool-tip-options.md).
-- Open when looking up ToolTipOptions in InDesign [ToolTipOptions references](tool-tip-options/reference-index.md).
-- Open when looking up TypeContextualUiPreference in InDesign [TypeContextualUiPreference](type-contextual-ui-preference.md).
-- Open when looking up TypeContextualUiPreference in InDesign [TypeContextualUiPreference references](type-contextual-ui-preference/reference-index.md).
-- Open when looking up UIColors in InDesign [UIColors](ui-colors.md).
-- Open when looking up UIColors in InDesign [UIColors references](ui-colors/reference-index.md).
-- Open when looking up UITools in InDesign [UITools](ui-tools.md).
-- Open when looking up UITools in InDesign [UITools references](ui-tools/reference-index.md).
+- Open when looking up Submenus in InDesign: Collection containing submenus [Submenus](submenus.md).
+- Open when choosing among the 14 Submenus members in InDesign, such as add, anyItem and count [Submenus references](submenus/reference-index.md).
+- Open when looking up ToolBox in InDesign: ToolBox tools [ToolBox](tool-box.md).
+- Open when choosing among the 15 ToolBox members in InDesign, such as AFTER_ATTRIBUTE_CHANGED, currentTool and currentToolHint [ToolBox references](tool-box/reference-index.md).
+- Open when looking up ToolsPanelOptions in InDesign: Configuration choices for the Tools panel [ToolsPanelOptions](tools-panel-options.md).
+- Open when choosing among the ToolsPanelOptions members in InDesign: DOUBLE_COLUMN, SINGLE_COLUMN and SINGLE_ROW [ToolsPanelOptions references](tools-panel-options/reference-index.md).
+- Open when looking up ToolTipOptions in InDesign: Settings that control tool tip behavior [ToolTipOptions](tool-tip-options.md).
+- Open when choosing among the ToolTipOptions members in InDesign: FAST, NONE and NORMAL [ToolTipOptions references](tool-tip-options/reference-index.md).
+- Open when looking up TypeContextualUiPreference in InDesign: Type contextual UI preferences [TypeContextualUiPreference](type-contextual-ui-preference.md).
+- Open when choosing among the 12 TypeContextualUiPreference members in InDesign, such as showAlternatesUi and showFractionsUi [TypeContextualUiPreference references](type-contextual-ui-preference/reference-index.md).
+- Open when looking up UIColors in InDesign: Standard UI color values [UIColors](ui-colors.md).
+- Open when choosing among the 37 UIColors members in InDesign, such as BLACK, BLUE and BRICK_RED [UIColors references](ui-colors/reference-index.md).
+- Open when looking up UITools in InDesign: Enumeration covering toolbox tools [UITools](ui-tools.md).
+- Open when choosing among the 36 UITools members in InDesign, such as ADD_ANCHOR_POINT, CONVERT_DIRECTION_POINT and DELETE_ANCHOR_POINT [UITools references](ui-tools/reference-index.md).
 - Open when looking up View preference in InDesign [View preference references](view-preference/reference-index.md).
-- Open when looking up ViewDisplaySettings in InDesign [ViewDisplaySettings](view-display-settings.md).
-- Open when looking up ViewDisplaySettings in InDesign [ViewDisplaySettings references](view-display-settings/reference-index.md).
-- Open when looking up ViewZoomStyle in InDesign [ViewZoomStyle](view-zoom-style.md).
-- Open when looking up ViewZoomStyle in InDesign [ViewZoomStyle references](view-zoom-style/reference-index.md).
+- Open when looking up ViewDisplaySettings in InDesign: Display performance choices that affect how quickly and accurately objects are drawn and redrawn [ViewDisplaySettings](view-display-settings.md).
+- Open when choosing among the ViewDisplaySettings members in InDesign: HIGH_QUALITY, OPTIMIZED and TYPICAL [ViewDisplaySettings references](view-display-settings/reference-index.md).
+- Open when looking up ViewZoomStyle in InDesign: Options for view zoom style [ViewZoomStyle](view-zoom-style.md).
+- Open when choosing among the 10 ViewZoomStyle members in InDesign, such as ACTUAL_SIZE, FIT_PAGE and FIT_VISIBLE [ViewZoomStyle references](view-zoom-style/reference-index.md).
 - Open when looking up Window in InDesign [Window references](window/reference-index.md).
-- Open when looking up Windows in InDesign [Windows](windows.md).
-- Open when looking up Windows in InDesign [Windows references](windows/reference-index.md).
-- Open when looking up ZoomOptions in InDesign [ZoomOptions](zoom-options.md).
-- Open when looking up ZoomOptions in InDesign [ZoomOptions references](zoom-options/reference-index.md).
+- Open when looking up Windows in InDesign: Collection containing Window objects [Windows](windows.md).
+- Open when choosing among the 14 Windows members in InDesign, such as add, anyItem and count [Windows references](windows/reference-index.md).
+- Open when looking up ZoomOptions in InDesign: Options that control display size [ZoomOptions](zoom-options.md).
+- Open when choosing among the 6 ZoomOptions members in InDesign, such as ACTUAL_SIZE, FIT_PAGE and FIT_SPREAD [ZoomOptions references](zoom-options/reference-index.md).
 
 [Context index](reference-index.md)

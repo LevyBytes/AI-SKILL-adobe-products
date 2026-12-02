@@ -2,44 +2,44 @@
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Acrobat services security in Acrobat. [Acrobat services security references](acrobat-services-security/reference-index.md).
-- Open when looking up Apply styling and formatting in Acrobat. [Apply styling and formatting](apply-styling-and-formatting.md).
-- Open when looking up Apply styling and formatting in Acrobat. [Apply styling and formatting references](apply-styling-and-formatting/reference-index.md).
-- Open when looking up Change history in Acrobat. [Change history](change-history.md).
-- Open when looking up Change history in Acrobat. [Change history references](change-history/reference-index.md).
-- Open when looking up Charts in Acrobat. [Charts](charts.md).
-- Open when looking up Charts in Acrobat. [Charts references](charts/reference-index.md).
-- Open when looking up Complex Table Constructs in Acrobat. [Complex Table Constructs](complex-table-constructs.md).
-- Open when looking up Complex Table Constructs in Acrobat. [Complex Table Constructs references](complex-table-constructs/reference-index.md).
-- Open when looking up DocGen Beta in Acrobat. [DocGen Beta](doc-gen-beta.md).
-- Open when looking up DocGen Beta in Acrobat. [DocGen Beta references](doc-gen-beta/reference-index.md).
+- Open when looking up Apply styling and formatting in Acrobat: Lean on HTML-based constructs to bring styling and formatting to the document you generate. [Apply styling and formatting](apply-styling-and-formatting.md).
+- Open when choosing among the 6 Apply styling and formatting topics in Acrobat, such as How It Works, How to create paragraphs in document? and Inline images supported attributes. [Apply styling and formatting references](apply-styling-and-formatting/reference-index.md).
+- Open when looking up Change history in Acrobat: lists Change and Changed. [Change history](change-history.md).
+- Open when choosing among the 7 Change history topics in Acrobat, such as (March, 2021; minor release). [Change history references](change-history/reference-index.md).
+- Open when looking up Charts in Acrobat: Want a chart to land in the document at run time? Drop it in as a placeholder, then revise both the chart and its excel data. [Charts](charts.md).
+- Open when choosing among the 4 Charts topics in Acrobat, such as Column Chart, How It Works and Line Chart. [Charts references](charts/reference-index.md).
+- Open when looking up Complex Table Constructs in Acrobat: Layer extra properties onto your table tags to unlock advanced table behaviour. [Complex Table Constructs](complex-table-constructs.md).
+- Open when choosing among the 7 Complex Table Constructs topics in Acrobat, such as Conditions inside tables, Discard column if condition evaluates to true and Discard column if empty. [Complex Table Constructs references](complex-table-constructs/reference-index.md).
+- Open when looking up DocGen Beta in Acrobat: Pair the PDF Services Beta SDK with the Beta API to turn out mobile-optimized PDFs from Document Generation. [DocGen Beta](doc-gen-beta.md).
+- Open when choosing among the DocGen Beta topics in Acrobat: Beta SDK. [DocGen Beta references](doc-gen-beta/reference-index.md).
 - Open when looking up Document Generation Api - Gettingstarted in Acrobat. [Document Generation Api - Gettingstarted](document-generation-api-gettingstarted.md).
 - Open when looking up Document Transaction Definitions in Acrobat. [Document Transaction Definitions](document-transaction-definitions.md).
 - Open when looking up Examples in Acrobat. [Examples references](examples/reference-index.md).
-- Open when looking up Fragments in Acrobat. [Fragments](fragments.md).
-- Open when looking up Fragments in Acrobat. [Fragments references](fragments/reference-index.md).
-- Open when looking up Generate PDF or Word documents in Acrobat. [Generate PDF or Word documents](generate-pdf-or-word-documents.md).
-- Open when looking up Generate PDF or Word documents in Acrobat. [Generate PDF or Word documents references](generate-pdf-or-word-documents/reference-index.md).
-- Open when looking up Generate PDF or Word documents with fragments in Acrobat. [Generate PDF or Word documents with fragments](generate-pdf-or-word-documents-with-fragments.md).
-- Open when looking up Generate PDF or Word documents with fragments in Acrobat. [Generate PDF or Word documents with fragments references](generate-pdf-or-word-documents-with-fragments/reference-index.md).
-- Open when looking up How It Works in Acrobat. [How It Works](how-it-works.md).
-- Open when looking up How It Works in Acrobat. [How It Works references](how-it-works/reference-index.md).
-- Open when looking up Hyperlink in Acrobat. [Hyperlink](hyperlink.md).
-- Open when looking up Hyperlink in Acrobat. [Hyperlink references](hyperlink/reference-index.md).
-- Open when looking up Inline Images in Acrobat. [Inline Images](inline-images.md).
-- Open when looking up Inline Images in Acrobat. [Inline Images references](inline-images/reference-index.md).
+- Open when looking up Fragments in Acrobat: Special tags called Fragments let you assemble a composition out of text tags or out of other fragments. [Fragments](fragments.md).
+- Open when choosing among the 6 Fragments topics in Acrobat, such as Conditionals, How to use ? and Limitations. [Fragments references](fragments/reference-index.md).
+- Open when looking up Generate PDF or Word documents in Acrobat: Example setup and source. [Generate PDF or Word documents](generate-pdf-or-word-documents.md).
+- Open when choosing among the Generate PDF or Word documents topics in Acrobat: REST API and REST API with External Storage. [Generate PDF or Word documents references](generate-pdf-or-word-documents/reference-index.md).
+- Open when looking up Generate PDF or Word documents with fragments in Acrobat: Use Fragments in the document template. [Generate PDF or Word documents with fragments](generate-pdf-or-word-documents-with-fragments.md).
+- Open when choosing among the 6 Generate PDF or Word documents with fragments topics in Acrobat, such as .NET, Java and Node JS. [Generate PDF or Word documents with fragments references](generate-pdf-or-word-documents-with-fragments/reference-index.md).
+- Open when looking up How It Works in Acrobat: Getting Started: How It Works (1). [How It Works](how-it-works.md).
+- Open when choosing among the 8 How It Works topics in Acrobat, such as .NET, Author your Word-based document templates and Prepare your JSON data. [How It Works references](how-it-works/reference-index.md).
+- Open when looking up Hyperlink in Acrobat: Through the anchor <a> tag, you can embed a hyperlink into the generated document by way of the json data. [Hyperlink](hyperlink.md).
+- Open when choosing among the Hyperlink topics in Acrobat: How It Works. [Hyperlink references](hyperlink/reference-index.md).
+- Open when looking up Inline Images in Acrobat: By way of the <img> tag, you can embed inline images into the generated document through the json data. [Inline Images](inline-images.md).
+- Open when choosing among the Inline Images topics in Acrobat: How It Works. [Inline Images references](inline-images/reference-index.md).
 - Open when looking up Introduction what are acrobat services apis in Acrobat. [Introduction what are acrobat services apis references](introduction-what-are-acrobat-services-apis/reference-index.md).
 - Open when looking up Licensing Metrics & Free Tier in Acrobat. [Licensing Metrics & Free Tier](licensing-metrics-free-tier.md).
 - Open when looking up Live Demo in Acrobat. [Live Demo](live-demo.md).
-- Open when looking up Overview - What is Document Generation? in Acrobat. [Overview - What is Document Generation?](overview-what-is-document-generation.md).
-- Open when looking up Overview - What is Document Generation? in Acrobat. [Overview - What is Document Generation? references](overview-what-is-document-generation/reference-index.md).
-- Open when looking up Quickstart for Adobe Document Generation API (.NET) in Acrobat. [Quickstart for Adobe Document Generation API (.NET)](quickstart-for-adobe-document-generation-api-net.md).
-- Open when looking up Quickstart for Adobe Document Generation API (.NET) in Acrobat. [Quickstart for Adobe Document Generation API (.NET) references](quickstart-for-adobe-document-generation-api-net/reference-index.md).
+- Open when looking up Overview - What is Document Generation? in Acrobat: Producing business-critical paperwork, think invoices, contracts, sales proposals, and work orders, automatically is what Document Generation refers to. [Overview - What is Document Generation?](overview-what-is-document-generation.md).
+- Open when choosing among the Overview - What is Document Generation? topics in Acrobat: Components of Document Generation and Document Generation Process. [Overview - What is Document Generation? references](overview-what-is-document-generation/reference-index.md).
+- Open when looking up Quickstart for Adobe Document Generation API (.NET) in Acrobat: We'll get going with a straightforward example: taking a Word document and using it as the basis for generating a receipt dynamically as a PDF. Across this guide, you'll. [Quickstart for Adobe Document Generation API (.NET)](quickstart-for-adobe-document-generation-api-net.md).
+- Open when choosing among the 5 Quickstart for Adobe Document Generation API (.NET) topics in Acrobat, such as Next Steps, Prerequisites and Step One: Getting credentials. [Quickstart for Adobe Document Generation API (.NET) references](quickstart-for-adobe-document-generation-api-net/reference-index.md).
 - Open when looking up Releases in Acrobat. [Releases references](releases/reference-index.md).
-- Open when looking up Table Tag with Markers in Acrobat. [Table Tag with Markers](table-tag-with-markers.md).
-- Open when looking up Table Tag with Markers in Acrobat. [Table Tag with Markers references](table-tag-with-markers/reference-index.md).
-- Open when looking up Template Tags in Acrobat. [Template Tags](template-tags.md).
-- Open when looking up Template Tags in Acrobat. [Template Tags references](template-tags/reference-index.md).
+- Open when looking up Table Tag with Markers in Acrobat: Insert table tags into a document by means of Table markers. [Table Tag with Markers](table-tag-with-markers.md).
+- Open when choosing among the 9 Table Tag with Markers topics in Acrobat, such as Complex Table Constructs with Table markers and Discard column if empty. [Table Tag with Markers references](table-tag-with-markers/reference-index.md).
+- Open when looking up Template Tags in Acrobat: Every template tag available for authoring a document template is described in this section. [Template Tags](template-tags.md).
+- Open when choosing among the 12 Template Tags topics in Acrobat, such as Adobe Sign, Conditionals and Footnote Phrases. [Template Tags references](template-tags/reference-index.md).
 - Open when looking up Usage Limits in Acrobat. [Usage Limits](usage-limits.md).
 - Open when looking up Version support policy change history in Acrobat. [Version support policy change history references](version-support-policy-change-history/reference-index.md).
-- Open when looking up Word Add-in in Acrobat. [Word Add-in](word-add-in.md).
-- Open when looking up Word Add-in in Acrobat. [Word Add-in references](word-add-in/reference-index.md).
+- Open when looking up Word Add-in in Acrobat: With the Document Generation Word Add-in you can author templates that generate data-driven Word and PDF documents. [Word Add-in](word-add-in.md).
+- Open when choosing among the Word Add-in topics in Acrobat: Add-In Demo, How to install and Installing at the Tenant level. [Word Add-in references](word-add-in/reference-index.md).

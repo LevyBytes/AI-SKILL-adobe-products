@@ -37,6 +37,5 @@
   {"topic": "isMulticamClip", "file": "uxp/host-api/clip-project-item/is-multicam-clip.md", "summary": "Open when looking up isMulticamClip in Premiere Pro.", "keywords": ["isMulticamClip"]},
   {"topic": "isOffline", "file": "uxp/host-api/clip-project-item/is-offline.md", "summary": "Open when looking up isOffline in Premiere Pro.", "keywords": ["isOffline"]},
   {"topic": "isSequence", "file": "uxp/host-api/clip-project-item/is-sequence.md", "summary": "Open when looking up isSequence in Premiere Pro.", "keywords": ["isSequence"]},
-  {"topic": "refreshMedia", "file": "uxp/host-api/clip-project-item/refresh-media.md", "summary": "Open when looking up refreshMedia in Premiere Pro.", "keywords": ["refreshMedia"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "refreshMedia", "file": "uxp/host-api/clip-project-item/refresh-media.md", "summary": "Open when looking up refreshMedia in Premiere Pro.", "keywords": ["refreshMedia"]}
 ]}

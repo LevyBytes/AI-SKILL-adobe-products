@@ -10,6 +10,5 @@
   {"topic": "Placement, bounds and transformations", "file": "document-model/row/context-object-layout.md", "summary": "Open when checking placement, bounds and transformations in InDesign - Row.", "keywords": ["Placement, bounds and transformations"]},
   {"topic": "Layers, stacking and master overrides", "file": "document-model/row/context-layer-and-master-order.md", "summary": "Open when checking layers, stacking and master overrides in InDesign - Row.", "keywords": ["Layers, stacking and master overrides"]},
   {"topic": "Paths and shape operations", "file": "document-model/row/context-paths-and-shapes.md", "summary": "Open when checking paths and shape operations in InDesign - Row.", "keywords": ["Paths and shape operations"]},
-  {"topic": "Events and listeners", "file": "document-model/row/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Row.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/row/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Row.", "keywords": ["Events and listeners"]}
 ]}

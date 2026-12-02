@@ -13,6 +13,5 @@
   {"topic": "AEGP_RemoveOutputModule", "file": "plugin-sdk/aegprq-item-suite4/aegp-remove-output-module.md", "summary": "Open when looking up AEGP_RemoveOutputModule in After Effects.", "keywords": ["AEGP_RemoveOutputModule"]},
   {"topic": "AEGP_SetComment", "file": "plugin-sdk/aegprq-item-suite4/aegp-set-comment.md", "summary": "Open when looking up AEGP_SetComment in After Effects.", "keywords": ["AEGP_SetComment"]},
   {"topic": "AEGP_SetLogType", "file": "plugin-sdk/aegprq-item-suite4/aegp-set-log-type.md", "summary": "Open when looking up AEGP_SetLogType in After Effects.", "keywords": ["AEGP_SetLogType"]},
-  {"topic": "AEGP_SetRenderState", "file": "plugin-sdk/aegprq-item-suite4/aegp-set-render-state.md", "summary": "Open when looking up AEGP_SetRenderState in After Effects.", "keywords": ["AEGP_SetRenderState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetRenderState", "file": "plugin-sdk/aegprq-item-suite4/aegp-set-render-state.md", "summary": "Open when looking up AEGP_SetRenderState in After Effects.", "keywords": ["AEGP_SetRenderState"]}
 ]}

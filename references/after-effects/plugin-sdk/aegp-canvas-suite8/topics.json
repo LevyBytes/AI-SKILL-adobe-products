@@ -45,6 +45,5 @@
   {"topic": "AEGP_RenderTextureWithReceipt", "file": "plugin-sdk/aegp-canvas-suite8/aegp-render-texture-with-receipt.md", "summary": "Open when looking up AEGP_RenderTextureWithReceipt in After Effects.", "keywords": ["AEGP_RenderTextureWithReceipt"]},
   {"topic": "AEGP_ReportArtisanProgress", "file": "plugin-sdk/aegp-canvas-suite8/aegp-report-artisan-progress.md", "summary": "Open when looking up AEGP_ReportArtisanProgress in After Effects.", "keywords": ["AEGP_ReportArtisanProgress"]},
   {"topic": "AEGP_SetArtisanLayerProgress", "file": "plugin-sdk/aegp-canvas-suite8/aegp-set-artisan-layer-progress.md", "summary": "Open when looking up AEGP_SetArtisanLayerProgress in After Effects.", "keywords": ["AEGP_SetArtisanLayerProgress"]},
-  {"topic": "AEGP_SetNthBin", "file": "plugin-sdk/aegp-canvas-suite8/aegp-set-nth-bin.md", "summary": "Open when looking up AEGP_SetNthBin in After Effects.", "keywords": ["AEGP_SetNthBin"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetNthBin", "file": "plugin-sdk/aegp-canvas-suite8/aegp-set-nth-bin.md", "summary": "Open when looking up AEGP_SetNthBin in After Effects.", "keywords": ["AEGP_SetNthBin"]}
 ]}

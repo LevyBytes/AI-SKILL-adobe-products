@@ -14,6 +14,5 @@
   {"topic": "Page words, text export and spelling", "file": "scripting/doc/context-text.md", "summary": "Open when working with page words, text export and spelling in Acrobat - Doc.", "keywords": ["Page words, text export and spelling"]},
   {"topic": "Encryption, certification and timestamps", "file": "scripting/doc/context-security.md", "summary": "Open when working with encryption, certification and timestamps in Acrobat - Doc.", "keywords": ["Encryption, certification and timestamps"]},
   {"topic": "Print, preflight and color conversion", "file": "scripting/doc/context-output.md", "summary": "Open when working with print, preflight and color conversion in Acrobat - Doc.", "keywords": ["Print, preflight and color conversion"]},
-  {"topic": "Add document watermarks", "file": "scripting/doc/context-watermarks.md", "summary": "Open when working with add document watermarks in Acrobat - Doc.", "keywords": ["Add document watermarks"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Add document watermarks", "file": "scripting/doc/context-watermarks.md", "summary": "Open when working with add document watermarks in Acrobat - Doc.", "keywords": ["Add document watermarks"]}
 ]}

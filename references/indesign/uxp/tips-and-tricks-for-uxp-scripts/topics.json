@@ -6,6 +6,5 @@
   {"topic": "On Windows:", "file": "uxp/tips-and-tricks-for-uxp-scripts/on-windows.md", "summary": "Open when looking up On Windows: in InDesign.", "keywords": ["On Windows:"]},
   {"topic": "Open folder", "file": "uxp/tips-and-tricks-for-uxp-scripts/open-folder.md", "summary": "Open when looking up Open folder in InDesign.", "keywords": ["Open folder"]},
   {"topic": "Run script during application startup", "file": "uxp/tips-and-tricks-for-uxp-scripts/run-script-during-application-startup.md", "summary": "Open when looking up Run script during application startup in InDesign.", "keywords": ["Run script during application startup"]},
-  {"topic": "Scripts panel", "file": "uxp/tips-and-tricks-for-uxp-scripts/scripts-panel.md", "summary": "Open when looking up Scripts panel in InDesign.", "keywords": ["Scripts panel"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Scripts panel", "file": "uxp/tips-and-tricks-for-uxp-scripts/scripts-panel.md", "summary": "Open when looking up Scripts panel in InDesign.", "keywords": ["Scripts panel"]}
 ]}

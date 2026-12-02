@@ -1,8 +1,7 @@
 {"schema_version": 1, "owner": "references/acrobat", "topics": [
-  {"topic": "Callback Webhook Usage", "file": "pdf-services/callback-webhook-usage.md", "summary": "Open when looking up Callback Webhook Usage in Acrobat.", "keywords": ["Callback Webhook Usage"]},
-  {"topic": "Callback Webhook Usage references", "file": "pdf-services/callback-webhook-usage/reference-index.md", "summary": "Open when looking up Callback Webhook Usage in Acrobat.", "keywords": ["Callback Webhook Usage references"]},
+  {"topic": "Callback Webhook Usage", "file": "pdf-services/callback-webhook-usage.md", "summary": "Open when looking up Callback Webhook Usage in Acrobat: With the callback webhook, a client gets told about job completion at an HTTPS URL it controls.", "keywords": ["Callback Webhook Usage"]},
+  {"topic": "Callback Webhook Usage references", "file": "pdf-services/callback-webhook-usage/reference-index.md", "summary": "Open when choosing among the 5 Callback Webhook Usage topics in Acrobat, such as Callback Payload on HTTPS URL, In case Job completes with Failure and In case Job completes with Success.", "keywords": ["Callback Webhook Usage references"]},
   {"topic": "Expected Response from the Client", "file": "pdf-services/expected-response-from-the-client.md", "summary": "Open when looking up Expected Response from the Client in Acrobat.", "keywords": ["Expected Response from the Client"]},
   {"topic": "Sample Request Body", "file": "pdf-services/sample-request-body.md", "summary": "Open when looking up Sample Request Body in Acrobat.", "keywords": ["Sample Request Body"]},
-  {"topic": "Webhook Notification", "file": "pdf-services/webhook-notification.md", "summary": "Open when looking up Webhook Notification in Acrobat.", "keywords": ["Webhook Notification"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Webhook Notification", "file": "pdf-services/webhook-notification.md", "summary": "Open when looking up Webhook Notification in Acrobat.", "keywords": ["Webhook Notification"]}
 ]}

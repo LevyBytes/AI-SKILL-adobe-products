@@ -12,6 +12,5 @@
   {"topic": "Text spans, spelling and speech", "file": "scripting/context-text-accessibility.md", "summary": "Open when working with text spans, spelling and speech in Acrobat - Scripting APIs.", "keywords": ["Text spans, spelling and speech"]},
   {"topic": "Dialogs and complete dialog examples", "file": "scripting/context-dialogs.md", "summary": "Open when working with dialogs and complete dialog examples in Acrobat - Scripting APIs.", "keywords": ["Dialogs and complete dialog examples"]},
   {"topic": "Optional content groups", "file": "scripting/context-layers.md", "summary": "Open when working with optional content groups in Acrobat - Scripting APIs.", "keywords": ["Optional content groups"]},
-  {"topic": "Version-specific API changes", "file": "scripting/context-versions.md", "summary": "Open when working with version-specific api changes in Acrobat - Scripting APIs.", "keywords": ["Version-specific API changes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Version-specific API changes", "file": "scripting/context-versions.md", "summary": "Open when working with version-specific api changes in Acrobat - Scripting APIs.", "keywords": ["Version-specific API changes"]}
 ]}

@@ -66,6 +66,5 @@
   {"topic": "Property.unitsText", "file": "scripting/property/units-text.md", "summary": "Open when looking up Property.unitsText in After Effects.", "keywords": ["Property.unitsText"]},
   {"topic": "Property.value", "file": "scripting/property/value.md", "summary": "Open when looking up Property.value in After Effects.", "keywords": ["Property.value"]},
   {"topic": "Property.valueAtTime()", "file": "scripting/property/value-at-time.md", "summary": "Open when looking up Property.valueAtTime() in After Effects.", "keywords": ["Property.valueAtTime()"]},
-  {"topic": "Property.valueText", "file": "scripting/property/value-text.md", "summary": "Open when looking up Property.valueText in After Effects.", "keywords": ["Property.valueText"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Property.valueText", "file": "scripting/property/value-text.md", "summary": "Open when looking up Property.valueText in After Effects.", "keywords": ["Property.valueText"]}
 ]}

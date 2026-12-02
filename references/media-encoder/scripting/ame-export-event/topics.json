@@ -10,6 +10,5 @@
   {"topic": "onMediaInfoCreated example", "file": "scripting/ame-export-event/on-media-info-created-example.md", "summary": "Open when looking up onMediaInfoCreated example in Media Encoder.", "keywords": ["onMediaInfoCreated example"]},
   {"topic": "onPostProcessListInitialized example", "file": "scripting/ame-export-event/on-post-process-list-initialized-example.md", "summary": "Open when looking up onPostProcessListInitialized example in Media Encoder.", "keywords": ["onPostProcessListInitialized example"]},
   {"topic": "progress example", "file": "scripting/ame-export-event/progress-example.md", "summary": "Open when looking up progress example in Media Encoder.", "keywords": ["progress example"]},
-  {"topic": "status example", "file": "scripting/ame-export-event/status-example.md", "summary": "Open when looking up status example in Media Encoder.", "keywords": ["status example"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "status example", "file": "scripting/ame-export-event/status-example.md", "summary": "Open when looking up status example in Media Encoder.", "keywords": ["status example"]}
 ]}

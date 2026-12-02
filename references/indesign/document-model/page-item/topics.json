@@ -20,6 +20,5 @@
   {"topic": "Accessibility, tagging and XML", "file": "document-model/page-item/context-accessibility-and-markup.md", "summary": "Open when checking accessibility, tagging and xml in InDesign - PageItem.", "keywords": ["Accessibility, tagging and XML"]},
   {"topic": "Generate QR codes", "file": "document-model/page-item/context-qr-codes.md", "summary": "Open when checking generate qr codes in InDesign - PageItem.", "keywords": ["Generate QR codes"]},
   {"topic": "Output color, screening and overprint", "file": "document-model/page-item/context-print-color.md", "summary": "Open when checking output color, screening and overprint in InDesign - PageItem.", "keywords": ["Output color, screening and overprint"]},
-  {"topic": "Events and listeners", "file": "document-model/page-item/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - PageItem.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/page-item/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - PageItem.", "keywords": ["Events and listeners"]}
 ]}

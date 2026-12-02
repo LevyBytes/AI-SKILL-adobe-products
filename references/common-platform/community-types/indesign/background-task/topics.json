@@ -10,6 +10,5 @@
   {"topic": "BackgroundTask.properties", "file": "community-types/indesign/background-task/properties.md", "summary": "Open when looking up BackgroundTask.properties in Shared Adobe platform.", "keywords": ["BackgroundTask.properties"]},
   {"topic": "BackgroundTask.queryProperty", "file": "community-types/indesign/background-task/query-property.md", "summary": "Open when looking up BackgroundTask.queryProperty in Shared Adobe platform.", "keywords": ["BackgroundTask.queryProperty"]},
   {"topic": "BackgroundTask.status", "file": "community-types/indesign/background-task/status.md", "summary": "Open when looking up BackgroundTask.status in Shared Adobe platform.", "keywords": ["BackgroundTask.status"]},
-  {"topic": "BackgroundTask.waitForTask", "file": "community-types/indesign/background-task/wait-for-task.md", "summary": "Open when looking up BackgroundTask.waitForTask in Shared Adobe platform.", "keywords": ["BackgroundTask.waitForTask"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BackgroundTask.waitForTask", "file": "community-types/indesign/background-task/wait-for-task.md", "summary": "Open when looking up BackgroundTask.waitForTask in Shared Adobe platform.", "keywords": ["BackgroundTask.waitForTask"]}
 ]}

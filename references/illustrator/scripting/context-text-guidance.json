@@ -5,6 +5,5 @@
   {"topic": "Text Objects", "file": "scripting/text-objects.md", "summary": "Open when looking up Text Objects in Illustrator.", "keywords": ["Text Objects"]},
   {"topic": "Text styles references", "file": "scripting/text-styles/reference-index.md", "summary": "Open when looking up Text styles in Illustrator.", "keywords": ["Text styles references"]},
   {"topic": "Threaded frames references", "file": "scripting/threaded-frames/reference-index.md", "summary": "Open when looking up Threaded frames in Illustrator.", "keywords": ["Threaded frames references"]},
-  {"topic": "Working with text frames", "file": "scripting/working-with-text-frames.md", "summary": "Open when looking up Working with text frames in Illustrator.", "keywords": ["Working with text frames"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Working with text frames", "file": "scripting/working-with-text-frames.md", "summary": "Open when looking up Working with text frames in Illustrator.", "keywords": ["Working with text frames"]}
 ]}

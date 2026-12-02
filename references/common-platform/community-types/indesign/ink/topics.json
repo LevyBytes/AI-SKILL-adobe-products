@@ -14,6 +14,5 @@
   {"topic": "Ink.printInk", "file": "community-types/indesign/ink/print-ink.md", "summary": "Open when looking up Ink.printInk in Shared Adobe platform.", "keywords": ["Ink.printInk"]},
   {"topic": "Ink.properties", "file": "community-types/indesign/ink/properties.md", "summary": "Open when looking up Ink.properties in Shared Adobe platform.", "keywords": ["Ink.properties"]},
   {"topic": "Ink.solidity", "file": "community-types/indesign/ink/solidity.md", "summary": "Open when looking up Ink.solidity in Shared Adobe platform.", "keywords": ["Ink.solidity"]},
-  {"topic": "Ink.trapOrder", "file": "community-types/indesign/ink/trap-order.md", "summary": "Open when looking up Ink.trapOrder in Shared Adobe platform.", "keywords": ["Ink.trapOrder"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Ink.trapOrder", "file": "community-types/indesign/ink/trap-order.md", "summary": "Open when looking up Ink.trapOrder in Shared Adobe platform.", "keywords": ["Ink.trapOrder"]}
 ]}

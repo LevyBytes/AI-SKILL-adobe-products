@@ -7,6 +7,5 @@
   {"topic": "PercentComboboxes.IndexSignature", "file": "community-types/indesign/percent-comboboxes/index-signature.md", "summary": "Open when looking up PercentComboboxes.IndexSignature in Shared Adobe platform.", "keywords": ["PercentComboboxes.IndexSignature"]},
   {"topic": "PercentComboboxes.itemByRange", "file": "community-types/indesign/percent-comboboxes/item-by-range.md", "summary": "Open when looking up PercentComboboxes.itemByRange in Shared Adobe platform.", "keywords": ["PercentComboboxes.itemByRange"]},
   {"topic": "PercentComboboxes.length", "file": "community-types/indesign/percent-comboboxes/length.md", "summary": "Open when looking up PercentComboboxes.length in Shared Adobe platform.", "keywords": ["PercentComboboxes.length"]},
-  {"topic": "PercentComboboxes.toSource", "file": "community-types/indesign/percent-comboboxes/to-source.md", "summary": "Open when looking up PercentComboboxes.toSource in Shared Adobe platform.", "keywords": ["PercentComboboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PercentComboboxes.toSource", "file": "community-types/indesign/percent-comboboxes/to-source.md", "summary": "Open when looking up PercentComboboxes.toSource in Shared Adobe platform.", "keywords": ["PercentComboboxes.toSource"]}
 ]}

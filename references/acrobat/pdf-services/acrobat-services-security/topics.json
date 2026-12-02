@@ -11,6 +11,5 @@
   {"topic": "Remove password protection", "file": "pdf-services/acrobat-services-security/user-password-protection.md", "summary": "Open when selecting the required password and submitting authorized protection removal.", "keywords": ["Remove password protection"]},
   {"topic": "PDF Embed iframe and CSP", "file": "pdf-embed/acrobat-services-security/iframe-security.md", "summary": "Open when assessing browser viewer isolation and its host responsibilities.", "keywords": ["PDF Embed iframe and CSP"]},
   {"topic": "Privacy policy", "file": "pdf-services/acrobat-services-security/acrobat-services-privacy.md", "summary": "Open when locating Adobe's current privacy policy.", "keywords": ["Privacy policy"]},
-  {"topic": "Compliance resources", "file": "pdf-services/acrobat-services-security/acrobat-services-compliance.md", "summary": "Open when locating Adobe's compliance framework and product listings.", "keywords": ["Compliance resources"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Compliance resources", "file": "pdf-services/acrobat-services-security/acrobat-services-compliance.md", "summary": "Open when locating Adobe's compliance framework and product listings.", "keywords": ["Compliance resources"]}
 ]}

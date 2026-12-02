@@ -14,6 +14,5 @@
   {"topic": "AEGP_QueryXformGetTransformTime", "file": "plugin-sdk/aegp-query-x-form-suite2/aegp-query-xform-get-transform-time.md", "summary": "Open when looking up AEGP_QueryXformGetTransformTime in After Effects.", "keywords": ["AEGP_QueryXformGetTransformTime"]},
   {"topic": "AEGP_QueryXformGetViewTime", "file": "plugin-sdk/aegp-query-x-form-suite2/aegp-query-xform-get-view-time.md", "summary": "Open when looking up AEGP_QueryXformGetViewTime in After Effects.", "keywords": ["AEGP_QueryXformGetViewTime"]},
   {"topic": "AEGP_QueryXformGetXform", "file": "plugin-sdk/aegp-query-x-form-suite2/aegp-query-xform-get-xform.md", "summary": "Open when looking up AEGP_QueryXformGetXform in After Effects.", "keywords": ["AEGP_QueryXformGetXform"]},
-  {"topic": "AEGP_QueryXformSetXform", "file": "plugin-sdk/aegp-query-x-form-suite2/aegp-query-xform-set-xform.md", "summary": "Open when looking up AEGP_QueryXformSetXform in After Effects.", "keywords": ["AEGP_QueryXformSetXform"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_QueryXformSetXform", "file": "plugin-sdk/aegp-query-x-form-suite2/aegp-query-xform-set-xform.md", "summary": "Open when looking up AEGP_QueryXformSetXform in After Effects.", "keywords": ["AEGP_QueryXformSetXform"]}
 ]}

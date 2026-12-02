@@ -13,6 +13,5 @@
   {"topic": "Document.publishProfiles", "file": "community-types/animate/document/publish-profiles.md", "summary": "Open when looking up Document.publishProfiles in Shared Adobe platform.", "keywords": ["Document.publishProfiles"]},
   {"topic": "Document.renamePublishProfile", "file": "community-types/animate/document/rename-publish-profile.md", "summary": "Open when looking up Document.renamePublishProfile in Shared Adobe platform.", "keywords": ["Document.renamePublishProfile"]},
   {"topic": "Document.setPublishDocumentData", "file": "community-types/animate/document/set-publish-document-data.md", "summary": "Open when looking up Document.setPublishDocumentData in Shared Adobe platform.", "keywords": ["Document.setPublishDocumentData"]},
-  {"topic": "Document.swfJPEGQuality", "file": "community-types/animate/document/swf-jpeg-quality.md", "summary": "Open when looking up Document.swfJPEGQuality in Shared Adobe platform.", "keywords": ["Document.swfJPEGQuality"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.swfJPEGQuality", "file": "community-types/animate/document/swf-jpeg-quality.md", "summary": "Open when looking up Document.swfJPEGQuality in Shared Adobe platform.", "keywords": ["Document.swfJPEGQuality"]}
 ]}

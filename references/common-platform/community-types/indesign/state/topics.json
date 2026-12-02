@@ -26,6 +26,5 @@
   {"topic": "State.statetype", "file": "community-types/indesign/state/statetype.md", "summary": "Open when looking up State.statetype in Shared Adobe platform.", "keywords": ["State.statetype"]},
   {"topic": "State.svgs", "file": "community-types/indesign/state/svgs.md", "summary": "Open when looking up State.svgs in Shared Adobe platform.", "keywords": ["State.svgs"]},
   {"topic": "State.textFrames", "file": "community-types/indesign/state/text-frames.md", "summary": "Open when looking up State.textFrames in Shared Adobe platform.", "keywords": ["State.textFrames"]},
-  {"topic": "State.wmfs", "file": "community-types/indesign/state/wmfs.md", "summary": "Open when looking up State.wmfs in Shared Adobe platform.", "keywords": ["State.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "State.wmfs", "file": "community-types/indesign/state/wmfs.md", "summary": "Open when looking up State.wmfs in Shared Adobe platform.", "keywords": ["State.wmfs"]}
 ]}

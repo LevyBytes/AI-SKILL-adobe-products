@@ -8,6 +8,5 @@
   {"topic": "_CommandID.CropCompToRegionOfInterest", "file": "community-types/aftereffects/command-id/crop-comp-to-region-of-interest.md", "summary": "Open when looking up _CommandID.CropCompToRegionOfInterest in Shared Adobe platform.", "keywords": ["_CommandID.CropCompToRegionOfInterest"]},
   {"topic": "_CommandID.TrimCompToWorkArea", "file": "community-types/aftereffects/command-id/trim-comp-to-work-area.md", "summary": "Open when looking up _CommandID.TrimCompToWorkArea in Shared Adobe platform.", "keywords": ["_CommandID.TrimCompToWorkArea"]},
   {"topic": "_CommandID.ExtractWorkArea", "file": "community-types/aftereffects/command-id/extract-work-area.md", "summary": "Open when looking up _CommandID.ExtractWorkArea in Shared Adobe platform.", "keywords": ["_CommandID.ExtractWorkArea"]},
-  {"topic": "_CommandID.LiftWorkArea", "file": "community-types/aftereffects/command-id/lift-work-area.md", "summary": "Open when looking up _CommandID.LiftWorkArea in Shared Adobe platform.", "keywords": ["_CommandID.LiftWorkArea"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.LiftWorkArea", "file": "community-types/aftereffects/command-id/lift-work-area.md", "summary": "Open when looking up _CommandID.LiftWorkArea in Shared Adobe platform.", "keywords": ["_CommandID.LiftWorkArea"]}
 ]}

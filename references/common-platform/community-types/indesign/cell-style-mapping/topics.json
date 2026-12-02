@@ -7,6 +7,5 @@
   {"topic": "CellStyleMapping.mappingRuleType", "file": "community-types/indesign/cell-style-mapping/mapping-rule-type.md", "summary": "Open when looking up CellStyleMapping.mappingRuleType in Shared Adobe platform.", "keywords": ["CellStyleMapping.mappingRuleType"]},
   {"topic": "CellStyleMapping.properties", "file": "community-types/indesign/cell-style-mapping/properties.md", "summary": "Open when looking up CellStyleMapping.properties in Shared Adobe platform.", "keywords": ["CellStyleMapping.properties"]},
   {"topic": "CellStyleMapping.remove", "file": "community-types/indesign/cell-style-mapping/remove.md", "summary": "Open when looking up CellStyleMapping.remove in Shared Adobe platform.", "keywords": ["CellStyleMapping.remove"]},
-  {"topic": "CellStyleMapping.sourceStyleName", "file": "community-types/indesign/cell-style-mapping/source-style-name.md", "summary": "Open when looking up CellStyleMapping.sourceStyleName in Shared Adobe platform.", "keywords": ["CellStyleMapping.sourceStyleName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CellStyleMapping.sourceStyleName", "file": "community-types/indesign/cell-style-mapping/source-style-name.md", "summary": "Open when looking up CellStyleMapping.sourceStyleName in Shared Adobe platform.", "keywords": ["CellStyleMapping.sourceStyleName"]}
 ]}

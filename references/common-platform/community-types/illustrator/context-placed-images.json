@@ -8,6 +8,5 @@
   {"topic": "RasterItem", "file": "community-types/illustrator/raster-item.md", "summary": "Open when looking up RasterItem in Shared Adobe platform.", "keywords": ["RasterItem"]},
   {"topic": "RasterItems", "file": "community-types/illustrator/raster-items.md", "summary": "Open when looking up RasterItems in Shared Adobe platform.", "keywords": ["RasterItems"]},
   {"topic": "RasterImageLocation", "file": "community-types/illustrator/raster-image-location.md", "summary": "Open when looking up RasterImageLocation in Shared Adobe platform.", "keywords": ["RasterImageLocation"]},
-  {"topic": "RasterLinkState", "file": "community-types/illustrator/raster-link-state.md", "summary": "Open when looking up RasterLinkState in Shared Adobe platform.", "keywords": ["RasterLinkState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RasterLinkState", "file": "community-types/illustrator/raster-link-state.md", "summary": "Open when looking up RasterLinkState in Shared Adobe platform.", "keywords": ["RasterLinkState"]}
 ]}

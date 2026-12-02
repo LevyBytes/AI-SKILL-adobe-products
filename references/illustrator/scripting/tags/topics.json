@@ -5,6 +5,5 @@
   {"topic": "Tags.length", "file": "scripting/tags/length.md", "summary": "Open when looking up Tags.length in Illustrator.", "keywords": ["Tags.length"]},
   {"topic": "Tags.parent", "file": "scripting/tags/parent.md", "summary": "Open when looking up Tags.parent in Illustrator.", "keywords": ["Tags.parent"]},
   {"topic": "Tags.removeAll()", "file": "scripting/tags/remove-all.md", "summary": "Open when looking up Tags.removeAll() in Illustrator.", "keywords": ["Tags.removeAll()"]},
-  {"topic": "Tags.typename", "file": "scripting/tags/typename.md", "summary": "Open when looking up Tags.typename in Illustrator.", "keywords": ["Tags.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tags.typename", "file": "scripting/tags/typename.md", "summary": "Open when looking up Tags.typename in Illustrator.", "keywords": ["Tags.typename"]}
 ]}

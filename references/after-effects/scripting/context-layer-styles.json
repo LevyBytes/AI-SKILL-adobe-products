@@ -7,6 +7,5 @@
   {"topic": "Pattern references", "file": "scripting/pattern/reference-index.md", "summary": "Open when looking up Pattern in After Effects.", "keywords": ["Pattern references"]},
   {"topic": "Satin references", "file": "scripting/satin/reference-index.md", "summary": "Open when looking up Satin in After Effects.", "keywords": ["Satin references"]},
   {"topic": "Solid fill references", "file": "scripting/solid-fill/reference-index.md", "summary": "Open when looking up Solid fill in After Effects.", "keywords": ["Solid fill references"]},
-  {"topic": "Styles references", "file": "scripting/styles/reference-index.md", "summary": "Open when looking up Styles in After Effects.", "keywords": ["Styles references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Styles references", "file": "scripting/styles/reference-index.md", "summary": "Open when looking up Styles in After Effects.", "keywords": ["Styles references"]}
 ]}

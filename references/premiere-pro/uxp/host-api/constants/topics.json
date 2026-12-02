@@ -25,6 +25,5 @@
   {"topic": "TransitionPosition", "file": "uxp/host-api/constants/transition-position.md", "summary": "Open when looking up TransitionPosition in Premiere Pro.", "keywords": ["TransitionPosition"]},
   {"topic": "VideoDisplayFormatType", "file": "uxp/host-api/constants/video-display-format-type.md", "summary": "Open when looking up VideoDisplayFormatType in Premiere Pro.", "keywords": ["VideoDisplayFormatType"]},
   {"topic": "VideoFieldType", "file": "uxp/host-api/constants/video-field-type.md", "summary": "Open when looking up VideoFieldType in Premiere Pro.", "keywords": ["VideoFieldType"]},
-  {"topic": "VideoTrackEvent", "file": "uxp/host-api/constants/video-track-event.md", "summary": "Open when looking up VideoTrackEvent in Premiere Pro.", "keywords": ["VideoTrackEvent"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VideoTrackEvent", "file": "uxp/host-api/constants/video-track-event.md", "summary": "Open when looking up VideoTrackEvent in Premiere Pro.", "keywords": ["VideoTrackEvent"]}
 ]}

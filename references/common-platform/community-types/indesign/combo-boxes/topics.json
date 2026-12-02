@@ -7,6 +7,5 @@
   {"topic": "ComboBoxes.IndexSignature", "file": "community-types/indesign/combo-boxes/index-signature.md", "summary": "Open when looking up ComboBoxes.IndexSignature in Shared Adobe platform.", "keywords": ["ComboBoxes.IndexSignature"]},
   {"topic": "ComboBoxes.itemByRange", "file": "community-types/indesign/combo-boxes/item-by-range.md", "summary": "Open when looking up ComboBoxes.itemByRange in Shared Adobe platform.", "keywords": ["ComboBoxes.itemByRange"]},
   {"topic": "ComboBoxes.length", "file": "community-types/indesign/combo-boxes/length.md", "summary": "Open when looking up ComboBoxes.length in Shared Adobe platform.", "keywords": ["ComboBoxes.length"]},
-  {"topic": "ComboBoxes.toSource", "file": "community-types/indesign/combo-boxes/to-source.md", "summary": "Open when looking up ComboBoxes.toSource in Shared Adobe platform.", "keywords": ["ComboBoxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ComboBoxes.toSource", "file": "community-types/indesign/combo-boxes/to-source.md", "summary": "Open when looking up ComboBoxes.toSource in Shared Adobe platform.", "keywords": ["ComboBoxes.toSource"]}
 ]}

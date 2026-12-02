@@ -7,6 +7,5 @@
   {"topic": "CellStyleGroups.IndexSignature", "file": "community-types/indesign/cell-style-groups/index-signature.md", "summary": "Open when looking up CellStyleGroups.IndexSignature in Shared Adobe platform.", "keywords": ["CellStyleGroups.IndexSignature"]},
   {"topic": "CellStyleGroups.itemByRange", "file": "community-types/indesign/cell-style-groups/item-by-range.md", "summary": "Open when looking up CellStyleGroups.itemByRange in Shared Adobe platform.", "keywords": ["CellStyleGroups.itemByRange"]},
   {"topic": "CellStyleGroups.length", "file": "community-types/indesign/cell-style-groups/length.md", "summary": "Open when looking up CellStyleGroups.length in Shared Adobe platform.", "keywords": ["CellStyleGroups.length"]},
-  {"topic": "CellStyleGroups.toSource", "file": "community-types/indesign/cell-style-groups/to-source.md", "summary": "Open when looking up CellStyleGroups.toSource in Shared Adobe platform.", "keywords": ["CellStyleGroups.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CellStyleGroups.toSource", "file": "community-types/indesign/cell-style-groups/to-source.md", "summary": "Open when looking up CellStyleGroups.toSource in Shared Adobe platform.", "keywords": ["CellStyleGroups.toSource"]}
 ]}

@@ -22,6 +22,5 @@
   {"topic": "RenderQueueItem.status", "file": "scripting/render-queue-item/status.md", "summary": "Open when looking up RenderQueueItem.status in After Effects.", "keywords": ["RenderQueueItem.status"]},
   {"topic": "RenderQueueItem.templates", "file": "scripting/render-queue-item/templates.md", "summary": "Open when looking up RenderQueueItem.templates in After Effects.", "keywords": ["RenderQueueItem.templates"]},
   {"topic": "RenderQueueItem.timeSpanDuration", "file": "scripting/render-queue-item/time-span-duration.md", "summary": "Open when looking up RenderQueueItem.timeSpanDuration in After Effects.", "keywords": ["RenderQueueItem.timeSpanDuration"]},
-  {"topic": "RenderQueueItem.timeSpanStart", "file": "scripting/render-queue-item/time-span-start.md", "summary": "Open when looking up RenderQueueItem.timeSpanStart in After Effects.", "keywords": ["RenderQueueItem.timeSpanStart"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RenderQueueItem.timeSpanStart", "file": "scripting/render-queue-item/time-span-start.md", "summary": "Open when looking up RenderQueueItem.timeSpanStart in After Effects.", "keywords": ["RenderQueueItem.timeSpanStart"]}
 ]}

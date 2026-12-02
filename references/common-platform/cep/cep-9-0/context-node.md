@@ -14,6 +14,6 @@ Open when selecting an exact reference: [Topic catalog](context-node.json).
 - Open when looking up Node.js Support in Shared Adobe platform [Node.js Support](node-js-support.md).
 - Open when looking up NodeJS in Shared Adobe platform [NodeJS](node-js.md).
 - Open when looking up require path is absolute instead of relative in Shared Adobe platform [require path is absolute instead of relative](require-path-is-absolute-instead-of-relative.md).
-- Open when looking up Using Node.js APIs (since CEP 7.0) in Shared Adobe platform [Using Node.js APIs (since CEP 7.0)](using-node-js-apis-since-cep-7-0.md).
+- Open when looking up Using Node.js APIs (since CEP 7.0) in Shared Adobe platform [Using Node.js APIs (since CEP 7.0)](cep-7-0-using-node-js-apis.md).
 
 [Context index](reference-index.md)

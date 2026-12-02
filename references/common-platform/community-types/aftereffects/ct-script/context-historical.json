@@ -19,6 +19,5 @@
   {"topic": "CTScript.CT_PHOENICIAN_SCRIPT", "file": "community-types/aftereffects/ct-script/ctphoenicianscript.md", "summary": "Open when looking up CTScript.CT_PHOENICIAN_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_PHOENICIAN_SCRIPT"]},
   {"topic": "CTScript.CT_RUNIC_SCRIPT", "file": "community-types/aftereffects/ct-script/ctrunicscript.md", "summary": "Open when looking up CTScript.CT_RUNIC_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_RUNIC_SCRIPT"]},
   {"topic": "CTScript.CT_SUMAKKCUNEIFORM_SCRIPT", "file": "community-types/aftereffects/ct-script/ctsumakkcuneiformscript.md", "summary": "Open when looking up CTScript.CT_SUMAKKCUNEIFORM_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_SUMAKKCUNEIFORM_SCRIPT"]},
-  {"topic": "CTScript.CT_UGARITIC_SCRIPT", "file": "community-types/aftereffects/ct-script/ctugariticscript.md", "summary": "Open when looking up CTScript.CT_UGARITIC_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_UGARITIC_SCRIPT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CTScript.CT_UGARITIC_SCRIPT", "file": "community-types/aftereffects/ct-script/ctugariticscript.md", "summary": "Open when looking up CTScript.CT_UGARITIC_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_UGARITIC_SCRIPT"]}
 ]}

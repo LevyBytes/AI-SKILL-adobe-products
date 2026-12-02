@@ -15,6 +15,5 @@
   {"topic": "MeasurementUnits.PIXELS", "file": "community-types/indesign/measurement-units/pixels.md", "summary": "Open when looking up MeasurementUnits.PIXELS in Shared Adobe platform.", "keywords": ["MeasurementUnits.PIXELS"]},
   {"topic": "MeasurementUnits.POINTS", "file": "community-types/indesign/measurement-units/points.md", "summary": "Open when looking up MeasurementUnits.POINTS in Shared Adobe platform.", "keywords": ["MeasurementUnits.POINTS"]},
   {"topic": "MeasurementUnits.Q", "file": "community-types/indesign/measurement-units/q.md", "summary": "Open when looking up MeasurementUnits.Q in Shared Adobe platform.", "keywords": ["MeasurementUnits.Q"]},
-  {"topic": "MeasurementUnits.U", "file": "community-types/indesign/measurement-units/u.md", "summary": "Open when looking up MeasurementUnits.U in Shared Adobe platform.", "keywords": ["MeasurementUnits.U"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MeasurementUnits.U", "file": "community-types/indesign/measurement-units/u.md", "summary": "Open when looking up MeasurementUnits.U in Shared Adobe platform.", "keywords": ["MeasurementUnits.U"]}
 ]}

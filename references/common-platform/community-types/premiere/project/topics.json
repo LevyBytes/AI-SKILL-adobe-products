@@ -35,6 +35,5 @@
   {"topic": "Project.setGraphicsWhiteLuminance", "file": "community-types/premiere/project/set-graphics-white-luminance.md", "summary": "Open when looking up Project.setGraphicsWhiteLuminance in Shared Adobe platform.", "keywords": ["Project.setGraphicsWhiteLuminance"]},
   {"topic": "Project.setProjectPanelMetadata", "file": "community-types/premiere/project/set-project-panel-metadata.md", "summary": "Open when looking up Project.setProjectPanelMetadata in Shared Adobe platform.", "keywords": ["Project.setProjectPanelMetadata"]},
   {"topic": "Project.setTimeout", "file": "community-types/premiere/project/set-timeout.md", "summary": "Open when looking up Project.setTimeout in Shared Adobe platform.", "keywords": ["Project.setTimeout"]},
-  {"topic": "Project.unbind", "file": "community-types/premiere/project/unbind.md", "summary": "Open when looking up Project.unbind in Shared Adobe platform.", "keywords": ["Project.unbind"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Project.unbind", "file": "community-types/premiere/project/unbind.md", "summary": "Open when looking up Project.unbind in Shared Adobe platform.", "keywords": ["Project.unbind"]}
 ]}

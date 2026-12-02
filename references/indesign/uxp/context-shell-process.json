@@ -1,6 +1,5 @@
 {"schema_version": 1, "owner": "references/indesign", "topics": [
-  {"topic": "Launch process", "file": "uxp/launch-process.md", "summary": "Open when looking up Launch process in InDesign.", "keywords": ["Launch process"]},
-  {"topic": "Launch process references", "file": "uxp/launch-process/reference-index.md", "summary": "Open when looking up Launch process in InDesign.", "keywords": ["Launch process references"]},
-  {"topic": "Shell references", "file": "uxp/shell/reference-index.md", "summary": "Open when looking up Shell in InDesign.", "keywords": ["Shell references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Launch process", "file": "uxp/launch-process.md", "summary": "Open when looking up Launch process in InDesign: UXP core APIs include shell APIs for starting processes on the user's system.", "keywords": ["Launch process"]},
+  {"topic": "Launch process references", "file": "uxp/launch-process/reference-index.md", "summary": "Open when choosing among the 6 Launch process topics in InDesign, such as Additional notes, JavaScript and Launch a process.", "keywords": ["Launch process references"]},
+  {"topic": "Shell references", "file": "uxp/shell/reference-index.md", "summary": "Open when looking up Shell in InDesign.", "keywords": ["Shell references"]}
 ]}

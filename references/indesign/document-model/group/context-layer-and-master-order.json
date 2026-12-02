@@ -15,6 +15,5 @@
   {"topic": "sendBackward", "file": "document-model/group/send-backward.md", "summary": "Open when looking up sendBackward in InDesign.", "keywords": ["sendBackward"]},
   {"topic": "sendToBack", "file": "document-model/group/send-to-back.md", "summary": "Open when looking up sendToBack in InDesign.", "keywords": ["sendToBack"]},
   {"topic": "ungroup", "file": "document-model/group/ungroup.md", "summary": "Open when looking up ungroup in InDesign.", "keywords": ["ungroup"]},
-  {"topic": "visible", "file": "document-model/group/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "visible", "file": "document-model/group/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]}
 ]}

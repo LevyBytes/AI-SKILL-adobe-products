@@ -24,6 +24,5 @@
   {"topic": "setDimensionAttributeState", "file": "document-model/object-style/set-dimension-attribute-state.md", "summary": "Open when looking up setDimensionAttributeState in InDesign.", "keywords": ["setDimensionAttributeState"]},
   {"topic": "setPositionAttributeState", "file": "document-model/object-style/set-position-attribute-state.md", "summary": "Open when looking up setPositionAttributeState in InDesign.", "keywords": ["setPositionAttributeState"]},
   {"topic": "strokeEffectsEnablingSettings", "file": "document-model/object-style/stroke-effects-enabling-settings.md", "summary": "Open when looking up strokeEffectsEnablingSettings in InDesign.", "keywords": ["strokeEffectsEnablingSettings"]},
-  {"topic": "transformAttributeOptions", "file": "document-model/object-style/transform-attribute-options.md", "summary": "Open when looking up transformAttributeOptions in InDesign.", "keywords": ["transformAttributeOptions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "transformAttributeOptions", "file": "document-model/object-style/transform-attribute-options.md", "summary": "Open when looking up transformAttributeOptions in InDesign.", "keywords": ["transformAttributeOptions"]}
 ]}

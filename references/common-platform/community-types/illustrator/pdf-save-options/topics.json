@@ -55,6 +55,5 @@
   {"topic": "PDFSaveOptions.trapped", "file": "community-types/illustrator/pdf-save-options/trapped.md", "summary": "Open when looking up PDFSaveOptions.trapped in Shared Adobe platform.", "keywords": ["PDFSaveOptions.trapped"]},
   {"topic": "PDFSaveOptions.trimMarks", "file": "community-types/illustrator/pdf-save-options/trim-marks.md", "summary": "Open when looking up PDFSaveOptions.trimMarks in Shared Adobe platform.", "keywords": ["PDFSaveOptions.trimMarks"]},
   {"topic": "PDFSaveOptions.trimMarkWeight", "file": "community-types/illustrator/pdf-save-options/trim-mark-weight.md", "summary": "Open when looking up PDFSaveOptions.trimMarkWeight in Shared Adobe platform.", "keywords": ["PDFSaveOptions.trimMarkWeight"]},
-  {"topic": "PDFSaveOptions.viewAfterSaving", "file": "community-types/illustrator/pdf-save-options/view-after-saving.md", "summary": "Open when looking up PDFSaveOptions.viewAfterSaving in Shared Adobe platform.", "keywords": ["PDFSaveOptions.viewAfterSaving"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PDFSaveOptions.viewAfterSaving", "file": "community-types/illustrator/pdf-save-options/view-after-saving.md", "summary": "Open when looking up PDFSaveOptions.viewAfterSaving in Shared Adobe platform.", "keywords": ["PDFSaveOptions.viewAfterSaving"]}
 ]}

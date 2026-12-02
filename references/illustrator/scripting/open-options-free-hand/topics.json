@@ -3,6 +3,5 @@
   {"topic": "OpenOptionsFreeHand.importSinglePage", "file": "scripting/open-options-free-hand/import-single-page.md", "summary": "Open when looking up OpenOptionsFreeHand.importSinglePage in Illustrator.", "keywords": ["OpenOptionsFreeHand.importSinglePage"]},
   {"topic": "OpenOptionsFreeHand.pageToOpen", "file": "scripting/open-options-free-hand/page-to-open.md", "summary": "Open when looking up OpenOptionsFreeHand.pageToOpen in Illustrator.", "keywords": ["OpenOptionsFreeHand.pageToOpen"]},
   {"topic": "OpenOptionsFreeHand.parent", "file": "scripting/open-options-free-hand/parent.md", "summary": "Open when looking up OpenOptionsFreeHand.parent in Illustrator.", "keywords": ["OpenOptionsFreeHand.parent"]},
-  {"topic": "OpenOptionsFreeHand.typename", "file": "scripting/open-options-free-hand/typename.md", "summary": "Open when looking up OpenOptionsFreeHand.typename in Illustrator.", "keywords": ["OpenOptionsFreeHand.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "OpenOptionsFreeHand.typename", "file": "scripting/open-options-free-hand/typename.md", "summary": "Open when looking up OpenOptionsFreeHand.typename in Illustrator.", "keywords": ["OpenOptionsFreeHand.typename"]}
 ]}

@@ -11,6 +11,5 @@
   {"topic": "PDFPrintAllowedEnum", "file": "community-types/illustrator/pdf-print-allowed-enum.md", "summary": "Open when looking up PDFPrintAllowedEnum in Shared Adobe platform.", "keywords": ["PDFPrintAllowedEnum"]},
   {"topic": "PDFSaveOptions references", "file": "community-types/illustrator/pdf-save-options/reference-index.md", "summary": "Open when looking up PDFSaveOptions in Shared Adobe platform.", "keywords": ["PDFSaveOptions references"]},
   {"topic": "PDFTrimMarkWeight", "file": "community-types/illustrator/pdf-trim-mark-weight.md", "summary": "Open when looking up PDFTrimMarkWeight in Shared Adobe platform.", "keywords": ["PDFTrimMarkWeight"]},
-  {"topic": "PDFXStandard", "file": "community-types/illustrator/pdfx-standard.md", "summary": "Open when looking up PDFXStandard in Shared Adobe platform.", "keywords": ["PDFXStandard"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PDFXStandard", "file": "community-types/illustrator/pdfx-standard.md", "summary": "Open when looking up PDFXStandard in Shared Adobe platform.", "keywords": ["PDFXStandard"]}
 ]}

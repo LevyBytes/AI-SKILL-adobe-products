@@ -7,6 +7,5 @@
   {"topic": "Reply.properties", "file": "community-types/indesign/reply/properties.md", "summary": "Open when looking up Reply.properties in Shared Adobe platform.", "keywords": ["Reply.properties"]},
   {"topic": "Reply.replyContent", "file": "community-types/indesign/reply/reply-content.md", "summary": "Open when looking up Reply.replyContent in Shared Adobe platform.", "keywords": ["Reply.replyContent"]},
   {"topic": "Reply.replyDate", "file": "community-types/indesign/reply/reply-date.md", "summary": "Open when looking up Reply.replyDate in Shared Adobe platform.", "keywords": ["Reply.replyDate"]},
-  {"topic": "Reply.replyReviewer", "file": "community-types/indesign/reply/reply-reviewer.md", "summary": "Open when looking up Reply.replyReviewer in Shared Adobe platform.", "keywords": ["Reply.replyReviewer"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Reply.replyReviewer", "file": "community-types/indesign/reply/reply-reviewer.md", "summary": "Open when looking up Reply.replyReviewer in Shared Adobe platform.", "keywords": ["Reply.replyReviewer"]}
 ]}

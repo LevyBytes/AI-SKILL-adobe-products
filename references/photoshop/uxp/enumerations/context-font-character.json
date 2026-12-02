@@ -6,6 +6,5 @@
   {"topic": "FontSize", "file": "uxp/enumerations/font-size.md", "summary": "Open when looking up FontSize in Photoshop.", "keywords": ["FontSize"]},
   {"topic": "StrikeThrough", "file": "uxp/enumerations/strike-through.md", "summary": "Open when looking up StrikeThrough in Photoshop.", "keywords": ["StrikeThrough"]},
   {"topic": "TextCase", "file": "uxp/enumerations/text-case.md", "summary": "Open when looking up TextCase in Photoshop.", "keywords": ["TextCase"]},
-  {"topic": "Underline", "file": "uxp/enumerations/underline.md", "summary": "Open when looking up Underline in Photoshop.", "keywords": ["Underline"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Underline", "file": "uxp/enumerations/underline.md", "summary": "Open when looking up Underline in Photoshop.", "keywords": ["Underline"]}
 ]}

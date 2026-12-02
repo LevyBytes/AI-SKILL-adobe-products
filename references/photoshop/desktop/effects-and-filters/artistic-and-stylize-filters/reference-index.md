@@ -2,25 +2,25 @@
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Distort specific image areas with Puppet Warp in Photoshop. [Distort specific image areas with Puppet Warp](distort-specific-image-areas-with-puppet-warp.md).
-- Open when looking up Enhance images with generative AI filters in Photoshop. [Enhance images with generative AI filters](enhance-images-with-generative-ai-filters.md).
-- Open when looking up Enhance images with generative AI filters in Photoshop. [Enhance images with generative AI filters references](enhance-images-with-generative-ai-filters/reference-index.md).
+- Open when looking up Enhance images with generative AI filters in Photoshop: Use Adobe Photoshop with Topaz Labs generative AI filters to sharpen images and reduce noise with precise control. [Enhance images with generative AI filters](enhance-images-with-generative-ai-filters.md).
+- Open when choosing among the Enhance images with generative AI filters topics in Photoshop: AI Denoise and AI Sharpen. [Enhance images with generative AI filters references](enhance-images-with-generative-ai-filters/reference-index.md).
 - Open when looking up Freeze or thaw areas in Photoshop. [Freeze or thaw areas](freeze-or-thaw-areas.md).
 - Open when looking up Get precise distortions with Split Warp in Photoshop. [Get precise distortions with Split Warp](get-precise-distortions-with-split-warp.md).
-- Open when looking up Overview of distortion tools in Photoshop. [Overview of distortion tools](overview-of-distortion-tools.md).
-- Open when looking up Overview of distortion tools in Photoshop. [Overview of distortion tools references](overview-of-distortion-tools/reference-index.md).
-- Open when looking up Overview of Liquify filter in Photoshop. [Overview of Liquify filter](overview-of-liquify-filter.md).
-- Open when looking up Overview of Liquify filter in Photoshop. [Overview of Liquify filter references](overview-of-liquify-filter/reference-index.md).
+- Open when looking up Overview of distortion tools in Photoshop: Adobe Photoshop distortion tools can reshape, stretch, and reposition image regions for creative changes or corrective edits. [Overview of distortion tools](overview-of-distortion-tools.md).
+- Open when choosing among the 4 Overview of distortion tools topics in Photoshop, such as Correction-focused distortion tools, Creative distortion tools and Lens distortion types. [Overview of distortion tools references](overview-of-distortion-tools/reference-index.md).
+- Open when looking up Overview of Liquify filter in Photoshop: The Liquify filter in Adobe Photoshop reshapes images for retouching work and creative effects. [Overview of Liquify filter](overview-of-liquify-filter.md).
+- Open when choosing among the Overview of Liquify filter topics in Photoshop: Key features and What is the Liquify filter?. [Overview of Liquify filter references](overview-of-liquify-filter/reference-index.md).
 - Open when looking up Reconstruct distortions in Photoshop. [Reconstruct distortions](reconstruct-distortions.md).
-- Open when looking up Replace the sky in images in Photoshop. [Replace the sky in images](replace-the-sky-in-images.md).
-- Open when looking up Replace the sky in images in Photoshop. [Replace the sky in images references](replace-the-sky-in-images/reference-index.md).
-- Open when looking up Reshape and distort images with Transform Warp in Photoshop. [Reshape and distort images with Transform Warp](reshape-and-distort-images-with-transform-warp.md).
-- Open when looking up Reshape and distort images with Transform Warp in Photoshop. [Reshape and distort images with Transform Warp references](transform-warp/reference-index.md).
-- Open when looking up Select and manage sky presets in Photoshop. [Select and manage sky presets](select-and-manage-sky-presets.md).
-- Open when looking up Select and manage sky presets in Photoshop. [Select and manage sky presets references](select-and-manage-sky-presets/reference-index.md).
-- Open when looking up Use Liquify to distort an image in Photoshop. [Use Liquify to distort an image](use-liquify-to-distort-an-image.md).
-- Open when looking up Use Liquify to distort an image in Photoshop. [Use Liquify to distort an image references](use-liquify-to-distort-an-image/reference-index.md).
+- Open when looking up Replace the sky in images in Photoshop: Use Sky Replacement in Adobe Photoshop to swap skies and refine their appearance. [Replace the sky in images](replace-the-sky-in-images.md).
+- Open when choosing among the Replace the sky in images topics in Photoshop: Improve edge quaity in sky replacement and Replace a sky in your image. [Replace the sky in images references](replace-the-sky-in-images/reference-index.md).
+- Open when looking up Reshape and distort images with Transform Warp in Photoshop: Adobe Photoshop can reshape and refine images with flexible mesh grids, control points, and adjustable warp options for precise transformation work. [Reshape and distort images with Transform Warp](reshape-and-distort-images-with-transform-warp.md).
+- Open when choosing among the Reshape and distort images with Transform Warp topics in Photoshop: Customize warp guide display options, Edit and adjust the warp and Work with warp control points. [Reshape and distort images with Transform Warp references](transform-warp/reference-index.md).
+- Open when looking up Select and manage sky presets in Photoshop: Manage, import, and download skies in Adobe Photoshop. [Select and manage sky presets](select-and-manage-sky-presets.md).
+- Open when choosing among the Select and manage sky presets topics in Photoshop: Import downloaded skies. [Select and manage sky presets references](select-and-manage-sky-presets/reference-index.md).
+- Open when looking up Use Liquify to distort an image in Photoshop: Use the Liquify filter in Adobe Photoshop to reshape imagery for either stylized distortion work or careful retouching adjustments. [Use Liquify to distort an image](use-liquify-to-distort-an-image.md).
+- Open when choosing among the Use Liquify to distort an image topics in Photoshop: Apply distortions with the Liquify filter. [Use Liquify to distort an image references](use-liquify-to-distort-an-image/reference-index.md).
 - Open when looking up Warp a Layer with Cylindrical Transform in Photoshop. [Warp a Layer with Cylindrical Transform](warp-a-layer-with-cylindrical-transform.md).
-- Open when looking up Work with backdrops in Photoshop. [Work with backdrops](work-with-backdrops.md).
-- Open when looking up Work with backdrops in Photoshop. [Work with backdrops references](work-with-backdrops/reference-index.md).
-- Open when looking up Work with meshes in Photoshop. [Work with meshes](work-with-meshes.md).
-- Open when looking up Work with meshes in Photoshop. [Work with meshes references](work-with-meshes/reference-index.md).
+- Open when looking up Work with backdrops in Photoshop: In Adobe Photoshop, backdrops in the Liquify filter let distortions be compared against the original image or against other layers. [Work with backdrops](work-with-backdrops.md).
+- Open when choosing among the Work with backdrops topics in Photoshop: Backdrop options in Liquify, Tips for working with backdrops and What are backdrops?. [Work with backdrops references](work-with-backdrops/reference-index.md).
+- Open when looking up Work with meshes in Photoshop: In Adobe Photoshop, meshes give distortion tools a flexible grid for accurately reshaping chosen image regions while preserving other areas. [Work with meshes](work-with-meshes.md).
+- Open when choosing among the Work with meshes topics in Photoshop: Benefits of using meshes, Mesh options in Liquify and What are meshes in Photoshop?. [Work with meshes references](work-with-meshes/reference-index.md).

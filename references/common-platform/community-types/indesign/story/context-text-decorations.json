@@ -18,6 +18,5 @@
   {"topic": "Story.underlineOverprint", "file": "community-types/indesign/story/underline-overprint.md", "summary": "Open when looking up Story.underlineOverprint in Shared Adobe platform.", "keywords": ["Story.underlineOverprint"]},
   {"topic": "Story.underlineTint", "file": "community-types/indesign/story/underline-tint.md", "summary": "Open when looking up Story.underlineTint in Shared Adobe platform.", "keywords": ["Story.underlineTint"]},
   {"topic": "Story.underlineType", "file": "community-types/indesign/story/underline-type.md", "summary": "Open when looking up Story.underlineType in Shared Adobe platform.", "keywords": ["Story.underlineType"]},
-  {"topic": "Story.underlineWeight", "file": "community-types/indesign/story/underline-weight.md", "summary": "Open when looking up Story.underlineWeight in Shared Adobe platform.", "keywords": ["Story.underlineWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.underlineWeight", "file": "community-types/indesign/story/underline-weight.md", "summary": "Open when looking up Story.underlineWeight in Shared Adobe platform.", "keywords": ["Story.underlineWeight"]}
 ]}

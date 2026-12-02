@@ -1,24 +1,24 @@
 # Media Encoder - Encoding quick start and basics
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About video and audio encoding and compression in Media Encoder. [About video and audio encoding and compression](about-video-and-audio-encoding-and-compression.md).
-- Open when looking up About video and audio encoding and compression in Media Encoder. [About video and audio encoding and compression references](about-video-and-audio-encoding-and-compression/reference-index.md).
+- Open when looking up About video and audio encoding and compression in Media Encoder: Converting video and audio into a digital format requires a tradeoff among quality, file size, and bitrate. [About video and audio encoding and compression](about-video-and-audio-encoding-and-compression.md).
+- Open when choosing among the 8 About video and audio encoding and compression topics in Media Encoder, such as Bitrate, Frame rate and High-definition (HD) video. [About video and audio encoding and compression references](about-video-and-audio-encoding-and-compression/reference-index.md).
 - Open when looking up Compression tips in Media Encoder. [Compression tips](compression-tips.md).
-- Open when looking up Default keyboard shortcuts in Media Encoder. [Default keyboard shortcuts](default-keyboard-shortcuts.md).
-- Open when looking up Default keyboard shortcuts in Media Encoder. [Default keyboard shortcuts references](default-keyboard-shortcuts/reference-index.md).
-- Open when looking up File formats supported for import with Media Encoder in Media Encoder. [File formats supported for import with Media Encoder](file-formats-supported-for-import-with-media-encoder.md).
-- Open when looking up File formats supported for import with Media Encoder in Media Encoder. [File formats supported for import with Media Encoder references](file-formats-supported-for-import-with-media-encoder/reference-index.md).
-- Open when looking up Files supported for export with Media Encoder in Media Encoder. [Files supported for export with Media Encoder](files-supported-for-export-with-media-encoder.md).
-- Open when looking up Files supported for export with Media Encoder in Media Encoder. [Files supported for export with Media Encoder references](files-supported-for-export-with-media-encoder/reference-index.md).
+- Open when looking up Default keyboard shortcuts in Media Encoder: This article provides the complete keyboard shortcut list for Adobe Media Encoder. [Default keyboard shortcuts](default-keyboard-shortcuts.md).
+- Open when choosing among the 8 Default keyboard shortcuts topics in Media Encoder, such as Application shortcuts, Customize keyboard shortcuts and Export Settings dialog. [Default keyboard shortcuts references](default-keyboard-shortcuts/reference-index.md).
+- Open when looking up File formats supported for import with Media Encoder in Media Encoder: Review which video, animation, and image file formats Adobe Media Encoder can import. [File formats supported for import with Media Encoder](file-formats-supported-for-import-with-media-encoder.md).
+- Open when choosing among the 5 File formats supported for import with Media Encoder topics in Media Encoder, such as Audio formats, Closed captioning formats and Project file formats. [File formats supported for import with Media Encoder references](file-formats-supported-for-import-with-media-encoder/reference-index.md).
+- Open when looking up Files supported for export with Media Encoder in Media Encoder: This reference identifies the file formats Adobe Media Encoder can export, including outputs for video, animation, and audio. [Files supported for export with Media Encoder](files-supported-for-export-with-media-encoder.md).
+- Open when choosing among the 19 Files supported for export with Media Encoder topics in Media Encoder, such as Apple ProRes MXF OP1a, AS-10 and AS-11. [Files supported for export with Media Encoder references](files-supported-for-export-with-media-encoder/reference-index.md).
 - Open when looking up How to export media from Team Projects using Adobe Media Encoder in Media Encoder. [How to export media from Team Projects using Adobe Media Encoder](team-projects-media-export.md).
 - Open when looking up Managing third-party audio plug-ins in Media Encoder. [Managing third-party audio plug-ins](managing-third-party-audio-plug-ins.md).
-- Open when looking up Media intelligence in Media Encoder in Media Encoder. [Media intelligence in Media Encoder](media-intelligence-in-media-encoder.md).
-- Open when looking up Media intelligence in Media Encoder in Media Encoder. [Media intelligence in Media Encoder references](media-intelligence-in-media-encoder/reference-index.md).
+- Open when looking up Media intelligence in Media Encoder in Media Encoder: Analyze videos with AI-powered media intelligence in Media Encoder, preparing them for immediate search in Premiere after import. [Media intelligence in Media Encoder](media-intelligence-in-media-encoder.md).
+- Open when choosing among the Media intelligence in Media Encoder topics in Media Encoder: Create sidecar files for all media automatically and Manually add visual analysis jobs to the queue. [Media intelligence in Media Encoder references](media-intelligence-in-media-encoder/reference-index.md).
 - Open when looking up Reset preferences and settings in Media Encoder. [Reset preferences and settings](reset-preferences-and-settings.md).
-- Open when looking up Set preferences in Media Encoder. [Set preferences](set-preferences.md).
-- Open when looking up Set preferences in Media Encoder. [Set preferences references](set-preferences/reference-index.md).
-- Open when looking up Source Settings in Media Encoder. [Source Settings](source-settings.md).
-- Open when looking up Source Settings in Media Encoder. [Source Settings references](source-settings/reference-index.md).
-- Open when looking up Using the Preset Browser in Media Encoder. [Using the Preset Browser](using-the-preset-browser.md).
-- Open when looking up Using the Preset Browser in Media Encoder. [Using the Preset Browser references](using-the-preset-browser/reference-index.md).
+- Open when looking up Set preferences in Media Encoder: Configure Adobe Media Encoder preferences for appearance, media handling, hardware behavior, and related settings. [Set preferences](set-preferences.md).
+- Open when choosing among the 8 Set preferences topics in Media Encoder, such as Appearance, Audio Hardware and Color. [Set preferences references](set-preferences/reference-index.md).
+- Open when looking up Source Settings in Media Encoder: In Adobe Media Encoder, Source Settings are used to improve and adjust footage color and quality for ARRIRAW (.mxf) and RED (.R3D) clips. [Source Settings](source-settings.md).
+- Open when choosing among the Source Settings topics in Media Encoder: MXF/ARRIRAW Source Settings and RED R3D Source Settings. [Source Settings references](source-settings/reference-index.md).
+- Open when looking up Using the Preset Browser in Media Encoder: The Preset Browser offers Adobe Media Encoder options that make preset workflows more efficient. [Using the Preset Browser](using-the-preset-browser.md).
+- Open when choosing among the 18 Using the Preset Browser topics in Media Encoder, such as Adding Metadata to Files During Ingest and Adding Visual Analysis to an Ingest Preset. [Using the Preset Browser references](using-the-preset-browser/reference-index.md).
 - Open when looking up Working with log files in Media Encoder. [Working with log files references](working-with-log-files/reference-index.md).

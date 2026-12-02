@@ -7,6 +7,5 @@
   {"topic": "nestedLineStyles", "file": "document-model/story/nested-line-styles.md", "summary": "Open when looking up nestedLineStyles in InDesign.", "keywords": ["nestedLineStyles"]},
   {"topic": "nestedStyles", "file": "document-model/story/nested-styles.md", "summary": "Open when looking up nestedStyles in InDesign.", "keywords": ["nestedStyles"]},
   {"topic": "paraStyleMappings", "file": "document-model/story/para-style-mappings.md", "summary": "Open when looking up paraStyleMappings in InDesign.", "keywords": ["paraStyleMappings"]},
-  {"topic": "styleOverridden", "file": "document-model/story/style-overridden.md", "summary": "Open when looking up styleOverridden in InDesign.", "keywords": ["styleOverridden"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "styleOverridden", "file": "document-model/story/style-overridden.md", "summary": "Open when looking up styleOverridden in InDesign.", "keywords": ["styleOverridden"]}
 ]}

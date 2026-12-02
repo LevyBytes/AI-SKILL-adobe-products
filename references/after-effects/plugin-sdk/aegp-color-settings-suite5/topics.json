@@ -12,6 +12,5 @@
   {"topic": "AEGP_IsOCIOColorManagementUsed", "file": "plugin-sdk/aegp-color-settings-suite5/aegp-is-ocio-color-management-used.md", "summary": "Open when looking up AEGP_IsOCIOColorManagementUsed in After Effects.", "keywords": ["AEGP_IsOCIOColorManagementUsed"]},
   {"topic": "AEGP_IsRGBColorProfile", "file": "plugin-sdk/aegp-color-settings-suite5/aegp-is-rgb-color-profile.md", "summary": "Open when looking up AEGP_IsRGBColorProfile in After Effects.", "keywords": ["AEGP_IsRGBColorProfile"]},
   {"topic": "AEGP_SetWorkingColorSpace", "file": "plugin-sdk/aegp-color-settings-suite5/aegp-set-working-color-space.md", "summary": "Open when looking up AEGP_SetWorkingColorSpace in After Effects.", "keywords": ["AEGP_SetWorkingColorSpace"]},
-  {"topic": "AEGP_XformWorkingToViewColorSpace", "file": "plugin-sdk/aegp-color-settings-suite5/aegp-xform-working-to-view-color-space.md", "summary": "Open when looking up AEGP_XformWorkingToViewColorSpace in After Effects.", "keywords": ["AEGP_XformWorkingToViewColorSpace"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_XformWorkingToViewColorSpace", "file": "plugin-sdk/aegp-color-settings-suite5/aegp-xform-working-to-view-color-space.md", "summary": "Open when looking up AEGP_XformWorkingToViewColorSpace in After Effects.", "keywords": ["AEGP_XformWorkingToViewColorSpace"]}
 ]}

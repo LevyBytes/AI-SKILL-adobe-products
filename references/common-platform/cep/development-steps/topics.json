@@ -6,6 +6,5 @@
   {"topic": "5. Write Your ExtendScript Code", "file": "cep/development-steps/write-your-extend-script-code.md", "summary": "Open when looking up 5. Write Your ExtendScript Code in Shared Adobe platform.", "keywords": ["5. Write Your ExtendScript Code"]},
   {"topic": "6. Launch your extension in the host app", "file": "cep/development-steps/launch-your-extension-in-the-host-app.md", "summary": "Open when looking up 6. Launch your extension in the host app in Shared Adobe platform.", "keywords": ["6. Launch your extension in the host app"]},
   {"topic": "Create HTML Markup", "file": "cep/development-steps/create-html-markup.md", "summary": "Open when looking up Create HTML Markup in Shared Adobe platform.", "keywords": ["Create HTML Markup"]},
-  {"topic": "Write Your JavaScript Code", "file": "cep/development-steps/write-your-java-script-code.md", "summary": "Open when looking up Write Your JavaScript Code in Shared Adobe platform.", "keywords": ["Write Your JavaScript Code"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Write Your JavaScript Code", "file": "cep/development-steps/write-your-java-script-code.md", "summary": "Open when looking up Write Your JavaScript Code in Shared Adobe platform.", "keywords": ["Write Your JavaScript Code"]}
 ]}

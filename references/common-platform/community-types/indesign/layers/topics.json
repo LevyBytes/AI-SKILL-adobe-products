@@ -7,6 +7,5 @@
   {"topic": "Layers.IndexSignature", "file": "community-types/indesign/layers/index-signature.md", "summary": "Open when looking up Layers.IndexSignature in Shared Adobe platform.", "keywords": ["Layers.IndexSignature"]},
   {"topic": "Layers.itemByRange", "file": "community-types/indesign/layers/item-by-range.md", "summary": "Open when looking up Layers.itemByRange in Shared Adobe platform.", "keywords": ["Layers.itemByRange"]},
   {"topic": "Layers.length", "file": "community-types/indesign/layers/length.md", "summary": "Open when looking up Layers.length in Shared Adobe platform.", "keywords": ["Layers.length"]},
-  {"topic": "Layers.toSource", "file": "community-types/indesign/layers/to-source.md", "summary": "Open when looking up Layers.toSource in Shared Adobe platform.", "keywords": ["Layers.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Layers.toSource", "file": "community-types/indesign/layers/to-source.md", "summary": "Open when looking up Layers.toSource in Shared Adobe platform.", "keywords": ["Layers.toSource"]}
 ]}

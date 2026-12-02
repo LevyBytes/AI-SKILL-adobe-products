@@ -44,6 +44,5 @@
   {"topic": "ComboBox.submitFormBehaviors", "file": "community-types/indesign/combo-box/submit-form-behaviors.md", "summary": "Open when looking up ComboBox.submitFormBehaviors in Shared Adobe platform.", "keywords": ["ComboBox.submitFormBehaviors"]},
   {"topic": "ComboBox.textFrames", "file": "community-types/indesign/combo-box/text-frames.md", "summary": "Open when looking up ComboBox.textFrames in Shared Adobe platform.", "keywords": ["ComboBox.textFrames"]},
   {"topic": "ComboBox.viewZoomBehaviors", "file": "community-types/indesign/combo-box/view-zoom-behaviors.md", "summary": "Open when looking up ComboBox.viewZoomBehaviors in Shared Adobe platform.", "keywords": ["ComboBox.viewZoomBehaviors"]},
-  {"topic": "ComboBox.wmfs", "file": "community-types/indesign/combo-box/wmfs.md", "summary": "Open when looking up ComboBox.wmfs in Shared Adobe platform.", "keywords": ["ComboBox.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ComboBox.wmfs", "file": "community-types/indesign/combo-box/wmfs.md", "summary": "Open when looking up ComboBox.wmfs in Shared Adobe platform.", "keywords": ["ComboBox.wmfs"]}
 ]}

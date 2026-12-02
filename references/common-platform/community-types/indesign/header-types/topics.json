@@ -26,6 +26,5 @@
   {"topic": "HeaderTypes.SLOVENIAN", "file": "community-types/indesign/header-types/slovenian.md", "summary": "Open when looking up HeaderTypes.SLOVENIAN in Shared Adobe platform.", "keywords": ["HeaderTypes.SLOVENIAN"]},
   {"topic": "HeaderTypes.SPANISH", "file": "community-types/indesign/header-types/spanish.md", "summary": "Open when looking up HeaderTypes.SPANISH in Shared Adobe platform.", "keywords": ["HeaderTypes.SPANISH"]},
   {"topic": "HeaderTypes.TURKISH", "file": "community-types/indesign/header-types/turkish.md", "summary": "Open when looking up HeaderTypes.TURKISH in Shared Adobe platform.", "keywords": ["HeaderTypes.TURKISH"]},
-  {"topic": "HeaderTypes.UKRAINIAN", "file": "community-types/indesign/header-types/ukrainian.md", "summary": "Open when looking up HeaderTypes.UKRAINIAN in Shared Adobe platform.", "keywords": ["HeaderTypes.UKRAINIAN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "HeaderTypes.UKRAINIAN", "file": "community-types/indesign/header-types/ukrainian.md", "summary": "Open when looking up HeaderTypes.UKRAINIAN in Shared Adobe platform.", "keywords": ["HeaderTypes.UKRAINIAN"]}
 ]}

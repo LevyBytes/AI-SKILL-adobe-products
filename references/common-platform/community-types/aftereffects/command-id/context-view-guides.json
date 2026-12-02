@@ -9,6 +9,5 @@
   {"topic": "_CommandID.SnapToGuides", "file": "community-types/aftereffects/command-id/snap-to-guides.md", "summary": "Open when looking up _CommandID.SnapToGuides in Shared Adobe platform.", "keywords": ["_CommandID.SnapToGuides"]},
   {"topic": "_CommandID.UseDisplayColorManagement", "file": "community-types/aftereffects/command-id/use-display-color-management.md", "summary": "Open when looking up _CommandID.UseDisplayColorManagement in Shared Adobe platform.", "keywords": ["_CommandID.UseDisplayColorManagement"]},
   {"topic": "_CommandID.ZoomIn", "file": "community-types/aftereffects/command-id/zoom-in.md", "summary": "Open when looking up _CommandID.ZoomIn in Shared Adobe platform.", "keywords": ["_CommandID.ZoomIn"]},
-  {"topic": "_CommandID.ZoomOut", "file": "community-types/aftereffects/command-id/zoom-out.md", "summary": "Open when looking up _CommandID.ZoomOut in Shared Adobe platform.", "keywords": ["_CommandID.ZoomOut"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.ZoomOut", "file": "community-types/aftereffects/command-id/zoom-out.md", "summary": "Open when looking up _CommandID.ZoomOut in Shared Adobe platform.", "keywords": ["_CommandID.ZoomOut"]}
 ]}

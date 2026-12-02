@@ -29,6 +29,5 @@
   {"topic": "Photoshop text composition", "file": "uxp/context-photoshop-text.md", "summary": "Open when working with photoshop text composition in Photoshop - UXP plugins and APIs.", "keywords": ["Photoshop text composition"]},
   {"topic": "Photoshop display and compute devices", "file": "uxp/context-photoshop-hardware.md", "summary": "Open when working with photoshop display and compute devices in Photoshop - UXP plugins and APIs.", "keywords": ["Photoshop display and compute devices"]},
   {"topic": "Photoshop generative processing", "file": "uxp/context-photoshop-generation.md", "summary": "Open when working with photoshop generative processing in Photoshop - UXP plugins and APIs.", "keywords": ["Photoshop generative processing"]},
-  {"topic": "Developer community", "file": "uxp/context-community.md", "summary": "Open when working with developer community in Photoshop - UXP plugins and APIs.", "keywords": ["Developer community"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Developer community", "file": "uxp/context-community.md", "summary": "Open when working with developer community in Photoshop - UXP plugins and APIs.", "keywords": ["Developer community"]}
 ]}

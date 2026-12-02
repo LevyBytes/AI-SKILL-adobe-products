@@ -7,6 +7,5 @@
   {"topic": "OpenFileBehaviors.IndexSignature", "file": "community-types/indesign/open-file-behaviors/index-signature.md", "summary": "Open when looking up OpenFileBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["OpenFileBehaviors.IndexSignature"]},
   {"topic": "OpenFileBehaviors.itemByRange", "file": "community-types/indesign/open-file-behaviors/item-by-range.md", "summary": "Open when looking up OpenFileBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["OpenFileBehaviors.itemByRange"]},
   {"topic": "OpenFileBehaviors.length", "file": "community-types/indesign/open-file-behaviors/length.md", "summary": "Open when looking up OpenFileBehaviors.length in Shared Adobe platform.", "keywords": ["OpenFileBehaviors.length"]},
-  {"topic": "OpenFileBehaviors.toSource", "file": "community-types/indesign/open-file-behaviors/to-source.md", "summary": "Open when looking up OpenFileBehaviors.toSource in Shared Adobe platform.", "keywords": ["OpenFileBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "OpenFileBehaviors.toSource", "file": "community-types/indesign/open-file-behaviors/to-source.md", "summary": "Open when looking up OpenFileBehaviors.toSource in Shared Adobe platform.", "keywords": ["OpenFileBehaviors.toSource"]}
 ]}

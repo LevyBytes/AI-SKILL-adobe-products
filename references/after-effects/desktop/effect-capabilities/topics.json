@@ -20,6 +20,5 @@
   {"topic": "Text effect capabilities", "file": "desktop/effect-capabilities/text.md", "summary": "Open when looking up Text effect capabilities in After Effects.", "keywords": ["Text effect capabilities"]},
   {"topic": "Time effect capabilities", "file": "desktop/effect-capabilities/time.md", "summary": "Open when looking up Time effect capabilities in After Effects.", "keywords": ["Time effect capabilities"]},
   {"topic": "Transition effect capabilities", "file": "desktop/effect-capabilities/transition.md", "summary": "Open when looking up Transition effect capabilities in After Effects.", "keywords": ["Transition effect capabilities"]},
-  {"topic": "Utility effect capabilities", "file": "desktop/effect-capabilities/utility.md", "summary": "Open when looking up Utility effect capabilities in After Effects.", "keywords": ["Utility effect capabilities"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Utility effect capabilities", "file": "desktop/effect-capabilities/utility.md", "summary": "Open when looking up Utility effect capabilities in After Effects.", "keywords": ["Utility effect capabilities"]}
 ]}

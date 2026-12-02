@@ -21,6 +21,5 @@
   {"topic": "AEGP_IsStreamTimevarying", "file": "plugin-sdk/aegp-stream-suite5/aegp-is-stream-timevarying.md", "summary": "Open when looking up AEGP_IsStreamTimevarying in After Effects.", "keywords": ["AEGP_IsStreamTimevarying"]},
   {"topic": "AEGP_SetExpression", "file": "plugin-sdk/aegp-stream-suite5/aegp-set-expression.md", "summary": "Open when looking up AEGP_SetExpression in After Effects.", "keywords": ["AEGP_SetExpression"]},
   {"topic": "AEGP_SetExpressionState", "file": "plugin-sdk/aegp-stream-suite5/aegp-set-expression-state.md", "summary": "Open when looking up AEGP_SetExpressionState in After Effects.", "keywords": ["AEGP_SetExpressionState"]},
-  {"topic": "AEGP_SetStreamValue", "file": "plugin-sdk/aegp-stream-suite5/aegp-set-stream-value.md", "summary": "Open when looking up AEGP_SetStreamValue in After Effects.", "keywords": ["AEGP_SetStreamValue"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetStreamValue", "file": "plugin-sdk/aegp-stream-suite5/aegp-set-stream-value.md", "summary": "Open when looking up AEGP_SetStreamValue in After Effects.", "keywords": ["AEGP_SetStreamValue"]}
 ]}

@@ -15,6 +15,5 @@
   {"topic": "Layers, stacking and master overrides", "file": "community-types/indesign/table/context-layer-and-master-order.md", "summary": "Open when checking layers, stacking and master overrides in Shared Adobe platform - Table.", "keywords": ["Layers, stacking and master overrides"]},
   {"topic": "Paths and shape operations", "file": "community-types/indesign/table/context-paths-and-shapes.md", "summary": "Open when checking paths and shape operations in Shared Adobe platform - Table.", "keywords": ["Paths and shape operations"]},
   {"topic": "Accessibility, tagging and XML", "file": "community-types/indesign/table/context-accessibility-and-markup.md", "summary": "Open when checking accessibility, tagging and xml in Shared Adobe platform - Table.", "keywords": ["Accessibility, tagging and XML"]},
-  {"topic": "Events and listeners", "file": "community-types/indesign/table/context-event-delivery.md", "summary": "Open when checking events and listeners in Shared Adobe platform - Table.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "community-types/indesign/table/context-event-delivery.md", "summary": "Open when checking events and listeners in Shared Adobe platform - Table.", "keywords": ["Events and listeners"]}
 ]}

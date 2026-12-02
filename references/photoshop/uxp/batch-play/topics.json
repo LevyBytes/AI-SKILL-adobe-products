@@ -13,6 +13,5 @@
   {"topic": "Reading multiple active-layer properties", "file": "uxp/batch-play/multi-get.md", "summary": "Open when looking up Reading multiple active-layer properties in Photoshop.", "keywords": ["Reading multiple active-layer properties"]},
   {"topic": "Reading properties from a layer range", "file": "uxp/batch-play/multi-get-layer-range.md", "summary": "Open when looking up Reading properties from a layer range in Photoshop.", "keywords": ["Reading properties from a layer range"]},
   {"topic": "Result value", "file": "uxp/batch-play/result-value.md", "summary": "Open when looking up Result value in Photoshop.", "keywords": ["Result value"]},
-  {"topic": "synchronousExecution (default: false)", "file": "uxp/batch-play/synchronous-execution-default-false.md", "summary": "Open when looking up synchronousExecution (default: false) in Photoshop.", "keywords": ["synchronousExecution (default: false)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "synchronousExecution (default: false)", "file": "uxp/batch-play/synchronous-execution-default-false.md", "summary": "Open when looking up synchronousExecution (default: false) in Photoshop.", "keywords": ["synchronousExecution (default: false)"]}
 ]}

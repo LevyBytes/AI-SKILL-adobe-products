@@ -1,34 +1,34 @@
 # After Effects - List of effects
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up 3D Channel Effects in After Effects. [3D Channel Effects](3-d-channel-effects.md).
-- Open when looking up 3D Channel Effects in After Effects. [3D Channel Effects references](3-d-channel-effects/reference-index.md).
-- Open when looking up Audio Effects in After Effects. [Audio Effects](audio-effects.md).
-- Open when looking up Audio Effects in After Effects. [Audio Effects references](audio-effects/reference-index.md).
-- Open when looking up Channel Effects in After Effects. [Channel Effects](channel-effects.md).
-- Open when looking up Channel Effects in After Effects. [Channel Effects references](channel-effects/reference-index.md).
-- Open when looking up Cycore plugins in After Effects. [Cycore plugins](cycore-plugins.md).
-- Open when looking up Cycore plugins in After Effects. [Cycore plugins references](cycore-plugins/reference-index.md).
-- Open when looking up Detail Preserving Upscale Effect in After Effects. [Detail Preserving Upscale Effect](detail-preserving-upscale-effect.md).
-- Open when looking up Detail Preserving Upscale Effect in After Effects. [Detail Preserving Upscale Effect references](detail-preserving-upscale-effect/reference-index.md).
-- Open when looking up Distort Effects in After Effects. [Distort Effects](distort-effects.md).
-- Open when looking up Distort Effects in After Effects. [Distort Effects references](distort-effects/reference-index.md).
-- Open when looking up Generate Effects in After Effects. [Generate Effects](generate-effects.md).
-- Open when looking up Generate Effects in After Effects. [Generate Effects references](generate-effects/reference-index.md).
-- Open when looking up Matte effects in After Effects. [Matte effects](matte-effects.md).
-- Open when looking up Matte effects in After Effects. [Matte effects references](matte-effects/reference-index.md).
-- Open when looking up Obsolete Effects in After Effects. [Obsolete Effects](obsolete-effects.md).
-- Open when looking up Obsolete Effects in After Effects. [Obsolete Effects references](obsolete-effects/reference-index.md).
+- Open when looking up 3D Channel Effects in After Effects: These third-party effects ship with After Effects under this category. [3D Channel Effects](3-d-channel-effects.md).
+- Open when choosing among the 12 3D Channel Effects topics in After Effects, such as 3D Channel Extract effect, About 3D Channel effects, including ProEXR effects and Depth Matte effect. [3D Channel Effects references](3-d-channel-effects/reference-index.md).
+- Open when looking up Audio Effects in After Effects: Dig into the audio effects that ship with Adobe After Effects and find out how their controls let you tune and sharpen the sound across your compositions. [Audio Effects](audio-effects.md).
+- Open when choosing among the 13 Audio Effects topics in After Effects, such as Backwards effect, Bass & Treble effect and Compressor effect. [Audio Effects references](audio-effects/reference-index.md).
+- Open when looking up Channel Effects in After Effects: Within this category, After Effects ships these third-party effects. [Channel Effects](channel-effects.md).
+- Open when choosing among the 13 Channel Effects topics in After Effects, such as Additional resources about Channel effects, Arithmetic effect and Blend effect. [Channel Effects references](channel-effects/reference-index.md).
+- Open when looking up Cycore plugins in After Effects: Get acquainted with the assorted Cycore plugin effects and see how this professional-grade bundle can lift the quality of your After Effects work. [Cycore plugins](cycore-plugins.md).
+- Open when choosing among the 12 Cycore plugins topics in After Effects, such as Blur & Sharpen, Channel and Color Correction. [Cycore plugins references](cycore-plugins/reference-index.md).
+- Open when looking up Detail Preserving Upscale Effect in After Effects: Upscale footage in Adobe After Effects to increase resolution while retaining sharp edges and fine details. [Detail Preserving Upscale Effect](detail-preserving-upscale-effect.md).
+- Open when choosing among the Detail Preserving Upscale Effect topics in After Effects: Effect controls. [Detail Preserving Upscale Effect references](detail-preserving-upscale-effect/reference-index.md).
+- Open when looking up Distort Effects in After Effects: A huge selection of Distort effects ships with After Effects, native ones plus third-party plug-ins, all for morphing and distorting an image. [Distort Effects](distort-effects.md).
+- Open when choosing among the 31 Distort Effects topics in After Effects, such as Add and match lens distortion with Optics Compensation, Bezier Warp effect and Bulge effect. [Distort Effects references](distort-effects/reference-index.md).
+- Open when looking up Generate Effects in After Effects: Within this category, After Effects ships these third-party effects. [Generate Effects](generate-effects.md).
+- Open when choosing among the 27 Generate Effects topics in After Effects, such as 4-Color Gradient effect and Advanced Lightning obstacles, turbulence and forks. [Generate Effects references](generate-effects/reference-index.md).
+- Open when looking up Matte effects in After Effects: Details on the Refine Matte effect and the Roto Brush effect live in the Roto Brush effect and Refine Matte effect reference. [Matte effects](matte-effects.md).
+- Open when choosing among the 4 Matte effects topics in After Effects, such as Close a hole in a matte, Matte Choker effect and Refine Soft Matte. [Matte effects references](matte-effects/reference-index.md).
+- Open when looking up Obsolete Effects in After Effects: Effects parked in the Obsolete category stay around so that projects built in earlier After Effects releases still open. [Obsolete Effects](obsolete-effects.md).
+- Open when choosing among the 17 Obsolete Effects topics in After Effects, such as Advanced controls, Basic 3D effect and Basic Text effect. [Obsolete Effects references](obsolete-effects/reference-index.md).
 - Open when looking up Perspective Effects in After Effects. [Perspective Effects references](perspective-effects/reference-index.md).
-- Open when looking up Simulation Effects in After Effects. [Simulation Effects](simulation-effects.md).
-- Open when looking up Simulation Effects in After Effects. [Simulation Effects references](simulation-effects/reference-index.md).
-- Open when looking up Stylize Effects in After Effects. [Stylize Effects](stylize-effects.md).
-- Open when looking up Stylize Effects in After Effects. [Stylize Effects references](stylize-effects/reference-index.md).
-- Open when looking up The Rolling Shutter Repair effect in After Effects. [The Rolling Shutter Repair effect](the-rolling-shutter-repair-effect.md).
-- Open when looking up The Rolling Shutter Repair effect in After Effects. [The Rolling Shutter Repair effect references](the-rolling-shutter-repair-effect/reference-index.md).
-- Open when looking up Time Effects in After Effects. [Time Effects](time-effects.md).
-- Open when looking up Time Effects in After Effects. [Time Effects references](time-effects/reference-index.md).
-- Open when looking up Transition effects in After Effects. [Transition effects](transition-effects.md).
-- Open when looking up Transition effects in After Effects. [Transition effects references](transition-effects/reference-index.md).
-- Open when looking up Utility effects in After Effects. [Utility effects](utility-effects.md).
-- Open when looking up Utility effects in After Effects. [Utility effects references](utility-effects/reference-index.md).
+- Open when looking up Simulation Effects in After Effects: After Effects bundles the following third-party effects in this category. [Simulation Effects](simulation-effects.md).
+- Open when choosing among the 54 Simulation Effects topics in After Effects, such as Affects controls, Bottom controls and Bubbles controls. [Simulation Effects references](simulation-effects/reference-index.md).
+- Open when looking up Stylize Effects in After Effects: Third-party effects bundled in this category with After Effects. [Stylize Effects](stylize-effects.md).
+- Open when choosing among the 14 Stylize Effects topics in After Effects, such as Brush Strokes effect, Cartoon effect and Color Emboss effect. [Stylize Effects references](stylize-effects/reference-index.md).
+- Open when looking up The Rolling Shutter Repair effect in After Effects: Turn to the Rolling Shutter Repair effect to clear up distortion that an unsteady camera and a moving subject leave behind. [The Rolling Shutter Repair effect](the-rolling-shutter-repair-effect.md).
+- Open when choosing among the The Rolling Shutter Repair effect topics in After Effects: Properties under the Rolling Shutter Repair effect. [The Rolling Shutter Repair effect references](the-rolling-shutter-repair-effect/reference-index.md).
+- Open when looking up Time Effects in After Effects: Bundled with After Effects, the third-party effects under this category are CC Force Motion Blur, CC Time Blend, CC Time Blend FX, and CC Wide Time effect. [Time Effects](time-effects.md).
+- Open when choosing among the 7 Time Effects topics in After Effects, such as Apply the Time Displacement effect, Echo effect and Pixel Motion Blur | CC. [Time Effects references](time-effects/reference-index.md).
+- Open when looking up Transition effects in After Effects: After Effects bundles these third-party effects in this category. [Transition effects](transition-effects.md).
+- Open when choosing among the 13 Transition effects topics in After Effects, such as About Transition effects and the Transition Completion property, Basic controls and Block Dissolve effect. [Transition effects references](transition-effects/reference-index.md).
+- Open when looking up Utility effects in After Effects: Third-party effects. [Utility effects](utility-effects.md).
+- Open when choosing among the 7 Utility effects topics in After Effects, such as Apply Color LUT effect, Apply the HDR Compander effect and Cineon Converter effect. [Utility effects references](utility-effects/reference-index.md).

@@ -61,6 +61,5 @@
   {"topic": "Sequence.videoTracks", "file": "community-types/premiere/sequence/video-tracks.md", "summary": "Open when looking up Sequence.videoTracks in Shared Adobe platform.", "keywords": ["Sequence.videoTracks"]},
   {"topic": "Sequence.workingColorSpace", "file": "community-types/premiere/sequence/working-color-space.md", "summary": "Open when looking up Sequence.workingColorSpace in Shared Adobe platform.", "keywords": ["Sequence.workingColorSpace"]},
   {"topic": "Sequence.workingColorSpaceList", "file": "community-types/premiere/sequence/working-color-space-list.md", "summary": "Open when looking up Sequence.workingColorSpaceList in Shared Adobe platform.", "keywords": ["Sequence.workingColorSpaceList"]},
-  {"topic": "Sequence.zeroPoint", "file": "community-types/premiere/sequence/zero-point.md", "summary": "Open when looking up Sequence.zeroPoint in Shared Adobe platform.", "keywords": ["Sequence.zeroPoint"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Sequence.zeroPoint", "file": "community-types/premiere/sequence/zero-point.md", "summary": "Open when looking up Sequence.zeroPoint in Shared Adobe platform.", "keywords": ["Sequence.zeroPoint"]}
 ]}

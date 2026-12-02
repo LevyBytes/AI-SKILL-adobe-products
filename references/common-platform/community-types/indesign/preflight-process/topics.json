@@ -12,6 +12,5 @@
   {"topic": "PreflightProcess.remove", "file": "community-types/indesign/preflight-process/remove.md", "summary": "Open when looking up PreflightProcess.remove in Shared Adobe platform.", "keywords": ["PreflightProcess.remove"]},
   {"topic": "PreflightProcess.saveReport", "file": "community-types/indesign/preflight-process/save-report.md", "summary": "Open when looking up PreflightProcess.saveReport in Shared Adobe platform.", "keywords": ["PreflightProcess.saveReport"]},
   {"topic": "PreflightProcess.targetObject", "file": "community-types/indesign/preflight-process/target-object.md", "summary": "Open when looking up PreflightProcess.targetObject in Shared Adobe platform.", "keywords": ["PreflightProcess.targetObject"]},
-  {"topic": "PreflightProcess.waitForProcess", "file": "community-types/indesign/preflight-process/wait-for-process.md", "summary": "Open when looking up PreflightProcess.waitForProcess in Shared Adobe platform.", "keywords": ["PreflightProcess.waitForProcess"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PreflightProcess.waitForProcess", "file": "community-types/indesign/preflight-process/wait-for-process.md", "summary": "Open when looking up PreflightProcess.waitForProcess in Shared Adobe platform.", "keywords": ["PreflightProcess.waitForProcess"]}
 ]}

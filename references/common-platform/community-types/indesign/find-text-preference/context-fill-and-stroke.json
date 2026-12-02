@@ -14,6 +14,5 @@
   {"topic": "FindTextPreference.strokeAlignment", "file": "community-types/indesign/find-text-preference/stroke-alignment.md", "summary": "Open when looking up FindTextPreference.strokeAlignment in Shared Adobe platform.", "keywords": ["FindTextPreference.strokeAlignment"]},
   {"topic": "FindTextPreference.strokeColor", "file": "community-types/indesign/find-text-preference/stroke-color.md", "summary": "Open when looking up FindTextPreference.strokeColor in Shared Adobe platform.", "keywords": ["FindTextPreference.strokeColor"]},
   {"topic": "FindTextPreference.strokeTint", "file": "community-types/indesign/find-text-preference/stroke-tint.md", "summary": "Open when looking up FindTextPreference.strokeTint in Shared Adobe platform.", "keywords": ["FindTextPreference.strokeTint"]},
-  {"topic": "FindTextPreference.strokeWeight", "file": "community-types/indesign/find-text-preference/stroke-weight.md", "summary": "Open when looking up FindTextPreference.strokeWeight in Shared Adobe platform.", "keywords": ["FindTextPreference.strokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindTextPreference.strokeWeight", "file": "community-types/indesign/find-text-preference/stroke-weight.md", "summary": "Open when looking up FindTextPreference.strokeWeight in Shared Adobe platform.", "keywords": ["FindTextPreference.strokeWeight"]}
 ]}

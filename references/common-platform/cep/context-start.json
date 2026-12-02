@@ -7,9 +7,8 @@
   {"topic": "Prerequisites", "file": "cep/prerequisites.md", "summary": "Open when looking up Prerequisites in Shared Adobe platform.", "keywords": ["Prerequisites"]},
   {"topic": "Technology Used", "file": "cep/technology-used.md", "summary": "Open when looking up Technology Used in Shared Adobe platform.", "keywords": ["Technology Used"]},
   {"topic": "Next Steps", "file": "cep/next-steps.md", "summary": "Open when looking up Next Steps in Shared Adobe platform.", "keywords": ["Next Steps"]},
-  {"topic": "Quick Links for CEP", "file": "cep/quick-links-for-cep.md", "summary": "Open when looking up Quick Links for CEP in Shared Adobe platform.", "keywords": ["Quick Links for CEP"]},
-  {"topic": "Quick Links for CEP references", "file": "cep/quick-links-for-cep/reference-index.md", "summary": "Open when looking up Quick Links for CEP in Shared Adobe platform.", "keywords": ["Quick Links for CEP references"]},
+  {"topic": "Quick Links for CEP", "file": "cep/quick-links-for-cep.md", "summary": "Open when looking up Quick Links for CEP in Shared Adobe platform: This page points to get started material for Common Extensibility Platform (CEP).", "keywords": ["Quick Links for CEP"]},
+  {"topic": "Quick Links for CEP references", "file": "cep/quick-links-for-cep/reference-index.md", "summary": "Open when choosing among the 4 Quick Links for CEP topics in Shared Adobe platform, such as 32-bit application, Another option and Known issues.", "keywords": ["Quick Links for CEP references"]},
   {"topic": "Performance", "file": "cep/performance.md", "summary": "Open when looking up Performance in Shared Adobe platform.", "keywords": ["Performance"]},
-  {"topic": "External Services", "file": "cep/external-services.md", "summary": "Open when looking up External Services in Shared Adobe platform.", "keywords": ["External Services"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "External Services", "file": "cep/external-services.md", "summary": "Open when looking up External Services in Shared Adobe platform.", "keywords": ["External Services"]}
 ]}

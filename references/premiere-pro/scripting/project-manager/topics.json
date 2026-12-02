@@ -11,6 +11,5 @@
   {"topic": "ProjectManager.includeAllSequences", "file": "scripting/project-manager/include-all-sequences.md", "summary": "Open when looking up ProjectManager.includeAllSequences in Premiere Pro.", "keywords": ["ProjectManager.includeAllSequences"]},
   {"topic": "ProjectManager.includeConformedAudio", "file": "scripting/project-manager/include-conformed-audio.md", "summary": "Open when looking up ProjectManager.includeConformedAudio in Premiere Pro.", "keywords": ["ProjectManager.includeConformedAudio"]},
   {"topic": "ProjectManager.includePreviews", "file": "scripting/project-manager/include-previews.md", "summary": "Open when looking up ProjectManager.includePreviews in Premiere Pro.", "keywords": ["ProjectManager.includePreviews"]},
-  {"topic": "ProjectManager.renameMedia", "file": "scripting/project-manager/rename-media.md", "summary": "Open when looking up ProjectManager.renameMedia in Premiere Pro.", "keywords": ["ProjectManager.renameMedia"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ProjectManager.renameMedia", "file": "scripting/project-manager/rename-media.md", "summary": "Open when looking up ProjectManager.renameMedia in Premiere Pro.", "keywords": ["ProjectManager.renameMedia"]}
 ]}

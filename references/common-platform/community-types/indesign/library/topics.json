@@ -9,6 +9,5 @@
   {"topic": "Library.filePath", "file": "community-types/indesign/library/file-path.md", "summary": "Open when looking up Library.filePath in Shared Adobe platform.", "keywords": ["Library.filePath"]},
   {"topic": "Library.fullName", "file": "community-types/indesign/library/full-name.md", "summary": "Open when looking up Library.fullName in Shared Adobe platform.", "keywords": ["Library.fullName"]},
   {"topic": "Library.properties", "file": "community-types/indesign/library/properties.md", "summary": "Open when looking up Library.properties in Shared Adobe platform.", "keywords": ["Library.properties"]},
-  {"topic": "Library.store", "file": "community-types/indesign/library/store.md", "summary": "Open when looking up Library.store in Shared Adobe platform.", "keywords": ["Library.store"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Library.store", "file": "community-types/indesign/library/store.md", "summary": "Open when looking up Library.store in Shared Adobe platform.", "keywords": ["Library.store"]}
 ]}

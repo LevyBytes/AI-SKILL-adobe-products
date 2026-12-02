@@ -10,6 +10,5 @@
   {"topic": "Shape.featherTypes", "file": "scripting/shape/feather-types.md", "summary": "Open when looking up Shape.featherTypes in After Effects.", "keywords": ["Shape.featherTypes"]},
   {"topic": "Shape.inTangents", "file": "scripting/shape/in-tangents.md", "summary": "Open when looking up Shape.inTangents in After Effects.", "keywords": ["Shape.inTangents"]},
   {"topic": "Shape.outTangents", "file": "scripting/shape/out-tangents.md", "summary": "Open when looking up Shape.outTangents in After Effects.", "keywords": ["Shape.outTangents"]},
-  {"topic": "Shape.vertices", "file": "scripting/shape/vertices.md", "summary": "Open when looking up Shape.vertices in After Effects.", "keywords": ["Shape.vertices"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Shape.vertices", "file": "scripting/shape/vertices.md", "summary": "Open when looking up Shape.vertices in After Effects.", "keywords": ["Shape.vertices"]}
 ]}

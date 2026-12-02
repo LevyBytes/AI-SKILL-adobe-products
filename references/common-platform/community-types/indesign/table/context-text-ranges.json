@@ -4,6 +4,5 @@
   {"topic": "Table.footnotes", "file": "community-types/indesign/table/footnotes.md", "summary": "Open when looking up Table.footnotes in Shared Adobe platform.", "keywords": ["Table.footnotes"]},
   {"topic": "Table.notes", "file": "community-types/indesign/table/notes.md", "summary": "Open when looking up Table.notes in Shared Adobe platform.", "keywords": ["Table.notes"]},
   {"topic": "Table.storyOffset", "file": "community-types/indesign/table/story-offset.md", "summary": "Open when looking up Table.storyOffset in Shared Adobe platform.", "keywords": ["Table.storyOffset"]},
-  {"topic": "Table.textFrames", "file": "community-types/indesign/table/text-frames.md", "summary": "Open when looking up Table.textFrames in Shared Adobe platform.", "keywords": ["Table.textFrames"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Table.textFrames", "file": "community-types/indesign/table/text-frames.md", "summary": "Open when looking up Table.textFrames in Shared Adobe platform.", "keywords": ["Table.textFrames"]}
 ]}

@@ -18,6 +18,5 @@
   {"topic": "scroll", "file": "scripting/doc/scroll.md", "summary": "Open when looking up scroll in Acrobat.", "keywords": ["scroll"]},
   {"topic": "viewState", "file": "scripting/doc/view-state.md", "summary": "Open when looking up viewState in Acrobat.", "keywords": ["viewState"]},
   {"topic": "zoom", "file": "scripting/doc/zoom.md", "summary": "Open when looking up zoom in Acrobat.", "keywords": ["zoom"]},
-  {"topic": "zoomType", "file": "scripting/doc/zoom-type.md", "summary": "Open when looking up zoomType in Acrobat.", "keywords": ["zoomType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "zoomType", "file": "scripting/doc/zoom-type.md", "summary": "Open when looking up zoomType in Acrobat.", "keywords": ["zoomType"]}
 ]}

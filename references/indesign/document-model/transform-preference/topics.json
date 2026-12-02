@@ -14,6 +14,5 @@
   {"topic": "toSource", "file": "document-model/transform-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/transform-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "transformationsAreTotals", "file": "document-model/transform-preference/transformations-are-totals.md", "summary": "Open when looking up transformationsAreTotals in InDesign.", "keywords": ["transformationsAreTotals"]},
-  {"topic": "whenScaling", "file": "document-model/transform-preference/when-scaling.md", "summary": "Open when looking up whenScaling in InDesign.", "keywords": ["whenScaling"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "whenScaling", "file": "document-model/transform-preference/when-scaling.md", "summary": "Open when looking up whenScaling in InDesign.", "keywords": ["whenScaling"]}
 ]}

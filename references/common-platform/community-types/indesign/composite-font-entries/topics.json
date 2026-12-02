@@ -7,6 +7,5 @@
   {"topic": "CompositeFontEntries.IndexSignature", "file": "community-types/indesign/composite-font-entries/index-signature.md", "summary": "Open when looking up CompositeFontEntries.IndexSignature in Shared Adobe platform.", "keywords": ["CompositeFontEntries.IndexSignature"]},
   {"topic": "CompositeFontEntries.itemByRange", "file": "community-types/indesign/composite-font-entries/item-by-range.md", "summary": "Open when looking up CompositeFontEntries.itemByRange in Shared Adobe platform.", "keywords": ["CompositeFontEntries.itemByRange"]},
   {"topic": "CompositeFontEntries.length", "file": "community-types/indesign/composite-font-entries/length.md", "summary": "Open when looking up CompositeFontEntries.length in Shared Adobe platform.", "keywords": ["CompositeFontEntries.length"]},
-  {"topic": "CompositeFontEntries.toSource", "file": "community-types/indesign/composite-font-entries/to-source.md", "summary": "Open when looking up CompositeFontEntries.toSource in Shared Adobe platform.", "keywords": ["CompositeFontEntries.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CompositeFontEntries.toSource", "file": "community-types/indesign/composite-font-entries/to-source.md", "summary": "Open when looking up CompositeFontEntries.toSource in Shared Adobe platform.", "keywords": ["CompositeFontEntries.toSource"]}
 ]}

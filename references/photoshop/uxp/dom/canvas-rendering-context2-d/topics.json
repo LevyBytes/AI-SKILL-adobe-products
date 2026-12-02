@@ -22,6 +22,5 @@
   {"topic": "stroke(path)", "file": "uxp/dom/canvas-rendering-context2-d/stroke.md", "summary": "Open when looking up stroke(path) in Photoshop.", "keywords": ["stroke(path)"]},
   {"topic": "strokeRect(x, y, width, height)", "file": "uxp/dom/canvas-rendering-context2-d/stroke-rect.md", "summary": "Open when looking up strokeRect(x, y, width, height) in Photoshop.", "keywords": ["strokeRect(x, y, width, height)"]},
   {"topic": "strokeStyle : string", "file": "uxp/dom/canvas-rendering-context2-d/stroke-style-string.md", "summary": "Open when looking up strokeStyle : string in Photoshop.", "keywords": ["strokeStyle : string"]},
-  {"topic": "window.CanvasRenderingContext2D", "file": "uxp/dom/canvas-rendering-context2-d/overview.md", "summary": "Open when looking up window.CanvasRenderingContext2D in Photoshop.", "keywords": ["window.CanvasRenderingContext2D"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.CanvasRenderingContext2D", "file": "uxp/dom/canvas-rendering-context2-d/overview.md", "summary": "Open when looking up window.CanvasRenderingContext2D in Photoshop.", "keywords": ["window.CanvasRenderingContext2D"]}
 ]}

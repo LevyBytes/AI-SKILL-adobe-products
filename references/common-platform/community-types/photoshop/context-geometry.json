@@ -10,6 +10,5 @@
   {"topic": "TrimType", "file": "community-types/photoshop/trim-type.md", "summary": "Open when looking up TrimType in Shared Adobe platform.", "keywords": ["TrimType"]},
   {"topic": "RasterizeType", "file": "community-types/photoshop/rasterize-type.md", "summary": "Open when looking up RasterizeType in Shared Adobe platform.", "keywords": ["RasterizeType"]},
   {"topic": "WarpStyle references", "file": "community-types/photoshop/warp-style/reference-index.md", "summary": "Open when looking up WarpStyle in Shared Adobe platform.", "keywords": ["WarpStyle references"]},
-  {"topic": "CropToType", "file": "community-types/photoshop/crop-to-type.md", "summary": "Open when looking up CropToType in Shared Adobe platform.", "keywords": ["CropToType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CropToType", "file": "community-types/photoshop/crop-to-type.md", "summary": "Open when looking up CropToType in Shared Adobe platform.", "keywords": ["CropToType"]}
 ]}

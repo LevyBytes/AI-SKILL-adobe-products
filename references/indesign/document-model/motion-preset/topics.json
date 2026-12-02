@@ -18,6 +18,5 @@
   {"topic": "removeEventListener", "file": "document-model/motion-preset/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]},
   {"topic": "saveACopy", "file": "document-model/motion-preset/save-a-copy.md", "summary": "Open when looking up saveACopy in InDesign.", "keywords": ["saveACopy"]},
   {"topic": "toSource", "file": "document-model/motion-preset/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/motion-preset/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/motion-preset/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

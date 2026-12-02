@@ -7,6 +7,5 @@
   {"topic": "Application.PPDFileList", "file": "community-types/illustrator/application/ppd-file-list.md", "summary": "Open when looking up Application.PPDFileList in Shared Adobe platform.", "keywords": ["Application.PPDFileList"]},
   {"topic": "Application.printerList", "file": "community-types/illustrator/application/printer-list.md", "summary": "Open when looking up Application.printerList in Shared Adobe platform.", "keywords": ["Application.printerList"]},
   {"topic": "Application.printPresetsList", "file": "community-types/illustrator/application/print-presets-list.md", "summary": "Open when looking up Application.printPresetsList in Shared Adobe platform.", "keywords": ["Application.printPresetsList"]},
-  {"topic": "Application.showPresets", "file": "community-types/illustrator/application/show-presets.md", "summary": "Open when looking up Application.showPresets in Shared Adobe platform.", "keywords": ["Application.showPresets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.showPresets", "file": "community-types/illustrator/application/show-presets.md", "summary": "Open when looking up Application.showPresets in Shared Adobe platform.", "keywords": ["Application.showPresets"]}
 ]}

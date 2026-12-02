@@ -2,7 +2,7 @@
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Generate a video using Marey in Firefly. [Generate a video using Marey](generate-a-video-using-marey.md).
-- Open when looking up Generate a video using Ray2, Ray3, and Ray3.14 in Firefly. [Generate a video using Ray2, Ray3, and Ray3.14](generate-a-video-using-ray2-ray3-and-ray3-14.md).
+- Open when looking up Generate a video using Ray2, Ray3, and Ray3.14 in Firefly. [Generate a video using Ray2, Ray3, and Ray3.14](ray2-ray3-and-ray3-14-generate-a-video.md).
 - Open when looking up Generate a video using Runway Aleph in Firefly. [Generate a video using Runway Aleph](generate-a-video-using-runway-aleph.md).
 - Open when looking up Generate a video using Runway Gen-4 and Runway Gen-4.5 Video in Firefly. [Generate a video using Runway Gen-4 and Runway Gen-4.5 Video](generate-a-video-using-runway-gen-4-and-runway-gen-4-5-video.md).
 - Open when looking up Generate a video using Sora 2 and Sora 2 Pro in Firefly. [Generate a video using Sora 2 and Sora 2 Pro](generate-a-video-using-sora-2-and-sora-2-pro.md).

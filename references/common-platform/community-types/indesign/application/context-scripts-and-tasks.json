@@ -16,6 +16,5 @@
   {"topic": "Application.scriptArgs", "file": "community-types/indesign/application/script-args.md", "summary": "Open when looking up Application.scriptArgs in Shared Adobe platform.", "keywords": ["Application.scriptArgs"]},
   {"topic": "Application.scriptMenuActions", "file": "community-types/indesign/application/script-menu-actions.md", "summary": "Open when looking up Application.scriptMenuActions in Shared Adobe platform.", "keywords": ["Application.scriptMenuActions"]},
   {"topic": "Application.scriptPreferences", "file": "community-types/indesign/application/script-preferences.md", "summary": "Open when looking up Application.scriptPreferences in Shared Adobe platform.", "keywords": ["Application.scriptPreferences"]},
-  {"topic": "Application.waitForAllTasks", "file": "community-types/indesign/application/wait-for-all-tasks.md", "summary": "Open when looking up Application.waitForAllTasks in Shared Adobe platform.", "keywords": ["Application.waitForAllTasks"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.waitForAllTasks", "file": "community-types/indesign/application/wait-for-all-tasks.md", "summary": "Open when looking up Application.waitForAllTasks in Shared Adobe platform.", "keywords": ["Application.waitForAllTasks"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "PF_FillMatteSuite2 references", "file": "plugin-sdk/pf-fill-matte-suite2/reference-index.md", "summary": "Open when looking up PF_FillMatteSuite2 in After Effects.", "keywords": ["PF_FillMatteSuite2 references"]},
   {"topic": "PF_WorldTransformSuite1 references", "file": "plugin-sdk/pf-world-transform-suite1/reference-index.md", "summary": "Open when looking up PF_WorldTransformSuite1 in After Effects.", "keywords": ["PF_WorldTransformSuite1 references"]},
   {"topic": "Sampling images references", "file": "plugin-sdk/sampling-images/reference-index.md", "summary": "Open when looking up Sampling images in After Effects.", "keywords": ["Sampling images references"]},
-  {"topic": "Transform worlds references", "file": "plugin-sdk/transform-worlds/reference-index.md", "summary": "Open when looking up Transform worlds in After Effects.", "keywords": ["Transform worlds references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Transform worlds references", "file": "plugin-sdk/transform-worlds/reference-index.md", "summary": "Open when looking up Transform worlds in After Effects.", "keywords": ["Transform worlds references"]}
 ]}

@@ -9,6 +9,5 @@
   {"topic": "TextVariableInstance.properties", "file": "community-types/indesign/text-variable-instance/properties.md", "summary": "Open when looking up TextVariableInstance.properties in Shared Adobe platform.", "keywords": ["TextVariableInstance.properties"]},
   {"topic": "TextVariableInstance.remove", "file": "community-types/indesign/text-variable-instance/remove.md", "summary": "Open when looking up TextVariableInstance.remove in Shared Adobe platform.", "keywords": ["TextVariableInstance.remove"]},
   {"topic": "TextVariableInstance.resultText", "file": "community-types/indesign/text-variable-instance/result-text.md", "summary": "Open when looking up TextVariableInstance.resultText in Shared Adobe platform.", "keywords": ["TextVariableInstance.resultText"]},
-  {"topic": "TextVariableInstance.storyOffset", "file": "community-types/indesign/text-variable-instance/story-offset.md", "summary": "Open when looking up TextVariableInstance.storyOffset in Shared Adobe platform.", "keywords": ["TextVariableInstance.storyOffset"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextVariableInstance.storyOffset", "file": "community-types/indesign/text-variable-instance/story-offset.md", "summary": "Open when looking up TextVariableInstance.storyOffset in Shared Adobe platform.", "keywords": ["TextVariableInstance.storyOffset"]}
 ]}

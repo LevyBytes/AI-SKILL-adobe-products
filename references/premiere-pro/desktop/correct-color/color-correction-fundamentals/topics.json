@@ -16,6 +16,5 @@
   {"topic": "Set up Color Management", "file": "desktop/correct-color/color-correction-fundamentals/set-up-color-management.md", "summary": "Open when looking up Set up Color Management in Premiere Pro.", "keywords": ["Set up Color Management"]},
   {"topic": "Source Clip color settings", "file": "desktop/correct-color/color-correction-fundamentals/source-clip-color-settings.md", "summary": "Open when looking up Source Clip color settings in Premiere Pro.", "keywords": ["Source Clip color settings"]},
   {"topic": "Tone", "file": "desktop/correct-color/color-correction-fundamentals/tone.md", "summary": "Open when looking up Tone in Premiere Pro.", "keywords": ["Tone"]},
-  {"topic": "White balance", "file": "desktop/correct-color/color-correction-fundamentals/white-balance.md", "summary": "Open when looking up White balance in Premiere Pro.", "keywords": ["White balance"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "White balance", "file": "desktop/correct-color/color-correction-fundamentals/white-balance.md", "summary": "Open when looking up White balance in Premiere Pro.", "keywords": ["White balance"]}
 ]}

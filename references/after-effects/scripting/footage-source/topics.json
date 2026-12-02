@@ -13,6 +13,5 @@
   {"topic": "FootageSource.loop", "file": "scripting/footage-source/loop.md", "summary": "Open when looking up FootageSource.loop in After Effects.", "keywords": ["FootageSource.loop"]},
   {"topic": "FootageSource.nativeFrameRate", "file": "scripting/footage-source/native-frame-rate.md", "summary": "Open when looking up FootageSource.nativeFrameRate in After Effects.", "keywords": ["FootageSource.nativeFrameRate"]},
   {"topic": "FootageSource.premulColor", "file": "scripting/footage-source/premul-color.md", "summary": "Open when looking up FootageSource.premulColor in After Effects.", "keywords": ["FootageSource.premulColor"]},
-  {"topic": "FootageSource.removePulldown", "file": "scripting/footage-source/remove-pulldown.md", "summary": "Open when looking up FootageSource.removePulldown in After Effects.", "keywords": ["FootageSource.removePulldown"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FootageSource.removePulldown", "file": "scripting/footage-source/remove-pulldown.md", "summary": "Open when looking up FootageSource.removePulldown in After Effects.", "keywords": ["FootageSource.removePulldown"]}
 ]}

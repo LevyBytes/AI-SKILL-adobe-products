@@ -7,6 +7,5 @@
   {"topic": "PercentEditboxes.IndexSignature", "file": "community-types/indesign/percent-editboxes/index-signature.md", "summary": "Open when looking up PercentEditboxes.IndexSignature in Shared Adobe platform.", "keywords": ["PercentEditboxes.IndexSignature"]},
   {"topic": "PercentEditboxes.itemByRange", "file": "community-types/indesign/percent-editboxes/item-by-range.md", "summary": "Open when looking up PercentEditboxes.itemByRange in Shared Adobe platform.", "keywords": ["PercentEditboxes.itemByRange"]},
   {"topic": "PercentEditboxes.length", "file": "community-types/indesign/percent-editboxes/length.md", "summary": "Open when looking up PercentEditboxes.length in Shared Adobe platform.", "keywords": ["PercentEditboxes.length"]},
-  {"topic": "PercentEditboxes.toSource", "file": "community-types/indesign/percent-editboxes/to-source.md", "summary": "Open when looking up PercentEditboxes.toSource in Shared Adobe platform.", "keywords": ["PercentEditboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PercentEditboxes.toSource", "file": "community-types/indesign/percent-editboxes/to-source.md", "summary": "Open when looking up PercentEditboxes.toSource in Shared Adobe platform.", "keywords": ["PercentEditboxes.toSource"]}
 ]}

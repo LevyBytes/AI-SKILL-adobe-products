@@ -7,6 +7,5 @@
   {"topic": "Swatch object resolution", "file": "community-types/indesign/swatch/object-resolution.md", "summary": "Open when looking up Swatch object resolution in Shared Adobe platform.", "keywords": ["Swatch object resolution"]},
   {"topic": "Swatch.merge", "file": "community-types/indesign/swatch/merge.md", "summary": "Open when looking up Swatch.merge in Shared Adobe platform.", "keywords": ["Swatch.merge"]},
   {"topic": "Swatch.parentColorGroup", "file": "community-types/indesign/swatch/parent-color-group.md", "summary": "Open when looking up Swatch.parentColorGroup in Shared Adobe platform.", "keywords": ["Swatch.parentColorGroup"]},
-  {"topic": "Swatch.properties", "file": "community-types/indesign/swatch/properties.md", "summary": "Open when looking up Swatch.properties in Shared Adobe platform.", "keywords": ["Swatch.properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Swatch.properties", "file": "community-types/indesign/swatch/properties.md", "summary": "Open when looking up Swatch.properties in Shared Adobe platform.", "keywords": ["Swatch.properties"]}
 ]}

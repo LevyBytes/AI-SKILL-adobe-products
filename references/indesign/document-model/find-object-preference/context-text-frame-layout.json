@@ -17,6 +17,5 @@
   {"topic": "useMinimumHeightForAutoSizing", "file": "document-model/find-object-preference/use-minimum-height-for-auto-sizing.md", "summary": "Open when looking up useMinimumHeightForAutoSizing in InDesign.", "keywords": ["useMinimumHeightForAutoSizing"]},
   {"topic": "useMinimumWidthForAutoSizing", "file": "document-model/find-object-preference/use-minimum-width-for-auto-sizing.md", "summary": "Open when looking up useMinimumWidthForAutoSizing in InDesign.", "keywords": ["useMinimumWidthForAutoSizing"]},
   {"topic": "useNoLineBreaksForAutoSizing", "file": "document-model/find-object-preference/use-no-line-breaks-for-auto-sizing.md", "summary": "Open when looking up useNoLineBreaksForAutoSizing in InDesign.", "keywords": ["useNoLineBreaksForAutoSizing"]},
-  {"topic": "userModifiedWrap", "file": "document-model/find-object-preference/user-modified-wrap.md", "summary": "Open when looking up userModifiedWrap in InDesign.", "keywords": ["userModifiedWrap"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "userModifiedWrap", "file": "document-model/find-object-preference/user-modified-wrap.md", "summary": "Open when looking up userModifiedWrap in InDesign.", "keywords": ["userModifiedWrap"]}
 ]}

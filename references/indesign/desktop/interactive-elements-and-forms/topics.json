@@ -1,11 +1,10 @@
 {"schema_version": 1, "owner": "references/indesign", "topics": [
-  {"topic": "Buttons", "file": "desktop/interactive-elements-and-forms/buttons.md", "summary": "Open when looking up Buttons in InDesign.", "keywords": ["Buttons"]},
-  {"topic": "Buttons references", "file": "desktop/interactive-elements-and-forms/buttons/reference-index.md", "summary": "Open when looking up Buttons in InDesign.", "keywords": ["Buttons references"]},
-  {"topic": "Forms and PDFs", "file": "desktop/interactive-elements-and-forms/forms-and-pdfs.md", "summary": "Open when looking up Forms and PDFs in InDesign.", "keywords": ["Forms and PDFs"]},
-  {"topic": "Forms and PDFs references", "file": "desktop/interactive-elements-and-forms/forms-and-pdfs/reference-index.md", "summary": "Open when looking up Forms and PDFs in InDesign.", "keywords": ["Forms and PDFs references"]},
-  {"topic": "Hyperlinks", "file": "desktop/interactive-elements-and-forms/hyperlinks.md", "summary": "Open when looking up Hyperlinks in InDesign.", "keywords": ["Hyperlinks"]},
-  {"topic": "Hyperlinks references", "file": "desktop/interactive-elements-and-forms/hyperlinks/reference-index.md", "summary": "Open when looking up Hyperlinks in InDesign.", "keywords": ["Hyperlinks references"]},
-  {"topic": "QR Codes", "file": "desktop/interactive-elements-and-forms/qr-codes.md", "summary": "Open when looking up QR Codes in InDesign.", "keywords": ["QR Codes"]},
-  {"topic": "QR Codes references", "file": "desktop/interactive-elements-and-forms/qr-codes/reference-index.md", "summary": "Open when looking up QR Codes in InDesign.", "keywords": ["QR Codes references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Buttons", "file": "desktop/interactive-elements-and-forms/buttons.md", "summary": "Open when looking up Buttons in InDesign: Create and add buttons.", "keywords": ["Buttons"]},
+  {"topic": "Buttons references", "file": "desktop/interactive-elements-and-forms/buttons/reference-index.md", "summary": "Open when choosing among the 8 Buttons topics in InDesign, such as Change and manage button appearance, Convert buttons to objects and Create and add buttons.", "keywords": ["Buttons references"]},
+  {"topic": "Forms and PDFs", "file": "desktop/interactive-elements-and-forms/forms-and-pdfs.md", "summary": "Open when looking up Forms and PDFs in InDesign: Interactive PDF options.", "keywords": ["Forms and PDFs"]},
+  {"topic": "Forms and PDFs references", "file": "desktop/interactive-elements-and-forms/forms-and-pdfs/reference-index.md", "summary": "Open when choosing among the 7 Forms and PDFs topics in InDesign, such as Accessible PDFs, Create fillable forms and Export to interactive PDFs.", "keywords": ["Forms and PDFs references"]},
+  {"topic": "Hyperlinks", "file": "desktop/interactive-elements-and-forms/hyperlinks.md", "summary": "Open when looking up Hyperlinks in InDesign: Create hyperlinks.", "keywords": ["Hyperlinks"]},
+  {"topic": "Hyperlinks references", "file": "desktop/interactive-elements-and-forms/hyperlinks/reference-index.md", "summary": "Open when choosing among the Hyperlinks topics in InDesign: Create hyperlinks, Hyperlink appearance options and Manage hyperlinks.", "keywords": ["Hyperlinks references"]},
+  {"topic": "QR Codes", "file": "desktop/interactive-elements-and-forms/qr-codes.md", "summary": "Open when looking up QR Codes in InDesign: Generate QR codes.", "keywords": ["QR Codes"]},
+  {"topic": "QR Codes references", "file": "desktop/interactive-elements-and-forms/qr-codes/reference-index.md", "summary": "Open when choosing among the QR Codes topics in InDesign: Generate QR codes and Modify and style QR codes.", "keywords": ["QR Codes references"]}
 ]}

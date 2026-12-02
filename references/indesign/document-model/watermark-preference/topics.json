@@ -22,6 +22,5 @@
   {"topic": "watermarkText", "file": "document-model/watermark-preference/watermark-text.md", "summary": "Open when looking up watermarkText in InDesign.", "keywords": ["watermarkText"]},
   {"topic": "watermarkVerticalOffset", "file": "document-model/watermark-preference/watermark-vertical-offset.md", "summary": "Open when looking up watermarkVerticalOffset in InDesign.", "keywords": ["watermarkVerticalOffset"]},
   {"topic": "watermarkVerticalPosition", "file": "document-model/watermark-preference/watermark-vertical-position.md", "summary": "Open when looking up watermarkVerticalPosition in InDesign.", "keywords": ["watermarkVerticalPosition"]},
-  {"topic": "watermarkVisibility", "file": "document-model/watermark-preference/watermark-visibility.md", "summary": "Open when looking up watermarkVisibility in InDesign.", "keywords": ["watermarkVisibility"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "watermarkVisibility", "file": "document-model/watermark-preference/watermark-visibility.md", "summary": "Open when looking up watermarkVisibility in InDesign.", "keywords": ["watermarkVisibility"]}
 ]}

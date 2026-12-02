@@ -17,6 +17,5 @@
   {"topic": "Find, replace and transliterate", "file": "document-model/change-text-preference/context-find-and-replace.md", "summary": "Open when checking find, replace and transliterate in InDesign - Change text preference.", "keywords": ["Find, replace and transliterate"]},
   {"topic": "Fill, stroke and transparency", "file": "document-model/change-text-preference/context-fill-and-stroke.md", "summary": "Open when checking fill, stroke and transparency in InDesign - Change text preference.", "keywords": ["Fill, stroke and transparency"]},
   {"topic": "Accessibility, tagging and XML", "file": "document-model/change-text-preference/context-accessibility-and-markup.md", "summary": "Open when checking accessibility, tagging and xml in InDesign - Change text preference.", "keywords": ["Accessibility, tagging and XML"]},
-  {"topic": "Events and listeners", "file": "document-model/change-text-preference/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Change text preference.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/change-text-preference/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Change text preference.", "keywords": ["Events and listeners"]}
 ]}

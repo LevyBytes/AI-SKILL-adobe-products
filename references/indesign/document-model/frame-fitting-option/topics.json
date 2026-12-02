@@ -15,6 +15,5 @@
   {"topic": "rightCrop", "file": "document-model/frame-fitting-option/right-crop.md", "summary": "Open when looking up rightCrop in InDesign.", "keywords": ["rightCrop"]},
   {"topic": "topCrop", "file": "document-model/frame-fitting-option/top-crop.md", "summary": "Open when looking up topCrop in InDesign.", "keywords": ["topCrop"]},
   {"topic": "toSource", "file": "document-model/frame-fitting-option/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/frame-fitting-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/frame-fitting-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

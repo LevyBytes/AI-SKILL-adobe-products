@@ -6,6 +6,5 @@
   {"topic": "getLegalWarnings", "file": "scripting/doc/get-legal-warnings.md", "summary": "Open when looking up getLegalWarnings in Acrobat.", "keywords": ["getLegalWarnings"]},
   {"topic": "permStatusReady", "file": "scripting/doc/perm-status-ready.md", "summary": "Open when looking up permStatusReady in Acrobat.", "keywords": ["permStatusReady"]},
   {"topic": "securityHandler", "file": "scripting/doc/security-handler.md", "summary": "Open when looking up securityHandler in Acrobat.", "keywords": ["securityHandler"]},
-  {"topic": "timestampSign", "file": "scripting/doc/timestamp-sign.md", "summary": "Open when looking up timestampSign in Acrobat.", "keywords": ["timestampSign"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "timestampSign", "file": "scripting/doc/timestamp-sign.md", "summary": "Open when looking up timestampSign in Acrobat.", "keywords": ["timestampSign"]}
 ]}

@@ -35,6 +35,5 @@
   {"topic": "ParagraphAttributes.spaceAfter", "file": "scripting/paragraph-attributes/space-after.md", "summary": "Open when looking up ParagraphAttributes.spaceAfter in Illustrator.", "keywords": ["ParagraphAttributes.spaceAfter"]},
   {"topic": "ParagraphAttributes.spaceBefore", "file": "scripting/paragraph-attributes/space-before.md", "summary": "Open when looking up ParagraphAttributes.spaceBefore in Illustrator.", "keywords": ["ParagraphAttributes.spaceBefore"]},
   {"topic": "ParagraphAttributes.tabStops", "file": "scripting/paragraph-attributes/tab-stops.md", "summary": "Open when looking up ParagraphAttributes.tabStops in Illustrator.", "keywords": ["ParagraphAttributes.tabStops"]},
-  {"topic": "ParagraphAttributes.typename", "file": "scripting/paragraph-attributes/typename.md", "summary": "Open when looking up ParagraphAttributes.typename in Illustrator.", "keywords": ["ParagraphAttributes.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphAttributes.typename", "file": "scripting/paragraph-attributes/typename.md", "summary": "Open when looking up ParagraphAttributes.typename in Illustrator.", "keywords": ["ParagraphAttributes.typename"]}
 ]}

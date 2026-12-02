@@ -11,6 +11,5 @@
   {"topic": "parent", "file": "scripting/bookmark/parent.md", "summary": "Open when looking up parent in Acrobat.", "keywords": ["parent"]},
   {"topic": "remove", "file": "scripting/bookmark/remove.md", "summary": "Open when looking up remove in Acrobat.", "keywords": ["remove"]},
   {"topic": "setAction", "file": "scripting/bookmark/set-action.md", "summary": "Open when looking up setAction in Acrobat.", "keywords": ["setAction"]},
-  {"topic": "style", "file": "scripting/bookmark/style.md", "summary": "Open when looking up style in Acrobat.", "keywords": ["style"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "style", "file": "scripting/bookmark/style.md", "summary": "Open when looking up style in Acrobat.", "keywords": ["style"]}
 ]}

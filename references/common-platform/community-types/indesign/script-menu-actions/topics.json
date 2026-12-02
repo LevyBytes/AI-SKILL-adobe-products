@@ -7,6 +7,5 @@
   {"topic": "ScriptMenuActions.IndexSignature", "file": "community-types/indesign/script-menu-actions/index-signature.md", "summary": "Open when looking up ScriptMenuActions.IndexSignature in Shared Adobe platform.", "keywords": ["ScriptMenuActions.IndexSignature"]},
   {"topic": "ScriptMenuActions.itemByRange", "file": "community-types/indesign/script-menu-actions/item-by-range.md", "summary": "Open when looking up ScriptMenuActions.itemByRange in Shared Adobe platform.", "keywords": ["ScriptMenuActions.itemByRange"]},
   {"topic": "ScriptMenuActions.length", "file": "community-types/indesign/script-menu-actions/length.md", "summary": "Open when looking up ScriptMenuActions.length in Shared Adobe platform.", "keywords": ["ScriptMenuActions.length"]},
-  {"topic": "ScriptMenuActions.toSource", "file": "community-types/indesign/script-menu-actions/to-source.md", "summary": "Open when looking up ScriptMenuActions.toSource in Shared Adobe platform.", "keywords": ["ScriptMenuActions.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ScriptMenuActions.toSource", "file": "community-types/indesign/script-menu-actions/to-source.md", "summary": "Open when looking up ScriptMenuActions.toSource in Shared Adobe platform.", "keywords": ["ScriptMenuActions.toSource"]}
 ]}

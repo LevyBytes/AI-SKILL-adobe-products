@@ -23,6 +23,5 @@
   {"topic": "Locale.SWEDISH_LOCALE", "file": "community-types/indesign/locale/swedishlocale.md", "summary": "Open when looking up Locale.SWEDISH_LOCALE in Shared Adobe platform.", "keywords": ["Locale.SWEDISH_LOCALE"]},
   {"topic": "Locale.TRADITIONAL_CHINESE_LOCALE", "file": "community-types/indesign/locale/traditionalchineselocale.md", "summary": "Open when looking up Locale.TRADITIONAL_CHINESE_LOCALE in Shared Adobe platform.", "keywords": ["Locale.TRADITIONAL_CHINESE_LOCALE"]},
   {"topic": "Locale.TURKISH_LOCALE", "file": "community-types/indesign/locale/turkishlocale.md", "summary": "Open when looking up Locale.TURKISH_LOCALE in Shared Adobe platform.", "keywords": ["Locale.TURKISH_LOCALE"]},
-  {"topic": "Locale.UKRAINIAN_LOCALE", "file": "community-types/indesign/locale/ukrainianlocale.md", "summary": "Open when looking up Locale.UKRAINIAN_LOCALE in Shared Adobe platform.", "keywords": ["Locale.UKRAINIAN_LOCALE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Locale.UKRAINIAN_LOCALE", "file": "community-types/indesign/locale/ukrainianlocale.md", "summary": "Open when looking up Locale.UKRAINIAN_LOCALE in Shared Adobe platform.", "keywords": ["Locale.UKRAINIAN_LOCALE"]}
 ]}

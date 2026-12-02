@@ -9,6 +9,5 @@
   {"topic": "Application.removeFileFromRecentFiles", "file": "community-types/indesign/application/remove-file-from-recent-files.md", "summary": "Open when looking up Application.removeFileFromRecentFiles in Shared Adobe platform.", "keywords": ["Application.removeFileFromRecentFiles"]},
   {"topic": "Application.undo", "file": "community-types/indesign/application/undo.md", "summary": "Open when looking up Application.undo in Shared Adobe platform.", "keywords": ["Application.undo"]},
   {"topic": "Application.undoHistory", "file": "community-types/indesign/application/undo-history.md", "summary": "Open when looking up Application.undoHistory in Shared Adobe platform.", "keywords": ["Application.undoHistory"]},
-  {"topic": "Application.undoName", "file": "community-types/indesign/application/undo-name.md", "summary": "Open when looking up Application.undoName in Shared Adobe platform.", "keywords": ["Application.undoName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.undoName", "file": "community-types/indesign/application/undo-name.md", "summary": "Open when looking up Application.undoName in Shared Adobe platform.", "keywords": ["Application.undoName"]}
 ]}

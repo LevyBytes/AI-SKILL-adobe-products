@@ -10,6 +10,5 @@
   {"topic": "_CommandID.Paragraph", "file": "community-types/aftereffects/command-id/paragraph.md", "summary": "Open when looking up _CommandID.Paragraph in Shared Adobe platform.", "keywords": ["_CommandID.Paragraph"]},
   {"topic": "_CommandID.Preview", "file": "community-types/aftereffects/command-id/preview.md", "summary": "Open when looking up _CommandID.Preview in Shared Adobe platform.", "keywords": ["_CommandID.Preview"]},
   {"topic": "_CommandID.Progress", "file": "community-types/aftereffects/command-id/progress.md", "summary": "Open when looking up _CommandID.Progress in Shared Adobe platform.", "keywords": ["_CommandID.Progress"]},
-  {"topic": "_CommandID.Tools", "file": "community-types/aftereffects/command-id/tools.md", "summary": "Open when looking up _CommandID.Tools in Shared Adobe platform.", "keywords": ["_CommandID.Tools"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.Tools", "file": "community-types/aftereffects/command-id/tools.md", "summary": "Open when looking up _CommandID.Tools in Shared Adobe platform.", "keywords": ["_CommandID.Tools"]}
 ]}

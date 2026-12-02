@@ -9,6 +9,5 @@
   {"topic": "Development Machine Setup", "file": "cep/cep-12/development-machine-setup.md", "summary": "Open when looking up Development Machine Setup in Shared Adobe platform.", "keywords": ["Development Machine Setup"]},
   {"topic": "Extension Folders", "file": "cep/cep-12/extension-folders.md", "summary": "Open when looking up Extension Folders in Shared Adobe platform.", "keywords": ["Extension Folders"]},
   {"topic": "Extension Types", "file": "cep/cep-12/extension-types.md", "summary": "Open when looking up Extension Types in Shared Adobe platform.", "keywords": ["Extension Types"]},
-  {"topic": "Multi-process Architecture", "file": "cep/cep-12/multi-process-architecture.md", "summary": "Open when looking up Multi-process Architecture in Shared Adobe platform.", "keywords": ["Multi-process Architecture"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Multi-process Architecture", "file": "cep/cep-12/multi-process-architecture.md", "summary": "Open when looking up Multi-process Architecture in Shared Adobe platform.", "keywords": ["Multi-process Architecture"]}
 ]}

@@ -8,6 +8,5 @@
   {"topic": "UxpMenuItem - enabled ⇒ boolean", "file": "uxp/uxp-menu-item-uxp-menu-item/uxp-menu-item-enabled-boolean.md", "summary": "Open when looking up UxpMenuItem - enabled ⇒ boolean in Premiere Pro.", "keywords": ["UxpMenuItem - enabled ⇒ boolean"]},
   {"topic": "UxpMenuItem - checked", "file": "uxp/uxp-menu-item-uxp-menu-item/uxp-menu-item-checked.md", "summary": "Open when looking up UxpMenuItem - checked in Premiere Pro.", "keywords": ["UxpMenuItem - checked"]},
   {"topic": "UxpMenuItem - checked ⇒ boolean", "file": "uxp/uxp-menu-item-uxp-menu-item/uxp-menu-item-checked-boolean.md", "summary": "Open when looking up UxpMenuItem - checked ⇒ boolean in Premiere Pro.", "keywords": ["UxpMenuItem - checked ⇒ boolean"]},
-  {"topic": "UxpMenuItem - remove()", "file": "uxp/uxp-menu-item-uxp-menu-item/uxp-menu-item-remove.md", "summary": "Open when looking up UxpMenuItem - remove() in Premiere Pro.", "keywords": ["UxpMenuItem - remove()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UxpMenuItem - remove()", "file": "uxp/uxp-menu-item-uxp-menu-item/uxp-menu-item-remove.md", "summary": "Open when looking up UxpMenuItem - remove() in Premiere Pro.", "keywords": ["UxpMenuItem - remove()"]}
 ]}

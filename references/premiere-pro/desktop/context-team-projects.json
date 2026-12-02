@@ -13,6 +13,5 @@
   {"topic": "Remove collaborators from team projects references", "file": "desktop/remove-collaborators-from-team-projects/reference-index.md", "summary": "Open when looking up Remove collaborators from team projects in Premiere Pro.", "keywords": ["Remove collaborators from team projects references"]},
   {"topic": "Restore archived team projects references", "file": "desktop/restore-archived-team-projects/reference-index.md", "summary": "Open when looking up Restore archived team projects in Premiere Pro.", "keywords": ["Restore archived team projects references"]},
   {"topic": "Delete archived team projects references", "file": "desktop/delete-archived-team-projects/reference-index.md", "summary": "Open when looking up Delete archived team projects in Premiere Pro.", "keywords": ["Delete archived team projects references"]},
-  {"topic": "Frame io overview references", "file": "desktop/frame-io-overview/reference-index.md", "summary": "Open when looking up Frame io overview in Premiere Pro.", "keywords": ["Frame io overview references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Frame io overview references", "file": "desktop/frame-io-overview/reference-index.md", "summary": "Open when looking up Frame io overview in Premiere Pro.", "keywords": ["Frame io overview references"]}
 ]}

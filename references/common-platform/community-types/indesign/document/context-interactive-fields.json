@@ -10,6 +10,5 @@
   {"topic": "Document.resetAllButtons", "file": "community-types/indesign/document/reset-all-buttons.md", "summary": "Open when looking up Document.resetAllButtons in Shared Adobe platform.", "keywords": ["Document.resetAllButtons"]},
   {"topic": "Document.resetAllMultiStateObjects", "file": "community-types/indesign/document/reset-all-multi-state-objects.md", "summary": "Open when looking up Document.resetAllMultiStateObjects in Shared Adobe platform.", "keywords": ["Document.resetAllMultiStateObjects"]},
   {"topic": "Document.signatureFields", "file": "community-types/indesign/document/signature-fields.md", "summary": "Open when looking up Document.signatureFields in Shared Adobe platform.", "keywords": ["Document.signatureFields"]},
-  {"topic": "Document.textBoxes", "file": "community-types/indesign/document/text-boxes.md", "summary": "Open when looking up Document.textBoxes in Shared Adobe platform.", "keywords": ["Document.textBoxes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.textBoxes", "file": "community-types/indesign/document/text-boxes.md", "summary": "Open when looking up Document.textBoxes in Shared Adobe platform.", "keywords": ["Document.textBoxes"]}
 ]}

@@ -27,6 +27,5 @@
   {"topic": "Selection.store", "file": "community-types/photoshop/selection/store.md", "summary": "Open when looking up Selection.store in Shared Adobe platform.", "keywords": ["Selection.store"]},
   {"topic": "Selection.stroke", "file": "community-types/photoshop/selection/stroke.md", "summary": "Open when looking up Selection.stroke in Shared Adobe platform.", "keywords": ["Selection.stroke"]},
   {"topic": "Selection.translate", "file": "community-types/photoshop/selection/translate.md", "summary": "Open when looking up Selection.translate in Shared Adobe platform.", "keywords": ["Selection.translate"]},
-  {"topic": "Selection.translateBoundary", "file": "community-types/photoshop/selection/translate-boundary.md", "summary": "Open when looking up Selection.translateBoundary in Shared Adobe platform.", "keywords": ["Selection.translateBoundary"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Selection.translateBoundary", "file": "community-types/photoshop/selection/translate-boundary.md", "summary": "Open when looking up Selection.translateBoundary in Shared Adobe platform.", "keywords": ["Selection.translateBoundary"]}
 ]}

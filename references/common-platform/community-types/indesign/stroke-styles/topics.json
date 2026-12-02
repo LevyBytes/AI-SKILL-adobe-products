@@ -6,6 +6,5 @@
   {"topic": "StrokeStyles.IndexSignature", "file": "community-types/indesign/stroke-styles/index-signature.md", "summary": "Open when looking up StrokeStyles.IndexSignature in Shared Adobe platform.", "keywords": ["StrokeStyles.IndexSignature"]},
   {"topic": "StrokeStyles.itemByRange", "file": "community-types/indesign/stroke-styles/item-by-range.md", "summary": "Open when looking up StrokeStyles.itemByRange in Shared Adobe platform.", "keywords": ["StrokeStyles.itemByRange"]},
   {"topic": "StrokeStyles.length", "file": "community-types/indesign/stroke-styles/length.md", "summary": "Open when looking up StrokeStyles.length in Shared Adobe platform.", "keywords": ["StrokeStyles.length"]},
-  {"topic": "StrokeStyles.toSource", "file": "community-types/indesign/stroke-styles/to-source.md", "summary": "Open when looking up StrokeStyles.toSource in Shared Adobe platform.", "keywords": ["StrokeStyles.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "StrokeStyles.toSource", "file": "community-types/indesign/stroke-styles/to-source.md", "summary": "Open when looking up StrokeStyles.toSource in Shared Adobe platform.", "keywords": ["StrokeStyles.toSource"]}
 ]}

@@ -24,6 +24,5 @@
   {"topic": "FindTextPreference.tatechuyokoYOffset", "file": "community-types/indesign/find-text-preference/tatechuyoko-y-offset.md", "summary": "Open when looking up FindTextPreference.tatechuyokoYOffset in Shared Adobe platform.", "keywords": ["FindTextPreference.tatechuyokoYOffset"]},
   {"topic": "FindTextPreference.trailingAki", "file": "community-types/indesign/find-text-preference/trailing-aki.md", "summary": "Open when looking up FindTextPreference.trailingAki in Shared Adobe platform.", "keywords": ["FindTextPreference.trailingAki"]},
   {"topic": "FindTextPreference.treatIdeographicSpaceAsSpace", "file": "community-types/indesign/find-text-preference/treat-ideographic-space-as-space.md", "summary": "Open when looking up FindTextPreference.treatIdeographicSpaceAsSpace in Shared Adobe platform.", "keywords": ["FindTextPreference.treatIdeographicSpaceAsSpace"]},
-  {"topic": "FindTextPreference.tsume", "file": "community-types/indesign/find-text-preference/tsume.md", "summary": "Open when looking up FindTextPreference.tsume in Shared Adobe platform.", "keywords": ["FindTextPreference.tsume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindTextPreference.tsume", "file": "community-types/indesign/find-text-preference/tsume.md", "summary": "Open when looking up FindTextPreference.tsume in Shared Adobe platform.", "keywords": ["FindTextPreference.tsume"]}
 ]}

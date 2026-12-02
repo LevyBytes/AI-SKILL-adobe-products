@@ -11,6 +11,5 @@
   {"topic": "xmlPreferences", "file": "document-model/application/xml-preferences.md", "summary": "Open when looking up xmlPreferences in InDesign.", "keywords": ["xmlPreferences"]},
   {"topic": "xmlRuleProcessors", "file": "document-model/application/xml-rule-processors.md", "summary": "Open when looking up xmlRuleProcessors in InDesign.", "keywords": ["xmlRuleProcessors"]},
   {"topic": "xmlTags", "file": "document-model/application/xml-tags.md", "summary": "Open when looking up xmlTags in InDesign.", "keywords": ["xmlTags"]},
-  {"topic": "xmlViewPreferences", "file": "document-model/application/xml-view-preferences.md", "summary": "Open when looking up xmlViewPreferences in InDesign.", "keywords": ["xmlViewPreferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "xmlViewPreferences", "file": "document-model/application/xml-view-preferences.md", "summary": "Open when looking up xmlViewPreferences in InDesign.", "keywords": ["xmlViewPreferences"]}
 ]}

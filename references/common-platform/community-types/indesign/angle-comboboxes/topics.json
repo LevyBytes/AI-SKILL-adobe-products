@@ -7,6 +7,5 @@
   {"topic": "AngleComboboxes.IndexSignature", "file": "community-types/indesign/angle-comboboxes/index-signature.md", "summary": "Open when looking up AngleComboboxes.IndexSignature in Shared Adobe platform.", "keywords": ["AngleComboboxes.IndexSignature"]},
   {"topic": "AngleComboboxes.itemByRange", "file": "community-types/indesign/angle-comboboxes/item-by-range.md", "summary": "Open when looking up AngleComboboxes.itemByRange in Shared Adobe platform.", "keywords": ["AngleComboboxes.itemByRange"]},
   {"topic": "AngleComboboxes.length", "file": "community-types/indesign/angle-comboboxes/length.md", "summary": "Open when looking up AngleComboboxes.length in Shared Adobe platform.", "keywords": ["AngleComboboxes.length"]},
-  {"topic": "AngleComboboxes.toSource", "file": "community-types/indesign/angle-comboboxes/to-source.md", "summary": "Open when looking up AngleComboboxes.toSource in Shared Adobe platform.", "keywords": ["AngleComboboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AngleComboboxes.toSource", "file": "community-types/indesign/angle-comboboxes/to-source.md", "summary": "Open when looking up AngleComboboxes.toSource in Shared Adobe platform.", "keywords": ["AngleComboboxes.toSource"]}
 ]}

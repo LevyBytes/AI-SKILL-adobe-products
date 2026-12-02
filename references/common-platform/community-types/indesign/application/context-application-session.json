@@ -21,6 +21,5 @@
   {"topic": "Application.userColor", "file": "community-types/indesign/application/user-color.md", "summary": "Open when looking up Application.userColor in Shared Adobe platform.", "keywords": ["Application.userColor"]},
   {"topic": "Application.userGuid", "file": "community-types/indesign/application/user-guid.md", "summary": "Open when looking up Application.userGuid in Shared Adobe platform.", "keywords": ["Application.userGuid"]},
   {"topic": "Application.userName", "file": "community-types/indesign/application/user-name.md", "summary": "Open when looking up Application.userName in Shared Adobe platform.", "keywords": ["Application.userName"]},
-  {"topic": "Application.version", "file": "community-types/indesign/application/version.md", "summary": "Open when looking up Application.version in Shared Adobe platform.", "keywords": ["Application.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.version", "file": "community-types/indesign/application/version.md", "summary": "Open when looking up Application.version in Shared Adobe platform.", "keywords": ["Application.version"]}
 ]}

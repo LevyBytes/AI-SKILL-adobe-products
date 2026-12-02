@@ -11,6 +11,5 @@
   {"topic": "scaleHeight", "file": "document-model/print-booklet-print-preference/scale-height.md", "summary": "Open when looking up scaleHeight in InDesign.", "keywords": ["scaleHeight"]},
   {"topic": "scaleMode", "file": "document-model/print-booklet-print-preference/scale-mode.md", "summary": "Open when looking up scaleMode in InDesign.", "keywords": ["scaleMode"]},
   {"topic": "scaleProportional", "file": "document-model/print-booklet-print-preference/scale-proportional.md", "summary": "Open when looking up scaleProportional in InDesign.", "keywords": ["scaleProportional"]},
-  {"topic": "scaleWidth", "file": "document-model/print-booklet-print-preference/scale-width.md", "summary": "Open when looking up scaleWidth in InDesign.", "keywords": ["scaleWidth"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "scaleWidth", "file": "document-model/print-booklet-print-preference/scale-width.md", "summary": "Open when looking up scaleWidth in InDesign.", "keywords": ["scaleWidth"]}
 ]}

@@ -1,13 +1,13 @@
 # InDesign - Print booklets
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adjust creep settings in booklets in InDesign. [Adjust creep settings in booklets](adjust-creep-settings-in-booklets.md).
-- Open when looking up Adjust creep settings in booklets in InDesign. [Adjust creep settings in booklets references](adjust-creep-settings-in-booklets/reference-index.md).
-- Open when looking up Booklet types in InDesign. [Booklet types](booklet-types.md).
-- Open when looking up Booklet types in InDesign. [Booklet types references](booklet-types/reference-index.md).
-- Open when looking up Impose documents for booklet printing in InDesign. [Impose documents for booklet printing](impose-documents-for-booklet-printing.md).
-- Open when looking up Impose documents for booklet printing in InDesign. [Impose documents for booklet printing references](impose-documents-for-booklet-printing/reference-index.md).
-- Open when looking up Preview booklet printing in InDesign. [Preview booklet printing](preview-booklet-printing.md).
-- Open when looking up Preview booklet printing in InDesign. [Preview booklet printing references](preview-booklet-printing/reference-index.md).
-- Open when looking up Spacing, bleed, and margin options for booklet printing in InDesign. [Spacing, bleed, and margin options for booklet printing](spacing-bleed-and-margin-options-for-booklet-printing.md).
-- Open when looking up Spacing, bleed, and margin options for booklet printing in InDesign. [Spacing, bleed, and margin options for booklet printing references](spacing-bleed-and-margin-options-for-booklet-printing/reference-index.md).
+- Open when looking up Adjust creep settings in booklets in InDesign: In Adobe InDesign, paper thickness in saddle-stitch and perfect-bound booklets can be offset by moving pages progressively from the spine. [Adjust creep settings in booklets](adjust-creep-settings-in-booklets.md).
+- Open when choosing among the Adjust creep settings in booklets topics in InDesign: Adjust spacing alongside creep, Configure creep settings and Understanding creep calculation. [Adjust creep settings in booklets references](adjust-creep-settings-in-booklets/reference-index.md).
+- Open when looking up Booklet types in InDesign: Compare booklet imposition styles in Adobe InDesign so pages fold and print correctly for professional output. [Booklet types](booklet-types.md).
+- Open when choosing among the Booklet types topics in InDesign: 2-up Perfect Bound, 2-up Saddle Stitch and Consecutive. [Booklet types references](booklet-types/reference-index.md).
+- Open when looking up Impose documents for booklet printing in InDesign: Use Print Booklet to build printer spreads with the page order needed for folded publications. [Impose documents for booklet printing](impose-documents-for-booklet-printing.md).
+- Open when choosing among the 3 Impose documents for booklet printing topics in InDesign, such as Configure and print the imposed document and Handle blank pages correctly. [Impose documents for booklet printing references](impose-documents-for-booklet-printing/reference-index.md).
+- Open when looking up Preview booklet printing in InDesign: In Adobe InDesign, use the Preview and Summary areas to inspect printer spreads and confirm settings before printing. [Preview booklet printing](preview-booklet-printing.md).
+- Open when choosing among the Preview booklet printing topics in InDesign: Preview printer spreads visually and View a summary of booklet settings. [Preview booklet printing references](preview-booklet-printing/reference-index.md).
+- Open when looking up Spacing, bleed, and margin options for booklet printing in InDesign: Use these Adobe InDesign controls when booklet imposition needs spacing, bleed, creep, signature, and margin setup. [Spacing, bleed, and margin options for booklet printing](spacing-bleed-and-margin-options-for-booklet-printing.md).
+- Open when choosing among the Spacing, bleed, and margin options for booklet printing topics in InDesign: Notes for Space Between Pages. [Spacing, bleed, and margin options for booklet printing references](spacing-bleed-and-margin-options-for-booklet-printing/reference-index.md).

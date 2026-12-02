@@ -22,6 +22,5 @@
   {"topic": "DialogColumn.realEditboxes", "file": "community-types/indesign/dialog-column/real-editboxes.md", "summary": "Open when looking up DialogColumn.realEditboxes in Shared Adobe platform.", "keywords": ["DialogColumn.realEditboxes"]},
   {"topic": "DialogColumn.staticTexts", "file": "community-types/indesign/dialog-column/static-texts.md", "summary": "Open when looking up DialogColumn.staticTexts in Shared Adobe platform.", "keywords": ["DialogColumn.staticTexts"]},
   {"topic": "DialogColumn.textEditboxes", "file": "community-types/indesign/dialog-column/text-editboxes.md", "summary": "Open when looking up DialogColumn.textEditboxes in Shared Adobe platform.", "keywords": ["DialogColumn.textEditboxes"]},
-  {"topic": "DialogColumn.widgets", "file": "community-types/indesign/dialog-column/widgets.md", "summary": "Open when looking up DialogColumn.widgets in Shared Adobe platform.", "keywords": ["DialogColumn.widgets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DialogColumn.widgets", "file": "community-types/indesign/dialog-column/widgets.md", "summary": "Open when looking up DialogColumn.widgets in Shared Adobe platform.", "keywords": ["DialogColumn.widgets"]}
 ]}

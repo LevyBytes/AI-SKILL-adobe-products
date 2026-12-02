@@ -23,6 +23,5 @@
   {"topic": "Column.textTopInset", "file": "community-types/indesign/column/text-top-inset.md", "summary": "Open when looking up Column.textTopInset in Shared Adobe platform.", "keywords": ["Column.textTopInset"]},
   {"topic": "Column.topInset", "file": "community-types/indesign/column/top-inset.md", "summary": "Open when looking up Column.topInset in Shared Adobe platform.", "keywords": ["Column.topInset"]},
   {"topic": "Column.verticalJustification", "file": "community-types/indesign/column/vertical-justification.md", "summary": "Open when looking up Column.verticalJustification in Shared Adobe platform.", "keywords": ["Column.verticalJustification"]},
-  {"topic": "Column.width", "file": "community-types/indesign/column/width.md", "summary": "Open when looking up Column.width in Shared Adobe platform.", "keywords": ["Column.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Column.width", "file": "community-types/indesign/column/width.md", "summary": "Open when looking up Column.width in Shared Adobe platform.", "keywords": ["Column.width"]}
 ]}

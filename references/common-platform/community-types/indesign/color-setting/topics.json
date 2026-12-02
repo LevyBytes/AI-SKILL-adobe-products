@@ -19,6 +19,5 @@
   {"topic": "ColorSetting.workingSpaceCMYK", "file": "community-types/indesign/color-setting/working-space-cmyk.md", "summary": "Open when looking up ColorSetting.workingSpaceCMYK in Shared Adobe platform.", "keywords": ["ColorSetting.workingSpaceCMYK"]},
   {"topic": "ColorSetting.workingSpaceCMYKList", "file": "community-types/indesign/color-setting/working-space-cmyk-list.md", "summary": "Open when looking up ColorSetting.workingSpaceCMYKList in Shared Adobe platform.", "keywords": ["ColorSetting.workingSpaceCMYKList"]},
   {"topic": "ColorSetting.workingSpaceRGB", "file": "community-types/indesign/color-setting/working-space-rgb.md", "summary": "Open when looking up ColorSetting.workingSpaceRGB in Shared Adobe platform.", "keywords": ["ColorSetting.workingSpaceRGB"]},
-  {"topic": "ColorSetting.workingSpaceRGBList", "file": "community-types/indesign/color-setting/working-space-rgb-list.md", "summary": "Open when looking up ColorSetting.workingSpaceRGBList in Shared Adobe platform.", "keywords": ["ColorSetting.workingSpaceRGBList"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ColorSetting.workingSpaceRGBList", "file": "community-types/indesign/color-setting/working-space-rgb-list.md", "summary": "Open when looking up ColorSetting.workingSpaceRGBList in Shared Adobe platform.", "keywords": ["ColorSetting.workingSpaceRGBList"]}
 ]}

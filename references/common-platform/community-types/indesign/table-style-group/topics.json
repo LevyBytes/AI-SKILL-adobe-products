@@ -8,6 +8,5 @@
   {"topic": "TableStyleGroup.allTableStyles", "file": "community-types/indesign/table-style-group/all-table-styles.md", "summary": "Open when looking up TableStyleGroup.allTableStyles in Shared Adobe platform.", "keywords": ["TableStyleGroup.allTableStyles"]},
   {"topic": "TableStyleGroup.properties", "file": "community-types/indesign/table-style-group/properties.md", "summary": "Open when looking up TableStyleGroup.properties in Shared Adobe platform.", "keywords": ["TableStyleGroup.properties"]},
   {"topic": "TableStyleGroup.tableStyleGroups", "file": "community-types/indesign/table-style-group/table-style-groups.md", "summary": "Open when looking up TableStyleGroup.tableStyleGroups in Shared Adobe platform.", "keywords": ["TableStyleGroup.tableStyleGroups"]},
-  {"topic": "TableStyleGroup.tableStyles", "file": "community-types/indesign/table-style-group/table-styles.md", "summary": "Open when looking up TableStyleGroup.tableStyles in Shared Adobe platform.", "keywords": ["TableStyleGroup.tableStyles"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TableStyleGroup.tableStyles", "file": "community-types/indesign/table-style-group/table-styles.md", "summary": "Open when looking up TableStyleGroup.tableStyles in Shared Adobe platform.", "keywords": ["TableStyleGroup.tableStyles"]}
 ]}

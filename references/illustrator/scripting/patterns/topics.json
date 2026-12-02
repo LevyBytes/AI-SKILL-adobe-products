@@ -5,6 +5,5 @@
   {"topic": "Patterns.length", "file": "scripting/patterns/length.md", "summary": "Open when looking up Patterns.length in Illustrator.", "keywords": ["Patterns.length"]},
   {"topic": "Patterns.parent", "file": "scripting/patterns/parent.md", "summary": "Open when looking up Patterns.parent in Illustrator.", "keywords": ["Patterns.parent"]},
   {"topic": "Patterns.removeAll()", "file": "scripting/patterns/remove-all.md", "summary": "Open when looking up Patterns.removeAll() in Illustrator.", "keywords": ["Patterns.removeAll()"]},
-  {"topic": "Patterns.typename", "file": "scripting/patterns/typename.md", "summary": "Open when looking up Patterns.typename in Illustrator.", "keywords": ["Patterns.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Patterns.typename", "file": "scripting/patterns/typename.md", "summary": "Open when looking up Patterns.typename in Illustrator.", "keywords": ["Patterns.typename"]}
 ]}

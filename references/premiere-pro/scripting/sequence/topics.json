@@ -50,6 +50,5 @@
   {"topic": "Sequence.unlinkSelection()", "file": "scripting/sequence/unlink-selection.md", "summary": "Open when looking up Sequence.unlinkSelection() in Premiere Pro.", "keywords": ["Sequence.unlinkSelection()"]},
   {"topic": "Sequence.videoDisplayFormat", "file": "scripting/sequence/video-display-format.md", "summary": "Open when looking up Sequence.videoDisplayFormat in Premiere Pro.", "keywords": ["Sequence.videoDisplayFormat"]},
   {"topic": "Sequence.videoTracks", "file": "scripting/sequence/video-tracks.md", "summary": "Open when looking up Sequence.videoTracks in Premiere Pro.", "keywords": ["Sequence.videoTracks"]},
-  {"topic": "Sequence.zeroPoint", "file": "scripting/sequence/zero-point.md", "summary": "Open when looking up Sequence.zeroPoint in Premiere Pro.", "keywords": ["Sequence.zeroPoint"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Sequence.zeroPoint", "file": "scripting/sequence/zero-point.md", "summary": "Open when looking up Sequence.zeroPoint in Premiere Pro.", "keywords": ["Sequence.zeroPoint"]}
 ]}

@@ -1,36 +1,36 @@
 # InDesign - Color output and separations
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About color separations in InDesign. [About color separations](about-color-separations.md).
-- Open when looking up About color separations in InDesign. [About color separations references](about-color-separations/reference-index.md).
-- Open when looking up About ink trapping in InDesign. [About ink trapping](about-ink-trapping.md).
-- Open when looking up About ink trapping in InDesign. [About ink trapping references](about-ink-trapping/reference-index.md).
-- Open when looking up About overprinting in InDesign. [About overprinting](about-overprinting.md).
-- Open when looking up About overprinting in InDesign. [About overprinting references](about-overprinting/reference-index.md).
+- Open when looking up About color separations in InDesign: Review how separations split artwork into printing plates for commercial printing and when different separation workflows make sense in Adobe InDesign. [About color separations](about-color-separations.md).
+- Open when choosing among the 7 About color separations topics in InDesign, such as Host-based separations, How color separation works and In-RIP separations. [About color separations references](about-color-separations/reference-index.md).
+- Open when looking up About ink trapping in InDesign: In Adobe InDesign, trapping compensates for misregistration and prevents gaps between neighboring inks on press. [About ink trapping](about-ink-trapping.md).
+- Open when choosing among the 4 About ink trapping topics in InDesign, such as How trapping works, The spreading principle and Trapping considerations for your workflow. [About ink trapping references](about-ink-trapping/reference-index.md).
+- Open when looking up About overprinting in InDesign: Use overprinting in Adobe InDesign to avoid gaps between touching colors, and apply manual overprint settings only when the print workflow calls for them. [About overprinting](about-overprinting.md).
+- Open when choosing among the 8 About overprinting topics in InDesign, such as Black ink and rich black, Disabling automatic black overprinting and How overprinting works. [About overprinting references](about-overprinting/reference-index.md).
 - Open when looking up Change the black overprint setting in InDesign. [Change the black overprint setting](change-the-black-overprint-setting.md).
 - Open when looking up Color output options in InDesign. [Color output options](color-output-options.md).
-- Open when looking up Create color separations in InDesign. [Create color separations](create-color-separations.md).
-- Open when looking up Create color separations in InDesign. [Create color separations references](create-color-separations/reference-index.md).
-- Open when looking up Overprint paragraph and footnote rules in InDesign. [Overprint paragraph and footnote rules](overprint-paragraph-and-footnote-rules.md).
-- Open when looking up Overprint paragraph and footnote rules in InDesign. [Overprint paragraph and footnote rules references](overprint-paragraph-and-footnote-rules/reference-index.md).
-- Open when looking up Overprint strokes and fills in InDesign. [Overprint strokes and fills](overprint-strokes-and-fills.md).
-- Open when looking up Overprint strokes and fills in InDesign. [Overprint strokes and fills references](overprint-strokes-and-fills/reference-index.md).
-- Open when looking up Prepare documents for color separation in InDesign. [Prepare documents for color separation](prepare-documents-for-color-separation.md).
-- Open when looking up Prepare documents for color separation in InDesign. [Prepare documents for color separation references](prepare-documents-for-color-separation/reference-index.md).
-- Open when looking up Preview color separations and ink coverage in InDesign. [Preview color separations and ink coverage](preview-color-separations-and-ink-coverage.md).
-- Open when looking up Preview color separations and ink coverage in InDesign. [Preview color separations and ink coverage references](preview-color-separations-and-ink-coverage/reference-index.md).
-- Open when looking up Print a composite in InDesign. [Print a composite](print-a-composite.md).
-- Open when looking up Print a composite in InDesign. [Print a composite references](print-a-composite/reference-index.md).
-- Open when looking up Print gradients as separations in InDesign. [Print gradients as separations](print-gradients-as-separations.md).
-- Open when looking up Print gradients as separations in InDesign. [Print gradients as separations references](print-gradients-as-separations/reference-index.md).
-- Open when looking up Print objects on all color plates in InDesign. [Print objects on all color plates](print-objects-on-all-color-plates.md).
-- Open when looking up Print objects on all color plates in InDesign. [Print objects on all color plates references](print-objects-on-all-color-plates/reference-index.md).
-- Open when looking up Save and print color separations in InDesign. [Save and print color separations](save-and-print-color-separations.md).
-- Open when looking up Save and print color separations in InDesign. [Save and print color separations references](save-and-print-color-separations/reference-index.md).
+- Open when looking up Create color separations in InDesign: Create color separations. [Create color separations](create-color-separations.md).
+- Open when choosing among the 4 Create color separations topics in InDesign, such as Choose a separation workflow, Configure separation options and Generate separation output. [Create color separations references](create-color-separations/reference-index.md).
+- Open when looking up Overprint paragraph and footnote rules in InDesign: Apply overprint attributes to paragraph rules and footnote separators in Adobe InDesign when print production needs to avoid registration problems. [Overprint paragraph and footnote rules](overprint-paragraph-and-footnote-rules.md).
+- Open when choosing among the Overprint paragraph and footnote rules topics in InDesign: Configure overprint for footnote rules and Configure overprint for paragraph rules. [Overprint paragraph and footnote rules references](overprint-paragraph-and-footnote-rules/reference-index.md).
+- Open when looking up Overprint strokes and fills in InDesign: Use the Attributes panel in Adobe InDesign to assign overprint settings for commercial-print color blending effects. [Overprint strokes and fills](overprint-strokes-and-fills.md).
+- Open when choosing among the Overprint strokes and fills topics in InDesign: Overprint strokes or fills and Preview overprint effects. [Overprint strokes and fills references](overprint-strokes-and-fills/reference-index.md).
+- Open when looking up Prepare documents for color separation in InDesign: Set up spot colors, inspect separations, confirm ink coverage, and prepare Adobe InDesign files for professional print output. [Prepare documents for color separation](prepare-documents-for-color-separation.md).
+- Open when choosing among the 5 Prepare documents for color separation topics in InDesign, such as Configure ink settings in Ink Manager and Output host-based separations (legacy workflow). [Prepare documents for color separation references](prepare-documents-for-color-separation/reference-index.md).
+- Open when looking up Preview color separations and ink coverage in InDesign: Use the Separations Preview panel in Adobe InDesign before output to inspect plates, inks, and overprint behavior. [Preview color separations and ink coverage](preview-color-separations-and-ink-coverage.md).
+- Open when choosing among the 5 Preview color separations and ink coverage topics in InDesign, such as Check ink coverage limits, Exit Separation Preview mode and Open the Separations Preview panel. [Preview color separations and ink coverage references](preview-color-separations-and-ink-coverage/reference-index.md).
+- Open when looking up Print a composite in InDesign: Use composite printing in Adobe InDesign to preview every color on one sheet or to make review proofs. [Print a composite](print-a-composite.md).
+- Open when choosing among the Print a composite topics in InDesign: Adjust graphics and marks settings and Configure composite print settings. [Print a composite references](print-a-composite/reference-index.md).
+- Open when looking up Print gradients as separations in InDesign: Use appropriate color combinations and screen angles in Adobe InDesign so gradients separate correctly onto process and spot color plates. [Print gradients as separations](print-gradients-as-separations.md).
+- Open when choosing among the Print gradients as separations topics in InDesign: Configure gradient separations by color type. [Print gradients as separations references](print-gradients-as-separations/reference-index.md).
+- Open when looking up Print objects on all color plates in InDesign: Use [Registration] color in Adobe InDesign when objects must image on every separation plate during color output. [Print objects on all color plates](print-objects-on-all-color-plates.md).
+- Open when choosing among the Print objects on all color plates topics in InDesign: Apply Registration color to objects and Verify Registration color in the Separations Preview panel. [Print objects on all color plates references](print-objects-on-all-color-plates/reference-index.md).
+- Open when looking up Save and print color separations in InDesign: Prepare Adobe InDesign output as host-based or in-RIP separations for commercial print workflows. [Save and print color separations](save-and-print-color-separations.md).
+- Open when choosing among the Save and print color separations topics in InDesign: Configure and output separations. [Save and print color separations references](save-and-print-color-separations/reference-index.md).
 - Open when looking up Set the trap width for colors next to black in InDesign. [Set the trap width for colors next to black](set-the-trap-width-for-colors-next-to-black.md).
 - Open when looking up Simulate spot ink overprinting in InDesign. [Simulate spot ink overprinting](simulate-spot-ink-overprinting.md).
-- Open when looking up Trap a document or a book in InDesign. [Trap a document or a book](trap-a-document-or-a-book.md).
-- Open when looking up Trap a document or a book in InDesign. [Trap a document or a book references](trap-a-document-or-a-book/reference-index.md).
-- Open when looking up Trap preset options in InDesign. [Trap preset options](trap-preset-options.md).
-- Open when looking up Trap preset options in InDesign. [Trap preset options references](trap-preset-options/reference-index.md).
+- Open when looking up Trap a document or a book in InDesign: Use trap presets and trapping controls in Adobe InDesign to compensate for printing press misregistration. [Trap a document or a book](trap-a-document-or-a-book.md).
+- Open when choosing among the 4 Trap a document or a book topics in InDesign, such as Assign trap presets to page ranges and Configure print settings and trap the document. [Trap a document or a book references](trap-a-document-or-a-book/reference-index.md).
+- Open when looking up Trap preset options in InDesign: In Adobe InDesign, trap preset specifications cover trap widths, appearance controls, image behavior, and threshold values. [Trap preset options](trap-preset-options.md).
+- Open when choosing among the 12 Trap preset options topics in InDesign, such as Black Trap Width Application, Black Trapping Specifications and End Style. [Trap preset options references](trap-preset-options/reference-index.md).
 - Open when looking up Use color management when printing in InDesign. [Use color management when printing](use-color-management-when-printing.md).

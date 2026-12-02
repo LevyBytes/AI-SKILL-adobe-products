@@ -17,6 +17,5 @@
   {"topic": "ExportOptionsSVG.slices", "file": "scripting/export-options-svg/slices.md", "summary": "Open when looking up ExportOptionsSVG.slices in Illustrator.", "keywords": ["ExportOptionsSVG.slices"]},
   {"topic": "ExportOptionsSVG.sVGAutoKerning", "file": "scripting/export-options-svg/s-vg-auto-kerning.md", "summary": "Open when looking up ExportOptionsSVG.sVGAutoKerning in Illustrator.", "keywords": ["ExportOptionsSVG.sVGAutoKerning"]},
   {"topic": "ExportOptionsSVG.sVGTextOnPath", "file": "scripting/export-options-svg/s-vg-text-on-path.md", "summary": "Open when looking up ExportOptionsSVG.sVGTextOnPath in Illustrator.", "keywords": ["ExportOptionsSVG.sVGTextOnPath"]},
-  {"topic": "ExportOptionsSVG.typename", "file": "scripting/export-options-svg/typename.md", "summary": "Open when looking up ExportOptionsSVG.typename in Illustrator.", "keywords": ["ExportOptionsSVG.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ExportOptionsSVG.typename", "file": "scripting/export-options-svg/typename.md", "summary": "Open when looking up ExportOptionsSVG.typename in Illustrator.", "keywords": ["ExportOptionsSVG.typename"]}
 ]}

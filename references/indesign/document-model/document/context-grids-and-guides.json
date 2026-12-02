@@ -8,6 +8,5 @@
   {"topic": "marginPreferences", "file": "document-model/document/margin-preferences.md", "summary": "Open when looking up marginPreferences in InDesign.", "keywords": ["marginPreferences"]},
   {"topic": "namedGrids", "file": "document-model/document/named-grids.md", "summary": "Open when looking up namedGrids in InDesign.", "keywords": ["namedGrids"]},
   {"topic": "pasteboardPreferences", "file": "document-model/document/pasteboard-preferences.md", "summary": "Open when looking up pasteboardPreferences in InDesign.", "keywords": ["pasteboardPreferences"]},
-  {"topic": "storyGridData", "file": "document-model/document/story-grid-data.md", "summary": "Open when looking up storyGridData in InDesign.", "keywords": ["storyGridData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "storyGridData", "file": "document-model/document/story-grid-data.md", "summary": "Open when looking up storyGridData in InDesign.", "keywords": ["storyGridData"]}
 ]}

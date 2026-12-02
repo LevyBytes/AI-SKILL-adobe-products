@@ -28,6 +28,5 @@
   {"topic": "setVideoFieldType", "file": "uxp/host-api/sequence-settings/instance-methods/set-video-field-type.md", "summary": "Open when looking up setVideoFieldType in Premiere Pro.", "keywords": ["setVideoFieldType"]},
   {"topic": "setVideoFrameRate", "file": "uxp/host-api/sequence-settings/instance-methods/set-video-frame-rate.md", "summary": "Open when looking up setVideoFrameRate in Premiere Pro.", "keywords": ["setVideoFrameRate"]},
   {"topic": "setVideoFrameRect", "file": "uxp/host-api/sequence-settings/instance-methods/set-video-frame-rect.md", "summary": "Open when looking up setVideoFrameRect in Premiere Pro.", "keywords": ["setVideoFrameRect"]},
-  {"topic": "setVideoPixelAspectRatio", "file": "uxp/host-api/sequence-settings/instance-methods/set-video-pixel-aspect-ratio.md", "summary": "Open when looking up setVideoPixelAspectRatio in Premiere Pro.", "keywords": ["setVideoPixelAspectRatio"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setVideoPixelAspectRatio", "file": "uxp/host-api/sequence-settings/instance-methods/set-video-pixel-aspect-ratio.md", "summary": "Open when looking up setVideoPixelAspectRatio in Premiere Pro.", "keywords": ["setVideoPixelAspectRatio"]}
 ]}

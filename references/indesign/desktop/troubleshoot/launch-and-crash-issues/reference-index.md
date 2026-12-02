@@ -1,37 +1,37 @@
 # InDesign - Launch and crash issues
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Access denied errors in InDesign. [Access denied errors](access-denied-errors.md).
-- Open when looking up Access denied errors in InDesign. [Access denied errors references](access-denied-errors/reference-index.md).
-- Open when looking up App launch issues on Windows in InDesign. [App launch issues on Windows](app-launch-issues-on-windows.md).
-- Open when looking up App launch issues on Windows in InDesign. [App launch issues on Windows references](app-launch-issues-on-windows/reference-index.md).
-- Open when looking up App running slower than usual in InDesign. [App running slower than usual](app-running-slower-than-usual.md).
-- Open when looking up App running slower than usual in InDesign. [App running slower than usual references](app-running-slower-than-usual/reference-index.md).
-- Open when looking up Authentication failure in InDesign. [Authentication failure](authentication-failure.md).
-- Open when looking up Authentication failure in InDesign. [Authentication failure references](authentication-failure/reference-index.md).
-- Open when looking up Corrupt VCRuntime crash error in InDesign. [Corrupt VCRuntime crash error](corrupt-vc-runtime-crash-error.md).
-- Open when looking up Corrupt VCRuntime crash error in InDesign. [Corrupt VCRuntime crash error references](corrupt-vc-runtime-crash-error/reference-index.md).
+- Open when looking up Access denied errors in InDesign: Resolve Adobe InDesign file access issues by checking permissions, file locks, network connections, and linked assets. [Access denied errors](access-denied-errors.md).
+- Open when choosing among the 4 Access denied errors topics in InDesign, such as Access to the file, folder, or network location is restricted. [Access denied errors references](access-denied-errors/reference-index.md).
+- Open when looking up App launch issues on Windows in InDesign: To address Adobe InDesign startup failures, review compatibility settings and the Windows system configuration. [App launch issues on Windows](app-launch-issues-on-windows.md).
+- Open when choosing among the App launch issues on Windows topics in InDesign: Missing Windows Media components (Windows N) and Outdated Windows system files. [App launch issues on Windows references](app-launch-issues-on-windows/reference-index.md).
+- Open when looking up App running slower than usual in InDesign: Address Adobe InDesign performance problems with preference resets, document cleanup, and checks of the system configuration. [App running slower than usual](app-running-slower-than-usual.md).
+- Open when choosing among the 8 App running slower than usual topics in InDesign, such as Corrupt fonts, Corrupt preferences and Damaged application files or incomplete updates. [App running slower than usual references](app-running-slower-than-usual/reference-index.md).
+- Open when looking up Authentication failure in InDesign: Fix plugin authentication failures by reinstalling Adobe InDesign and controlling third-party plugins. [Authentication failure](authentication-failure.md).
+- Open when choosing among the Authentication failure topics in InDesign: Third-party plugins are causing issues. [Authentication failure references](authentication-failure/reference-index.md).
+- Open when looking up Corrupt VCRuntime crash error in InDesign: Corrupted VCRuntime files after a Windows update can prevent InDesign from launching or can crash it during startup. [Corrupt VCRuntime crash error](corrupt-vc-runtime-crash-error.md).
+- Open when choosing among the Corrupt VCRuntime crash error topics in InDesign: Corrupted Visual C++ runtime files prevent InDesign from launching. [Corrupt VCRuntime crash error references](corrupt-vc-runtime-crash-error/reference-index.md).
 - Open when looking up Crash due to font issues in InDesign. [Crash due to font issues](crash-due-to-font-issues.md).
 - Open when looking up Crash during print setup on Windows in InDesign. [Crash during print setup on Windows](crash-during-print-setup-on-windows.md).
-- Open when looking up Crash on launch while recovering a damaged document in InDesign. [Crash on launch while recovering a damaged document](crash-on-launch-while-recovering-a-damaged-document.md).
-- Open when looking up Crash on launch while recovering a damaged document in InDesign. [Crash on launch while recovering a damaged document references](crash-on-launch-while-recovering-a-damaged-document/reference-index.md).
-- Open when looking up Crash on lost network connection in InDesign. [Crash on lost network connection](crash-on-lost-network-connection.md).
-- Open when looking up Crash on lost network connection in InDesign. [Crash on lost network connection references](crash-on-lost-network-connection/reference-index.md).
-- Open when looking up Crash or Error 2 when saving documents in InDesign. [Crash or Error 2 when saving documents](crash-or-error-2-when-saving-documents.md).
-- Open when looking up Crash or Error 2 when saving documents in InDesign. [Crash or Error 2 when saving documents references](crash-or-error-2-when-saving-documents/reference-index.md).
-- Open when looking up Crash while using GPU rendering on macOS in InDesign. [Crash while using GPU rendering on macOS](crash-while-using-gpu-rendering-on-mac-os.md).
-- Open when looking up Crash while using GPU rendering on macOS in InDesign. [Crash while using GPU rendering on macOS references](crash-while-using-gpu-rendering-on-mac-os/reference-index.md).
-- Open when looking up Crash while working with remote libraries in InDesign. [Crash while working with remote libraries](crash-while-working-with-remote-libraries.md).
-- Open when looking up Crash while working with remote libraries in InDesign. [Crash while working with remote libraries references](crash-while-working-with-remote-libraries/reference-index.md).
-- Open when looking up Crash, freeze, or app open issues at launch in InDesign. [Crash, freeze, or app open issues at launch](crash-freeze-or-app-open-issues-at-launch.md).
-- Open when looking up Crash, freeze, or app open issues at launch in InDesign. [Crash, freeze, or app open issues at launch references](crash-freeze-or-app-open-issues-at-launch/reference-index.md).
-- Open when looking up Damaged fonts crash errors in InDesign. [Damaged fonts crash errors](damaged-fonts-crash-errors.md).
-- Open when looking up Damaged fonts crash errors in InDesign. [Damaged fonts crash errors references](damaged-fonts-crash-errors/reference-index.md).
-- Open when looking up InDesign Rosetta version won’t open in future macOS releases in InDesign. [InDesign Rosetta version won’t open in future macOS releases](rosetta-macos-compatibility.md).
-- Open when looking up InDesign Rosetta version won’t open in future macOS releases in InDesign. [InDesign Rosetta version won’t open in future macOS releases references](rosetta-macos-compatibility/reference-index.md).
-- Open when looking up Launch issues after Windows update in InDesign. [Launch issues after Windows update](launch-issues-after-windows-update.md).
-- Open when looking up Launch issues after Windows update in InDesign. [Launch issues after Windows update references](launch-issues-after-windows-update/reference-index.md).
-- Open when looking up Startup crash loop in InDesign. [Startup crash loop](startup-crash-loop.md).
-- Open when looking up Startup crash loop in InDesign. [Startup crash loop references](startup-crash-loop/reference-index.md).
-- Open when looking up Submit a crash report in InDesign. [Submit a crash report](submit-a-crash-report.md).
-- Open when looking up Submit a crash report in InDesign. [Submit a crash report references](submit-a-crash-report/reference-index.md).
+- Open when looking up Crash on launch while recovering a damaged document in InDesign: Clear damaged recovery data to stop Adobe InDesign from crashing during startup. [Crash on launch while recovering a damaged document](crash-on-launch-while-recovering-a-damaged-document.md).
+- Open when choosing among the Crash on launch while recovering a damaged document topics in InDesign: Damaged or corrupted recovery file. [Crash on launch while recovering a damaged document references](crash-on-launch-while-recovering-a-damaged-document/reference-index.md).
+- Open when looking up Crash on lost network connection in InDesign: Prevent unexpected Adobe InDesign shutdowns by moving files to local storage or correcting network reliability. [Crash on lost network connection](crash-on-lost-network-connection.md).
+- Open when choosing among the Crash on lost network connection topics in InDesign: Unable to connect to the cloud server. [Crash on lost network connection references](crash-on-lost-network-connection/reference-index.md).
+- Open when looking up Crash or Error 2 when saving documents in InDesign: After the January 13, 2026, Microsoft Windows updates, InDesign can show Error 2 while saving files or crash during the save operation. [Crash or Error 2 when saving documents](crash-or-error-2-when-saving-documents.md).
+- Open when choosing among the 5 Crash or Error 2 when saving documents topics in InDesign, such as Affected Windows Versions, For IT administrators and Specific Microsoft updates (Enterprise environments). [Crash or Error 2 when saving documents references](crash-or-error-2-when-saving-documents/reference-index.md).
+- Open when looking up Crash while using GPU rendering on macOS in InDesign: To help resolve GPU-related Adobe InDesign crashes, create diagnostic reports and provide them to Adobe support. [Crash while using GPU rendering on macOS](crash-while-using-gpu-rendering-on-mac-os.md).
+- Open when choosing among the Crash while using GPU rendering on macOS topics in InDesign: GPU acceleration instability. [Crash while using GPU rendering on macOS references](crash-while-using-gpu-rendering-on-mac-os/reference-index.md).
+- Open when looking up Crash while working with remote libraries in InDesign: Fix Adobe InDesign crashes that occur with remote libraries kept on a network drive or shared location. [Crash while working with remote libraries](crash-while-working-with-remote-libraries.md).
+- Open when choosing among the Crash while working with remote libraries topics in InDesign: Corrupted local cache files disrupt access to network-stored libraries. [Crash while working with remote libraries references](crash-while-working-with-remote-libraries/reference-index.md).
+- Open when looking up Crash, freeze, or app open issues at launch in InDesign: Correct folder access and reset preferences to fix permission problems that stop Adobe InDesign from launching normally. [Crash, freeze, or app open issues at launch](crash-freeze-or-app-open-issues-at-launch.md).
+- Open when choosing among the 4 Crash, freeze, or app open issues at launch topics in InDesign, such as Folder permission issues and Incorrect Adobe PDF Settings folder permissions. [Crash, freeze, or app open issues at launch references](crash-freeze-or-app-open-issues-at-launch/reference-index.md).
+- Open when looking up Damaged fonts crash errors in InDesign: Resolve Adobe InDesign crashes at startup or while working with documents when corrupted or incompatible font files are the cause. [Damaged fonts crash errors](damaged-fonts-crash-errors.md).
+- Open when choosing among the 5 Damaged fonts crash errors topics in InDesign, such as Corrupt fonts, Fonts with special characters or corrupted metadata and macOS. [Damaged fonts crash errors references](damaged-fonts-crash-errors/reference-index.md).
+- Open when looking up InDesign Rosetta version won’t open in future macOS releases in InDesign: Use this material to troubleshoot Rosetta-related Adobe InDesign launch problems on Apple silicon devices. [InDesign Rosetta version won’t open in future macOS releases](rosetta-macos-compatibility.md).
+- Open when choosing among the InDesign Rosetta version won’t open in future macOS releases topics in InDesign: Current behavior and Expected changes in future InDesign versions. [InDesign Rosetta version won’t open in future macOS releases references](rosetta-macos-compatibility/reference-index.md).
+- Open when looking up Launch issues after Windows update in InDesign: Use the Windows-update VCRuntime guidance to address Adobe InDesign launch failures. [Launch issues after Windows update](launch-issues-after-windows-update.md).
+- Open when choosing among the 6 Launch issues after Windows update topics in InDesign, such as Additional information requested by Microsoft to assist with the issue investigation. [Launch issues after Windows update references](launch-issues-after-windows-update/reference-index.md).
+- Open when looking up Startup crash loop in InDesign: Use this troubleshooting path when an unexpected InDesign crash leaves damaged recovery data or corrupt preferences that make startup fail repeatedly. [Startup crash loop](startup-crash-loop.md).
+- Open when choosing among the Startup crash loop topics in InDesign: Corrupt preferences and Damaged document in the recovery folder. [Startup crash loop references](startup-crash-loop/reference-index.md).
+- Open when looking up Submit a crash report in InDesign: Send InDesign crash details through Adobe Crash Reporter so the data can help improve Adobe InDesign stability. [Submit a crash report](submit-a-crash-report.md).
+- Open when choosing among the 7 Submit a crash report topics in InDesign, such as Crash reporter triggered with a particular document, InDesign crash reporter is triggered and macOS. [Submit a crash report references](submit-a-crash-report/reference-index.md).

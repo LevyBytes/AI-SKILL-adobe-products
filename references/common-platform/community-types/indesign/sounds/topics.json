@@ -7,6 +7,5 @@
   {"topic": "Sounds.IndexSignature", "file": "community-types/indesign/sounds/index-signature.md", "summary": "Open when looking up Sounds.IndexSignature in Shared Adobe platform.", "keywords": ["Sounds.IndexSignature"]},
   {"topic": "Sounds.itemByRange", "file": "community-types/indesign/sounds/item-by-range.md", "summary": "Open when looking up Sounds.itemByRange in Shared Adobe platform.", "keywords": ["Sounds.itemByRange"]},
   {"topic": "Sounds.length", "file": "community-types/indesign/sounds/length.md", "summary": "Open when looking up Sounds.length in Shared Adobe platform.", "keywords": ["Sounds.length"]},
-  {"topic": "Sounds.toSource", "file": "community-types/indesign/sounds/to-source.md", "summary": "Open when looking up Sounds.toSource in Shared Adobe platform.", "keywords": ["Sounds.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Sounds.toSource", "file": "community-types/indesign/sounds/to-source.md", "summary": "Open when looking up Sounds.toSource in Shared Adobe platform.", "keywords": ["Sounds.toSource"]}
 ]}

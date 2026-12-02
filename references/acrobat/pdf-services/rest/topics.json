@@ -12,6 +12,5 @@
   {"topic": "Pdf watermark api references", "file": "pdf-services/rest/pdf-watermark-api/reference-index.md", "summary": "Open when looking up Pdf watermark api in Acrobat.", "keywords": ["Pdf watermark api references"]},
   {"topic": "Protect pdf references", "file": "pdf-services/rest/protect-pdf/reference-index.md", "summary": "Open when looking up Protect pdf in Acrobat.", "keywords": ["Protect pdf references"]},
   {"topic": "Replace pages references", "file": "pdf-services/rest/replace-pages/reference-index.md", "summary": "Open when looking up Replace pages in Acrobat.", "keywords": ["Replace pages references"]},
-  {"topic": "Split pdf references", "file": "pdf-services/rest/split-pdf/reference-index.md", "summary": "Open when looking up Split pdf in Acrobat.", "keywords": ["Split pdf references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Split pdf references", "file": "pdf-services/rest/split-pdf/reference-index.md", "summary": "Open when looking up Split pdf in Acrobat.", "keywords": ["Split pdf references"]}
 ]}

@@ -1,56 +1,56 @@
 # Photoshop - Plugin examples
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adobe Code of Conduct - Our Pledge in Photoshop. [Adobe Code of Conduct - Our Pledge](adobe-code-of-conduct-our-pledge.md).
-- Open when looking up Adobe Code of Conduct - Our Pledge in Photoshop. [Adobe Code of Conduct - Our Pledge references](adobe-code-of-conduct-our-pledge/reference-index.md).
+- Open when looking up Adobe Code of Conduct - Our Pledge in Photoshop: To support an open, welcoming project environment, contributors and maintainers commit to keeping participation in the project and community free from harassment for. [Adobe Code of Conduct - Our Pledge](adobe-code-of-conduct-our-pledge.md).
+- Open when choosing among the 4 Adobe Code of Conduct - Our Pledge topics in Photoshop, such as Enforcement, Our Responsibilities and Our Standards. [Adobe Code of Conduct - Our Pledge references](adobe-code-of-conduct-our-pledge/reference-index.md).
 - Open when looking up Configuration node js in Photoshop. [Configuration node js references](configuration-node-js/reference-index.md).
-- Open when looking up Configuration - Rust Environment in Photoshop. [Configuration - Rust Environment](configuration-rust-environment.md).
-- Open when looking up Configuration - Rust Environment in Photoshop. [Configuration - Rust Environment references](configuration-rust-environment/reference-index.md).
-- Open when looking up Contributing in Photoshop. [Contributing](contributing.md).
-- Open when looking up Contributing in Photoshop. [Contributing references](contributing/reference-index.md).
-- Open when looking up Cross-Compatible JS Sample in Photoshop. [Cross-Compatible JS Sample](cross-compatible-js-sample.md).
-- Open when looking up Cross-Compatible JS Sample in Photoshop. [Cross-Compatible JS Sample references](cross-compatible-js-sample/reference-index.md).
-- Open when looking up Desktop Helper Example in Photoshop. [Desktop Helper Example](desktop-helper-example.md).
-- Open when looking up Desktop Helper Example in Photoshop. [Desktop Helper Example references](desktop-helper-example/reference-index.md).
-- Open when looking up Firebase Integration Plugin in Photoshop. [Firebase Integration Plugin](firebase-integration-plugin.md).
-- Open when looking up Firebase Integration Plugin in Photoshop. [Firebase Integration Plugin references](firebase-integration-plugin/reference-index.md).
-- Open when looking up How to Integrate with OAuth in Photoshop. [How to Integrate with OAuth](how-to-integrate-with-o-auth.md).
-- Open when looking up How to Integrate with OAuth in Photoshop. [How to Integrate with OAuth references](how-to-integrate-with-o-auth/reference-index.md).
-- Open when looking up JSZip Sample in Photoshop. [JSZip Sample](js-zip-sample.md).
-- Open when looking up JSZip Sample in Photoshop. [JSZip Sample references](js-zip-sample/reference-index.md).
+- Open when looking up Configuration - Rust Environment in Photoshop: Install and configure the Rust toolchain on the machine before starting. [Configuration - Rust Environment](configuration-rust-environment.md).
+- Open when choosing among the Configuration - Rust Environment topics in Photoshop: Install wasm-pack and Test local Rust configuration and wasm-pack installation. [Configuration - Rust Environment references](configuration-rust-environment/reference-index.md).
+- Open when looking up Contributing in Photoshop: Thank you for contributing. [Contributing](contributing.md).
+- Open when choosing among the 5 Contributing topics in Photoshop, such as Code Of Conduct, Code Reviews and From Contributor To Committer. [Contributing references](contributing/reference-index.md).
+- Open when looking up Cross-Compatible JS Sample in Photoshop: For a cross-compatible Adobe Photoshop and Adobe XD plugin built with vanilla Javascript, this plugin offers a starting point. [Cross-Compatible JS Sample](cross-compatible-js-sample.md).
+- Open when choosing among the 7 Cross-Compatible JS Sample topics in Photoshop, such as Development, Install dependencies and Launching in Photoshop and XD. [Cross-Compatible JS Sample references](cross-compatible-js-sample/reference-index.md).
+- Open when looking up Desktop Helper Example in Photoshop: This sample is split into two parts: a UXP plugin and an Electron application built in React. [Desktop Helper Example](desktop-helper-example.md).
+- Open when choosing among the 8 Desktop Helper Example topics in Photoshop, such as Install Node.js dependencies, Run helper app and Run plugin in watch or build mode. [Desktop Helper Example references](desktop-helper-example/reference-index.md).
+- Open when looking up Firebase Integration Plugin in Photoshop: This plugin demonstrates integration with the Firebase library. [Firebase Integration Plugin](firebase-integration-plugin.md).
+- Open when choosing among the Firebase Integration Plugin topics in Photoshop: Build Process, Firestore Setup and Launching in Photoshop. [Firebase Integration Plugin references](firebase-integration-plugin/reference-index.md).
+- Open when looking up How to Integrate with OAuth in Photoshop: This tutorial walks through adding an OAuth workflow to an XD plugin, with the Dropbox API used as the example service. [How to Integrate with OAuth](how-to-integrate-with-o-auth.md).
+- Open when choosing among the 8 How to Integrate with OAuth topics in Photoshop, such as Add Node.js dependencies, Configure API credentials and the public URL and Launch the server. [How to Integrate with OAuth references](how-to-integrate-with-o-auth/reference-index.md).
+- Open when looking up JSZip Sample in Photoshop: Use this sample as a starting point for an Adobe Photoshop plugin that uses JSZip. [JSZip Sample](js-zip-sample.md).
+- Open when choosing among the JSZip Sample topics in Photoshop: Build Process, Launching in Photoshop and What this plugin does. [JSZip Sample references](js-zip-sample/reference-index.md).
 - Open when looking up Layer names panel sample in Photoshop. [Layer names panel sample](layer-names-panel-sample.md).
 - Open when looking up OR - What this plugin does in Photoshop. [OR - What this plugin does](or-what-this-plugin-does.md).
-- Open when looking up Photoshop TypeScript / Webpack Sample in Photoshop. [Photoshop TypeScript / Webpack Sample](photoshop-type-script-webpack-sample.md).
-- Open when looking up Photoshop TypeScript / Webpack Sample in Photoshop. [Photoshop TypeScript / Webpack Sample references](photoshop-type-script-webpack-sample/reference-index.md).
-- Open when looking up Photoshop UXP Playground Plugin in Photoshop. [Photoshop UXP Playground Plugin](photoshop-uxp-playground-plugin.md).
-- Open when looking up Photoshop UXP Playground Plugin in Photoshop. [Photoshop UXP Playground Plugin references](photoshop-uxp-playground-plugin/reference-index.md).
+- Open when looking up Photoshop TypeScript / Webpack Sample in Photoshop: This sample starts from the UXP Developer Tool "Starter Photoshop Plugin (Vanilla)" template and demonstrates Photoshop plugin work with TypeScript, webpack, and the. [Photoshop TypeScript / Webpack Sample](photoshop-type-script-webpack-sample.md).
+- Open when choosing among the Photoshop TypeScript / Webpack Sample topics in Photoshop: Building the plugin. [Photoshop TypeScript / Webpack Sample references](photoshop-type-script-webpack-sample/reference-index.md).
+- Open when looking up Photoshop UXP Playground Plugin in Photoshop: This plugin makes UXP layout testing easier by letting you try simple HTML layouts inside Photoshop. [Photoshop UXP Playground Plugin](photoshop-uxp-playground-plugin.md).
+- Open when choosing among the Photoshop UXP Playground Plugin topics in Photoshop: About and Usage. [Photoshop UXP Playground Plugin references](photoshop-uxp-playground-plugin/reference-index.md).
 - Open when looking up Plugin Samples in Photoshop. [Plugin Samples](plugin-samples.md).
-- Open when looking up React Starter Plugin in Photoshop. [React Starter Plugin](react-starter-plugin.md).
-- Open when looking up React Starter Plugin in Photoshop. [React Starter Plugin references](react-starter-plugin/reference-index.md).
+- Open when looking up React Starter Plugin in Photoshop: Use this React starter as a foundation for a Photoshop plugin. [React Starter Plugin](react-starter-plugin.md).
+- Open when choosing among the React Starter Plugin topics in Photoshop: What this plugin does. [React Starter Plugin references](react-starter-plugin/reference-index.md).
 - Open when looking up Recommended development setup in Photoshop. [Recommended development setup](recommended-development-setup.md).
 - Open when looking up Samples list in Photoshop. [Samples list](samples-list.md).
 - Open when looking up Secure Storage Sample in Photoshop. [Secure Storage Sample](secure-storage-sample.md).
-- Open when looking up Svelte Starter Plugin in Photoshop. [Svelte Starter Plugin](svelte-starter-plugin.md).
-- Open when looking up Svelte Starter Plugin in Photoshop. [Svelte Starter Plugin references](svelte-starter-plugin/reference-index.md).
-- Open when looking up Tailwind CSS plugin sample in Photoshop. [Tailwind CSS plugin sample](tailwind-css-plugin-sample.md).
-- Open when looking up Tailwind CSS plugin sample in Photoshop. [Tailwind CSS plugin sample references](tailwind-css-plugin-sample/reference-index.md).
+- Open when looking up Svelte Starter Plugin in Photoshop: Use this Svelte starter as the foundation for a Photoshop plugin. [Svelte Starter Plugin](svelte-starter-plugin.md).
+- Open when choosing among the Svelte Starter Plugin topics in Photoshop: Build Process and What this plugin does. [Svelte Starter Plugin references](svelte-starter-plugin/reference-index.md).
+- Open when looking up Tailwind CSS plugin sample in Photoshop: Use this as a starting sample for building an Adobe Photoshop plugin with Tailwind CSS. [Tailwind CSS plugin sample](tailwind-css-plugin-sample.md).
+- Open when choosing among the Tailwind CSS plugin sample topics in Photoshop: Run Sample. [Tailwind CSS plugin sample references](tailwind-css-plugin-sample/reference-index.md).
 - Open when looking up Text-layer creation sample in Photoshop. [Text-layer creation sample](text-layer-creation-sample.md).
-- Open when looking up Unsplash Images Plugin Sample - What does it do? in Photoshop. [Unsplash Images Plugin Sample - What does it do?](unsplash-images-plugin-sample-what-does-it-do.md).
-- Open when looking up Unsplash Images Plugin Sample - What does it do? in Photoshop. [Unsplash Images Plugin Sample - What does it do? references](unsplash-images-plugin-sample-what-does-it-do/reference-index.md).
-- Open when looking up Unsplash plugin setup in Photoshop. [Unsplash plugin setup](unsplash-plugin-setup.md).
-- Open when looking up Unsplash plugin setup in Photoshop. [Unsplash plugin setup references](unsplash-plugin-setup/reference-index.md).
-- Open when looking up Unsplash server setup in Photoshop. [Unsplash server setup](unsplash-server-setup.md).
-- Open when looking up Unsplash server setup in Photoshop. [Unsplash server setup references](unsplash-server-setup/reference-index.md).
+- Open when looking up Unsplash Images Plugin Sample - What does it do? in Photoshop: This Photoshop sample lets the plugin window search Unsplash, present the top 10 image results in a grid, and save chosen images locally through the download button. [Unsplash Images Plugin Sample - What does it do?](unsplash-images-plugin-sample-what-does-it-do.md).
+- Open when choosing among the Unsplash Images Plugin Sample - What does it do? topics in Photoshop: How to run the project? and Sample Preview. [Unsplash Images Plugin Sample - What does it do? references](unsplash-images-plugin-sample-what-does-it-do/reference-index.md).
+- Open when looking up Unsplash plugin setup in Photoshop: Use these steps to configure the plugin. [Unsplash plugin setup](unsplash-plugin-setup.md).
+- Open when choosing among the Unsplash plugin setup topics in Photoshop: Environment Variables Setup and Install dependencies. [Unsplash plugin setup references](unsplash-plugin-setup/reference-index.md).
+- Open when looking up Unsplash server setup in Photoshop: Use these steps to prepare the plugin's server side. [Unsplash server setup](unsplash-server-setup.md).
+- Open when choosing among the Unsplash server setup topics in Photoshop: Environment Variables Setup, Install dependencies and Starting The Project. [Unsplash server setup references](unsplash-server-setup/reference-index.md).
 - Open when looking up UXP Invisible Plugin Sample in Photoshop. [UXP Invisible Plugin Sample](uxp-invisible-plugin-sample.md).
-- Open when looking up UXP Plugin with Spectrum Web Component in Photoshop. [UXP Plugin with Spectrum Web Component](uxp-plugin-with-spectrum-web-component.md).
-- Open when looking up UXP Plugin with Spectrum Web Component in React context in Photoshop. [UXP Plugin with Spectrum Web Component in React context](uxp-plugin-with-spectrum-web-component-in-react-context.md).
-- Open when looking up UXP Plugin with Spectrum Web Component in React context in Photoshop. [UXP Plugin with Spectrum Web Component in React context references](uxp-plugin-with-spectrum-web-component-in-react-context/reference-index.md).
-- Open when looking up UXP Plugin with Spectrum Web Component in Photoshop. [UXP Plugin with Spectrum Web Component references](uxp-plugin-with-spectrum-web-component/reference-index.md).
+- Open when looking up UXP Plugin with Spectrum Web Component in Photoshop: Use this starter to create a UXP plugin based on Spectrum Web Component (SWC). [UXP Plugin with Spectrum Web Component](uxp-plugin-with-spectrum-web-component.md).
+- Open when looking up UXP Plugin with Spectrum Web Component in React context in Photoshop: Use this starter to build a React based UXP plugin with Spectrum Web Component (SWC). [UXP Plugin with Spectrum Web Component in React context](uxp-plugin-with-spectrum-web-component-in-react-context.md).
+- Open when choosing among the 11 UXP Plugin with Spectrum Web Component in React context topics in Photoshop, such as src/App.js, src/index.html and .babelrc. [UXP Plugin with Spectrum Web Component in React context references](uxp-plugin-with-spectrum-web-component-in-react-context/reference-index.md).
+- Open when choosing among the 9 UXP Plugin with Spectrum Web Component topics in Photoshop, such as Add a new component, Deep dive and Getting started. [UXP Plugin with Spectrum Web Component references](uxp-plugin-with-spectrum-web-component/reference-index.md).
 - Open when looking up uxp-ui-kitchen-sink-plugin in Photoshop. [uxp-ui-kitchen-sink-plugin](uxp-ui-kitchen-sink-plugin.md).
-- Open when looking up Vanilla JavaScript plugin starter in Photoshop. [Vanilla JavaScript plugin starter](vanilla-java-script-plugin-starter.md).
-- Open when looking up Vanilla JavaScript plugin starter in Photoshop. [Vanilla JavaScript plugin starter references](vanilla-java-script-plugin-starter/reference-index.md).
-- Open when looking up Vue Starter Plugin in Photoshop. [Vue Starter Plugin](vue-starter-plugin.md).
-- Open when looking up Vue Starter Plugin in Photoshop. [Vue Starter Plugin references](vue-starter-plugin/reference-index.md).
+- Open when looking up Vanilla JavaScript plugin starter in Photoshop: For Photoshop development, this starter plugin gives a minimal starting point. [Vanilla JavaScript plugin starter](vanilla-java-script-plugin-starter.md).
+- Open when choosing among the Vanilla JavaScript plugin starter topics in Photoshop: Loading in Photoshop. [Vanilla JavaScript plugin starter references](vanilla-java-script-plugin-starter/reference-index.md).
+- Open when looking up Vue Starter Plugin in Photoshop: Vue 3 variant. [Vue Starter Plugin](vue-starter-plugin.md).
+- Open when choosing among the Vue Starter Plugin topics in Photoshop: What this plugin does. [Vue Starter Plugin references](vue-starter-plugin/reference-index.md).
 - Open when looking up Wasm Rust Sample in Photoshop. [Wasm Rust Sample](wasm-rust-sample.md).
-- Open when looking up Websocket Example in Photoshop. [Websocket Example](websocket-example.md).
-- Open when looking up Websocket Example in Photoshop. [Websocket Example references](websocket-example/reference-index.md).
+- Open when looking up Websocket Example in Photoshop: This repository has two parts: a Ps plugin and a Node Websocket server. [Websocket Example](websocket-example.md).
+- Open when choosing among the 9 Websocket Example topics in Photoshop, such as Control, Install Node Dependencies and Interaction. [Websocket Example references](websocket-example/reference-index.md).

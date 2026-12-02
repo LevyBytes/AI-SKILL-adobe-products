@@ -30,6 +30,5 @@
   {"topic": "textEditboxes", "file": "document-model/border-panel/text-editboxes.md", "summary": "Open when looking up textEditboxes in InDesign.", "keywords": ["textEditboxes"]},
   {"topic": "toSource", "file": "document-model/border-panel/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/border-panel/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "widgets", "file": "document-model/border-panel/widgets.md", "summary": "Open when looking up widgets in InDesign.", "keywords": ["widgets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "widgets", "file": "document-model/border-panel/widgets.md", "summary": "Open when looking up widgets in InDesign.", "keywords": ["widgets"]}
 ]}

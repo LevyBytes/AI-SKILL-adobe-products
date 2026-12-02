@@ -5,6 +5,5 @@
   {"topic": "CTScript.CT_GEORGIAN_SCRIPT", "file": "community-types/aftereffects/ct-script/ctgeorgianscript.md", "summary": "Open when looking up CTScript.CT_GEORGIAN_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_GEORGIAN_SCRIPT"]},
   {"topic": "CTScript.CT_GREEK_SCRIPT", "file": "community-types/aftereffects/ct-script/ctgreekscript.md", "summary": "Open when looking up CTScript.CT_GREEK_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_GREEK_SCRIPT"]},
   {"topic": "CTScript.CT_ROMAN_SCRIPT", "file": "community-types/aftereffects/ct-script/ctromanscript.md", "summary": "Open when looking up CTScript.CT_ROMAN_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_ROMAN_SCRIPT"]},
-  {"topic": "CTScript.CT_SHAVIAN_SCRIPT", "file": "community-types/aftereffects/ct-script/ctshavianscript.md", "summary": "Open when looking up CTScript.CT_SHAVIAN_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_SHAVIAN_SCRIPT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CTScript.CT_SHAVIAN_SCRIPT", "file": "community-types/aftereffects/ct-script/ctshavianscript.md", "summary": "Open when looking up CTScript.CT_SHAVIAN_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_SHAVIAN_SCRIPT"]}
 ]}

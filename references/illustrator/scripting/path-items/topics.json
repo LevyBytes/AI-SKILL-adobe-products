@@ -11,6 +11,5 @@
   {"topic": "PathItems.removeAll()", "file": "scripting/path-items/remove-all.md", "summary": "Open when looking up PathItems.removeAll() in Illustrator.", "keywords": ["PathItems.removeAll()"]},
   {"topic": "PathItems.roundedRectangle()", "file": "scripting/path-items/rounded-rectangle.md", "summary": "Open when looking up PathItems.roundedRectangle() in Illustrator.", "keywords": ["PathItems.roundedRectangle()"]},
   {"topic": "PathItems.star()", "file": "scripting/path-items/star.md", "summary": "Open when looking up PathItems.star() in Illustrator.", "keywords": ["PathItems.star()"]},
-  {"topic": "PathItems.typename", "file": "scripting/path-items/typename.md", "summary": "Open when looking up PathItems.typename in Illustrator.", "keywords": ["PathItems.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PathItems.typename", "file": "scripting/path-items/typename.md", "summary": "Open when looking up PathItems.typename in Illustrator.", "keywords": ["PathItems.typename"]}
 ]}

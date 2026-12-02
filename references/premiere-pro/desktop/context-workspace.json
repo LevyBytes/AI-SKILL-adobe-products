@@ -8,6 +8,5 @@
   {"topic": "List view columns references", "file": "desktop/list-view-columns/reference-index.md", "summary": "Open when looking up List view columns in Premiere Pro.", "keywords": ["List view columns references"]},
   {"topic": "Restore or delete layouts in freeform view in project panel references", "file": "desktop/restore-or-delete-layouts-in-freeform-view-in-project-panel/reference-index.md", "summary": "Open when looking up Restore or delete layouts in freeform view in project panel in Premiere Pro.", "keywords": ["Restore or delete layouts in freeform view in project panel references"]},
   {"topic": "Default keyboard shortcuts references", "file": "desktop/default-keyboard-shortcuts/reference-index.md", "summary": "Open when looking up Default keyboard shortcuts in Premiere Pro.", "keywords": ["Default keyboard shortcuts references"]},
-  {"topic": "Find keyboard shortcuts references", "file": "desktop/find-keyboard-shortcuts/reference-index.md", "summary": "Open when looking up Find keyboard shortcuts in Premiere Pro.", "keywords": ["Find keyboard shortcuts references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Find keyboard shortcuts references", "file": "desktop/find-keyboard-shortcuts/reference-index.md", "summary": "Open when looking up Find keyboard shortcuts in Premiere Pro.", "keywords": ["Find keyboard shortcuts references"]}
 ]}

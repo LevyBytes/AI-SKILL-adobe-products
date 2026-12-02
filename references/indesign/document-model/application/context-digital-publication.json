@@ -12,6 +12,5 @@
   {"topic": "getSupportedArticleViewerVersions", "file": "document-model/application/get-supported-article-viewer-versions.md", "summary": "Open when looking up getSupportedArticleViewerVersions in InDesign.", "keywords": ["getSupportedArticleViewerVersions"]},
   {"topic": "getSupportedViewerVersions", "file": "document-model/application/get-supported-viewer-versions.md", "summary": "Open when looking up getSupportedViewerVersions in InDesign.", "keywords": ["getSupportedViewerVersions"]},
   {"topic": "packageUCF", "file": "document-model/application/package-ucf.md", "summary": "Open when looking up packageUCF in InDesign.", "keywords": ["packageUCF"]},
-  {"topic": "unpackageUCF", "file": "document-model/application/unpackage-ucf.md", "summary": "Open when looking up unpackageUCF in InDesign.", "keywords": ["unpackageUCF"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "unpackageUCF", "file": "document-model/application/unpackage-ucf.md", "summary": "Open when looking up unpackageUCF in InDesign.", "keywords": ["unpackageUCF"]}
 ]}

@@ -23,6 +23,5 @@
   {"topic": "textTopInset", "file": "document-model/column/text-top-inset.md", "summary": "Open when looking up textTopInset in InDesign.", "keywords": ["textTopInset"]},
   {"topic": "topInset", "file": "document-model/column/top-inset.md", "summary": "Open when looking up topInset in InDesign.", "keywords": ["topInset"]},
   {"topic": "verticalJustification", "file": "document-model/column/vertical-justification.md", "summary": "Open when looking up verticalJustification in InDesign.", "keywords": ["verticalJustification"]},
-  {"topic": "width", "file": "document-model/column/width.md", "summary": "Open when looking up width in InDesign.", "keywords": ["width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "width", "file": "document-model/column/width.md", "summary": "Open when looking up width in InDesign.", "keywords": ["width"]}
 ]}

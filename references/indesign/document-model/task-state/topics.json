@@ -4,6 +4,5 @@
   {"topic": "COMPLETED", "file": "document-model/task-state/completed.md", "summary": "Open when looking up COMPLETED in InDesign.", "keywords": ["COMPLETED"]},
   {"topic": "QUEUED", "file": "document-model/task-state/queued.md", "summary": "Open when looking up QUEUED in InDesign.", "keywords": ["QUEUED"]},
   {"topic": "RUNNING", "file": "document-model/task-state/running.md", "summary": "Open when looking up RUNNING in InDesign.", "keywords": ["RUNNING"]},
-  {"topic": "WAITING", "file": "document-model/task-state/waiting.md", "summary": "Open when looking up WAITING in InDesign.", "keywords": ["WAITING"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WAITING", "file": "document-model/task-state/waiting.md", "summary": "Open when looking up WAITING in InDesign.", "keywords": ["WAITING"]}
 ]}

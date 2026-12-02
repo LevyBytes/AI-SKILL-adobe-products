@@ -14,6 +14,5 @@
   {"topic": "SINGLE_LEADING_ZEROS", "file": "document-model/numbering-style/singleleadingzeros.md", "summary": "Open when looking up SINGLE_LEADING_ZEROS in InDesign.", "keywords": ["SINGLE_LEADING_ZEROS"]},
   {"topic": "TRIPLE_LEADING_ZEROS", "file": "document-model/numbering-style/tripleleadingzeros.md", "summary": "Open when looking up TRIPLE_LEADING_ZEROS in InDesign.", "keywords": ["TRIPLE_LEADING_ZEROS"]},
   {"topic": "UPPER_LETTERS", "file": "document-model/numbering-style/upperletters.md", "summary": "Open when looking up UPPER_LETTERS in InDesign.", "keywords": ["UPPER_LETTERS"]},
-  {"topic": "UPPER_ROMAN", "file": "document-model/numbering-style/upperroman.md", "summary": "Open when looking up UPPER_ROMAN in InDesign.", "keywords": ["UPPER_ROMAN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UPPER_ROMAN", "file": "document-model/numbering-style/upperroman.md", "summary": "Open when looking up UPPER_ROMAN in InDesign.", "keywords": ["UPPER_ROMAN"]}
 ]}

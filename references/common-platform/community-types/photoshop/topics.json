@@ -18,6 +18,5 @@
   {"topic": "Web photo gallery output", "file": "community-types/photoshop/context-web-galleries.md", "summary": "Open when working with web photo gallery output in Shared Adobe platform - Photoshop.", "keywords": ["Web photo gallery output"]},
   {"topic": "Print layout and color handling", "file": "community-types/photoshop/context-print-output.md", "summary": "Open when working with print layout and color handling in Shared Adobe platform - Photoshop.", "keywords": ["Print layout and color handling"]},
   {"topic": "Filters, noise and distortion", "file": "community-types/photoshop/context-filter-effects.md", "summary": "Open when working with filters, noise and distortion in Shared Adobe platform - Photoshop.", "keywords": ["Filters, noise and distortion"]},
-  {"topic": "Tools, painting cursors and display scale", "file": "community-types/photoshop/context-tools.md", "summary": "Open when working with tools, painting cursors and display scale in Shared Adobe platform - Photoshop.", "keywords": ["Tools, painting cursors and display scale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tools, painting cursors and display scale", "file": "community-types/photoshop/context-tools.md", "summary": "Open when working with tools, painting cursors and display scale in Shared Adobe platform - Photoshop.", "keywords": ["Tools, painting cursors and display scale"]}
 ]}

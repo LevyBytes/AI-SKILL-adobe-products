@@ -30,6 +30,5 @@
   {"topic": "DocumentPreset.slugRightOrOutsideOffset", "file": "community-types/indesign/document-preset/slug-right-or-outside-offset.md", "summary": "Open when looking up DocumentPreset.slugRightOrOutsideOffset in Shared Adobe platform.", "keywords": ["DocumentPreset.slugRightOrOutsideOffset"]},
   {"topic": "DocumentPreset.slugTopOffset", "file": "community-types/indesign/document-preset/slug-top-offset.md", "summary": "Open when looking up DocumentPreset.slugTopOffset in Shared Adobe platform.", "keywords": ["DocumentPreset.slugTopOffset"]},
   {"topic": "DocumentPreset.startPageNumber", "file": "community-types/indesign/document-preset/start-page-number.md", "summary": "Open when looking up DocumentPreset.startPageNumber in Shared Adobe platform.", "keywords": ["DocumentPreset.startPageNumber"]},
-  {"topic": "DocumentPreset.top", "file": "community-types/indesign/document-preset/top.md", "summary": "Open when looking up DocumentPreset.top in Shared Adobe platform.", "keywords": ["DocumentPreset.top"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DocumentPreset.top", "file": "community-types/indesign/document-preset/top.md", "summary": "Open when looking up DocumentPreset.top in Shared Adobe platform.", "keywords": ["DocumentPreset.top"]}
 ]}

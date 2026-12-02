@@ -10,6 +10,5 @@
   {"topic": "Missing-font strategy", "file": "cloud-services/layer-operations/text/key-migration-changes/missing-font-strategy.md", "summary": "Open when looking up Missing-font strategy in Photoshop.", "keywords": ["Missing-font strategy"]},
   {"topic": "Property mapping (V1 to V2)", "file": "cloud-services/layer-operations/text/key-migration-changes/property-mapping-v1-to-v2.md", "summary": "Open when looking up Property mapping (V1 to V2) in Photoshop.", "keywords": ["Property mapping (V1 to V2)"]},
   {"topic": "V1 font options", "file": "cloud-services/layer-operations/text/key-migration-changes/v1-font-options.md", "summary": "Open when looking up V1 font options in Photoshop.", "keywords": ["V1 font options"]},
-  {"topic": "V2 font options", "file": "cloud-services/layer-operations/text/key-migration-changes/v2-font-options.md", "summary": "Open when looking up V2 font options in Photoshop.", "keywords": ["V2 font options"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "V2 font options", "file": "cloud-services/layer-operations/text/key-migration-changes/v2-font-options.md", "summary": "Open when looking up V2 font options in Photoshop.", "keywords": ["V2 font options"]}
 ]}

@@ -42,6 +42,5 @@
   {"topic": "PlacedItem.wrapOffset", "file": "scripting/placed-item/wrap-offset.md", "summary": "Open when looking up PlacedItem.wrapOffset in Illustrator.", "keywords": ["PlacedItem.wrapOffset"]},
   {"topic": "PlacedItem.wrapped", "file": "scripting/placed-item/wrapped.md", "summary": "Open when looking up PlacedItem.wrapped in Illustrator.", "keywords": ["PlacedItem.wrapped"]},
   {"topic": "PlacedItem.zOrder()", "file": "scripting/placed-item/z-order.md", "summary": "Open when looking up PlacedItem.zOrder() in Illustrator.", "keywords": ["PlacedItem.zOrder()"]},
-  {"topic": "PlacedItem.zOrderPosition", "file": "scripting/placed-item/z-order-position.md", "summary": "Open when looking up PlacedItem.zOrderPosition in Illustrator.", "keywords": ["PlacedItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PlacedItem.zOrderPosition", "file": "scripting/placed-item/z-order-position.md", "summary": "Open when looking up PlacedItem.zOrderPosition in Illustrator.", "keywords": ["PlacedItem.zOrderPosition"]}
 ]}

@@ -56,6 +56,5 @@
   {"topic": "source", "file": "scripting/event/source.md", "summary": "Open when looking up source in Acrobat.", "keywords": ["source"]},
   {"topic": "target", "file": "scripting/event/target.md", "summary": "Open when looking up target in Acrobat.", "keywords": ["target"]},
   {"topic": "targetName", "file": "scripting/event/target-name.md", "summary": "Open when looking up targetName in Acrobat.", "keywords": ["targetName"]},
-  {"topic": "willCommit", "file": "scripting/event/will-commit.md", "summary": "Open when looking up willCommit in Acrobat.", "keywords": ["willCommit"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "willCommit", "file": "scripting/event/will-commit.md", "summary": "Open when looking up willCommit in Acrobat.", "keywords": ["willCommit"]}
 ]}

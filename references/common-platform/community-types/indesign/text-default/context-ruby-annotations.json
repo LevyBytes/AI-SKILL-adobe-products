@@ -25,6 +25,5 @@
   {"topic": "TextDefault.rubyXOffset", "file": "community-types/indesign/text-default/ruby-x-offset.md", "summary": "Open when looking up TextDefault.rubyXOffset in Shared Adobe platform.", "keywords": ["TextDefault.rubyXOffset"]},
   {"topic": "TextDefault.rubyXScale", "file": "community-types/indesign/text-default/ruby-x-scale.md", "summary": "Open when looking up TextDefault.rubyXScale in Shared Adobe platform.", "keywords": ["TextDefault.rubyXScale"]},
   {"topic": "TextDefault.rubyYOffset", "file": "community-types/indesign/text-default/ruby-y-offset.md", "summary": "Open when looking up TextDefault.rubyYOffset in Shared Adobe platform.", "keywords": ["TextDefault.rubyYOffset"]},
-  {"topic": "TextDefault.rubyYScale", "file": "community-types/indesign/text-default/ruby-y-scale.md", "summary": "Open when looking up TextDefault.rubyYScale in Shared Adobe platform.", "keywords": ["TextDefault.rubyYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.rubyYScale", "file": "community-types/indesign/text-default/ruby-y-scale.md", "summary": "Open when looking up TextDefault.rubyYScale in Shared Adobe platform.", "keywords": ["TextDefault.rubyYScale"]}
 ]}

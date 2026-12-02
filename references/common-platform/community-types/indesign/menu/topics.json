@@ -9,6 +9,5 @@
   {"topic": "Menu.menuSeparators", "file": "community-types/indesign/menu/menu-separators.md", "summary": "Open when looking up Menu.menuSeparators in Shared Adobe platform.", "keywords": ["Menu.menuSeparators"]},
   {"topic": "Menu.properties", "file": "community-types/indesign/menu/properties.md", "summary": "Open when looking up Menu.properties in Shared Adobe platform.", "keywords": ["Menu.properties"]},
   {"topic": "Menu.submenus", "file": "community-types/indesign/menu/submenus.md", "summary": "Open when looking up Menu.submenus in Shared Adobe platform.", "keywords": ["Menu.submenus"]},
-  {"topic": "Menu.title", "file": "community-types/indesign/menu/title.md", "summary": "Open when looking up Menu.title in Shared Adobe platform.", "keywords": ["Menu.title"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Menu.title", "file": "community-types/indesign/menu/title.md", "summary": "Open when looking up Menu.title in Shared Adobe platform.", "keywords": ["Menu.title"]}
 ]}

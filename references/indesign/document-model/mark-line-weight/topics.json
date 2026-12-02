@@ -7,6 +7,5 @@
   {"topic": "P20MM", "file": "document-model/mark-line-weight/p20-mm.md", "summary": "Open when looking up P20MM in InDesign.", "keywords": ["P20MM"]},
   {"topic": "P25PT", "file": "document-model/mark-line-weight/p25-pt.md", "summary": "Open when looking up P25PT in InDesign.", "keywords": ["P25PT"]},
   {"topic": "P30MM", "file": "document-model/mark-line-weight/p30-mm.md", "summary": "Open when looking up P30MM in InDesign.", "keywords": ["P30MM"]},
-  {"topic": "P50PT", "file": "document-model/mark-line-weight/p50-pt.md", "summary": "Open when looking up P50PT in InDesign.", "keywords": ["P50PT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "P50PT", "file": "document-model/mark-line-weight/p50-pt.md", "summary": "Open when looking up P50PT in InDesign.", "keywords": ["P50PT"]}
 ]}

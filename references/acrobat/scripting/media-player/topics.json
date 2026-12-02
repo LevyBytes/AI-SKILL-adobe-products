@@ -24,6 +24,5 @@
   {"topic": "triggerGetRect", "file": "scripting/media-player/trigger-get-rect.md", "summary": "Open when looking up triggerGetRect in Acrobat.", "keywords": ["triggerGetRect"]},
   {"topic": "uiSize", "file": "scripting/media-player/ui-size.md", "summary": "Open when looking up uiSize in Acrobat.", "keywords": ["uiSize"]},
   {"topic": "visible", "file": "scripting/media-player/visible.md", "summary": "Open when looking up visible in Acrobat.", "keywords": ["visible"]},
-  {"topic": "where", "file": "scripting/media-player/where.md", "summary": "Open when looking up where in Acrobat.", "keywords": ["where"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "where", "file": "scripting/media-player/where.md", "summary": "Open when looking up where in Acrobat.", "keywords": ["where"]}
 ]}

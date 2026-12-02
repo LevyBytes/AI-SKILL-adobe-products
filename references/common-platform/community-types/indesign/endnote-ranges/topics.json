@@ -6,6 +6,5 @@
   {"topic": "EndnoteRanges.IndexSignature", "file": "community-types/indesign/endnote-ranges/index-signature.md", "summary": "Open when looking up EndnoteRanges.IndexSignature in Shared Adobe platform.", "keywords": ["EndnoteRanges.IndexSignature"]},
   {"topic": "EndnoteRanges.itemByRange", "file": "community-types/indesign/endnote-ranges/item-by-range.md", "summary": "Open when looking up EndnoteRanges.itemByRange in Shared Adobe platform.", "keywords": ["EndnoteRanges.itemByRange"]},
   {"topic": "EndnoteRanges.length", "file": "community-types/indesign/endnote-ranges/length.md", "summary": "Open when looking up EndnoteRanges.length in Shared Adobe platform.", "keywords": ["EndnoteRanges.length"]},
-  {"topic": "EndnoteRanges.toSource", "file": "community-types/indesign/endnote-ranges/to-source.md", "summary": "Open when looking up EndnoteRanges.toSource in Shared Adobe platform.", "keywords": ["EndnoteRanges.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EndnoteRanges.toSource", "file": "community-types/indesign/endnote-ranges/to-source.md", "summary": "Open when looking up EndnoteRanges.toSource in Shared Adobe platform.", "keywords": ["EndnoteRanges.toSource"]}
 ]}

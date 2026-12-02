@@ -4,6 +4,5 @@
   {"topic": "PluginItems.length", "file": "scripting/plugin-items/length.md", "summary": "Open when looking up PluginItems.length in Illustrator.", "keywords": ["PluginItems.length"]},
   {"topic": "PluginItems.parent", "file": "scripting/plugin-items/parent.md", "summary": "Open when looking up PluginItems.parent in Illustrator.", "keywords": ["PluginItems.parent"]},
   {"topic": "PluginItems.removeAll()", "file": "scripting/plugin-items/remove-all.md", "summary": "Open when looking up PluginItems.removeAll() in Illustrator.", "keywords": ["PluginItems.removeAll()"]},
-  {"topic": "PluginItems.typename", "file": "scripting/plugin-items/typename.md", "summary": "Open when looking up PluginItems.typename in Illustrator.", "keywords": ["PluginItems.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PluginItems.typename", "file": "scripting/plugin-items/typename.md", "summary": "Open when looking up PluginItems.typename in Illustrator.", "keywords": ["PluginItems.typename"]}
 ]}

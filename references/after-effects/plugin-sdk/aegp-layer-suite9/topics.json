@@ -51,6 +51,5 @@
   {"topic": "AEGP_SetLayerSamplingQuality", "file": "plugin-sdk/aegp-layer-suite9/aegp-set-layer-sampling-quality.md", "summary": "Open when looking up AEGP_SetLayerSamplingQuality in After Effects.", "keywords": ["AEGP_SetLayerSamplingQuality"]},
   {"topic": "AEGP_SetLayerStretch", "file": "plugin-sdk/aegp-layer-suite9/aegp-set-layer-stretch.md", "summary": "Open when looking up AEGP_SetLayerStretch in After Effects.", "keywords": ["AEGP_SetLayerStretch"]},
   {"topic": "AEGP_SetLayerTransferMode", "file": "plugin-sdk/aegp-layer-suite9/aegp-set-layer-transfer-mode.md", "summary": "Open when looking up AEGP_SetLayerTransferMode in After Effects.", "keywords": ["AEGP_SetLayerTransferMode"]},
-  {"topic": "AEGP_SetTrackMatte", "file": "plugin-sdk/aegp-layer-suite9/aegp-set-track-matte.md", "summary": "Open when looking up AEGP_SetTrackMatte in After Effects.", "keywords": ["AEGP_SetTrackMatte"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetTrackMatte", "file": "plugin-sdk/aegp-layer-suite9/aegp-set-track-matte.md", "summary": "Open when looking up AEGP_SetTrackMatte in After Effects.", "keywords": ["AEGP_SetTrackMatte"]}
 ]}

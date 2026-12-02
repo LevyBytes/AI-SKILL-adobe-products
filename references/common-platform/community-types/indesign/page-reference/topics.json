@@ -9,6 +9,5 @@
   {"topic": "PageReference.pageReferenceType", "file": "community-types/indesign/page-reference/page-reference-type.md", "summary": "Open when looking up PageReference.pageReferenceType in Shared Adobe platform.", "keywords": ["PageReference.pageReferenceType"]},
   {"topic": "PageReference.properties", "file": "community-types/indesign/page-reference/properties.md", "summary": "Open when looking up PageReference.properties in Shared Adobe platform.", "keywords": ["PageReference.properties"]},
   {"topic": "PageReference.remove", "file": "community-types/indesign/page-reference/remove.md", "summary": "Open when looking up PageReference.remove in Shared Adobe platform.", "keywords": ["PageReference.remove"]},
-  {"topic": "PageReference.sourceText", "file": "community-types/indesign/page-reference/source-text.md", "summary": "Open when looking up PageReference.sourceText in Shared Adobe platform.", "keywords": ["PageReference.sourceText"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PageReference.sourceText", "file": "community-types/indesign/page-reference/source-text.md", "summary": "Open when looking up PageReference.sourceText in Shared Adobe platform.", "keywords": ["PageReference.sourceText"]}
 ]}

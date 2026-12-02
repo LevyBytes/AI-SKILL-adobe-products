@@ -30,6 +30,5 @@
   {"topic": "AEGP_StartUndoGroup", "file": "plugin-sdk/aegp-utility-suite6/aegp-start-undo-group.md", "summary": "Open when looking up AEGP_StartUndoGroup in After Effects.", "keywords": ["AEGP_StartUndoGroup"]},
   {"topic": "AEGP_UpdateFontList", "file": "plugin-sdk/aegp-utility-suite6/aegp-update-font-list.md", "summary": "Open when looking up AEGP_UpdateFontList in After Effects.", "keywords": ["AEGP_UpdateFontList"]},
   {"topic": "AEGP_WriteToDebugLog", "file": "plugin-sdk/aegp-utility-suite6/aegp-write-to-debug-log.md", "summary": "Open when looking up AEGP_WriteToDebugLog in After Effects.", "keywords": ["AEGP_WriteToDebugLog"]},
-  {"topic": "AEGP_WriteToOSConsole", "file": "plugin-sdk/aegp-utility-suite6/aegp-write-to-os-console.md", "summary": "Open when looking up AEGP_WriteToOSConsole in After Effects.", "keywords": ["AEGP_WriteToOSConsole"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_WriteToOSConsole", "file": "plugin-sdk/aegp-utility-suite6/aegp-write-to-os-console.md", "summary": "Open when looking up AEGP_WriteToOSConsole in After Effects.", "keywords": ["AEGP_WriteToOSConsole"]}
 ]}

@@ -4,7 +4,7 @@ Open when working with clipboard and communication between plugins in InDesign -
 
 Open when selecting an exact reference: [Topic catalog](context-plugin-communication.json).
 
-- Open when looking up Clipboard in InDesign [Clipboard](clipboard.md).
-- Open when looking up Clipboard in InDesign [Clipboard references](clipboard/reference-index.md).
+- Open when looking up Clipboard in InDesign: Access clipboard data for both reading and writing [Clipboard](clipboard.md).
+- Open when choosing among the 5 Clipboard topics in InDesign, such as Additional notes, JavaScript and manifest [Clipboard references](clipboard/reference-index.md).
 
 [Context index](reference-index.md)

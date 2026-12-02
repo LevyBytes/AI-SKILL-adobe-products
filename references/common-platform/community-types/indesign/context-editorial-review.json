@@ -31,6 +31,5 @@
   {"topic": "PDFComments references", "file": "community-types/indesign/pdf-comments/reference-index.md", "summary": "Open when looking up PDFComments in Shared Adobe platform.", "keywords": ["PDFComments references"]},
   {"topic": "Replies references", "file": "community-types/indesign/replies/reference-index.md", "summary": "Open when looking up Replies in Shared Adobe platform.", "keywords": ["Replies references"]},
   {"topic": "Reply references", "file": "community-types/indesign/reply/reference-index.md", "summary": "Open when looking up Reply in Shared Adobe platform.", "keywords": ["Reply references"]},
-  {"topic": "TrackChangesPreference references", "file": "community-types/indesign/track-changes-preference/reference-index.md", "summary": "Open when looking up TrackChangesPreference in Shared Adobe platform.", "keywords": ["TrackChangesPreference references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TrackChangesPreference references", "file": "community-types/indesign/track-changes-preference/reference-index.md", "summary": "Open when looking up TrackChangesPreference in Shared Adobe platform.", "keywords": ["TrackChangesPreference references"]}
 ]}

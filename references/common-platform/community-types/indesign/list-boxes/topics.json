@@ -7,6 +7,5 @@
   {"topic": "ListBoxes.IndexSignature", "file": "community-types/indesign/list-boxes/index-signature.md", "summary": "Open when looking up ListBoxes.IndexSignature in Shared Adobe platform.", "keywords": ["ListBoxes.IndexSignature"]},
   {"topic": "ListBoxes.itemByRange", "file": "community-types/indesign/list-boxes/item-by-range.md", "summary": "Open when looking up ListBoxes.itemByRange in Shared Adobe platform.", "keywords": ["ListBoxes.itemByRange"]},
   {"topic": "ListBoxes.length", "file": "community-types/indesign/list-boxes/length.md", "summary": "Open when looking up ListBoxes.length in Shared Adobe platform.", "keywords": ["ListBoxes.length"]},
-  {"topic": "ListBoxes.toSource", "file": "community-types/indesign/list-boxes/to-source.md", "summary": "Open when looking up ListBoxes.toSource in Shared Adobe platform.", "keywords": ["ListBoxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ListBoxes.toSource", "file": "community-types/indesign/list-boxes/to-source.md", "summary": "Open when looking up ListBoxes.toSource in Shared Adobe platform.", "keywords": ["ListBoxes.toSource"]}
 ]}

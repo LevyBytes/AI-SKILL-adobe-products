@@ -70,6 +70,5 @@
   {"topic": "xmlContent", "file": "document-model/xml-element/xml-content.md", "summary": "Open when looking up xmlContent in InDesign.", "keywords": ["xmlContent"]},
   {"topic": "xmlElements", "file": "document-model/xml-element/xml-elements.md", "summary": "Open when looking up xmlElements in InDesign.", "keywords": ["xmlElements"]},
   {"topic": "xmlInstructions", "file": "document-model/xml-element/xml-instructions.md", "summary": "Open when looking up xmlInstructions in InDesign.", "keywords": ["xmlInstructions"]},
-  {"topic": "xmlItems", "file": "document-model/xml-element/xml-items.md", "summary": "Open when looking up xmlItems in InDesign.", "keywords": ["xmlItems"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "xmlItems", "file": "document-model/xml-element/xml-items.md", "summary": "Open when looking up xmlItems in InDesign.", "keywords": ["xmlItems"]}
 ]}

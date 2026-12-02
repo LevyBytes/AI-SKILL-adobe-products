@@ -10,6 +10,5 @@
   {"topic": "PageItem.parentPage", "file": "community-types/indesign/page-item/parent-page.md", "summary": "Open when looking up PageItem.parentPage in Shared Adobe platform.", "keywords": ["PageItem.parentPage"]},
   {"topic": "PageItem.removeOverride", "file": "community-types/indesign/page-item/remove-override.md", "summary": "Open when looking up PageItem.removeOverride in Shared Adobe platform.", "keywords": ["PageItem.removeOverride"]},
   {"topic": "PageItem.select", "file": "community-types/indesign/page-item/select.md", "summary": "Open when looking up PageItem.select in Shared Adobe platform.", "keywords": ["PageItem.select"]},
-  {"topic": "PageItem.visible", "file": "community-types/indesign/page-item/visible.md", "summary": "Open when looking up PageItem.visible in Shared Adobe platform.", "keywords": ["PageItem.visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PageItem.visible", "file": "community-types/indesign/page-item/visible.md", "summary": "Open when looking up PageItem.visible in Shared Adobe platform.", "keywords": ["PageItem.visible"]}
 ]}

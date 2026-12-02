@@ -4,6 +4,5 @@
   {"topic": "Color destination references", "file": "scripting/color-destination/reference-index.md", "summary": "Open when looking up Color destination in Illustrator.", "keywords": ["Color destination references"]},
   {"topic": "Color profile references", "file": "scripting/color-profile/reference-index.md", "summary": "Open when looking up Color profile in Illustrator.", "keywords": ["Color profile references"]},
   {"topic": "Color dither method references", "file": "scripting/color-dither-method/reference-index.md", "summary": "Open when looking up Color dither method in Illustrator.", "keywords": ["Color dither method references"]},
-  {"topic": "Color reduction method references", "file": "scripting/color-reduction-method/reference-index.md", "summary": "Open when looking up Color reduction method in Illustrator.", "keywords": ["Color reduction method references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Color reduction method references", "file": "scripting/color-reduction-method/reference-index.md", "summary": "Open when looking up Color reduction method in Illustrator.", "keywords": ["Color reduction method references"]}
 ]}

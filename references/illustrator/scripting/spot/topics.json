@@ -6,6 +6,5 @@
   {"topic": "Spot.parent", "file": "scripting/spot/parent.md", "summary": "Open when looking up Spot.parent in Illustrator.", "keywords": ["Spot.parent"]},
   {"topic": "Spot.remove()", "file": "scripting/spot/remove.md", "summary": "Open when looking up Spot.remove() in Illustrator.", "keywords": ["Spot.remove()"]},
   {"topic": "Spot.spotKind", "file": "scripting/spot/spot-kind.md", "summary": "Open when looking up Spot.spotKind in Illustrator.", "keywords": ["Spot.spotKind"]},
-  {"topic": "Spot.typename", "file": "scripting/spot/typename.md", "summary": "Open when looking up Spot.typename in Illustrator.", "keywords": ["Spot.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Spot.typename", "file": "scripting/spot/typename.md", "summary": "Open when looking up Spot.typename in Illustrator.", "keywords": ["Spot.typename"]}
 ]}

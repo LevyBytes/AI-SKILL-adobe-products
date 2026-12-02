@@ -10,6 +10,5 @@
   {"topic": "TextVariables references", "file": "community-types/indesign/text-variables/reference-index.md", "summary": "Open when looking up TextVariables in Shared Adobe platform.", "keywords": ["TextVariables references"]},
   {"topic": "VariableNumberingStyles", "file": "community-types/indesign/variable-numbering-styles.md", "summary": "Open when looking up VariableNumberingStyles in Shared Adobe platform.", "keywords": ["VariableNumberingStyles"]},
   {"topic": "VariableScopes", "file": "community-types/indesign/variable-scopes.md", "summary": "Open when looking up VariableScopes in Shared Adobe platform.", "keywords": ["VariableScopes"]},
-  {"topic": "VariableTypes", "file": "community-types/indesign/variable-types.md", "summary": "Open when looking up VariableTypes in Shared Adobe platform.", "keywords": ["VariableTypes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VariableTypes", "file": "community-types/indesign/variable-types.md", "summary": "Open when looking up VariableTypes in Shared Adobe platform.", "keywords": ["VariableTypes"]}
 ]}

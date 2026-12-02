@@ -5,6 +5,5 @@
   {"topic": "PreflightRule object resolution", "file": "community-types/indesign/preflight-rule/object-resolution.md", "summary": "Open when looking up PreflightRule object resolution in Shared Adobe platform.", "keywords": ["PreflightRule object resolution"]},
   {"topic": "PreflightRule.description", "file": "community-types/indesign/preflight-rule/description.md", "summary": "Open when looking up PreflightRule.description in Shared Adobe platform.", "keywords": ["PreflightRule.description"]},
   {"topic": "PreflightRule.fullFeature", "file": "community-types/indesign/preflight-rule/full-feature.md", "summary": "Open when looking up PreflightRule.fullFeature in Shared Adobe platform.", "keywords": ["PreflightRule.fullFeature"]},
-  {"topic": "PreflightRule.properties", "file": "community-types/indesign/preflight-rule/properties.md", "summary": "Open when looking up PreflightRule.properties in Shared Adobe platform.", "keywords": ["PreflightRule.properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PreflightRule.properties", "file": "community-types/indesign/preflight-rule/properties.md", "summary": "Open when looking up PreflightRule.properties in Shared Adobe platform.", "keywords": ["PreflightRule.properties"]}
 ]}

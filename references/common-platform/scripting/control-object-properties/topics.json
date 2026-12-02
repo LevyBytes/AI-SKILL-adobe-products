@@ -38,6 +38,5 @@
   {"topic": "titleLayout", "file": "scripting/control-object-properties/title-layout.md", "summary": "Open when looking up titleLayout in Shared Adobe platform.", "keywords": ["titleLayout"]},
   {"topic": "visible", "file": "scripting/control-object-properties/visible.md", "summary": "Open when looking up visible in Shared Adobe platform.", "keywords": ["visible"]},
   {"topic": "window", "file": "scripting/control-object-properties/window.md", "summary": "Open when looking up window in Shared Adobe platform.", "keywords": ["window"]},
-  {"topic": "windowBounds", "file": "scripting/control-object-properties/window-bounds.md", "summary": "Open when looking up windowBounds in Shared Adobe platform.", "keywords": ["windowBounds"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "windowBounds", "file": "scripting/control-object-properties/window-bounds.md", "summary": "Open when looking up windowBounds in Shared Adobe platform.", "keywords": ["windowBounds"]}
 ]}

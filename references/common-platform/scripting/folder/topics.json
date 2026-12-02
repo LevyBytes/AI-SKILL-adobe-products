@@ -38,6 +38,5 @@
   {"topic": "Folder.system", "file": "scripting/folder/system.md", "summary": "Open when looking up Folder.system in Shared Adobe platform.", "keywords": ["Folder.system"]},
   {"topic": "Folder.temp", "file": "scripting/folder/temp.md", "summary": "Open when looking up Folder.temp in Shared Adobe platform.", "keywords": ["Folder.temp"]},
   {"topic": "Folder.trash", "file": "scripting/folder/trash.md", "summary": "Open when looking up Folder.trash in Shared Adobe platform.", "keywords": ["Folder.trash"]},
-  {"topic": "Folder.userData", "file": "scripting/folder/user-data.md", "summary": "Open when looking up Folder.userData in Shared Adobe platform.", "keywords": ["Folder.userData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Folder.userData", "file": "scripting/folder/user-data.md", "summary": "Open when looking up Folder.userData in Shared Adobe platform.", "keywords": ["Folder.userData"]}
 ]}

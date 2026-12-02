@@ -6,6 +6,5 @@
   {"topic": "Cells.IndexSignature", "file": "community-types/indesign/cells/index-signature.md", "summary": "Open when looking up Cells.IndexSignature in Shared Adobe platform.", "keywords": ["Cells.IndexSignature"]},
   {"topic": "Cells.itemByRange", "file": "community-types/indesign/cells/item-by-range.md", "summary": "Open when looking up Cells.itemByRange in Shared Adobe platform.", "keywords": ["Cells.itemByRange"]},
   {"topic": "Cells.length", "file": "community-types/indesign/cells/length.md", "summary": "Open when looking up Cells.length in Shared Adobe platform.", "keywords": ["Cells.length"]},
-  {"topic": "Cells.toSource", "file": "community-types/indesign/cells/to-source.md", "summary": "Open when looking up Cells.toSource in Shared Adobe platform.", "keywords": ["Cells.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Cells.toSource", "file": "community-types/indesign/cells/to-source.md", "summary": "Open when looking up Cells.toSource in Shared Adobe platform.", "keywords": ["Cells.toSource"]}
 ]}

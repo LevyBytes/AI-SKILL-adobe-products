@@ -18,6 +18,5 @@
   {"topic": "Apply and manage styles", "file": "document-model/text-default/context-style-application.md", "summary": "Open when checking apply and manage styles in InDesign - Text default.", "keywords": ["Apply and manage styles"]},
   {"topic": "Fill, stroke and transparency", "file": "document-model/text-default/context-fill-and-stroke.md", "summary": "Open when checking fill, stroke and transparency in InDesign - Text default.", "keywords": ["Fill, stroke and transparency"]},
   {"topic": "Baseline grids and layout guides", "file": "document-model/text-default/context-grids-and-guides.md", "summary": "Open when checking baseline grids and layout guides in InDesign - Text default.", "keywords": ["Baseline grids and layout guides"]},
-  {"topic": "Events and listeners", "file": "document-model/text-default/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Text default.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/text-default/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Text default.", "keywords": ["Events and listeners"]}
 ]}

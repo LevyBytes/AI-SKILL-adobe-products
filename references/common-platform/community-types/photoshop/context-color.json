@@ -22,6 +22,5 @@
   {"topic": "ForcedColors", "file": "community-types/photoshop/forced-colors.md", "summary": "Open when looking up ForcedColors in Shared Adobe platform.", "keywords": ["ForcedColors"]},
   {"topic": "Dither", "file": "community-types/photoshop/dither.md", "summary": "Open when looking up Dither in Shared Adobe platform.", "keywords": ["Dither"]},
   {"topic": "PaletteType", "file": "community-types/photoshop/palette-type.md", "summary": "Open when looking up PaletteType in Shared Adobe platform.", "keywords": ["PaletteType"]},
-  {"topic": "ColorReductionType", "file": "community-types/photoshop/color-reduction-type.md", "summary": "Open when looking up ColorReductionType in Shared Adobe platform.", "keywords": ["ColorReductionType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ColorReductionType", "file": "community-types/photoshop/color-reduction-type.md", "summary": "Open when looking up ColorReductionType in Shared Adobe platform.", "keywords": ["ColorReductionType"]}
 ]}

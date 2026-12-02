@@ -10,11 +10,11 @@
 - Open when looking up Layer Operations Smart Objects in Photoshop. [Layer Operations Smart Objects](layer-operations-smart-objects.md).
 - Open when looking up Layer Properties in Photoshop. [Layer Properties](layer-properties.md).
 - Open when looking up Migration Checklist in Photoshop. [Migration Checklist](migration-checklist.md).
-- Open when looking up New features in V2 in Photoshop. [New features in V2](new-features-in-v2.md).
-- Open when looking up New features in V2 in Photoshop. [New features in V2 references](new-features-in-v2/reference-index.md).
+- Open when looking up New features in V2 in Photoshop: V2 adds smart object workflows that V1 did not provide. [New features in V2](new-features-in-v2.md).
+- Open when choosing among the 3 New features in V2 topics in Photoshop, such as Replacement of embedded smart object with linked smart object. [New features in V2 references](new-features-in-v2/reference-index.md).
 - Open when looking up Next steps in Photoshop. [Next steps](next-steps.md).
-- Open when looking up Placement Options in Photoshop. [Placement Options](placement-options.md).
-- Open when looking up Placement Options in Photoshop. [Placement Options references](placement-options/reference-index.md).
+- Open when looking up Placement Options in Photoshop: Smart object layers use the standard placement choices available to other layer types. [Placement Options](placement-options.md).
+- Open when choosing among the Placement Options topics in Photoshop: V1 Placement and V2 Placement. [Placement Options references](placement-options/reference-index.md).
 - Open when looking up Replacing smart object content in Photoshop. [Replacing smart object content references](replacing-smart-object-content/reference-index.md).
 - Open when looking up Smart Object Types in Photoshop. [Smart Object Types](smart-object-types.md).
 - Open when looking up Smart object with transformations in Photoshop. [Smart object with transformations references](smart-object-with-transformations/reference-index.md).

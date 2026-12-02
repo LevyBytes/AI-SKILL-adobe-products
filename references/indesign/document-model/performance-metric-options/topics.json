@@ -69,6 +69,5 @@
   {"topic": "VXFERFILEBYTESWRITTEN", "file": "document-model/performance-metric-options/vxferfilebyteswritten.md", "summary": "Open when looking up VXFERFILEBYTESWRITTEN in InDesign.", "keywords": ["VXFERFILEBYTESWRITTEN"]},
   {"topic": "VXFERREADTIME", "file": "document-model/performance-metric-options/vxferreadtime.md", "summary": "Open when looking up VXFERREADTIME in InDesign.", "keywords": ["VXFERREADTIME"]},
   {"topic": "VXFERWRITETIME", "file": "document-model/performance-metric-options/vxferwritetime.md", "summary": "Open when looking up VXFERWRITETIME in InDesign.", "keywords": ["VXFERWRITETIME"]},
-  {"topic": "XMP_FILTER_TIME", "file": "document-model/performance-metric-options/xmpfiltertime.md", "summary": "Open when looking up XMP_FILTER_TIME in InDesign.", "keywords": ["XMP_FILTER_TIME"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMP_FILTER_TIME", "file": "document-model/performance-metric-options/xmpfiltertime.md", "summary": "Open when looking up XMP_FILTER_TIME in InDesign.", "keywords": ["XMP_FILTER_TIME"]}
 ]}

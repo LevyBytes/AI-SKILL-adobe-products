@@ -37,6 +37,5 @@
   {"topic": "Project.setEnableTranscodeOnIngest()", "file": "scripting/project/set-enable-transcode-on-ingest.md", "summary": "Open when looking up Project.setEnableTranscodeOnIngest() in Premiere Pro.", "keywords": ["Project.setEnableTranscodeOnIngest()"]},
   {"topic": "Project.setGraphicsWhiteLuminance()", "file": "scripting/project/set-graphics-white-luminance.md", "summary": "Open when looking up Project.setGraphicsWhiteLuminance() in Premiere Pro.", "keywords": ["Project.setGraphicsWhiteLuminance()"]},
   {"topic": "Project.setProjectPanelMetadata()", "file": "scripting/project/set-project-panel-metadata.md", "summary": "Open when looking up Project.setProjectPanelMetadata() in Premiere Pro.", "keywords": ["Project.setProjectPanelMetadata()"]},
-  {"topic": "Project.setScratchDiskPath()", "file": "scripting/project/set-scratch-disk-path.md", "summary": "Open when looking up Project.setScratchDiskPath() in Premiere Pro.", "keywords": ["Project.setScratchDiskPath()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Project.setScratchDiskPath()", "file": "scripting/project/set-scratch-disk-path.md", "summary": "Open when looking up Project.setScratchDiskPath() in Premiere Pro.", "keywords": ["Project.setScratchDiskPath()"]}
 ]}

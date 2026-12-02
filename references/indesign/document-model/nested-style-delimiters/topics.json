@@ -15,6 +15,5 @@
   {"topic": "REPEAT", "file": "document-model/nested-style-delimiters/repeat.md", "summary": "Open when looking up REPEAT in InDesign.", "keywords": ["REPEAT"]},
   {"topic": "SECTION_MARKER", "file": "document-model/nested-style-delimiters/sectionmarker.md", "summary": "Open when looking up SECTION_MARKER in InDesign.", "keywords": ["SECTION_MARKER"]},
   {"topic": "SENTENCE", "file": "document-model/nested-style-delimiters/sentence.md", "summary": "Open when looking up SENTENCE in InDesign.", "keywords": ["SENTENCE"]},
-  {"topic": "TABS", "file": "document-model/nested-style-delimiters/tabs.md", "summary": "Open when looking up TABS in InDesign.", "keywords": ["TABS"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TABS", "file": "document-model/nested-style-delimiters/tabs.md", "summary": "Open when looking up TABS in InDesign.", "keywords": ["TABS"]}
 ]}

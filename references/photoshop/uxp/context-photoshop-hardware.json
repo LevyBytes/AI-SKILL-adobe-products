@@ -4,6 +4,5 @@
   {"topic": "DisplayConfigurationOptions", "file": "uxp/display-configuration-options.md", "summary": "Open when looking up DisplayConfigurationOptions in Photoshop.", "keywords": ["DisplayConfigurationOptions"]},
   {"topic": "GPUInfo", "file": "uxp/gpu-info.md", "summary": "Open when looking up GPUInfo in Photoshop.", "keywords": ["GPUInfo"]},
   {"topic": "OpenCLDeviceInfo", "file": "uxp/open-cl-device-info.md", "summary": "Open when looking up OpenCLDeviceInfo in Photoshop.", "keywords": ["OpenCLDeviceInfo"]},
-  {"topic": "OpenGLDeviceInfo", "file": "uxp/open-gl-device-info.md", "summary": "Open when looking up OpenGLDeviceInfo in Photoshop.", "keywords": ["OpenGLDeviceInfo"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "OpenGLDeviceInfo", "file": "uxp/open-gl-device-info.md", "summary": "Open when looking up OpenGLDeviceInfo in Photoshop.", "keywords": ["OpenGLDeviceInfo"]}
 ]}

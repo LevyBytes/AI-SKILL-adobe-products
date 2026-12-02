@@ -4,6 +4,5 @@
   {"topic": "key(index)", "file": "uxp/window-local-storage/key.md", "summary": "Open when looking up key(index) in Premiere Pro.", "keywords": ["key(index)"]},
   {"topic": "length : number", "file": "uxp/window-local-storage/length-number.md", "summary": "Open when looking up length : number in Premiere Pro.", "keywords": ["length : number"]},
   {"topic": "removeItem(key)", "file": "uxp/window-local-storage/remove-item.md", "summary": "Open when looking up removeItem(key) in Premiere Pro.", "keywords": ["removeItem(key)"]},
-  {"topic": "setItem(key, value)", "file": "uxp/window-local-storage/set-item.md", "summary": "Open when looking up setItem(key, value) in Premiere Pro.", "keywords": ["setItem(key, value)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setItem(key, value)", "file": "uxp/window-local-storage/set-item.md", "summary": "Open when looking up setItem(key, value) in Premiere Pro.", "keywords": ["setItem(key, value)"]}
 ]}

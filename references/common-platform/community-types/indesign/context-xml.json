@@ -36,6 +36,5 @@
   {"topic": "XMLTag references", "file": "community-types/indesign/xml-tag/reference-index.md", "summary": "Open when looking up XMLTag in Shared Adobe platform.", "keywords": ["XMLTag references"]},
   {"topic": "XMLTags references", "file": "community-types/indesign/xml-tags/reference-index.md", "summary": "Open when looking up XMLTags in Shared Adobe platform.", "keywords": ["XMLTags references"]},
   {"topic": "XMLTransformFile", "file": "community-types/indesign/xml-transform-file.md", "summary": "Open when looking up XMLTransformFile in Shared Adobe platform.", "keywords": ["XMLTransformFile"]},
-  {"topic": "XMLViewPreference", "file": "community-types/indesign/xml-view-preference.md", "summary": "Open when looking up XMLViewPreference in Shared Adobe platform.", "keywords": ["XMLViewPreference"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLViewPreference", "file": "community-types/indesign/xml-view-preference.md", "summary": "Open when looking up XMLViewPreference in Shared Adobe platform.", "keywords": ["XMLViewPreference"]}
 ]}

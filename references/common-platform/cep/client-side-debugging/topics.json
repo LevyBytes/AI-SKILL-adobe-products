@@ -8,6 +8,5 @@
   {"topic": "Other Resources", "file": "cep/client-side-debugging/other-resources.md", "summary": "Open when looking up Other Resources in Shared Adobe platform.", "keywords": ["Other Resources"]},
   {"topic": "Prerequisites", "file": "cep/client-side-debugging/prerequisites.md", "summary": "Open when looking up Prerequisites in Shared Adobe platform.", "keywords": ["Prerequisites"]},
   {"topic": "Set the Debug Mode", "file": "cep/client-side-debugging/set-the-debug-mode.md", "summary": "Open when looking up Set the Debug Mode in Shared Adobe platform.", "keywords": ["Set the Debug Mode"]},
-  {"topic": "Write Contents for the .debug File", "file": "cep/client-side-debugging/write-contents-for-the-debug-file.md", "summary": "Open when looking up Write Contents for the .debug File in Shared Adobe platform.", "keywords": ["Write Contents for the .debug File"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Write Contents for the .debug File", "file": "cep/client-side-debugging/write-contents-for-the-debug-file.md", "summary": "Open when looking up Write Contents for the .debug File in Shared Adobe platform.", "keywords": ["Write Contents for the .debug File"]}
 ]}

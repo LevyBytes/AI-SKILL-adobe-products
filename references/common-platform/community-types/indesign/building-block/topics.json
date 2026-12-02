@@ -9,6 +9,5 @@
   {"topic": "BuildingBlock.customText", "file": "community-types/indesign/building-block/custom-text.md", "summary": "Open when looking up BuildingBlock.customText in Shared Adobe platform.", "keywords": ["BuildingBlock.customText"]},
   {"topic": "BuildingBlock.includeDelimiter", "file": "community-types/indesign/building-block/include-delimiter.md", "summary": "Open when looking up BuildingBlock.includeDelimiter in Shared Adobe platform.", "keywords": ["BuildingBlock.includeDelimiter"]},
   {"topic": "BuildingBlock.properties", "file": "community-types/indesign/building-block/properties.md", "summary": "Open when looking up BuildingBlock.properties in Shared Adobe platform.", "keywords": ["BuildingBlock.properties"]},
-  {"topic": "BuildingBlock.remove", "file": "community-types/indesign/building-block/remove.md", "summary": "Open when looking up BuildingBlock.remove in Shared Adobe platform.", "keywords": ["BuildingBlock.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BuildingBlock.remove", "file": "community-types/indesign/building-block/remove.md", "summary": "Open when looking up BuildingBlock.remove in Shared Adobe platform.", "keywords": ["BuildingBlock.remove"]}
 ]}

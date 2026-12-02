@@ -6,6 +6,5 @@
   {"topic": "Application.jpegExportPreferences", "file": "community-types/indesign/application/jpeg-export-preferences.md", "summary": "Open when looking up Application.jpegExportPreferences in Shared Adobe platform.", "keywords": ["Application.jpegExportPreferences"]},
   {"topic": "Application.pdfExportPreferences", "file": "community-types/indesign/application/pdf-export-preferences.md", "summary": "Open when looking up Application.pdfExportPreferences in Shared Adobe platform.", "keywords": ["Application.pdfExportPreferences"]},
   {"topic": "Application.pdfExportPresets", "file": "community-types/indesign/application/pdf-export-presets.md", "summary": "Open when looking up Application.pdfExportPresets in Shared Adobe platform.", "keywords": ["Application.pdfExportPresets"]},
-  {"topic": "Application.pngExportPreferences", "file": "community-types/indesign/application/png-export-preferences.md", "summary": "Open when looking up Application.pngExportPreferences in Shared Adobe platform.", "keywords": ["Application.pngExportPreferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.pngExportPreferences", "file": "community-types/indesign/application/png-export-preferences.md", "summary": "Open when looking up Application.pngExportPreferences in Shared Adobe platform.", "keywords": ["Application.pngExportPreferences"]}
 ]}

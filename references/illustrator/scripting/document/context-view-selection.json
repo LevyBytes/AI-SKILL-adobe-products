@@ -6,6 +6,5 @@
   {"topic": "Document.selectObjectsOnActiveArtboard()", "file": "scripting/document/select-objects-on-active-artboard.md", "summary": "Open when looking up Document.selectObjectsOnActiveArtboard() in Illustrator.", "keywords": ["Document.selectObjectsOnActiveArtboard()"]},
   {"topic": "Document.views", "file": "scripting/document/views.md", "summary": "Open when looking up Document.views in Illustrator.", "keywords": ["Document.views"]},
   {"topic": "Document.windowCapture()", "file": "scripting/document/window-capture.md", "summary": "Open when looking up Document.windowCapture() in Illustrator.", "keywords": ["Document.windowCapture()"]},
-  {"topic": "Document.showPlacedImages", "file": "scripting/document/show-placed-images.md", "summary": "Open when looking up Document.showPlacedImages in Illustrator.", "keywords": ["Document.showPlacedImages"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.showPlacedImages", "file": "scripting/document/show-placed-images.md", "summary": "Open when looking up Document.showPlacedImages in Illustrator.", "keywords": ["Document.showPlacedImages"]}
 ]}

@@ -9,6 +9,5 @@
   {"topic": "TracingObject.areaCount", "file": "scripting/tracing-object/area-count.md", "summary": "Open when looking up TracingObject.areaCount in Illustrator.", "keywords": ["TracingObject.areaCount"]},
   {"topic": "TracingObject.usedColorCount", "file": "scripting/tracing-object/used-color-count.md", "summary": "Open when looking up TracingObject.usedColorCount in Illustrator.", "keywords": ["TracingObject.usedColorCount"]},
   {"topic": "TracingObject.expandTracing()", "file": "scripting/tracing-object/expand-tracing.md", "summary": "Open when looking up TracingObject.expandTracing() in Illustrator.", "keywords": ["TracingObject.expandTracing()"]},
-  {"topic": "TracingObject.releaseTracing()", "file": "scripting/tracing-object/release-tracing.md", "summary": "Open when looking up TracingObject.releaseTracing() in Illustrator.", "keywords": ["TracingObject.releaseTracing()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TracingObject.releaseTracing()", "file": "scripting/tracing-object/release-tracing.md", "summary": "Open when looking up TracingObject.releaseTracing() in Illustrator.", "keywords": ["TracingObject.releaseTracing()"]}
 ]}

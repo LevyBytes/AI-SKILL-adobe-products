@@ -45,6 +45,5 @@
   {"topic": "TextBox.submitFormBehaviors", "file": "community-types/indesign/text-box/submit-form-behaviors.md", "summary": "Open when looking up TextBox.submitFormBehaviors in Shared Adobe platform.", "keywords": ["TextBox.submitFormBehaviors"]},
   {"topic": "TextBox.textFrames", "file": "community-types/indesign/text-box/text-frames.md", "summary": "Open when looking up TextBox.textFrames in Shared Adobe platform.", "keywords": ["TextBox.textFrames"]},
   {"topic": "TextBox.viewZoomBehaviors", "file": "community-types/indesign/text-box/view-zoom-behaviors.md", "summary": "Open when looking up TextBox.viewZoomBehaviors in Shared Adobe platform.", "keywords": ["TextBox.viewZoomBehaviors"]},
-  {"topic": "TextBox.wmfs", "file": "community-types/indesign/text-box/wmfs.md", "summary": "Open when looking up TextBox.wmfs in Shared Adobe platform.", "keywords": ["TextBox.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextBox.wmfs", "file": "community-types/indesign/text-box/wmfs.md", "summary": "Open when looking up TextBox.wmfs in Shared Adobe platform.", "keywords": ["TextBox.wmfs"]}
 ]}

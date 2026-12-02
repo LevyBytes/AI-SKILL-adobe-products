@@ -15,6 +15,5 @@
   {"topic": "Types of controls", "file": "scripting/types-of-controls.md", "summary": "Open when looking up Types of controls in Shared Adobe platform.", "keywords": ["Types of controls"]},
   {"topic": "User interface controls references", "file": "scripting/user-interface-controls/reference-index.md", "summary": "Open when looking up User interface controls in Shared Adobe platform.", "keywords": ["User interface controls references"]},
   {"topic": "User interface development tools references", "file": "scripting/user-interface-development-tools/reference-index.md", "summary": "Open when looking up User interface development tools in Shared Adobe platform.", "keywords": ["User interface development tools references"]},
-  {"topic": "User-Interface Tools", "file": "scripting/user-interface-tools.md", "summary": "Open when looking up User-Interface Tools in Shared Adobe platform.", "keywords": ["User-Interface Tools"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "User-Interface Tools", "file": "scripting/user-interface-tools.md", "summary": "Open when looking up User-Interface Tools in Shared Adobe platform.", "keywords": ["User-Interface Tools"]}
 ]}

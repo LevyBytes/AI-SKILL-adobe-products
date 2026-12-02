@@ -45,6 +45,5 @@
   {"topic": "LanguageType.TELUGU", "file": "community-types/illustrator/language-type/telugu.md", "summary": "Open when looking up LanguageType.TELUGU in Shared Adobe platform.", "keywords": ["LanguageType.TELUGU"]},
   {"topic": "LanguageType.TURKISH", "file": "community-types/illustrator/language-type/turkish.md", "summary": "Open when looking up LanguageType.TURKISH in Shared Adobe platform.", "keywords": ["LanguageType.TURKISH"]},
   {"topic": "LanguageType.UKENGLISH", "file": "community-types/illustrator/language-type/ukenglish.md", "summary": "Open when looking up LanguageType.UKENGLISH in Shared Adobe platform.", "keywords": ["LanguageType.UKENGLISH"]},
-  {"topic": "LanguageType.UKRANIAN", "file": "community-types/illustrator/language-type/ukranian.md", "summary": "Open when looking up LanguageType.UKRANIAN in Shared Adobe platform.", "keywords": ["LanguageType.UKRANIAN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "LanguageType.UKRANIAN", "file": "community-types/illustrator/language-type/ukranian.md", "summary": "Open when looking up LanguageType.UKRANIAN in Shared Adobe platform.", "keywords": ["LanguageType.UKRANIAN"]}
 ]}

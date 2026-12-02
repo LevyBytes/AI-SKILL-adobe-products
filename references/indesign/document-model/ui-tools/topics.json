@@ -34,6 +34,5 @@
   {"topic": "TABLE_TOOL", "file": "document-model/ui-tools/tabletool.md", "summary": "Open when looking up TABLE_TOOL in InDesign.", "keywords": ["TABLE_TOOL"]},
   {"topic": "TYPE_ON_PATH_TOOL", "file": "document-model/ui-tools/typeonpathtool.md", "summary": "Open when looking up TYPE_ON_PATH_TOOL in InDesign.", "keywords": ["TYPE_ON_PATH_TOOL"]},
   {"topic": "TYPE_TOOL", "file": "document-model/ui-tools/typetool.md", "summary": "Open when looking up TYPE_TOOL in InDesign.", "keywords": ["TYPE_TOOL"]},
-  {"topic": "ZOOM_TOOL", "file": "document-model/ui-tools/zoomtool.md", "summary": "Open when looking up ZOOM_TOOL in InDesign.", "keywords": ["ZOOM_TOOL"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ZOOM_TOOL", "file": "document-model/ui-tools/zoomtool.md", "summary": "Open when looking up ZOOM_TOOL in InDesign.", "keywords": ["ZOOM_TOOL"]}
 ]}

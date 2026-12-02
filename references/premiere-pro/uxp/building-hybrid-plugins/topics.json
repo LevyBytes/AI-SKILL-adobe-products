@@ -14,6 +14,5 @@
   {"topic": "Manifest Configuration", "file": "uxp/building-hybrid-plugins/manifest-configuration.md", "summary": "Open when looking up Manifest Configuration in Premiere Pro.", "keywords": ["Manifest Configuration"]},
   {"topic": "Packaging and Distribution", "file": "uxp/building-hybrid-plugins/packaging-and-distribution.md", "summary": "Open when looking up Packaging and Distribution in Premiere Pro.", "keywords": ["Packaging and Distribution"]},
   {"topic": "Plugin Structure", "file": "uxp/building-hybrid-plugins/plugin-structure.md", "summary": "Open when looking up Plugin Structure in Premiere Pro.", "keywords": ["Plugin Structure"]},
-  {"topic": "Using a uxpaddon in JavaScript", "file": "uxp/building-hybrid-plugins/using-a-uxpaddon-in-java-script.md", "summary": "Open when looking up Using a uxpaddon in JavaScript in Premiere Pro.", "keywords": ["Using a uxpaddon in JavaScript"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Using a uxpaddon in JavaScript", "file": "uxp/building-hybrid-plugins/using-a-uxpaddon-in-java-script.md", "summary": "Open when looking up Using a uxpaddon in JavaScript in Premiere Pro.", "keywords": ["Using a uxpaddon in JavaScript"]}
 ]}

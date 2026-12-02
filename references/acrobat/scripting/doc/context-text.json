@@ -5,6 +5,5 @@
   {"topic": "getPageNumWords", "file": "scripting/doc/get-page-num-words.md", "summary": "Open when looking up getPageNumWords in Acrobat.", "keywords": ["getPageNumWords"]},
   {"topic": "selectPageNthWord", "file": "scripting/doc/select-page-nth-word.md", "summary": "Open when looking up selectPageNthWord in Acrobat.", "keywords": ["selectPageNthWord"]},
   {"topic": "spellDictionaryOrder", "file": "scripting/doc/spell-dictionary-order.md", "summary": "Open when looking up spellDictionaryOrder in Acrobat.", "keywords": ["spellDictionaryOrder"]},
-  {"topic": "spellLanguageOrder", "file": "scripting/doc/spell-language-order.md", "summary": "Open when looking up spellLanguageOrder in Acrobat.", "keywords": ["spellLanguageOrder"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "spellLanguageOrder", "file": "scripting/doc/spell-language-order.md", "summary": "Open when looking up spellLanguageOrder in Acrobat.", "keywords": ["spellLanguageOrder"]}
 ]}

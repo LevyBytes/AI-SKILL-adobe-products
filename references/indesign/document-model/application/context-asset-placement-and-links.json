@@ -9,6 +9,5 @@
   {"topic": "pdfPlacePreferences", "file": "document-model/application/pdf-place-preferences.md", "summary": "Open when looking up pdfPlacePreferences in InDesign.", "keywords": ["pdfPlacePreferences"]},
   {"topic": "place", "file": "document-model/application/place.md", "summary": "Open when looking up place in InDesign.", "keywords": ["place"]},
   {"topic": "placeableFileExtensions", "file": "document-model/application/placeable-file-extensions.md", "summary": "Open when looking up placeableFileExtensions in InDesign.", "keywords": ["placeableFileExtensions"]},
-  {"topic": "placeableFileTypes", "file": "document-model/application/placeable-file-types.md", "summary": "Open when looking up placeableFileTypes in InDesign.", "keywords": ["placeableFileTypes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "placeableFileTypes", "file": "document-model/application/placeable-file-types.md", "summary": "Open when looking up placeableFileTypes in InDesign.", "keywords": ["placeableFileTypes"]}
 ]}

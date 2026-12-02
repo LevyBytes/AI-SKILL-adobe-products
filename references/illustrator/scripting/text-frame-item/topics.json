@@ -39,6 +39,5 @@
   {"topic": "TextFrameItem.translate()", "file": "scripting/text-frame-item/translate.md", "summary": "Open when looking up TextFrameItem.translate() in Illustrator.", "keywords": ["TextFrameItem.translate()"]},
   {"topic": "TextFrameItem.typename", "file": "scripting/text-frame-item/typename.md", "summary": "Open when looking up TextFrameItem.typename in Illustrator.", "keywords": ["TextFrameItem.typename"]},
   {"topic": "TextFrameItem.words", "file": "scripting/text-frame-item/words.md", "summary": "Open when looking up TextFrameItem.words in Illustrator.", "keywords": ["TextFrameItem.words"]},
-  {"topic": "TextFrameItem.zOrder()", "file": "scripting/text-frame-item/z-order.md", "summary": "Open when looking up TextFrameItem.zOrder() in Illustrator.", "keywords": ["TextFrameItem.zOrder()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextFrameItem.zOrder()", "file": "scripting/text-frame-item/z-order.md", "summary": "Open when looking up TextFrameItem.zOrder() in Illustrator.", "keywords": ["TextFrameItem.zOrder()"]}
 ]}

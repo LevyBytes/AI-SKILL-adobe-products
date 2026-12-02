@@ -1,11 +1,11 @@
 {"schema_version": 1, "owner": "references/indesign", "topics": [
   {"topic": "border-bottom", "file": "uxp/css/properties/border-bottom.md", "summary": "Open when looking up border-bottom in InDesign.", "keywords": ["border-bottom"]},
-  {"topic": "border-bottom-color", "file": "uxp/css/properties/border-bottom-color.md", "summary": "Open when looking up border-bottom-color in InDesign.", "keywords": ["border-bottom-color"]},
-  {"topic": "border-bottom-color references", "file": "uxp/css/properties/border-bottom-color/reference-index.md", "summary": "Open when looking up border-bottom-color in InDesign.", "keywords": ["border-bottom-color references"]},
-  {"topic": "border-bottom-style", "file": "uxp/css/properties/border-bottom-style.md", "summary": "Open when looking up border-bottom-style in InDesign.", "keywords": ["border-bottom-style"]},
-  {"topic": "border-bottom-style references", "file": "uxp/css/properties/border-bottom-style/reference-index.md", "summary": "Open when looking up border-bottom-style in InDesign.", "keywords": ["border-bottom-style references"]},
-  {"topic": "border-bottom-width", "file": "uxp/css/properties/border-bottom-width.md", "summary": "Open when looking up border-bottom-width in InDesign.", "keywords": ["border-bottom-width"]},
-  {"topic": "border-bottom-width references", "file": "uxp/css/properties/border-bottom-width/reference-index.md", "summary": "Open when looking up border-bottom-width in InDesign.", "keywords": ["border-bottom-width references"]},
+  {"topic": "border-bottom-color", "file": "uxp/css/properties/border-bottom-color.md", "summary": "Open when looking up border-bottom-color in InDesign: Applies the top border color for an element.", "keywords": ["border-bottom-color"]},
+  {"topic": "border-bottom-color references", "file": "uxp/css/properties/border-bottom-color/reference-index.md", "summary": "Open when choosing among the border-bottom-color topics in InDesign: Quirks and Exceptions.", "keywords": ["border-bottom-color references"]},
+  {"topic": "border-bottom-style", "file": "uxp/css/properties/border-bottom-style.md", "summary": "Open when looking up border-bottom-style in InDesign: Chooses which style is used for the bottom border.", "keywords": ["border-bottom-style"]},
+  {"topic": "border-bottom-style references", "file": "uxp/css/properties/border-bottom-style/reference-index.md", "summary": "Open when choosing among the border-bottom-style topics in InDesign: Quirks and Exceptions.", "keywords": ["border-bottom-style references"]},
+  {"topic": "border-bottom-width", "file": "uxp/css/properties/border-bottom-width.md", "summary": "Open when looking up border-bottom-width in InDesign: Controls the bottom border width.", "keywords": ["border-bottom-width"]},
+  {"topic": "border-bottom-width references", "file": "uxp/css/properties/border-bottom-width/reference-index.md", "summary": "Open when choosing among the border-bottom-width topics in InDesign: Quirks and Exceptions.", "keywords": ["border-bottom-width references"]},
   {"topic": "border-color", "file": "uxp/css/properties/border-color.md", "summary": "Open when looking up border-color in InDesign.", "keywords": ["border-color"]},
   {"topic": "border-left", "file": "uxp/css/properties/border-left.md", "summary": "Open when looking up border-left in InDesign.", "keywords": ["border-left"]},
   {"topic": "border-left-color", "file": "uxp/css/properties/border-left-color.md", "summary": "Open when looking up border-left-color in InDesign.", "keywords": ["border-left-color"]},
@@ -20,6 +20,5 @@
   {"topic": "border-top-color", "file": "uxp/css/properties/border-top-color.md", "summary": "Open when looking up border-top-color in InDesign.", "keywords": ["border-top-color"]},
   {"topic": "border-top-style", "file": "uxp/css/properties/border-top-style.md", "summary": "Open when looking up border-top-style in InDesign.", "keywords": ["border-top-style"]},
   {"topic": "border-top-width", "file": "uxp/css/properties/border-top-width.md", "summary": "Open when looking up border-top-width in InDesign.", "keywords": ["border-top-width"]},
-  {"topic": "border-width", "file": "uxp/css/properties/border-width.md", "summary": "Open when looking up border-width in InDesign.", "keywords": ["border-width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "border-width", "file": "uxp/css/properties/border-width.md", "summary": "Open when looking up border-width in InDesign.", "keywords": ["border-width"]}
 ]}

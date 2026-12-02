@@ -7,6 +7,5 @@
   {"topic": "ClearFormBehaviors.IndexSignature", "file": "community-types/indesign/clear-form-behaviors/index-signature.md", "summary": "Open when looking up ClearFormBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["ClearFormBehaviors.IndexSignature"]},
   {"topic": "ClearFormBehaviors.itemByRange", "file": "community-types/indesign/clear-form-behaviors/item-by-range.md", "summary": "Open when looking up ClearFormBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["ClearFormBehaviors.itemByRange"]},
   {"topic": "ClearFormBehaviors.length", "file": "community-types/indesign/clear-form-behaviors/length.md", "summary": "Open when looking up ClearFormBehaviors.length in Shared Adobe platform.", "keywords": ["ClearFormBehaviors.length"]},
-  {"topic": "ClearFormBehaviors.toSource", "file": "community-types/indesign/clear-form-behaviors/to-source.md", "summary": "Open when looking up ClearFormBehaviors.toSource in Shared Adobe platform.", "keywords": ["ClearFormBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ClearFormBehaviors.toSource", "file": "community-types/indesign/clear-form-behaviors/to-source.md", "summary": "Open when looking up ClearFormBehaviors.toSource in Shared Adobe platform.", "keywords": ["ClearFormBehaviors.toSource"]}
 ]}

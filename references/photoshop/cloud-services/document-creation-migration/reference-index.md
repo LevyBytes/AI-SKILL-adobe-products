@@ -2,8 +2,8 @@
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Background fill options in Photoshop. [Background fill options references](background-fill-options/reference-index.md).
-- Open when looking up Bit depth explained in Photoshop. [Bit depth explained](bit-depth-explained.md).
-- Open when looking up Bit depth explained in Photoshop. [Bit depth explained references](bit-depth-explained/reference-index.md).
+- Open when looking up Bit depth explained in Photoshop: depth takes an integer value, and the permitted choices are determined by mode; use the earlier mode/depth table as the reference. [Bit depth explained](bit-depth-explained.md).
+- Open when choosing among the 4 Bit depth explained topics in Photoshop, such as 1-bit, 16-bit and 32-bit. [Bit depth explained references](bit-depth-explained/reference-index.md).
 - Open when looking up Color modes explained in Photoshop. [Color modes explained references](color-modes-explained/reference-index.md).
 - Open when looking up Common dimension templates in Photoshop. [Common dimension templates references](common-dimension-templates/reference-index.md).
 - Open when looking up Common migration issues in Photoshop. [Common migration issues references](common-migration-issues/reference-index.md).

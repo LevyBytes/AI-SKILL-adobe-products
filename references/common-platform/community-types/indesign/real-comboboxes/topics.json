@@ -7,6 +7,5 @@
   {"topic": "RealComboboxes.IndexSignature", "file": "community-types/indesign/real-comboboxes/index-signature.md", "summary": "Open when looking up RealComboboxes.IndexSignature in Shared Adobe platform.", "keywords": ["RealComboboxes.IndexSignature"]},
   {"topic": "RealComboboxes.itemByRange", "file": "community-types/indesign/real-comboboxes/item-by-range.md", "summary": "Open when looking up RealComboboxes.itemByRange in Shared Adobe platform.", "keywords": ["RealComboboxes.itemByRange"]},
   {"topic": "RealComboboxes.length", "file": "community-types/indesign/real-comboboxes/length.md", "summary": "Open when looking up RealComboboxes.length in Shared Adobe platform.", "keywords": ["RealComboboxes.length"]},
-  {"topic": "RealComboboxes.toSource", "file": "community-types/indesign/real-comboboxes/to-source.md", "summary": "Open when looking up RealComboboxes.toSource in Shared Adobe platform.", "keywords": ["RealComboboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RealComboboxes.toSource", "file": "community-types/indesign/real-comboboxes/to-source.md", "summary": "Open when looking up RealComboboxes.toSource in Shared Adobe platform.", "keywords": ["RealComboboxes.toSource"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "Using XMPFile for batch processing", "file": "uxp/xmp/using-xmp-file-for-batch-processing.md", "summary": "Open when looking up Using XMPFile for batch processing in Photoshop.", "keywords": ["Using XMPFile for batch processing"]},
   {"topic": "Xmp date time references", "file": "uxp/xmp/xmp-date-time/reference-index.md", "summary": "Open when looking up Xmp date time in Photoshop.", "keywords": ["Xmp date time references"]},
   {"topic": "Xmp meta references", "file": "uxp/xmp/xmp-meta/reference-index.md", "summary": "Open when looking up Xmp meta in Photoshop.", "keywords": ["Xmp meta references"]},
-  {"topic": "Xmp utils references", "file": "uxp/xmp/xmp-utils/reference-index.md", "summary": "Open when looking up Xmp utils in Photoshop.", "keywords": ["Xmp utils references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Xmp utils references", "file": "uxp/xmp/xmp-utils/reference-index.md", "summary": "Open when looking up Xmp utils in Photoshop.", "keywords": ["Xmp utils references"]}
 ]}

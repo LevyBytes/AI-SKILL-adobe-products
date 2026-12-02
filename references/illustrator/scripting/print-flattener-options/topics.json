@@ -6,6 +6,5 @@
   {"topic": "PrintFlattenerOptions.gradientResolution", "file": "scripting/print-flattener-options/gradient-resolution.md", "summary": "Open when looking up PrintFlattenerOptions.gradientResolution in Illustrator.", "keywords": ["PrintFlattenerOptions.gradientResolution"]},
   {"topic": "PrintFlattenerOptions.overprint", "file": "scripting/print-flattener-options/overprint.md", "summary": "Open when looking up PrintFlattenerOptions.overprint in Illustrator.", "keywords": ["PrintFlattenerOptions.overprint"]},
   {"topic": "PrintFlattenerOptions.rasterizationResolution", "file": "scripting/print-flattener-options/rasterization-resolution.md", "summary": "Open when looking up PrintFlattenerOptions.rasterizationResolution in Illustrator.", "keywords": ["PrintFlattenerOptions.rasterizationResolution"]},
-  {"topic": "PrintFlattenerOptions.typename", "file": "scripting/print-flattener-options/typename.md", "summary": "Open when looking up PrintFlattenerOptions.typename in Illustrator.", "keywords": ["PrintFlattenerOptions.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintFlattenerOptions.typename", "file": "scripting/print-flattener-options/typename.md", "summary": "Open when looking up PrintFlattenerOptions.typename in Illustrator.", "keywords": ["PrintFlattenerOptions.typename"]}
 ]}

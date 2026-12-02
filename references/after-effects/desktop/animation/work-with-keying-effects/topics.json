@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Keying Effects", "file": "desktop/animation/work-with-keying-effects/keying-effects.md", "summary": "Open when looking up Keying Effects in After Effects.", "keywords": ["Keying Effects"]},
-  {"topic": "Keying Effects references", "file": "desktop/animation/work-with-keying-effects/keying-effects/reference-index.md", "summary": "Open when looking up Keying Effects in After Effects.", "keywords": ["Keying Effects references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Keying Effects", "file": "desktop/animation/work-with-keying-effects/keying-effects.md", "summary": "Open when looking up Keying Effects in After Effects: The native color keying effects shipped with After Effects do have their uses, but reach for Keylight first before falling back on them.", "keywords": ["Keying Effects"]},
+  {"topic": "Keying Effects references", "file": "desktop/animation/work-with-keying-effects/keying-effects/reference-index.md", "summary": "Open when choosing among the 25 Keying Effects topics in After Effects, such as Advanced Spill Suppressor effect, Apply the Linear Color Key effect and Apply the Unmult effect.", "keywords": ["Keying Effects references"]}
 ]}

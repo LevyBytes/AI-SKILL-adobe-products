@@ -25,6 +25,5 @@
   {"topic": "FindTextPreference.rubyXOffset", "file": "community-types/indesign/find-text-preference/ruby-x-offset.md", "summary": "Open when looking up FindTextPreference.rubyXOffset in Shared Adobe platform.", "keywords": ["FindTextPreference.rubyXOffset"]},
   {"topic": "FindTextPreference.rubyXScale", "file": "community-types/indesign/find-text-preference/ruby-x-scale.md", "summary": "Open when looking up FindTextPreference.rubyXScale in Shared Adobe platform.", "keywords": ["FindTextPreference.rubyXScale"]},
   {"topic": "FindTextPreference.rubyYOffset", "file": "community-types/indesign/find-text-preference/ruby-y-offset.md", "summary": "Open when looking up FindTextPreference.rubyYOffset in Shared Adobe platform.", "keywords": ["FindTextPreference.rubyYOffset"]},
-  {"topic": "FindTextPreference.rubyYScale", "file": "community-types/indesign/find-text-preference/ruby-y-scale.md", "summary": "Open when looking up FindTextPreference.rubyYScale in Shared Adobe platform.", "keywords": ["FindTextPreference.rubyYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindTextPreference.rubyYScale", "file": "community-types/indesign/find-text-preference/ruby-y-scale.md", "summary": "Open when looking up FindTextPreference.rubyYScale in Shared Adobe platform.", "keywords": ["FindTextPreference.rubyYScale"]}
 ]}

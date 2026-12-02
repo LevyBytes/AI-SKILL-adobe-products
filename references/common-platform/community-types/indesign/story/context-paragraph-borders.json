@@ -29,6 +29,5 @@
   {"topic": "Story.paragraphBorderTopRightCornerOption", "file": "community-types/indesign/story/paragraph-border-top-right-corner-option.md", "summary": "Open when looking up Story.paragraphBorderTopRightCornerOption in Shared Adobe platform.", "keywords": ["Story.paragraphBorderTopRightCornerOption"]},
   {"topic": "Story.paragraphBorderTopRightCornerRadius", "file": "community-types/indesign/story/paragraph-border-top-right-corner-radius.md", "summary": "Open when looking up Story.paragraphBorderTopRightCornerRadius in Shared Adobe platform.", "keywords": ["Story.paragraphBorderTopRightCornerRadius"]},
   {"topic": "Story.paragraphBorderType", "file": "community-types/indesign/story/paragraph-border-type.md", "summary": "Open when looking up Story.paragraphBorderType in Shared Adobe platform.", "keywords": ["Story.paragraphBorderType"]},
-  {"topic": "Story.paragraphBorderWidth", "file": "community-types/indesign/story/paragraph-border-width.md", "summary": "Open when looking up Story.paragraphBorderWidth in Shared Adobe platform.", "keywords": ["Story.paragraphBorderWidth"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.paragraphBorderWidth", "file": "community-types/indesign/story/paragraph-border-width.md", "summary": "Open when looking up Story.paragraphBorderWidth in Shared Adobe platform.", "keywords": ["Story.paragraphBorderWidth"]}
 ]}

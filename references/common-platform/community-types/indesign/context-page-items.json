@@ -9,6 +9,5 @@
   {"topic": "OverrideType", "file": "community-types/indesign/override-type.md", "summary": "Open when looking up OverrideType in Shared Adobe platform.", "keywords": ["OverrideType"]},
   {"topic": "PageItem references", "file": "community-types/indesign/page-item/reference-index.md", "summary": "Open when looking up PageItem in Shared Adobe platform.", "keywords": ["PageItem references"]},
   {"topic": "PageItemDefault references", "file": "community-types/indesign/page-item-default/reference-index.md", "summary": "Open when looking up PageItemDefault in Shared Adobe platform.", "keywords": ["PageItemDefault references"]},
-  {"topic": "PageItems references", "file": "community-types/indesign/page-items/reference-index.md", "summary": "Open when looking up PageItems in Shared Adobe platform.", "keywords": ["PageItems references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PageItems references", "file": "community-types/indesign/page-items/reference-index.md", "summary": "Open when looking up PageItems in Shared Adobe platform.", "keywords": ["PageItems references"]}
 ]}

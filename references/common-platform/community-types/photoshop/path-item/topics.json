@@ -11,6 +11,5 @@
   {"topic": "PathItem.removeAll", "file": "community-types/photoshop/path-item/remove-all.md", "summary": "Open when looking up PathItem.removeAll in Shared Adobe platform.", "keywords": ["PathItem.removeAll"]},
   {"topic": "PathItem.select", "file": "community-types/photoshop/path-item/select.md", "summary": "Open when looking up PathItem.select in Shared Adobe platform.", "keywords": ["PathItem.select"]},
   {"topic": "PathItem.strokePath", "file": "community-types/photoshop/path-item/stroke-path.md", "summary": "Open when looking up PathItem.strokePath in Shared Adobe platform.", "keywords": ["PathItem.strokePath"]},
-  {"topic": "PathItem.subPathItems", "file": "community-types/photoshop/path-item/sub-path-items.md", "summary": "Open when looking up PathItem.subPathItems in Shared Adobe platform.", "keywords": ["PathItem.subPathItems"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PathItem.subPathItems", "file": "community-types/photoshop/path-item/sub-path-items.md", "summary": "Open when looking up PathItem.subPathItems in Shared Adobe platform.", "keywords": ["PathItem.subPathItems"]}
 ]}

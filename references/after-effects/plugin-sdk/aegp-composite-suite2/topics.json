@@ -4,6 +4,5 @@
   {"topic": "AEGP_CopyBits_HQ_Straight", "file": "plugin-sdk/aegp-composite-suite2/aegp-copy-bits-hq-straight.md", "summary": "Open when looking up AEGP_CopyBits_HQ_Straight in After Effects.", "keywords": ["AEGP_CopyBits_HQ_Straight"]},
   {"topic": "AEGP_CopyBits_LQ", "file": "plugin-sdk/aegp-composite-suite2/aegp-copy-bits-lq.md", "summary": "Open when looking up AEGP_CopyBits_LQ in After Effects.", "keywords": ["AEGP_CopyBits_LQ"]},
   {"topic": "AEGP_PrepTrackMatte", "file": "plugin-sdk/aegp-composite-suite2/aegp-prep-track-matte.md", "summary": "Open when looking up AEGP_PrepTrackMatte in After Effects.", "keywords": ["AEGP_PrepTrackMatte"]},
-  {"topic": "AEGP_TransferRect", "file": "plugin-sdk/aegp-composite-suite2/aegp-transfer-rect.md", "summary": "Open when looking up AEGP_TransferRect in After Effects.", "keywords": ["AEGP_TransferRect"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_TransferRect", "file": "plugin-sdk/aegp-composite-suite2/aegp-transfer-rect.md", "summary": "Open when looking up AEGP_TransferRect in After Effects.", "keywords": ["AEGP_TransferRect"]}
 ]}

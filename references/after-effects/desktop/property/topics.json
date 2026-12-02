@@ -20,6 +20,5 @@
   {"topic": "valueAtTime(t)", "file": "desktop/property/value-at-time.md", "summary": "Open when looking up valueAtTime(t) in After Effects.", "keywords": ["valueAtTime(t)"]},
   {"topic": "velocity", "file": "desktop/property/velocity.md", "summary": "Open when looking up velocity in After Effects.", "keywords": ["velocity"]},
   {"topic": "velocityAtTime(t)", "file": "desktop/property/velocity-at-time.md", "summary": "Open when looking up velocityAtTime(t) in After Effects.", "keywords": ["velocityAtTime(t)"]},
-  {"topic": "wiggle(freq, amp, octaves=1, amp_mult=.5, t=time)", "file": "desktop/property/wiggle.md", "summary": "Open when looking up wiggle(freq, amp, octaves=1, amp_mult=.5, t=time) in After Effects.", "keywords": ["wiggle(freq, amp, octaves=1, amp_mult=.5, t=time)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "wiggle(freq, amp, octaves=1, amp_mult=.5, t=time)", "file": "desktop/property/wiggle.md", "summary": "Open when looking up wiggle(freq, amp, octaves=1, amp_mult=.5, t=time) in After Effects.", "keywords": ["wiggle(freq, amp, octaves=1, amp_mult=.5, t=time)"]}
 ]}

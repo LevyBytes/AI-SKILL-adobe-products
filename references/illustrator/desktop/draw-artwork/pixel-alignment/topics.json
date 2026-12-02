@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/illustrator", "topics": [
-  {"topic": "Draw pixel-perfect art", "file": "desktop/draw-artwork/pixel-alignment/draw-pixel-perfect-art.md", "summary": "Open when looking up Draw pixel-perfect art in Illustrator.", "keywords": ["Draw pixel-perfect art"]},
-  {"topic": "Draw pixel-perfect art references", "file": "desktop/draw-artwork/pixel-alignment/draw-pixel-perfect-art/reference-index.md", "summary": "Open when looking up Draw pixel-perfect art in Illustrator.", "keywords": ["Draw pixel-perfect art references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Draw pixel-perfect art", "file": "desktop/draw-artwork/pixel-alignment/draw-pixel-perfect-art.md", "summary": "Open when looking up Draw pixel-perfect art in Illustrator: See how to align artwork smoothly with the pixel grid.", "keywords": ["Draw pixel-perfect art"]},
+  {"topic": "Draw pixel-perfect art references", "file": "desktop/draw-artwork/pixel-alignment/draw-pixel-perfect-art/reference-index.md", "summary": "Open when choosing among the 7 Draw pixel-perfect art topics in Illustrator, such as Align existing objects with the pixel grid and Align new/transformed objects with the pixel grid.", "keywords": ["Draw pixel-perfect art references"]}
 ]}

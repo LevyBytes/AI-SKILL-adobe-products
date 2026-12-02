@@ -12,10 +12,10 @@
 - Open when looking up Change the position of legend in graphs in Illustrator. [Change the position of legend in graphs](change-the-position-of-legend-in-graphs.md).
 - Open when looking up Combine different graph types in Illustrator. [Combine different graph types](combine-different-graph-types.md).
 - Open when looking up Create graphs in Illustrator. [Create graphs](create-graphs.md).
-- Open when looking up Data sets and label options in Illustrator. [Data sets and label options](data-sets-and-label-options.md).
-- Open when looking up Data sets and label options in Illustrator. [Data sets and label options references](data-sets-and-label-options/reference-index.md).
-- Open when looking up Format columns, bars, and lines in Illustrator. [Format columns, bars, and lines](format-columns-bars-and-lines.md).
-- Open when looking up Format columns, bars, and lines in Illustrator. [Format columns, bars, and lines references](format-columns-bars-and-lines/reference-index.md).
+- Open when looking up Data sets and label options in Illustrator: In Illustrator, clear graphs depend on well-structured data and label formatting that describes comparisons accurately. [Data sets and label options](data-sets-and-label-options.md).
+- Open when choosing among the Data sets and label options topics in Illustrator: Data sets and Graph labels. [Data sets and label options references](data-sets-and-label-options/reference-index.md).
+- Open when looking up Format columns, bars, and lines in Illustrator: Format column, bar, and line graphs by changing spacing and tailoring line and data-point appearance. [Format columns, bars, and lines](format-columns-bars-and-lines.md).
+- Open when choosing among the 3 Format columns, bars, and lines topics in Illustrator, such as Adjust column, bar, and cluster spacing and Adjust lines and data points in a line, scatter, and radar graph. [Format columns, bars, and lines references](format-columns-bars-and-lines/reference-index.md).
 - Open when looking up Format graph text in Illustrator. [Format graph text](format-graph-text.md).
 - Open when looking up Format pie graphs in Illustrator. [Format pie graphs](format-pie-graphs.md).
 - Open when looking up Reuse graph designs in Illustrator. [Reuse graph designs](reuse-graph-designs.md).

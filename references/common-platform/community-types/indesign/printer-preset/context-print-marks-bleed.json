@@ -14,6 +14,5 @@
   {"topic": "PrinterPreset.markType", "file": "community-types/indesign/printer-preset/mark-type.md", "summary": "Open when looking up PrinterPreset.markType in Shared Adobe platform.", "keywords": ["PrinterPreset.markType"]},
   {"topic": "PrinterPreset.pageInformationMarks", "file": "community-types/indesign/printer-preset/page-information-marks.md", "summary": "Open when looking up PrinterPreset.pageInformationMarks in Shared Adobe platform.", "keywords": ["PrinterPreset.pageInformationMarks"]},
   {"topic": "PrinterPreset.registrationMarks", "file": "community-types/indesign/printer-preset/registration-marks.md", "summary": "Open when looking up PrinterPreset.registrationMarks in Shared Adobe platform.", "keywords": ["PrinterPreset.registrationMarks"]},
-  {"topic": "PrinterPreset.useDocumentBleedToPrint", "file": "community-types/indesign/printer-preset/use-document-bleed-to-print.md", "summary": "Open when looking up PrinterPreset.useDocumentBleedToPrint in Shared Adobe platform.", "keywords": ["PrinterPreset.useDocumentBleedToPrint"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrinterPreset.useDocumentBleedToPrint", "file": "community-types/indesign/printer-preset/use-document-bleed-to-print.md", "summary": "Open when looking up PrinterPreset.useDocumentBleedToPrint in Shared Adobe platform.", "keywords": ["PrinterPreset.useDocumentBleedToPrint"]}
 ]}

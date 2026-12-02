@@ -32,8 +32,8 @@
 - Open when looking up Important Manifest Change for CEP 5.0 Extensions in Shared Adobe platform. [Important Manifest Change for CEP 5.0 Extensions](important-manifest-change-for-cep-5-0-extensions.md).
 - Open when looking up JS Lib Break due to node symbols (possible for many other libraries) in Shared Adobe platform. [JS Lib Break due to node symbols (possible for many other libraries)](node-symbol-library-conflicts.md).
 - Open when looking up Listen for and Dispatch CSEvent in Shared Adobe platform. [Listen for and Dispatch CSEvent](listen-for-and-dispatch-cs-event.md).
-- Open when looking up Migration from CEP 8 to CEP 9 in Shared Adobe platform. [Migration from CEP 8 to CEP 9](migration-from-cep-8-to-cep-9.md).
-- Open when looking up Migration from CEP 9 to CEP 10 in Shared Adobe platform. [Migration from CEP 9 to CEP 10](migration-from-cep-9-to-cep-10.md).
+- Open when looking up Migration from CEP 8 to CEP 9 in Shared Adobe platform. [Migration from CEP 8 to CEP 9](cep-8-to-cep-9-migration.md).
+- Open when looking up Migration from CEP 9 to CEP 10 in Shared Adobe platform. [Migration from CEP 9 to CEP 10](cep-9-to-cep-10-migration.md).
 - Open when looking up New Symbols in the global context in Shared Adobe platform. [New Symbols in the global context](new-symbols-in-the-global-context.md).
 - Open when looking up NodeJS in Shared Adobe platform. [NodeJS](node-js.md).
 - Open when looking up PlugPlug Logs in Shared Adobe platform. [PlugPlug Logs](plug-plug-logs.md).

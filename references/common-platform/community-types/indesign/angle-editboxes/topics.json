@@ -7,6 +7,5 @@
   {"topic": "AngleEditboxes.IndexSignature", "file": "community-types/indesign/angle-editboxes/index-signature.md", "summary": "Open when looking up AngleEditboxes.IndexSignature in Shared Adobe platform.", "keywords": ["AngleEditboxes.IndexSignature"]},
   {"topic": "AngleEditboxes.itemByRange", "file": "community-types/indesign/angle-editboxes/item-by-range.md", "summary": "Open when looking up AngleEditboxes.itemByRange in Shared Adobe platform.", "keywords": ["AngleEditboxes.itemByRange"]},
   {"topic": "AngleEditboxes.length", "file": "community-types/indesign/angle-editboxes/length.md", "summary": "Open when looking up AngleEditboxes.length in Shared Adobe platform.", "keywords": ["AngleEditboxes.length"]},
-  {"topic": "AngleEditboxes.toSource", "file": "community-types/indesign/angle-editboxes/to-source.md", "summary": "Open when looking up AngleEditboxes.toSource in Shared Adobe platform.", "keywords": ["AngleEditboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AngleEditboxes.toSource", "file": "community-types/indesign/angle-editboxes/to-source.md", "summary": "Open when looking up AngleEditboxes.toSource in Shared Adobe platform.", "keywords": ["AngleEditboxes.toSource"]}
 ]}

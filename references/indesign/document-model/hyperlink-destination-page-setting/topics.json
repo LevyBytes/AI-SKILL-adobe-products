@@ -5,6 +5,5 @@
   {"topic": "FIT_WIDTH", "file": "document-model/hyperlink-destination-page-setting/fitwidth.md", "summary": "Open when looking up FIT_WIDTH in InDesign.", "keywords": ["FIT_WIDTH"]},
   {"topic": "FIT_WINDOW", "file": "document-model/hyperlink-destination-page-setting/fitwindow.md", "summary": "Open when looking up FIT_WINDOW in InDesign.", "keywords": ["FIT_WINDOW"]},
   {"topic": "FIXED", "file": "document-model/hyperlink-destination-page-setting/fixed.md", "summary": "Open when looking up FIXED in InDesign.", "keywords": ["FIXED"]},
-  {"topic": "INHERIT_ZOOM", "file": "document-model/hyperlink-destination-page-setting/inheritzoom.md", "summary": "Open when looking up INHERIT_ZOOM in InDesign.", "keywords": ["INHERIT_ZOOM"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "INHERIT_ZOOM", "file": "document-model/hyperlink-destination-page-setting/inheritzoom.md", "summary": "Open when looking up INHERIT_ZOOM in InDesign.", "keywords": ["INHERIT_ZOOM"]}
 ]}

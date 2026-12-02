@@ -8,6 +8,5 @@
   {"topic": "Document.swatches", "file": "scripting/document/swatches.md", "summary": "Open when looking up Document.swatches in Illustrator.", "keywords": ["Document.swatches"]},
   {"topic": "Document.swatchGroups", "file": "scripting/document/swatch-groups.md", "summary": "Open when looking up Document.swatchGroups in Illustrator.", "keywords": ["Document.swatchGroups"]},
   {"topic": "Document.symbolItems", "file": "scripting/document/symbol-items.md", "summary": "Open when looking up Document.symbolItems in Illustrator.", "keywords": ["Document.symbolItems"]},
-  {"topic": "Document.symbols", "file": "scripting/document/symbols.md", "summary": "Open when looking up Document.symbols in Illustrator.", "keywords": ["Document.symbols"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.symbols", "file": "scripting/document/symbols.md", "summary": "Open when looking up Document.symbols in Illustrator.", "keywords": ["Document.symbols"]}
 ]}

@@ -5,6 +5,5 @@
   {"topic": "XMPConstInstance", "file": "community-types/shared/xmp-const-instance.md", "summary": "Open when looking up XMPConstInstance in Shared Adobe platform.", "keywords": ["XMPConstInstance"]},
   {"topic": "XMPMetaConstructor", "file": "community-types/shared/xmp-meta-constructor.md", "summary": "Open when looking up XMPMetaConstructor in Shared Adobe platform.", "keywords": ["XMPMetaConstructor"]},
   {"topic": "XMPMetaInstance", "file": "community-types/shared/xmp-meta-instance.md", "summary": "Open when looking up XMPMetaInstance in Shared Adobe platform.", "keywords": ["XMPMetaInstance"]},
-  {"topic": "XMPProperty", "file": "community-types/shared/xmp-property.md", "summary": "Open when looking up XMPProperty in Shared Adobe platform.", "keywords": ["XMPProperty"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMPProperty", "file": "community-types/shared/xmp-property.md", "summary": "Open when looking up XMPProperty in Shared Adobe platform.", "keywords": ["XMPProperty"]}
 ]}

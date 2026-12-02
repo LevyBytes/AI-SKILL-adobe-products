@@ -5,6 +5,5 @@
   {"topic": "CharacterStyle.kashidas", "file": "community-types/indesign/character-style/kashidas.md", "summary": "Open when looking up CharacterStyle.kashidas in Shared Adobe platform.", "keywords": ["CharacterStyle.kashidas"]},
   {"topic": "CharacterStyle.keyboardDirection", "file": "community-types/indesign/character-style/keyboard-direction.md", "summary": "Open when looking up CharacterStyle.keyboardDirection in Shared Adobe platform.", "keywords": ["CharacterStyle.keyboardDirection"]},
   {"topic": "CharacterStyle.xOffsetDiacritic", "file": "community-types/indesign/character-style/x-offset-diacritic.md", "summary": "Open when looking up CharacterStyle.xOffsetDiacritic in Shared Adobe platform.", "keywords": ["CharacterStyle.xOffsetDiacritic"]},
-  {"topic": "CharacterStyle.yOffsetDiacritic", "file": "community-types/indesign/character-style/y-offset-diacritic.md", "summary": "Open when looking up CharacterStyle.yOffsetDiacritic in Shared Adobe platform.", "keywords": ["CharacterStyle.yOffsetDiacritic"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.yOffsetDiacritic", "file": "community-types/indesign/character-style/y-offset-diacritic.md", "summary": "Open when looking up CharacterStyle.yOffsetDiacritic in Shared Adobe platform.", "keywords": ["CharacterStyle.yOffsetDiacritic"]}
 ]}

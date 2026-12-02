@@ -7,6 +7,5 @@
   {"topic": "ColorGroupSwatches.IndexSignature", "file": "community-types/indesign/color-group-swatches/index-signature.md", "summary": "Open when looking up ColorGroupSwatches.IndexSignature in Shared Adobe platform.", "keywords": ["ColorGroupSwatches.IndexSignature"]},
   {"topic": "ColorGroupSwatches.itemByRange", "file": "community-types/indesign/color-group-swatches/item-by-range.md", "summary": "Open when looking up ColorGroupSwatches.itemByRange in Shared Adobe platform.", "keywords": ["ColorGroupSwatches.itemByRange"]},
   {"topic": "ColorGroupSwatches.length", "file": "community-types/indesign/color-group-swatches/length.md", "summary": "Open when looking up ColorGroupSwatches.length in Shared Adobe platform.", "keywords": ["ColorGroupSwatches.length"]},
-  {"topic": "ColorGroupSwatches.toSource", "file": "community-types/indesign/color-group-swatches/to-source.md", "summary": "Open when looking up ColorGroupSwatches.toSource in Shared Adobe platform.", "keywords": ["ColorGroupSwatches.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ColorGroupSwatches.toSource", "file": "community-types/indesign/color-group-swatches/to-source.md", "summary": "Open when looking up ColorGroupSwatches.toSource in Shared Adobe platform.", "keywords": ["ColorGroupSwatches.toSource"]}
 ]}

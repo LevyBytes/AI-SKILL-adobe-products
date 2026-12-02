@@ -10,6 +10,5 @@
   {"topic": "parentPage", "file": "document-model/media-item/parent-page.md", "summary": "Open when looking up parentPage in InDesign.", "keywords": ["parentPage"]},
   {"topic": "removeOverride", "file": "document-model/media-item/remove-override.md", "summary": "Open when looking up removeOverride in InDesign.", "keywords": ["removeOverride"]},
   {"topic": "select", "file": "document-model/media-item/select.md", "summary": "Open when looking up select in InDesign.", "keywords": ["select"]},
-  {"topic": "visible", "file": "document-model/media-item/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "visible", "file": "document-model/media-item/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]}
 ]}

@@ -35,6 +35,5 @@
   {"topic": "CompItem.shutterAngle", "file": "scripting/comp-item/shutter-angle.md", "summary": "Open when looking up CompItem.shutterAngle in After Effects.", "keywords": ["CompItem.shutterAngle"]},
   {"topic": "CompItem.shutterPhase", "file": "scripting/comp-item/shutter-phase.md", "summary": "Open when looking up CompItem.shutterPhase in After Effects.", "keywords": ["CompItem.shutterPhase"]},
   {"topic": "CompItem.workAreaDuration", "file": "scripting/comp-item/work-area-duration.md", "summary": "Open when looking up CompItem.workAreaDuration in After Effects.", "keywords": ["CompItem.workAreaDuration"]},
-  {"topic": "CompItem.workAreaStart", "file": "scripting/comp-item/work-area-start.md", "summary": "Open when looking up CompItem.workAreaStart in After Effects.", "keywords": ["CompItem.workAreaStart"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CompItem.workAreaStart", "file": "scripting/comp-item/work-area-start.md", "summary": "Open when looking up CompItem.workAreaStart in After Effects.", "keywords": ["CompItem.workAreaStart"]}
 ]}

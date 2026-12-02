@@ -10,6 +10,5 @@
   {"topic": "TextExportPreference", "file": "community-types/indesign/text-export-preference.md", "summary": "Open when looking up TextExportPreference in Shared Adobe platform.", "keywords": ["TextExportPreference"]},
   {"topic": "TextImportCharacterSet references", "file": "community-types/indesign/text-import-character-set/reference-index.md", "summary": "Open when looking up TextImportCharacterSet in Shared Adobe platform.", "keywords": ["TextImportCharacterSet references"]},
   {"topic": "TextImportPreference", "file": "community-types/indesign/text-import-preference.md", "summary": "Open when looking up TextImportPreference in Shared Adobe platform.", "keywords": ["TextImportPreference"]},
-  {"topic": "WordRTFImportPreference references", "file": "community-types/indesign/word-rtf-import-preference/reference-index.md", "summary": "Open when looking up WordRTFImportPreference in Shared Adobe platform.", "keywords": ["WordRTFImportPreference references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WordRTFImportPreference references", "file": "community-types/indesign/word-rtf-import-preference/reference-index.md", "summary": "Open when looking up WordRTFImportPreference in Shared Adobe platform.", "keywords": ["WordRTFImportPreference references"]}
 ]}

@@ -16,6 +16,5 @@
   {"topic": "TextDefault.kentenTint", "file": "community-types/indesign/text-default/kenten-tint.md", "summary": "Open when looking up TextDefault.kentenTint in Shared Adobe platform.", "keywords": ["TextDefault.kentenTint"]},
   {"topic": "TextDefault.kentenWeight", "file": "community-types/indesign/text-default/kenten-weight.md", "summary": "Open when looking up TextDefault.kentenWeight in Shared Adobe platform.", "keywords": ["TextDefault.kentenWeight"]},
   {"topic": "TextDefault.kentenXScale", "file": "community-types/indesign/text-default/kenten-x-scale.md", "summary": "Open when looking up TextDefault.kentenXScale in Shared Adobe platform.", "keywords": ["TextDefault.kentenXScale"]},
-  {"topic": "TextDefault.kentenYScale", "file": "community-types/indesign/text-default/kenten-y-scale.md", "summary": "Open when looking up TextDefault.kentenYScale in Shared Adobe platform.", "keywords": ["TextDefault.kentenYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.kentenYScale", "file": "community-types/indesign/text-default/kenten-y-scale.md", "summary": "Open when looking up TextDefault.kentenYScale in Shared Adobe platform.", "keywords": ["TextDefault.kentenYScale"]}
 ]}

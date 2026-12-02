@@ -35,6 +35,5 @@
   {"topic": "Layer.splineItems", "file": "community-types/indesign/layer/spline-items.md", "summary": "Open when looking up Layer.splineItems in Shared Adobe platform.", "keywords": ["Layer.splineItems"]},
   {"topic": "Layer.textBoxes", "file": "community-types/indesign/layer/text-boxes.md", "summary": "Open when looking up Layer.textBoxes in Shared Adobe platform.", "keywords": ["Layer.textBoxes"]},
   {"topic": "Layer.textFrames", "file": "community-types/indesign/layer/text-frames.md", "summary": "Open when looking up Layer.textFrames in Shared Adobe platform.", "keywords": ["Layer.textFrames"]},
-  {"topic": "Layer.visible", "file": "community-types/indesign/layer/visible.md", "summary": "Open when looking up Layer.visible in Shared Adobe platform.", "keywords": ["Layer.visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Layer.visible", "file": "community-types/indesign/layer/visible.md", "summary": "Open when looking up Layer.visible in Shared Adobe platform.", "keywords": ["Layer.visible"]}
 ]}

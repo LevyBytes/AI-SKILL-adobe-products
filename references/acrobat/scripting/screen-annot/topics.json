@@ -13,6 +13,5 @@
   {"topic": "page", "file": "scripting/screen-annot/page.md", "summary": "Open when looking up page in Acrobat.", "keywords": ["page"]},
   {"topic": "player", "file": "scripting/screen-annot/player.md", "summary": "Open when looking up player in Acrobat.", "keywords": ["player"]},
   {"topic": "rect", "file": "scripting/screen-annot/rect.md", "summary": "Open when looking up rect in Acrobat.", "keywords": ["rect"]},
-  {"topic": "setFocus", "file": "scripting/screen-annot/set-focus.md", "summary": "Open when looking up setFocus in Acrobat.", "keywords": ["setFocus"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setFocus", "file": "scripting/screen-annot/set-focus.md", "summary": "Open when looking up setFocus in Acrobat.", "keywords": ["setFocus"]}
 ]}

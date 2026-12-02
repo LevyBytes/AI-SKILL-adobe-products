@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/photoshop", "topics": [
-  {"topic": "Collaborate and edit", "file": "desktop/share-and-collaborate/collaborate-and-edit.md", "summary": "Open when looking up Collaborate and edit in Photoshop.", "keywords": ["Collaborate and edit"]},
-  {"topic": "Collaborate and edit references", "file": "desktop/share-and-collaborate/collaborate-and-edit/reference-index.md", "summary": "Open when looking up Collaborate and edit in Photoshop.", "keywords": ["Collaborate and edit references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Collaborate and edit", "file": "desktop/share-and-collaborate/collaborate-and-edit.md", "summary": "Open when looking up Collaborate and edit in Photoshop: Create Projects and add files.", "keywords": ["Collaborate and edit"]},
+  {"topic": "Collaborate and edit references", "file": "desktop/share-and-collaborate/collaborate-and-edit/reference-index.md", "summary": "Open when choosing among the Collaborate and edit topics in Photoshop: Create Projects and add files and Share and collaborate with Projects.", "keywords": ["Collaborate and edit references"]}
 ]}

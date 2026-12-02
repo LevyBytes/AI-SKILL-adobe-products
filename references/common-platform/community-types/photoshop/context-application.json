@@ -5,6 +5,5 @@
   {"topic": "DialogModes", "file": "community-types/photoshop/dialog-modes.md", "summary": "Open when looking up DialogModes in Shared Adobe platform.", "keywords": ["DialogModes"]},
   {"topic": "OperatingSystem", "file": "community-types/photoshop/operating-system.md", "summary": "Open when looking up OperatingSystem in Shared Adobe platform.", "keywords": ["OperatingSystem"]},
   {"topic": "PurgeTarget", "file": "community-types/photoshop/purge-target.md", "summary": "Open when looking up PurgeTarget in Shared Adobe platform.", "keywords": ["PurgeTarget"]},
-  {"topic": "ResetTarget", "file": "community-types/photoshop/reset-target.md", "summary": "Open when looking up ResetTarget in Shared Adobe platform.", "keywords": ["ResetTarget"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ResetTarget", "file": "community-types/photoshop/reset-target.md", "summary": "Open when looking up ResetTarget in Shared Adobe platform.", "keywords": ["ResetTarget"]}
 ]}

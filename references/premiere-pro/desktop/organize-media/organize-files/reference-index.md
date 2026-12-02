@@ -10,14 +10,14 @@
 - Open when looking up Manually locate and relink offline media in Premiere Pro. [Manually locate and relink offline media](manually-locate-and-relink-offline-media.md).
 - Open when looking up Media intelligence and Search panel in Premiere Pro. [Media intelligence and Search panel](media-intelligence-and-search-panel.md).
 - Open when looking up Open and close bins in Premiere Pro. [Open and close bins](open-and-close-bins.md).
-- Open when looking up Overview of bins in Premiere Pro. [Overview of bins](overview-of-bins.md).
-- Open when looking up Overview of bins in Premiere Pro. [Overview of bins references](overview-of-bins/reference-index.md).
-- Open when looking up Relink media in Premiere in Premiere Pro. [Relink media in Premiere](relink-media-in-premiere.md).
-- Open when looking up Relink media in Premiere in Premiere Pro. [Relink media in Premiere references](relink-media-in-premiere/reference-index.md).
+- Open when looking up Overview of bins in Premiere Pro: Use bins in Premiere to group media files and keep project material organized. [Overview of bins](overview-of-bins.md).
+- Open when choosing among the Overview of bins topics in Premiere Pro: Use bins. [Overview of bins references](overview-of-bins/reference-index.md).
+- Open when looking up Relink media in Premiere in Premiere Pro: How Adobe Premiere finds and reconnects offline media automatically by using historical paths, search logic, and cross-platform matching. [Relink media in Premiere](relink-media-in-premiere.md).
+- Open when choosing among the 6 Relink media in Premiere topics in Premiere Pro, such as Cross-platform relinking, Historical path tracking and How Premiere locates missing media. [Relink media in Premiere references](relink-media-in-premiere/reference-index.md).
 - Open when looking up Search for audio using media intelligence in Premiere Pro. [Search for audio using media intelligence](search-for-audio-using-media-intelligence.md).
-- Open when looking up Search for media using media intelligence in Premiere Pro. [Search for media using media intelligence](search-for-media-using-media-intelligence.md).
-- Open when looking up Search for media using media intelligence in Premiere Pro. [Search for media using media intelligence references](search-for-media-using-media-intelligence/reference-index.md).
+- Open when looking up Search for media using media intelligence in Premiere Pro: Find shots with AI-powered media intelligence through visual descriptions, spoken words, or embedded metadata such as shoot date, location, and camera type. [Search for media using media intelligence](search-for-media-using-media-intelligence.md).
+- Open when choosing among the Search for media using media intelligence topics in Premiere Pro: Advanced filtering in the Search panel, Privacy and data usage and Search for markers. [Search for media using media intelligence references](search-for-media-using-media-intelligence/reference-index.md).
 - Open when looking up Search for similar visuals using media intelligence in Premiere Pro. [Search for similar visuals using media intelligence](search-for-similar-visuals-using-media-intelligence.md).
-- Open when looking up Search options in Premiere in Premiere Pro. [Search options in Premiere](search-options-in-premiere.md).
-- Open when looking up Search options in Premiere in Premiere Pro. [Search options in Premiere references](search-options-in-premiere/reference-index.md).
+- Open when looking up Search options in Premiere in Premiere Pro: Find Adobe Premiere project assets through the available search methods. [Search options in Premiere](search-options-in-premiere.md).
+- Open when choosing among the 4 Search options in Premiere topics in Premiere Pro, such as Filtering and columns, Search box and Search in the Media Browser. [Search options in Premiere references](search-options-in-premiere/reference-index.md).
 - Open when looking up Sort and view bins in Premiere Pro. [Sort and view bins](sort-and-view-bins.md).

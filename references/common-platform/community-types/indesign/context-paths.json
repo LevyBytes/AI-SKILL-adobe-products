@@ -17,6 +17,5 @@
   {"topic": "Rectangle", "file": "community-types/indesign/rectangle.md", "summary": "Open when looking up Rectangle in Shared Adobe platform.", "keywords": ["Rectangle"]},
   {"topic": "Rectangles references", "file": "community-types/indesign/rectangles/reference-index.md", "summary": "Open when looking up Rectangles in Shared Adobe platform.", "keywords": ["Rectangles references"]},
   {"topic": "SplineItem references", "file": "community-types/indesign/spline-item/reference-index.md", "summary": "Open when looking up SplineItem in Shared Adobe platform.", "keywords": ["SplineItem references"]},
-  {"topic": "SplineItems references", "file": "community-types/indesign/spline-items/reference-index.md", "summary": "Open when looking up SplineItems in Shared Adobe platform.", "keywords": ["SplineItems references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SplineItems references", "file": "community-types/indesign/spline-items/reference-index.md", "summary": "Open when looking up SplineItems in Shared Adobe platform.", "keywords": ["SplineItems references"]}
 ]}

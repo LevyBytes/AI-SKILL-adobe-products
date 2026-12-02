@@ -1,16 +1,16 @@
 # InDesign - Conditional and variable text
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Conditional text overview in InDesign. [Conditional text overview](conditional-text-overview.md).
-- Open when looking up Conditional text overview in InDesign. [Conditional text overview references](conditional-text-overview/reference-index.md).
-- Open when looking up Create and edit conditional text in InDesign. [Create and edit conditional text](create-and-edit-conditional-text.md).
-- Open when looking up Create and edit conditional text in InDesign. [Create and edit conditional text references](create-and-edit-conditional-text/reference-index.md).
-- Open when looking up Create and manage text variables in InDesign. [Create and manage text variables](create-and-manage-text-variables.md).
-- Open when looking up Create and manage text variables in InDesign. [Create and manage text variables references](create-and-manage-text-variables/reference-index.md).
-- Open when looking up Format text variables in InDesign. [Format text variables](format-text-variables.md).
-- Open when looking up Format text variables in InDesign. [Format text variables references](format-text-variables/reference-index.md).
+- Open when looking up Conditional text overview in InDesign: Use conditional text in Adobe InDesign to keep several document variants inside one source file. [Conditional text overview](conditional-text-overview.md).
+- Open when choosing among the 5 Conditional text overview topics in InDesign, such as Hidden text stays in the document, How conditions work and Plan before you apply conditions. [Conditional text overview references](conditional-text-overview/reference-index.md).
+- Open when looking up Create and edit conditional text in InDesign: Create, apply, and maintain conditional text in Adobe InDesign when one layout needs content that can be shown, hidden, or managed as multiple versions. [Create and edit conditional text](create-and-edit-conditional-text.md).
+- Open when choosing among the 6 Create and edit conditional text topics in InDesign, such as Apply conditions to text ranges, Create conditions for your document and Delete conditions. [Create and edit conditional text references](create-and-edit-conditional-text/reference-index.md).
+- Open when looking up Create and manage text variables in InDesign: Use variables in Adobe InDesign to place dynamic items such as dates, file names, and page numbers in a document automatically. [Create and manage text variables](create-and-manage-text-variables.md).
+- Open when choosing among the 6 Create and manage text variables topics in InDesign, such as Add text before or after a variable, Define a new text variable and Delete text variables. [Create and manage text variables references](create-and-manage-text-variables/reference-index.md).
+- Open when looking up Format text variables in InDesign: In Adobe InDesign, styles can format text variables so you can control their appearance, assign character styles, change case, and handle numbering. [Format text variables](format-text-variables.md).
+- Open when choosing among the 3 Format text variables topics in InDesign, such as Control numbering style for numbered variables and Remove end punctuation from variables. [Format text variables references](format-text-variables/reference-index.md).
 - Open when looking up Markers types and display options in InDesign. [Markers types and display options](markers-types-and-display-options.md).
-- Open when looking up Text variables overview in InDesign. [Text variables overview](text-variables-overview.md).
-- Open when looking up Text variables overview in InDesign. [Text variables overview references](text-variables-overview/reference-index.md).
-- Open when looking up Use condition sets in InDesign. [Use condition sets](use-condition-sets.md).
-- Open when looking up Use condition sets in InDesign. [Use condition sets references](use-condition-sets/reference-index.md).
+- Open when looking up Text variables overview in InDesign: Use text variables in Adobe InDesign to keep document content such as dates, file names, and page numbers updated throughout a layout. [Text variables overview](text-variables-overview.md).
+- Open when choosing among the Text variables overview topics in InDesign: Text variable behavior, Types of text variables and their behaviors and Where variables are commonly used. [Text variables overview references](text-variables-overview/reference-index.md).
+- Open when looking up Use condition sets in InDesign: Save and reuse visibility choices in Adobe InDesign so you can move between document versions quickly and consistently. [Use condition sets](use-condition-sets.md).
+- Open when choosing among the Use condition sets topics in InDesign: Apply a condition set, Delete a condition set and Modify a condition set. [Use condition sets references](use-condition-sets/reference-index.md).

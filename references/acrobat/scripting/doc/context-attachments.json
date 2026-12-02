@@ -9,6 +9,5 @@
   {"topic": "importDataObject", "file": "scripting/doc/import-data-object.md", "summary": "Open when looking up importDataObject in Acrobat.", "keywords": ["importDataObject"]},
   {"topic": "openDataObject", "file": "scripting/doc/open-data-object.md", "summary": "Open when looking up openDataObject in Acrobat.", "keywords": ["openDataObject"]},
   {"topic": "removeDataObject", "file": "scripting/doc/remove-data-object.md", "summary": "Open when looking up removeDataObject in Acrobat.", "keywords": ["removeDataObject"]},
-  {"topic": "setDataObjectContents", "file": "scripting/doc/set-data-object-contents.md", "summary": "Open when looking up setDataObjectContents in Acrobat.", "keywords": ["setDataObjectContents"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setDataObjectContents", "file": "scripting/doc/set-data-object-contents.md", "summary": "Open when looking up setDataObjectContents in Acrobat.", "keywords": ["setDataObjectContents"]}
 ]}

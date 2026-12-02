@@ -14,6 +14,5 @@
   {"topic": "selectedButton", "file": "document-model/radiobutton-group/selected-button.md", "summary": "Open when looking up selectedButton in InDesign.", "keywords": ["selectedButton"]},
   {"topic": "toSource", "file": "document-model/radiobutton-group/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/radiobutton-group/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "widgets", "file": "document-model/radiobutton-group/widgets.md", "summary": "Open when looking up widgets in InDesign.", "keywords": ["widgets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "widgets", "file": "document-model/radiobutton-group/widgets.md", "summary": "Open when looking up widgets in InDesign.", "keywords": ["widgets"]}
 ]}

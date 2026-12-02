@@ -7,6 +7,5 @@
   {"topic": "MovieBehaviors.IndexSignature", "file": "community-types/indesign/movie-behaviors/index-signature.md", "summary": "Open when looking up MovieBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["MovieBehaviors.IndexSignature"]},
   {"topic": "MovieBehaviors.itemByRange", "file": "community-types/indesign/movie-behaviors/item-by-range.md", "summary": "Open when looking up MovieBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["MovieBehaviors.itemByRange"]},
   {"topic": "MovieBehaviors.length", "file": "community-types/indesign/movie-behaviors/length.md", "summary": "Open when looking up MovieBehaviors.length in Shared Adobe platform.", "keywords": ["MovieBehaviors.length"]},
-  {"topic": "MovieBehaviors.toSource", "file": "community-types/indesign/movie-behaviors/to-source.md", "summary": "Open when looking up MovieBehaviors.toSource in Shared Adobe platform.", "keywords": ["MovieBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MovieBehaviors.toSource", "file": "community-types/indesign/movie-behaviors/to-source.md", "summary": "Open when looking up MovieBehaviors.toSource in Shared Adobe platform.", "keywords": ["MovieBehaviors.toSource"]}
 ]}

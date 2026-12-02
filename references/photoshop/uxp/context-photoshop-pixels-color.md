@@ -15,15 +15,15 @@ Open when selecting an exact reference: [Topic catalog](context-photoshop-pixels
 - Open when looking up Conversion Options in Photoshop [Conversion Options](conversion-options.md).
 - Open when looking up GrayColor in Photoshop [GrayColor](gray-color.md).
 - Open when looking up HSBColor in Photoshop [HSBColor](hsb-color.md).
-- Open when looking up Imaging API in Photoshop [Imaging API](imaging-api.md).
-- Open when looking up Imaging API in Photoshop [Imaging API references](imaging-api/reference-index.md).
+- Open when looking up Imaging API in Photoshop: With the Imaging API, JavaScript can operate directly on image data from Photoshop documents [Imaging API](imaging-api.md).
+- Open when choosing among the 14 Imaging API topics in Photoshop, such as PhotoshopImageData, createImageDataFromBuffer and dispose [Imaging API references](imaging-api/reference-index.md).
 - Open when looking up Indexed Conversion Options in Photoshop [Indexed Conversion Options](indexed-conversion-options.md).
 - Open when looking up LabColor in Photoshop [LabColor](lab-color.md).
 - Open when looking up NoColor in Photoshop [NoColor](no-color.md).
 - Open when looking up RGBColor in Photoshop [RGBColor](rgb-color.md).
-- Open when looking up types/ApplyImageTypes - Interfaces in Photoshop [types/ApplyImageTypes - Interfaces](types-apply-image-types-interfaces.md).
-- Open when looking up types/ApplyImageTypes - Interfaces in Photoshop [types/ApplyImageTypes - Interfaces references](types-apply-image-types-interfaces/reference-index.md).
-- Open when looking up types/CalculationsTypes - Interfaces in Photoshop [types/CalculationsTypes - Interfaces](types-calculations-types-interfaces.md).
-- Open when looking up types/CalculationsTypes - Interfaces in Photoshop [types/CalculationsTypes - Interfaces references](types-calculations-types-interfaces/reference-index.md).
+- Open when looking up types/ApplyImageTypes - Interfaces in Photoshop: links to ApplyImageOptions and ApplyImageSource [types/ApplyImageTypes - Interfaces](types-apply-image-types-interfaces.md).
+- Open when choosing among the types/ApplyImageTypes - Interfaces members in Photoshop: ApplyImageChannelType and ApplyImageLayerType [types/ApplyImageTypes - Interfaces references](types-apply-image-types-interfaces/reference-index.md).
+- Open when looking up types/CalculationsTypes - Interfaces in Photoshop: links to CalculationsOptions and CalculationsSource [types/CalculationsTypes - Interfaces](types-calculations-types-interfaces.md).
+- Open when choosing among the types/CalculationsTypes - Interfaces members in Photoshop: CalculationsChannelType [types/CalculationsTypes - Interfaces references](types-calculations-types-interfaces/reference-index.md).
 
 [Context index](reference-index.md)

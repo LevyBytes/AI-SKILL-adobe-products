@@ -18,6 +18,5 @@
   {"topic": "targetObject", "file": "document-model/preflight-process/target-object.md", "summary": "Open when looking up targetObject in InDesign.", "keywords": ["targetObject"]},
   {"topic": "toSource", "file": "document-model/preflight-process/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/preflight-process/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "waitForProcess", "file": "document-model/preflight-process/wait-for-process.md", "summary": "Open when looking up waitForProcess in InDesign.", "keywords": ["waitForProcess"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "waitForProcess", "file": "document-model/preflight-process/wait-for-process.md", "summary": "Open when looking up waitForProcess in InDesign.", "keywords": ["waitForProcess"]}
 ]}

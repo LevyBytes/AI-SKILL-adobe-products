@@ -17,6 +17,5 @@
   {"topic": "RubyOverhang", "file": "community-types/indesign/ruby-overhang.md", "summary": "Open when looking up RubyOverhang in Shared Adobe platform.", "keywords": ["RubyOverhang"]},
   {"topic": "RubyParentSpacing", "file": "community-types/indesign/ruby-parent-spacing.md", "summary": "Open when looking up RubyParentSpacing in Shared Adobe platform.", "keywords": ["RubyParentSpacing"]},
   {"topic": "RubyTypes", "file": "community-types/indesign/ruby-types.md", "summary": "Open when looking up RubyTypes in Shared Adobe platform.", "keywords": ["RubyTypes"]},
-  {"topic": "WarichuAlignment", "file": "community-types/indesign/warichu-alignment.md", "summary": "Open when looking up WarichuAlignment in Shared Adobe platform.", "keywords": ["WarichuAlignment"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WarichuAlignment", "file": "community-types/indesign/warichu-alignment.md", "summary": "Open when looking up WarichuAlignment in Shared Adobe platform.", "keywords": ["WarichuAlignment"]}
 ]}

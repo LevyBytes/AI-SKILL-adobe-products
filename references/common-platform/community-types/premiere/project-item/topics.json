@@ -49,6 +49,5 @@
   {"topic": "ProjectItem.treePath", "file": "community-types/premiere/project-item/tree-path.md", "summary": "Open when looking up ProjectItem.treePath in Shared Adobe platform.", "keywords": ["ProjectItem.treePath"]},
   {"topic": "ProjectItem.type", "file": "community-types/premiere/project-item/type.md", "summary": "Open when looking up ProjectItem.type in Shared Adobe platform.", "keywords": ["ProjectItem.type"]},
   {"topic": "ProjectItem.unbind", "file": "community-types/premiere/project-item/unbind.md", "summary": "Open when looking up ProjectItem.unbind in Shared Adobe platform.", "keywords": ["ProjectItem.unbind"]},
-  {"topic": "ProjectItem.videoComponents", "file": "community-types/premiere/project-item/video-components.md", "summary": "Open when looking up ProjectItem.videoComponents in Shared Adobe platform.", "keywords": ["ProjectItem.videoComponents"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ProjectItem.videoComponents", "file": "community-types/premiere/project-item/video-components.md", "summary": "Open when looking up ProjectItem.videoComponents in Shared Adobe platform.", "keywords": ["ProjectItem.videoComponents"]}
 ]}

@@ -1,30 +1,30 @@
 # InDesign - Settings and preferences
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adjust text display quality in InDesign. [Adjust text display quality](adjust-text-display-quality.md).
-- Open when looking up Adjust text display quality in InDesign. [Adjust text display quality references](adjust-text-display-quality/reference-index.md).
+- Open when looking up Adjust text display quality in InDesign: In Adobe InDesign, you can manage text smoothing, Greek text behavior, and display quality levels. [Adjust text display quality](adjust-text-display-quality.md).
+- Open when choosing among the Adjust text display quality topics in InDesign: Enable anti-aliasing for smooth edges and Set Greek type threshold. [Adjust text display quality references](adjust-text-display-quality/reference-index.md).
 - Open when looking up Change screen modes in InDesign. [Change screen modes](change-screen-modes.md).
-- Open when looking up Create and manage workspaces in InDesign. [Create and manage workspaces](create-and-manage-workspaces.md).
-- Open when looking up Create and manage workspaces in InDesign. [Create and manage workspaces references](create-and-manage-workspaces/reference-index.md).
-- Open when looking up Customize menus in InDesign. [Customize menus](customize-menus.md).
-- Open when looking up Customize menus in InDesign. [Customize menus references](customize-menus/reference-index.md).
-- Open when looking up Customize panels in InDesign. [Customize panels](customize-panels.md).
-- Open when looking up Customize panels in InDesign. [Customize panels references](customize-panels/reference-index.md).
-- Open when looking up Export and import user settings in InDesign. [Export and import user settings](export-and-import-user-settings.md).
-- Open when looking up Export and import user settings in InDesign. [Export and import user settings references](export-and-import-user-settings/reference-index.md).
-- Open when looking up Interface preferences in InDesign. [Interface preferences](interface-preferences.md).
-- Open when looking up Interface preferences in InDesign. [Interface preferences references](interface-preferences/reference-index.md).
-- Open when looking up Keyboard shortcuts in InDesign. [Keyboard shortcuts](keyboard-shortcuts.md).
-- Open when looking up Keyboard shortcuts in InDesign. [Keyboard shortcuts references](keyboard-shortcuts/reference-index.md).
-- Open when looking up Manage document states using History Panel in InDesign. [Manage document states using History Panel](manage-document-states-using-history-panel.md).
-- Open when looking up Manage document states using History Panel in InDesign. [Manage document states using History Panel references](manage-document-states-using-history-panel/reference-index.md).
-- Open when looking up Recover documents in InDesign. [Recover documents](recover-documents.md).
-- Open when looking up Recover documents in InDesign. [Recover documents references](recover-documents/reference-index.md).
-- Open when looking up Reset document settings and preferences in InDesign. [Reset document settings and preferences](reset-document-settings-and-preferences.md).
-- Open when looking up Reset document settings and preferences in InDesign. [Reset document settings and preferences references](reset-document-settings-and-preferences/reference-index.md).
+- Open when looking up Create and manage workspaces in InDesign: Customize panel layouts in Adobe InDesign and move among saved arrangements to streamline your workflow. [Create and manage workspaces](create-and-manage-workspaces.md).
+- Open when choosing among the Create and manage workspaces topics in InDesign: Create a custom workspace, Delete a custom workspace and Workspace overview. [Create and manage workspaces references](create-and-manage-workspaces/reference-index.md).
+- Open when looking up Customize menus in InDesign: Use Adobe InDesign menu customization to hide commands or apply colors, reducing workspace clutter and calling attention to commands you use often. [Customize menus](customize-menus.md).
+- Open when choosing among the Customize menus topics in InDesign: Create a custom menu set, Modify or delete an existing menu set and Switch between menu sets. [Customize menus references](customize-menus/reference-index.md).
+- Open when looking up Customize panels in InDesign: Organize panels in Adobe InDesign so the workspace supports the way you work. [Customize panels](customize-panels.md).
+- Open when choosing among the 9 Customize panels topics in InDesign, such as Add a panel, Collapse panels to icons and Dock panels. [Customize panels references](customize-panels/reference-index.md).
+- Open when looking up Export and import user settings in InDesign: Exporting and importing User Settings is available in Adobe InDesign. [Export and import user settings](export-and-import-user-settings.md).
+- Open when choosing among the 4 Export and import user settings topics in InDesign, such as Export user settings, Import user settings and Limitations. [Export and import user settings references](export-and-import-user-settings/reference-index.md).
+- Open when looking up Interface preferences in InDesign: Use the Interface preferences to review the settings that shape Adobe InDesign appearance, panel responses, and workspace display behavior. [Interface preferences](interface-preferences.md).
+- Open when choosing among the Interface preferences topics in InDesign: Integrate Adobe Asset link and Performance settings. [Interface preferences references](interface-preferences/reference-index.md).
+- Open when looking up Keyboard shortcuts in InDesign: Use keyboard shortcuts to make Adobe InDesign work faster and improve day-to-day efficiency. [Keyboard shortcuts](keyboard-shortcuts.md).
+- Open when choosing among the Keyboard shortcuts topics in InDesign: Platform-specific variations. [Keyboard shortcuts references](keyboard-shortcuts/reference-index.md).
+- Open when looking up Manage document states using History Panel in InDesign: Use the History Panel in Adobe InDesign to move through earlier design states, undo changes, or create new documents from past states. [Manage document states using History Panel](manage-document-states-using-history-panel.md).
+- Open when choosing among the 4 Manage document states using History Panel topics in InDesign, such as Create a new document from a selected state, Delete specific states and Open and navigate the History panel. [Manage document states using History Panel references](manage-document-states-using-history-panel/reference-index.md).
+- Open when looking up Recover documents in InDesign: Automatic recovery in Adobe InDesign can restore unsaved work after unexpected power failures, crashes, or system failures. [Recover documents](recover-documents.md).
+- Open when choosing among the Recover documents topics in InDesign: Change document recovery location. [Recover documents references](recover-documents/reference-index.md).
+- Open when looking up Reset document settings and preferences in InDesign: Configure Adobe InDesign preferences and object settings as defaults for later documents and objects. [Reset document settings and preferences](reset-document-settings-and-preferences.md).
+- Open when choosing among the 4 Reset document settings and preferences topics in InDesign, such as Reset all preferences to factory defaults and Reset preferences from the Preferences dialog. [Reset document settings and preferences references](reset-document-settings-and-preferences/reference-index.md).
 - Open when looking up Search options to find and replace in InDesign. [Search options to find and replace](search-options-to-find-and-replace.md).
 - Open when looking up Set general preferences in InDesign. [Set general preferences](set-general-preferences.md).
-- Open when looking up Undo and redo edits in InDesign. [Undo and redo edits](undo-and-redo-edits.md).
-- Open when looking up Undo and redo edits in InDesign. [Undo and redo edits references](undo-and-redo-edits/reference-index.md).
-- Open when looking up Zoom and view options in InDesign. [Zoom and view options](zoom-and-view-options.md).
-- Open when looking up Zoom and view options in InDesign. [Zoom and view options references](zoom-and-view-options/reference-index.md).
+- Open when looking up Undo and redo edits in InDesign: Keyboard shortcuts and menu commands in InDesign can reverse recent edits or apply them again. [Undo and redo edits](undo-and-redo-edits.md).
+- Open when choosing among the Undo and redo edits topics in InDesign: Reverse or reapply your most recent change and Revert to the last saved version. [Undo and redo edits references](undo-and-redo-edits/reference-index.md).
+- Open when looking up Zoom and view options in InDesign: Use this reference to locate Zoom controls, view shortcuts, and navigation options for accurate document inspection in Adobe InDesign. [Zoom and view options](zoom-and-view-options.md).
+- Open when choosing among the Zoom and view options topics in InDesign: Power zoom behavior, Zoom methods and Zoom percentage display. [Zoom and view options references](zoom-and-view-options/reference-index.md).

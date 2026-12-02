@@ -7,6 +7,5 @@
   {"topic": "MixedInks.IndexSignature", "file": "community-types/indesign/mixed-inks/index-signature.md", "summary": "Open when looking up MixedInks.IndexSignature in Shared Adobe platform.", "keywords": ["MixedInks.IndexSignature"]},
   {"topic": "MixedInks.itemByRange", "file": "community-types/indesign/mixed-inks/item-by-range.md", "summary": "Open when looking up MixedInks.itemByRange in Shared Adobe platform.", "keywords": ["MixedInks.itemByRange"]},
   {"topic": "MixedInks.length", "file": "community-types/indesign/mixed-inks/length.md", "summary": "Open when looking up MixedInks.length in Shared Adobe platform.", "keywords": ["MixedInks.length"]},
-  {"topic": "MixedInks.toSource", "file": "community-types/indesign/mixed-inks/to-source.md", "summary": "Open when looking up MixedInks.toSource in Shared Adobe platform.", "keywords": ["MixedInks.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MixedInks.toSource", "file": "community-types/indesign/mixed-inks/to-source.md", "summary": "Open when looking up MixedInks.toSource in Shared Adobe platform.", "keywords": ["MixedInks.toSource"]}
 ]}

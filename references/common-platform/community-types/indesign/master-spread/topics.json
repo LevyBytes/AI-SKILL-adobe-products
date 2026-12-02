@@ -47,6 +47,5 @@
   {"topic": "MasterSpread.textFrames", "file": "community-types/indesign/master-spread/text-frames.md", "summary": "Open when looking up MasterSpread.textFrames in Shared Adobe platform.", "keywords": ["MasterSpread.textFrames"]},
   {"topic": "MasterSpread.timingSettings", "file": "community-types/indesign/master-spread/timing-settings.md", "summary": "Open when looking up MasterSpread.timingSettings in Shared Adobe platform.", "keywords": ["MasterSpread.timingSettings"]},
   {"topic": "MasterSpread.transform", "file": "community-types/indesign/master-spread/transform.md", "summary": "Open when looking up MasterSpread.transform in Shared Adobe platform.", "keywords": ["MasterSpread.transform"]},
-  {"topic": "MasterSpread.transformValuesOf", "file": "community-types/indesign/master-spread/transform-values-of.md", "summary": "Open when looking up MasterSpread.transformValuesOf in Shared Adobe platform.", "keywords": ["MasterSpread.transformValuesOf"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MasterSpread.transformValuesOf", "file": "community-types/indesign/master-spread/transform-values-of.md", "summary": "Open when looking up MasterSpread.transformValuesOf in Shared Adobe platform.", "keywords": ["MasterSpread.transformValuesOf"]}
 ]}

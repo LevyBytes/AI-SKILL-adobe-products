@@ -15,6 +15,5 @@
   {"topic": "AudioTrack.mute", "file": "community-types/audition/audio-track/mute.md", "summary": "Open when looking up AudioTrack.mute in Shared Adobe platform.", "keywords": ["AudioTrack.mute"]},
   {"topic": "AudioTrack.selected", "file": "community-types/audition/audio-track/selected.md", "summary": "Open when looking up AudioTrack.selected in Shared Adobe platform.", "keywords": ["AudioTrack.selected"]},
   {"topic": "AudioTrack.solo", "file": "community-types/audition/audio-track/solo.md", "summary": "Open when looking up AudioTrack.solo in Shared Adobe platform.", "keywords": ["AudioTrack.solo"]},
-  {"topic": "AudioTrack.type", "file": "community-types/audition/audio-track/type.md", "summary": "Open when looking up AudioTrack.type in Shared Adobe platform.", "keywords": ["AudioTrack.type"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AudioTrack.type", "file": "community-types/audition/audio-track/type.md", "summary": "Open when looking up AudioTrack.type in Shared Adobe platform.", "keywords": ["AudioTrack.type"]}
 ]}

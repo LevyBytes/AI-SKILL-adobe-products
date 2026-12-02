@@ -16,6 +16,5 @@
   {"topic": "Using default settings", "file": "cloud-services/depth-blur-migration/using-default-settings.md", "summary": "Open when looking up Using default settings in Photoshop.", "keywords": ["Using default settings"]},
   {"topic": "V1 API (deprecated)", "file": "cloud-services/depth-blur-migration/v1-api-deprecated.md", "summary": "Open when looking up V1 API (deprecated) in Photoshop.", "keywords": ["V1 API (deprecated)"]},
   {"topic": "V2 API (current)", "file": "cloud-services/depth-blur-migration/v2-api-current.md", "summary": "Open when looking up V2 API (current) in Photoshop.", "keywords": ["V2 API (current)"]},
-  {"topic": "With custom blur strength", "file": "cloud-services/depth-blur-migration/with-custom-blur-strength.md", "summary": "Open when looking up With custom blur strength in Photoshop.", "keywords": ["With custom blur strength"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "With custom blur strength", "file": "cloud-services/depth-blur-migration/with-custom-blur-strength.md", "summary": "Open when looking up With custom blur strength in Photoshop.", "keywords": ["With custom blur strength"]}
 ]}

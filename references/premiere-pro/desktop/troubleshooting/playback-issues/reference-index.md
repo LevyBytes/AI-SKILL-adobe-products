@@ -1,16 +1,16 @@
 # Premiere Pro - Playback issues
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Audio playback keep getting stuck in Premiere Pro. [Audio playback keep getting stuck](audio-playback-keep-getting-stuck.md).
-- Open when looking up Audio playback keep getting stuck in Premiere Pro. [Audio playback keep getting stuck references](audio-playback-keep-getting-stuck/reference-index.md).
-- Open when looking up Choppy playback and poor performance issue in Premiere Pro. [Choppy playback and poor performance issue](choppy-playback-and-poor-performance-issue.md).
-- Open when looking up Choppy playback and poor performance issue in Premiere Pro. [Choppy playback and poor performance issue references](choppy-playback-and-poor-performance-issue/reference-index.md).
+- Open when looking up Audio playback keep getting stuck in Premiere Pro: Correct audio playback failures that come from audio hardware setup problems. [Audio playback keep getting stuck](audio-playback-keep-getting-stuck.md).
+- Open when choosing among the Audio playback keep getting stuck topics in Premiere Pro: Configure audio preferences. [Audio playback keep getting stuck references](audio-playback-keep-getting-stuck/reference-index.md).
+- Open when looking up Choppy playback and poor performance issue in Premiere Pro: Use Media Cache and Media Cache Database maintenance to address choppy playback and weak performance. [Choppy playback and poor performance issue](choppy-playback-and-poor-performance-issue.md).
+- Open when choosing among the 2 Choppy playback and poor performance issue topics in Premiere Pro, such as Delete Media Cache files manually (if you are unable to launch Premiere). [Choppy playback and poor performance issue references](choppy-playback-and-poor-performance-issue/reference-index.md).
 - Open when looking up Hardware setup not optimal for playback performance in Premiere Pro. [Hardware setup not optimal for playback performance](hardware-setup-not-optimal-for-playback-performance.md).
-- Open when looking up Imports only audio in project bin in Premiere Pro. [Imports only audio in project bin](imports-only-audio-in-project-bin.md).
-- Open when looking up Imports only audio in project bin in Premiere Pro. [Imports only audio in project bin references](imports-only-audio-in-project-bin/reference-index.md).
-- Open when looking up Not able to optimize playback performance in Premiere Pro. [Not able to optimize playback performance](not-able-to-optimize-playback-performance.md).
-- Open when looking up Not able to optimize playback performance in Premiere Pro. [Not able to optimize playback performance references](not-able-to-optimize-playback-performance/reference-index.md).
+- Open when looking up Imports only audio in project bin in Premiere Pro: Troubleshoot cases where Adobe Premiere imports audio only and no video when footage is imported. [Imports only audio in project bin](imports-only-audio-in-project-bin.md).
+- Open when choosing among the Imports only audio in project bin topics in Premiere Pro: You are using a QuickTime (MOV) codec and You are using MOV or MTS files. [Imports only audio in project bin references](imports-only-audio-in-project-bin/reference-index.md).
+- Open when looking up Not able to optimize playback performance in Premiere Pro: Troubleshoot lower Premiere playback performance by isolating applied effects and plug-ins. [Not able to optimize playback performance](not-able-to-optimize-playback-performance.md).
+- Open when choosing among the Not able to optimize playback performance topics in Premiere Pro: Checking for issues with applied effects and Checking for issues with plug-ins. [Not able to optimize playback performance references](not-able-to-optimize-playback-performance/reference-index.md).
 - Open when looking up Slow rendering and playback in Premiere Pro. [Slow rendering and playback](slow-rendering-and-playback.md).
 - Open when looking up Timeline doesn’t show video preview in Premiere Pro. [Timeline doesn’t show video preview](timeline-doesn-t-show-video-preview.md).
-- Open when looking up Troubleshoot sequence and file-interpretation settings in Premiere Pro. [Troubleshoot sequence and file-interpretation settings](troubleshoot-sequence-and-file-interpretation-settings.md).
-- Open when looking up Troubleshoot sequence and file-interpretation settings in Premiere Pro. [Troubleshoot sequence and file-interpretation settings references](sequence-and-footage-settings/reference-index.md).
+- Open when looking up Troubleshoot sequence and file-interpretation settings in Premiere Pro: Resolve Adobe Premiere problems that appear while importing video files or playing imported video. [Troubleshoot sequence and file-interpretation settings](troubleshoot-sequence-and-file-interpretation-settings.md).
+- Open when choosing among the 6 Troubleshoot sequence and file-interpretation settings topics in Premiere Pro, such as Diagnose file formats and codecs and Notes about specific kinds of video files. [Troubleshoot sequence and file-interpretation settings references](sequence-and-footage-settings/reference-index.md).

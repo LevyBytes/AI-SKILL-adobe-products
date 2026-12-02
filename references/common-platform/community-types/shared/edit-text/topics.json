@@ -14,6 +14,5 @@
   {"topic": "EditText.onShortcutKey", "file": "community-types/shared/edit-text/on-shortcut-key.md", "summary": "Open when looking up EditText.onShortcutKey in Shared Adobe platform.", "keywords": ["EditText.onShortcutKey"]},
   {"topic": "EditText.shortcutKey", "file": "community-types/shared/edit-text/shortcut-key.md", "summary": "Open when looking up EditText.shortcutKey in Shared Adobe platform.", "keywords": ["EditText.shortcutKey"]},
   {"topic": "EditText.text", "file": "community-types/shared/edit-text/text.md", "summary": "Open when looking up EditText.text in Shared Adobe platform.", "keywords": ["EditText.text"]},
-  {"topic": "EditText.textselection", "file": "community-types/shared/edit-text/textselection.md", "summary": "Open when looking up EditText.textselection in Shared Adobe platform.", "keywords": ["EditText.textselection"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EditText.textselection", "file": "community-types/shared/edit-text/textselection.md", "summary": "Open when looking up EditText.textselection in Shared Adobe platform.", "keywords": ["EditText.textselection"]}
 ]}

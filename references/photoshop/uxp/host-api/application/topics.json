@@ -7,6 +7,5 @@
   {"topic": "open", "file": "uxp/host-api/application/open.md", "summary": "Open when looking up open in Photoshop.", "keywords": ["open"]},
   {"topic": "Photoshop", "file": "uxp/host-api/application/photoshop.md", "summary": "Open when looking up Photoshop in Photoshop.", "keywords": ["Photoshop"]},
   {"topic": "showAlert", "file": "uxp/host-api/application/show-alert.md", "summary": "Open when looking up showAlert in Photoshop.", "keywords": ["showAlert"]},
-  {"topic": "updateUI", "file": "uxp/host-api/application/update-ui.md", "summary": "Open when looking up updateUI in Photoshop.", "keywords": ["updateUI"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "updateUI", "file": "uxp/host-api/application/update-ui.md", "summary": "Open when looking up updateUI in Photoshop.", "keywords": ["updateUI"]}
 ]}

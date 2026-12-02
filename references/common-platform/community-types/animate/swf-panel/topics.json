@@ -6,6 +6,5 @@
   {"topic": "SWFPanel.name", "file": "community-types/animate/swf-panel/name.md", "summary": "Open when looking up SWFPanel.name in Shared Adobe platform.", "keywords": ["SWFPanel.name"]},
   {"topic": "SWFPanel.path", "file": "community-types/animate/swf-panel/path.md", "summary": "Open when looking up SWFPanel.path in Shared Adobe platform.", "keywords": ["SWFPanel.path"]},
   {"topic": "SWFPanel.reload", "file": "community-types/animate/swf-panel/reload.md", "summary": "Open when looking up SWFPanel.reload in Shared Adobe platform.", "keywords": ["SWFPanel.reload"]},
-  {"topic": "SWFPanel.setFocus", "file": "community-types/animate/swf-panel/set-focus.md", "summary": "Open when looking up SWFPanel.setFocus in Shared Adobe platform.", "keywords": ["SWFPanel.setFocus"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SWFPanel.setFocus", "file": "community-types/animate/swf-panel/set-focus.md", "summary": "Open when looking up SWFPanel.setFocus in Shared Adobe platform.", "keywords": ["SWFPanel.setFocus"]}
 ]}

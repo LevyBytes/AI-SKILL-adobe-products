@@ -7,6 +7,5 @@
   {"topic": "RIGHT_CENTER_POINT", "file": "document-model/auto-sizing-reference-enum/rightcenterpoint.md", "summary": "Open when looking up RIGHT_CENTER_POINT in InDesign.", "keywords": ["RIGHT_CENTER_POINT"]},
   {"topic": "TOP_CENTER_POINT", "file": "document-model/auto-sizing-reference-enum/topcenterpoint.md", "summary": "Open when looking up TOP_CENTER_POINT in InDesign.", "keywords": ["TOP_CENTER_POINT"]},
   {"topic": "TOP_LEFT_POINT", "file": "document-model/auto-sizing-reference-enum/topleftpoint.md", "summary": "Open when looking up TOP_LEFT_POINT in InDesign.", "keywords": ["TOP_LEFT_POINT"]},
-  {"topic": "TOP_RIGHT_POINT", "file": "document-model/auto-sizing-reference-enum/toprightpoint.md", "summary": "Open when looking up TOP_RIGHT_POINT in InDesign.", "keywords": ["TOP_RIGHT_POINT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TOP_RIGHT_POINT", "file": "document-model/auto-sizing-reference-enum/toprightpoint.md", "summary": "Open when looking up TOP_RIGHT_POINT in InDesign.", "keywords": ["TOP_RIGHT_POINT"]}
 ]}

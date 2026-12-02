@@ -25,6 +25,5 @@
   {"topic": "ParagraphStyle.tatechuyokoYOffset", "file": "community-types/indesign/paragraph-style/tatechuyoko-y-offset.md", "summary": "Open when looking up ParagraphStyle.tatechuyokoYOffset in Shared Adobe platform.", "keywords": ["ParagraphStyle.tatechuyokoYOffset"]},
   {"topic": "ParagraphStyle.trailingAki", "file": "community-types/indesign/paragraph-style/trailing-aki.md", "summary": "Open when looking up ParagraphStyle.trailingAki in Shared Adobe platform.", "keywords": ["ParagraphStyle.trailingAki"]},
   {"topic": "ParagraphStyle.treatIdeographicSpaceAsSpace", "file": "community-types/indesign/paragraph-style/treat-ideographic-space-as-space.md", "summary": "Open when looking up ParagraphStyle.treatIdeographicSpaceAsSpace in Shared Adobe platform.", "keywords": ["ParagraphStyle.treatIdeographicSpaceAsSpace"]},
-  {"topic": "ParagraphStyle.tsume", "file": "community-types/indesign/paragraph-style/tsume.md", "summary": "Open when looking up ParagraphStyle.tsume in Shared Adobe platform.", "keywords": ["ParagraphStyle.tsume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.tsume", "file": "community-types/indesign/paragraph-style/tsume.md", "summary": "Open when looking up ParagraphStyle.tsume in Shared Adobe platform.", "keywords": ["ParagraphStyle.tsume"]}
 ]}

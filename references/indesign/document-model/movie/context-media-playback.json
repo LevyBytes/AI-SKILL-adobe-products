@@ -14,6 +14,5 @@
   {"topic": "showControls", "file": "document-model/movie/show-controls.md", "summary": "Open when looking up showControls in InDesign.", "keywords": ["showControls"]},
   {"topic": "timingSettings", "file": "document-model/movie/timing-settings.md", "summary": "Open when looking up timingSettings in InDesign.", "keywords": ["timingSettings"]},
   {"topic": "url", "file": "document-model/movie/url.md", "summary": "Open when looking up url in InDesign.", "keywords": ["url"]},
-  {"topic": "verifyURL", "file": "document-model/movie/verify-url.md", "summary": "Open when looking up verifyURL in InDesign.", "keywords": ["verifyURL"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "verifyURL", "file": "document-model/movie/verify-url.md", "summary": "Open when looking up verifyURL in InDesign.", "keywords": ["verifyURL"]}
 ]}

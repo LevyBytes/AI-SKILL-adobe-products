@@ -22,6 +22,5 @@
   {"topic": "MultiStateObject.splineItems", "file": "community-types/indesign/multi-state-object/spline-items.md", "summary": "Open when looking up MultiStateObject.splineItems in Shared Adobe platform.", "keywords": ["MultiStateObject.splineItems"]},
   {"topic": "MultiStateObject.states", "file": "community-types/indesign/multi-state-object/states.md", "summary": "Open when looking up MultiStateObject.states in Shared Adobe platform.", "keywords": ["MultiStateObject.states"]},
   {"topic": "MultiStateObject.textFrames", "file": "community-types/indesign/multi-state-object/text-frames.md", "summary": "Open when looking up MultiStateObject.textFrames in Shared Adobe platform.", "keywords": ["MultiStateObject.textFrames"]},
-  {"topic": "MultiStateObject.wmfs", "file": "community-types/indesign/multi-state-object/wmfs.md", "summary": "Open when looking up MultiStateObject.wmfs in Shared Adobe platform.", "keywords": ["MultiStateObject.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MultiStateObject.wmfs", "file": "community-types/indesign/multi-state-object/wmfs.md", "summary": "Open when looking up MultiStateObject.wmfs in Shared Adobe platform.", "keywords": ["MultiStateObject.wmfs"]}
 ]}

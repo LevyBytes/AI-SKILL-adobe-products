@@ -27,6 +27,5 @@
   {"topic": "Story.rubyXOffset", "file": "community-types/indesign/story/ruby-x-offset.md", "summary": "Open when looking up Story.rubyXOffset in Shared Adobe platform.", "keywords": ["Story.rubyXOffset"]},
   {"topic": "Story.rubyXScale", "file": "community-types/indesign/story/ruby-x-scale.md", "summary": "Open when looking up Story.rubyXScale in Shared Adobe platform.", "keywords": ["Story.rubyXScale"]},
   {"topic": "Story.rubyYOffset", "file": "community-types/indesign/story/ruby-y-offset.md", "summary": "Open when looking up Story.rubyYOffset in Shared Adobe platform.", "keywords": ["Story.rubyYOffset"]},
-  {"topic": "Story.rubyYScale", "file": "community-types/indesign/story/ruby-y-scale.md", "summary": "Open when looking up Story.rubyYScale in Shared Adobe platform.", "keywords": ["Story.rubyYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.rubyYScale", "file": "community-types/indesign/story/ruby-y-scale.md", "summary": "Open when looking up Story.rubyYScale in Shared Adobe platform.", "keywords": ["Story.rubyYScale"]}
 ]}

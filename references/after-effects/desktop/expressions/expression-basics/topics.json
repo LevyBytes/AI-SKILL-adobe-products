@@ -10,6 +10,5 @@
   {"topic": "Time", "file": "desktop/expressions/expression-basics/time.md", "summary": "Open when looking up Time in After Effects.", "keywords": ["Time"]},
   {"topic": "Using simple math in expressions", "file": "desktop/expressions/expression-basics/using-simple-math-in-expressions.md", "summary": "Open when looking up Using simple math in expressions in After Effects.", "keywords": ["Using simple math in expressions"]},
   {"topic": "Why use expressions?", "file": "desktop/expressions/expression-basics/why-use-expressions.md", "summary": "Open when looking up Why use expressions? in After Effects.", "keywords": ["Why use expressions?"]},
-  {"topic": "Wiggle", "file": "desktop/expressions/expression-basics/wiggle.md", "summary": "Open when looking up Wiggle in After Effects.", "keywords": ["Wiggle"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Wiggle", "file": "desktop/expressions/expression-basics/wiggle.md", "summary": "Open when looking up Wiggle in After Effects.", "keywords": ["Wiggle"]}
 ]}

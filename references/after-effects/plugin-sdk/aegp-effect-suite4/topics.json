@@ -20,6 +20,5 @@
   {"topic": "AEGP_RemoveEffectMask", "file": "plugin-sdk/aegp-effect-suite4/aegp-remove-effect-mask.md", "summary": "Open when looking up AEGP_RemoveEffectMask in After Effects.", "keywords": ["AEGP_RemoveEffectMask"]},
   {"topic": "AEGP_ReorderEffect", "file": "plugin-sdk/aegp-effect-suite4/aegp-reorder-effect.md", "summary": "Open when looking up AEGP_ReorderEffect in After Effects.", "keywords": ["AEGP_ReorderEffect"]},
   {"topic": "AEGP_SetEffectFlags", "file": "plugin-sdk/aegp-effect-suite4/aegp-set-effect-flags.md", "summary": "Open when looking up AEGP_SetEffectFlags in After Effects.", "keywords": ["AEGP_SetEffectFlags"]},
-  {"topic": "AEGP_SetEffectMask", "file": "plugin-sdk/aegp-effect-suite4/aegp-set-effect-mask.md", "summary": "Open when looking up AEGP_SetEffectMask in After Effects.", "keywords": ["AEGP_SetEffectMask"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetEffectMask", "file": "plugin-sdk/aegp-effect-suite4/aegp-set-effect-mask.md", "summary": "Open when looking up AEGP_SetEffectMask in After Effects.", "keywords": ["AEGP_SetEffectMask"]}
 ]}

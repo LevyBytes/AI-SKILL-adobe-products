@@ -5,22 +5,22 @@
 - Open when looking up Add commands to actions in Illustrator. [Add commands to actions](add-commands-to-actions.md).
 - Open when looking up Batch options in Illustrator. [Batch options](batch-options.md).
 - Open when looking up Create new actions in Illustrator. [Create new actions](create-new-actions.md).
-- Open when looking up Edit dynamic objects in Illustrator. [Edit dynamic objects](edit-dynamic-objects.md).
-- Open when looking up Edit dynamic objects in Illustrator. [Edit dynamic objects references](edit-dynamic-objects/reference-index.md).
+- Open when looking up Edit dynamic objects in Illustrator: In Adobe Illustrator, dynamic-object edits make design updates faster and easier to reuse. [Edit dynamic objects](edit-dynamic-objects.md).
+- Open when choosing among the Edit dynamic objects topics in Illustrator: Identifying dynamic objects using XML IDs. [Edit dynamic objects references](edit-dynamic-objects/reference-index.md).
 - Open when looking up Exclude commands from actions in Illustrator. [Exclude commands from actions](exclude-commands-from-actions.md).
 - Open when looking up Import data source files in Illustrator. [Import data source files](import-data-source-files.md).
-- Open when looking up Insert non-recordable tasks into actions in Illustrator. [Insert non-recordable tasks into actions](insert-non-recordable-tasks-into-actions.md).
-- Open when looking up Insert non-recordable tasks into actions in Illustrator. [Insert non-recordable tasks into actions references](insert-non-recordable-tasks-into-actions/reference-index.md).
+- Open when looking up Insert non-recordable tasks into actions in Illustrator: Use the Actions panel menu in Adobe Illustrator to add tasks that cannot be recorded directly into actions. [Insert non-recordable tasks into actions](insert-non-recordable-tasks-into-actions.md).
+- Open when choosing among the Insert non-recordable tasks into actions topics in Illustrator: Insert a non-recordable menu command, Insert a path and Insert selection of an object. [Insert non-recordable tasks into actions references](insert-non-recordable-tasks-into-actions/reference-index.md).
 - Open when looking up Insert stops in actions in Illustrator. [Insert stops in actions](insert-stops-in-actions.md).
-- Open when looking up Manage a set of actions in Illustrator. [Manage a set of actions](manage-a-set-of-actions.md).
-- Open when looking up Manage a set of actions in Illustrator. [Manage a set of actions references](manage-a-set-of-actions/reference-index.md).
-- Open when looking up Merge data in Illustrator. [Merge data](merge-data.md).
-- Open when looking up Merge data in Illustrator. [Merge data references](merge-data/reference-index.md).
+- Open when looking up Manage a set of actions in Illustrator: Manage action sets in Adobe Illustrator to group related actions and keep them easy to find. [Manage a set of actions](manage-a-set-of-actions.md).
+- Open when choosing among the 4 Manage a set of actions topics in Illustrator, such as Load a set of actions, Manage action sets and Restore actions to the default set. [Manage a set of actions references](manage-a-set-of-actions/reference-index.md).
+- Open when looking up Merge data in Illustrator: Merge data in Adobe Illustrator when designs need efficient dynamic personalization. [Merge data](merge-data.md).
+- Open when choosing among the Merge data topics in Illustrator: Quick steps for merging data and Save a template for data merge. [Merge data references](merge-data/reference-index.md).
 - Open when looking up Play actions on a batch of files in Illustrator. [Play actions on a batch of files](play-actions-on-a-batch-of-files.md).
 - Open when looking up Re-record actions in Illustrator. [Re-record actions](re-record-actions.md).
-- Open when looking up Set up data source files in Illustrator. [Set up data source files](set-up-data-source-files.md).
-- Open when looking up Set up data source files in Illustrator. [Set up data source files references](set-up-data-source-files/reference-index.md).
+- Open when looking up Set up data source files in Illustrator: Set up data source files in Adobe Illustrator to streamline automated design personalization. [Set up data source files](set-up-data-source-files.md).
+- Open when choosing among the Set up data source files topics in Illustrator: Prepare a data source file, Prepare an XML file and Set up your CSV source files. [Set up data source files references](set-up-data-source-files/reference-index.md).
 - Open when looking up Specify playback speed in Illustrator. [Specify playback speed](specify-playback-speed.md).
 - Open when looking up Variable panel overview in Illustrator. [Variable panel overview](variable-panel-overview.md).
-- Open when looking up Work with variables in Illustrator. [Work with variables](work-with-variables.md).
-- Open when looking up Work with variables in Illustrator. [Work with variables references](work-with-variables/reference-index.md).
+- Open when looking up Work with variables in Illustrator: Work with variables in Illustrator to make dynamic designs that respond to different text or image data sets. [Work with variables](work-with-variables.md).
+- Open when choosing among the Work with variables topics in Illustrator: Create a variable without binding it to an object and Define variables. [Work with variables references](work-with-variables/reference-index.md).

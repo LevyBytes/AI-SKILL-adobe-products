@@ -19,6 +19,5 @@
   {"topic": "Version changes and troubleshooting", "file": "uxp/context-versions.md", "summary": "Open when working with version changes and troubleshooting in Premiere Pro - UXP plugins and APIs.", "keywords": ["Version changes and troubleshooting"]},
   {"topic": "XMP metadata", "file": "uxp/context-xmp.md", "summary": "Open when working with xmp metadata in Premiere Pro - UXP plugins and APIs.", "keywords": ["XMP metadata"]},
   {"topic": "Canvas and image data", "file": "uxp/context-canvas-images.md", "summary": "Open when working with canvas and image data in Premiere Pro - UXP plugins and APIs.", "keywords": ["Canvas and image data"]},
-  {"topic": "Host application API and object model", "file": "uxp/context-host-api.md", "summary": "Open when working with host application api and object model in Premiere Pro - UXP plugins and APIs.", "keywords": ["Host application API and object model"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Host application API and object model", "file": "uxp/context-host-api.md", "summary": "Open when working with host application api and object model in Premiere Pro - UXP plugins and APIs.", "keywords": ["Host application API and object model"]}
 ]}

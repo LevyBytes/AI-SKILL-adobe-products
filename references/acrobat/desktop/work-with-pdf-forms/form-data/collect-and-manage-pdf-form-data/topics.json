@@ -6,6 +6,5 @@
   {"topic": "Import form data", "file": "desktop/work-with-pdf-forms/form-data/collect-and-manage-pdf-form-data/import-form-data.md", "summary": "Open when looking up Import form data in Acrobat.", "keywords": ["Import form data"]},
   {"topic": "Manage form data files", "file": "desktop/work-with-pdf-forms/form-data/collect-and-manage-pdf-form-data/manage-form-data-files.md", "summary": "Open when looking up Manage form data files in Acrobat.", "keywords": ["Manage form data files"]},
   {"topic": "Merge form data files into a spreadsheet", "file": "desktop/work-with-pdf-forms/form-data/collect-and-manage-pdf-form-data/merge-form-data-files-into-a-spreadsheet.md", "summary": "Open when looking up Merge form data files into a spreadsheet in Acrobat.", "keywords": ["Merge form data files into a spreadsheet"]},
-  {"topic": "Use forms tracker", "file": "desktop/work-with-pdf-forms/form-data/collect-and-manage-pdf-form-data/use-forms-tracker.md", "summary": "Open when looking up Use forms tracker in Acrobat.", "keywords": ["Use forms tracker"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Use forms tracker", "file": "desktop/work-with-pdf-forms/form-data/collect-and-manage-pdf-form-data/use-forms-tracker.md", "summary": "Open when looking up Use forms tracker in Acrobat.", "keywords": ["Use forms tracker"]}
 ]}

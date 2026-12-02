@@ -36,6 +36,5 @@
   {"topic": "NonNativeItem.wrapOffset", "file": "scripting/non-native-item/wrap-offset.md", "summary": "Open when looking up NonNativeItem.wrapOffset in Illustrator.", "keywords": ["NonNativeItem.wrapOffset"]},
   {"topic": "NonNativeItem.wrapped", "file": "scripting/non-native-item/wrapped.md", "summary": "Open when looking up NonNativeItem.wrapped in Illustrator.", "keywords": ["NonNativeItem.wrapped"]},
   {"topic": "NonNativeItem.zOrder()", "file": "scripting/non-native-item/z-order.md", "summary": "Open when looking up NonNativeItem.zOrder() in Illustrator.", "keywords": ["NonNativeItem.zOrder()"]},
-  {"topic": "NonNativeItem.zOrderPosition", "file": "scripting/non-native-item/z-order-position.md", "summary": "Open when looking up NonNativeItem.zOrderPosition in Illustrator.", "keywords": ["NonNativeItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NonNativeItem.zOrderPosition", "file": "scripting/non-native-item/z-order-position.md", "summary": "Open when looking up NonNativeItem.zOrderPosition in Illustrator.", "keywords": ["NonNativeItem.zOrderPosition"]}
 ]}

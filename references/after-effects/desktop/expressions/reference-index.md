@@ -4,15 +4,15 @@
 - Open when looking up Edit expressions in After Effects. [Edit expressions references](edit-expressions/reference-index.md).
 - Open when looking up Expression basics in After Effects. [Expression basics references](expression-basics/reference-index.md).
 - Open when looking up Expression examples in After Effects. [Expression examples references](expression-examples/reference-index.md).
-- Open when looking up Expression Language Reference in After Effects. [Expression Language Reference](expression-language-reference.md).
-- Open when looking up Expression Language Reference in After Effects. [Expression Language Reference references](expression-language-reference/reference-index.md).
-- Open when looking up Expressions Text Properties in After Effects. [Expressions Text Properties](expressions-text-properties.md).
-- Open when looking up Expressions Text Properties in After Effects. [Expressions Text Properties references](expressions-text-properties/reference-index.md).
-- Open when looking up Legacy And Extend Script Engine in After Effects. [Legacy And Extend Script Engine](legacy-and-extend-script-engine.md).
-- Open when looking up Legacy And Extend Script Engine in After Effects. [Legacy And Extend Script Engine references](legacy-and-extend-script-engine/reference-index.md).
-- Open when looking up Understanding the expression language in After Effects. [Understanding the expression language](understanding-the-expression-language.md).
-- Open when looking up Understanding the expression language in After Effects. [Understanding the expression language references](understanding-the-expression-language/reference-index.md).
-- Open when looking up Using expression controls in After Effects. [Using expression controls](using-expression-controls.md).
-- Open when looking up Using expression controls in After Effects. [Using expression controls references](using-expression-controls/reference-index.md).
-- Open when looking up Using the Expressions editor in After Effects. [Using the Expressions editor](using-the-expressions-editor.md).
-- Open when looking up Using the Expressions editor in After Effects. [Using the Expressions editor references](using-the-expressions-editor/reference-index.md).
+- Open when looking up Expression Language Reference in After Effects: Turn to the Expression Language Reference in Adobe After Effects when writing and applying expressions, the ones that drive automated animation, tie properties together. [Expression Language Reference](expression-language-reference.md).
+- Open when choosing among the 27 Expression Language Reference topics in After Effects, such as Camera attributes and methods (expression reference) and Composition marker protected region attribute. [Expression Language Reference references](expression-language-reference/reference-index.md).
+- Open when looking up Expressions Text Properties in After Effects: Adjust both text styles and text properties by way of the expression controls. [Expressions Text Properties](expressions-text-properties.md).
+- Open when choosing among the 23 Expressions Text Properties topics in After Effects, such as Additional uses for expressions on source text, Available paragraph attributes and Available text attributes. [Expressions Text Properties references](expressions-text-properties/reference-index.md).
+- Open when looking up Legacy And Extend Script Engine in After Effects: Learn how Adobe After Effects handles legacy scripting and the ExtendScript engine, and how to manage scripts across older and newer workflows. [Legacy And Extend Script Engine](legacy-and-extend-script-engine.md).
+- Open when choosing among the 19 Legacy And Extend Script Engine topics in After Effects, such as .value is no longer required when linking to other properties from Source Text. [Legacy And Extend Script Engine references](legacy-and-extend-script-engine/reference-index.md).
+- Open when looking up Understanding the expression language in After Effects: Understand expressions in Adobe After Effects by learning the expression language, syntax, and core concepts used to automate animations and connect layer properties. [Understanding the expression language](understanding-the-expression-language.md).
+- Open when choosing among the 10 Understanding the expression language topics in After Effects, such as Accessing attributes and methods and Arrays and multidimensional properties. [Understanding the expression language references](understanding-the-expression-language/reference-index.md).
+- Open when looking up Using expression controls in After Effects: Tie your expressions to Expression Controls and you can drive and keyframe their values exactly the way you handle effects. [Using expression controls](using-expression-controls.md).
+- Open when choosing among the 11 Using expression controls topics in After Effects, such as 3D Point Control, Angle Control and Apply expression controls to layers. [Using expression controls references](using-expression-controls/reference-index.md).
+- Open when looking up Using the Expressions editor in After Effects: Tailor your expressions through the assorted controls offered in the expression editor. [Using the Expressions editor](using-the-expressions-editor.md).
+- Open when choosing among the 3 Using the Expressions editor topics in After Effects, such as Example 1: Display error in your code snippet. [Using the Expressions editor references](using-the-expressions-editor/reference-index.md).

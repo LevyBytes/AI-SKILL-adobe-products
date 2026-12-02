@@ -8,7 +8,7 @@
 - Open when looking up Current viewer panel syncing in After Effects. [Current viewer panel syncing](current-viewer-panel-syncing.md).
 - Open when looking up Enhanced HDR support in After Effects. [Enhanced HDR support](enhanced-hdr-support.md).
 - Open when looking up Gamma and tone response in After Effects. [Gamma and tone response](gamma-and-tone-response.md).
-- Open when looking up Linear tone response: when gamma equals 1 in After Effects. [Linear tone response: when gamma equals 1](linear-tone-response-when-gamma-equals-1.md).
+- Open when looking up Linear tone response: when gamma equals 1 in After Effects. [Linear tone response: when gamma equals 1](linear-tone-response-when-gamma-equals-one.md).
 - Open when looking up Lumetri Scopes panel in After Effects. [Lumetri Scopes panel](lumetri-scopes-panel.md).
 - Open when looking up Lumetri Scopes support for broadcast workflow in After Effects. [Lumetri Scopes support for broadcast workflow](lumetri-scopes-support-for-broadcast-workflow.md).
 - Open when looking up Setting the color depth and modifying color display settings in After Effects. [Setting the color depth and modifying color display settings](setting-the-color-depth-and-modifying-color-display-settings.md).

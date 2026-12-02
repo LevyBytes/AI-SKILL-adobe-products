@@ -21,6 +21,5 @@
   {"topic": "TracingOptions.tracingColorTypeValue", "file": "community-types/illustrator/tracing-options/tracing-color-type-value.md", "summary": "Open when looking up TracingOptions.tracingColorTypeValue in Shared Adobe platform.", "keywords": ["TracingOptions.tracingColorTypeValue"]},
   {"topic": "TracingOptions.tracingMethod", "file": "community-types/illustrator/tracing-options/tracing-method.md", "summary": "Open when looking up TracingOptions.tracingMethod in Shared Adobe platform.", "keywords": ["TracingOptions.tracingMethod"]},
   {"topic": "TracingOptions.tracingMode", "file": "community-types/illustrator/tracing-options/tracing-mode.md", "summary": "Open when looking up TracingOptions.tracingMode in Shared Adobe platform.", "keywords": ["TracingOptions.tracingMode"]},
-  {"topic": "TracingOptions.viewMode", "file": "community-types/illustrator/tracing-options/view-mode.md", "summary": "Open when looking up TracingOptions.viewMode in Shared Adobe platform.", "keywords": ["TracingOptions.viewMode"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TracingOptions.viewMode", "file": "community-types/illustrator/tracing-options/view-mode.md", "summary": "Open when looking up TracingOptions.viewMode in Shared Adobe platform.", "keywords": ["TracingOptions.viewMode"]}
 ]}

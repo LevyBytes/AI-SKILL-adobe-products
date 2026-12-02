@@ -15,6 +15,5 @@
   {"topic": "WarpStyle.SHELLUPPER", "file": "community-types/photoshop/warp-style/shellupper.md", "summary": "Open when looking up WarpStyle.SHELLUPPER in Shared Adobe platform.", "keywords": ["WarpStyle.SHELLUPPER"]},
   {"topic": "WarpStyle.SQUEEZE", "file": "community-types/photoshop/warp-style/squeeze.md", "summary": "Open when looking up WarpStyle.SQUEEZE in Shared Adobe platform.", "keywords": ["WarpStyle.SQUEEZE"]},
   {"topic": "WarpStyle.TWIST", "file": "community-types/photoshop/warp-style/twist.md", "summary": "Open when looking up WarpStyle.TWIST in Shared Adobe platform.", "keywords": ["WarpStyle.TWIST"]},
-  {"topic": "WarpStyle.WAVE", "file": "community-types/photoshop/warp-style/wave.md", "summary": "Open when looking up WarpStyle.WAVE in Shared Adobe platform.", "keywords": ["WarpStyle.WAVE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WarpStyle.WAVE", "file": "community-types/photoshop/warp-style/wave.md", "summary": "Open when looking up WarpStyle.WAVE in Shared Adobe platform.", "keywords": ["WarpStyle.WAVE"]}
 ]}

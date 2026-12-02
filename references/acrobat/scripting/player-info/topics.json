@@ -4,6 +4,5 @@
   {"topic": "honors", "file": "scripting/player-info/honors.md", "summary": "Open when looking up honors in Acrobat.", "keywords": ["honors"]},
   {"topic": "id", "file": "scripting/player-info/id.md", "summary": "Open when looking up id in Acrobat.", "keywords": ["id"]},
   {"topic": "mimeTypes", "file": "scripting/player-info/mime-types.md", "summary": "Open when looking up mimeTypes in Acrobat.", "keywords": ["mimeTypes"]},
-  {"topic": "name", "file": "scripting/player-info/name.md", "summary": "Open when looking up name in Acrobat.", "keywords": ["name"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "name", "file": "scripting/player-info/name.md", "summary": "Open when looking up name in Acrobat.", "keywords": ["name"]}
 ]}

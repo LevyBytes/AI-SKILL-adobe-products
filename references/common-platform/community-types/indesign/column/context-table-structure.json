@@ -12,6 +12,5 @@
   {"topic": "Column.rowType", "file": "community-types/indesign/column/row-type.md", "summary": "Open when looking up Column.rowType in Shared Adobe platform.", "keywords": ["Column.rowType"]},
   {"topic": "Column.split", "file": "community-types/indesign/column/split.md", "summary": "Open when looking up Column.split in Shared Adobe platform.", "keywords": ["Column.split"]},
   {"topic": "Column.startRow", "file": "community-types/indesign/column/start-row.md", "summary": "Open when looking up Column.startRow in Shared Adobe platform.", "keywords": ["Column.startRow"]},
-  {"topic": "Column.unmerge", "file": "community-types/indesign/column/unmerge.md", "summary": "Open when looking up Column.unmerge in Shared Adobe platform.", "keywords": ["Column.unmerge"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Column.unmerge", "file": "community-types/indesign/column/unmerge.md", "summary": "Open when looking up Column.unmerge in Shared Adobe platform.", "keywords": ["Column.unmerge"]}
 ]}

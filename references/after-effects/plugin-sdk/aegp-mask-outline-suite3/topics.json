@@ -10,6 +10,5 @@
   {"topic": "AEGP_IsMaskOutlineOpen", "file": "plugin-sdk/aegp-mask-outline-suite3/aegp-is-mask-outline-open.md", "summary": "Open when looking up AEGP_IsMaskOutlineOpen in After Effects.", "keywords": ["AEGP_IsMaskOutlineOpen"]},
   {"topic": "AEGP_SetMaskOutlineFeatherInfo", "file": "plugin-sdk/aegp-mask-outline-suite3/aegp-set-mask-outline-feather-info.md", "summary": "Open when looking up AEGP_SetMaskOutlineFeatherInfo in After Effects.", "keywords": ["AEGP_SetMaskOutlineFeatherInfo"]},
   {"topic": "AEGP_SetMaskOutlineOpen", "file": "plugin-sdk/aegp-mask-outline-suite3/aegp-set-mask-outline-open.md", "summary": "Open when looking up AEGP_SetMaskOutlineOpen in After Effects.", "keywords": ["AEGP_SetMaskOutlineOpen"]},
-  {"topic": "AEGP_SetMaskOutlineVertexInfo", "file": "plugin-sdk/aegp-mask-outline-suite3/aegp-set-mask-outline-vertex-info.md", "summary": "Open when looking up AEGP_SetMaskOutlineVertexInfo in After Effects.", "keywords": ["AEGP_SetMaskOutlineVertexInfo"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetMaskOutlineVertexInfo", "file": "plugin-sdk/aegp-mask-outline-suite3/aegp-set-mask-outline-vertex-info.md", "summary": "Open when looking up AEGP_SetMaskOutlineVertexInfo in After Effects.", "keywords": ["AEGP_SetMaskOutlineVertexInfo"]}
 ]}

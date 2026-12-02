@@ -7,6 +7,5 @@
   {"topic": "TransformationMatrices.IndexSignature", "file": "community-types/indesign/transformation-matrices/index-signature.md", "summary": "Open when looking up TransformationMatrices.IndexSignature in Shared Adobe platform.", "keywords": ["TransformationMatrices.IndexSignature"]},
   {"topic": "TransformationMatrices.itemByRange", "file": "community-types/indesign/transformation-matrices/item-by-range.md", "summary": "Open when looking up TransformationMatrices.itemByRange in Shared Adobe platform.", "keywords": ["TransformationMatrices.itemByRange"]},
   {"topic": "TransformationMatrices.length", "file": "community-types/indesign/transformation-matrices/length.md", "summary": "Open when looking up TransformationMatrices.length in Shared Adobe platform.", "keywords": ["TransformationMatrices.length"]},
-  {"topic": "TransformationMatrices.toSource", "file": "community-types/indesign/transformation-matrices/to-source.md", "summary": "Open when looking up TransformationMatrices.toSource in Shared Adobe platform.", "keywords": ["TransformationMatrices.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TransformationMatrices.toSource", "file": "community-types/indesign/transformation-matrices/to-source.md", "summary": "Open when looking up TransformationMatrices.toSource in Shared Adobe platform.", "keywords": ["TransformationMatrices.toSource"]}
 ]}

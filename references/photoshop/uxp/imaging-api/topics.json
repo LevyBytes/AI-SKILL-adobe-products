@@ -12,6 +12,5 @@
   {"topic": "putPixels", "file": "uxp/imaging-api/put-pixels.md", "summary": "Open when looking up putPixels in Photoshop.", "keywords": ["putPixels"]},
   {"topic": "putSelection", "file": "uxp/imaging-api/put-selection.md", "summary": "Open when looking up putSelection in Photoshop.", "keywords": ["putSelection"]},
   {"topic": "Sample files", "file": "uxp/imaging-api/sample-files.md", "summary": "Open when looking up Sample files in Photoshop.", "keywords": ["Sample files"]},
-  {"topic": "Terminology and data types", "file": "uxp/imaging-api/terminology-and-data-types.md", "summary": "Open when looking up Terminology and data types in Photoshop.", "keywords": ["Terminology and data types"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Terminology and data types", "file": "uxp/imaging-api/terminology-and-data-types.md", "summary": "Open when looking up Terminology and data types in Photoshop.", "keywords": ["Terminology and data types"]}
 ]}

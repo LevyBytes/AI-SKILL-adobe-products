@@ -36,6 +36,5 @@
   {"topic": "GraphItem.wrapOffset", "file": "scripting/graph-item/wrap-offset.md", "summary": "Open when looking up GraphItem.wrapOffset in Illustrator.", "keywords": ["GraphItem.wrapOffset"]},
   {"topic": "GraphItem.wrapped", "file": "scripting/graph-item/wrapped.md", "summary": "Open when looking up GraphItem.wrapped in Illustrator.", "keywords": ["GraphItem.wrapped"]},
   {"topic": "GraphItem.zOrder()", "file": "scripting/graph-item/z-order.md", "summary": "Open when looking up GraphItem.zOrder() in Illustrator.", "keywords": ["GraphItem.zOrder()"]},
-  {"topic": "GraphItem.zOrderPosition", "file": "scripting/graph-item/z-order-position.md", "summary": "Open when looking up GraphItem.zOrderPosition in Illustrator.", "keywords": ["GraphItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GraphItem.zOrderPosition", "file": "scripting/graph-item/z-order-position.md", "summary": "Open when looking up GraphItem.zOrderPosition in Illustrator.", "keywords": ["GraphItem.zOrderPosition"]}
 ]}

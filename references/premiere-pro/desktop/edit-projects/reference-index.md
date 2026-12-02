@@ -1,28 +1,28 @@
 # Premiere Pro - Edit projects
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Change clip sequence in Premiere Pro. [Change clip sequence](change-clip-sequence.md).
-- Open when looking up Change clip sequence in Premiere Pro. [Change clip sequence references](change-clip-sequence/reference-index.md).
-- Open when looking up Change clip speed in Premiere Pro. [Change clip speed](change-clip-speed.md).
-- Open when looking up Change clip speed in Premiere Pro. [Change clip speed references](change-clip-speed/reference-index.md).
+- Open when looking up Change clip sequence in Premiere Pro: Create a sequence. [Change clip sequence](change-clip-sequence.md).
+- Open when choosing among the 21 Change clip sequence topics in Premiere Pro, such as Change sequence settings, Copy and paste clips and Create a custom sequence preset. [Change clip sequence references](change-clip-sequence/reference-index.md).
+- Open when looking up Change clip speed in Premiere Pro: Different ways to change clip speed and duration. [Change clip speed](change-clip-speed.md).
+- Open when choosing among the 7 Change clip speed topics in Premiere Pro, such as Apply Time Interpolation Methods to adjust clip speed. [Change clip speed references](change-clip-speed/reference-index.md).
 - Open when looking up Compare edits to source clips in Premiere Pro. [Compare edits to source clips](compare-edits-to-source-clips.md).
-- Open when looking up Correct mistakes in Premiere Pro. [Correct mistakes](correct-mistakes.md).
-- Open when looking up Correct mistakes in Premiere Pro. [Correct mistakes references](correct-mistakes/reference-index.md).
-- Open when looking up Edit nested sequences in Premiere Pro. [Edit nested sequences](edit-nested-sequences.md).
-- Open when looking up Edit nested sequences in Premiere Pro. [Edit nested sequences references](edit-nested-sequences/reference-index.md).
-- Open when looking up Edit video using Text-based editing in Premiere Pro. [Edit video using Text-based editing](edit-video-using-text-based-editing.md).
-- Open when looking up Edit video using Text-based editing in Premiere Pro. [Edit video using Text-based editing references](edit-video-using-text-based-editing/reference-index.md).
-- Open when looking up Edit VR content in Premiere Pro. [Edit VR content](edit-vr-content.md).
-- Open when looking up Edit VR content in Premiere Pro. [Edit VR content references](edit-vr-content/reference-index.md).
-- Open when looking up Edit with Generative AI in Premiere Pro. [Edit with Generative AI](edit-with-generative-ai.md).
-- Open when looking up Edit with Generative AI in Premiere Pro. [Edit with Generative AI references](edit-with-generative-ai/reference-index.md).
+- Open when looking up Correct mistakes in Premiere Pro: View warnings, errors, and information events. [Correct mistakes](correct-mistakes.md).
+- Open when choosing among the Correct mistakes topics in Premiere Pro: View or make changes in the History panel and View warnings, errors, and information events. [Correct mistakes references](correct-mistakes/reference-index.md).
+- Open when looking up Edit nested sequences in Premiere Pro: About nested sequences. [Edit nested sequences](edit-nested-sequences.md).
+- Open when choosing among the Edit nested sequences topics in Premiere Pro: About nested sequences, Nest a sequence in another sequence and Reveal a clip in a nested source sequence. [Edit nested sequences references](edit-nested-sequences/reference-index.md).
+- Open when looking up Edit video using Text-based editing in Premiere Pro: Overview of Text-Based editing. [Edit video using Text-based editing](edit-video-using-text-based-editing.md).
+- Open when choosing among the 8 Edit video using Text-based editing topics in Premiere Pro, such as Add clips to the timeline using Text-Based Editing and Detect and delete pauses in transcripts. [Edit video using Text-based editing references](edit-video-using-text-based-editing/reference-index.md).
+- Open when looking up Edit VR content in Premiere Pro: VR editing in Premiere. [Edit VR content](edit-vr-content.md).
+- Open when choosing among the 10 Edit VR content topics in Premiere Pro, such as 360-degree panning, Assembling Ambisonics Audio and Assign VR properties to sequences. [Edit VR content references](edit-vr-content/reference-index.md).
+- Open when looking up Edit with Generative AI in Premiere Pro: Generative Extend overview. [Edit with Generative AI](edit-with-generative-ai.md).
+- Open when choosing among the Edit with Generative AI topics in Premiere Pro: Add frames using Generative Extend, Generative Extend overview and User data storage for model output feedback. [Edit with Generative AI references](edit-with-generative-ai/reference-index.md).
 - Open when looking up Generative extend in Premiere Pro. [Generative extend references](generative-extend/reference-index.md).
-- Open when looking up Intro to editing in Premiere Pro. [Intro to editing](intro-to-editing.md).
-- Open when looking up Intro to editing in Premiere Pro. [Intro to editing references](intro-to-editing/reference-index.md).
-- Open when looking up Modify clip properties in Premiere Pro. [Modify clip properties](modify-clip-properties.md).
-- Open when looking up Modify clip properties in Premiere Pro. [Modify clip properties references](modify-clip-properties/reference-index.md).
-- Open when looking up Set up multi-camera sequences for editing in Premiere Pro. [Set up multi-camera sequences for editing](set-up-multi-camera-sequences-for-editing.md).
-- Open when looking up Set up multi-camera sequences for editing in Premiere Pro. [Set up multi-camera sequences for editing references](set-up-multi-camera-sequences-for-editing/reference-index.md).
+- Open when looking up Intro to editing in Premiere Pro: Edit video in Premiere. [Intro to editing](intro-to-editing.md).
+- Open when choosing among the 5 Intro to editing topics in Premiere Pro, such as Add or remove clips, Create low-resolution clips for offline editing and Creating clips for offline editing. [Intro to editing references](intro-to-editing/reference-index.md).
+- Open when looking up Modify clip properties in Premiere Pro: Change the frame rate of a clip. [Modify clip properties](modify-clip-properties.md).
+- Open when choosing among the 5 Modify clip properties topics in Premiere Pro, such as Change the field order of a clip, Change the frame rate of a clip and Create interlaced or non-interlaced clips. [Modify clip properties references](modify-clip-properties/reference-index.md).
+- Open when looking up Set up multi-camera sequences for editing in Premiere Pro: Create a multi-camera source sequence. [Set up multi-camera sequences for editing](set-up-multi-camera-sequences-for-editing.md).
+- Open when choosing among the 5 Set up multi-camera sequences for editing topics in Premiere Pro, such as Change the order of cameras in Source and Program Monitors and Create a multi-camera source sequence. [Set up multi-camera sequences for editing references](set-up-multi-camera-sequences-for-editing/reference-index.md).
 - Open when looking up Timeline navigation in Premiere Pro. [Timeline navigation references](timeline-navigation/reference-index.md).
-- Open when looking up Trim clips in Premiere Pro. [Trim clips](trim-clips.md).
-- Open when looking up Trim clips in Premiere Pro. [Trim clips references](trim-clips/reference-index.md).
+- Open when looking up Trim clips in Premiere Pro: Trim a clip. [Trim clips](trim-clips.md).
+- Open when choosing among the 9 Trim clips topics in Premiere Pro, such as Asymmetrical trimming, Edit in Trim mode and Perform J cuts and L cuts. [Trim clips references](trim-clips/reference-index.md).

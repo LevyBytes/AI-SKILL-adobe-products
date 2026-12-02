@@ -7,6 +7,5 @@
   {"topic": "Footnotes.IndexSignature", "file": "community-types/indesign/footnotes/index-signature.md", "summary": "Open when looking up Footnotes.IndexSignature in Shared Adobe platform.", "keywords": ["Footnotes.IndexSignature"]},
   {"topic": "Footnotes.itemByRange", "file": "community-types/indesign/footnotes/item-by-range.md", "summary": "Open when looking up Footnotes.itemByRange in Shared Adobe platform.", "keywords": ["Footnotes.itemByRange"]},
   {"topic": "Footnotes.length", "file": "community-types/indesign/footnotes/length.md", "summary": "Open when looking up Footnotes.length in Shared Adobe platform.", "keywords": ["Footnotes.length"]},
-  {"topic": "Footnotes.toSource", "file": "community-types/indesign/footnotes/to-source.md", "summary": "Open when looking up Footnotes.toSource in Shared Adobe platform.", "keywords": ["Footnotes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Footnotes.toSource", "file": "community-types/indesign/footnotes/to-source.md", "summary": "Open when looking up Footnotes.toSource in Shared Adobe platform.", "keywords": ["Footnotes.toSource"]}
 ]}

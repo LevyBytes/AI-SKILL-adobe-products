@@ -19,6 +19,5 @@
   {"topic": "DigitsTypeOptions.TAMIL_DIGITS", "file": "community-types/indesign/digits-type-options/tamildigits.md", "summary": "Open when looking up DigitsTypeOptions.TAMIL_DIGITS in Shared Adobe platform.", "keywords": ["DigitsTypeOptions.TAMIL_DIGITS"]},
   {"topic": "DigitsTypeOptions.TELUGU_DIGITS", "file": "community-types/indesign/digits-type-options/telugudigits.md", "summary": "Open when looking up DigitsTypeOptions.TELUGU_DIGITS in Shared Adobe platform.", "keywords": ["DigitsTypeOptions.TELUGU_DIGITS"]},
   {"topic": "DigitsTypeOptions.THAI_DIGITS", "file": "community-types/indesign/digits-type-options/thaidigits.md", "summary": "Open when looking up DigitsTypeOptions.THAI_DIGITS in Shared Adobe platform.", "keywords": ["DigitsTypeOptions.THAI_DIGITS"]},
-  {"topic": "DigitsTypeOptions.TIBETAN_DIGITS", "file": "community-types/indesign/digits-type-options/tibetandigits.md", "summary": "Open when looking up DigitsTypeOptions.TIBETAN_DIGITS in Shared Adobe platform.", "keywords": ["DigitsTypeOptions.TIBETAN_DIGITS"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DigitsTypeOptions.TIBETAN_DIGITS", "file": "community-types/indesign/digits-type-options/tibetandigits.md", "summary": "Open when looking up DigitsTypeOptions.TIBETAN_DIGITS in Shared Adobe platform.", "keywords": ["DigitsTypeOptions.TIBETAN_DIGITS"]}
 ]}

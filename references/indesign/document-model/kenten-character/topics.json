@@ -10,6 +10,5 @@
   {"topic": "KENTEN_WHITE_CIRCLE", "file": "document-model/kenten-character/kentenwhitecircle.md", "summary": "Open when looking up KENTEN_WHITE_CIRCLE in InDesign.", "keywords": ["KENTEN_WHITE_CIRCLE"]},
   {"topic": "KENTEN_WHITE_SESAME_DOT", "file": "document-model/kenten-character/kentenwhitesesamedot.md", "summary": "Open when looking up KENTEN_WHITE_SESAME_DOT in InDesign.", "keywords": ["KENTEN_WHITE_SESAME_DOT"]},
   {"topic": "KENTEN_WHITE_TRIANGLE", "file": "document-model/kenten-character/kentenwhitetriangle.md", "summary": "Open when looking up KENTEN_WHITE_TRIANGLE in InDesign.", "keywords": ["KENTEN_WHITE_TRIANGLE"]},
-  {"topic": "NONE", "file": "document-model/kenten-character/none.md", "summary": "Open when looking up NONE in InDesign.", "keywords": ["NONE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NONE", "file": "document-model/kenten-character/none.md", "summary": "Open when looking up NONE in InDesign.", "keywords": ["NONE"]}
 ]}

@@ -10,6 +10,5 @@
   {"topic": "Application.getTranslationMatrix", "file": "community-types/illustrator/application/get-translation-matrix.md", "summary": "Open when looking up Application.getTranslationMatrix in Shared Adobe platform.", "keywords": ["Application.getTranslationMatrix"]},
   {"topic": "Application.invertMatrix", "file": "community-types/illustrator/application/invert-matrix.md", "summary": "Open when looking up Application.invertMatrix in Shared Adobe platform.", "keywords": ["Application.invertMatrix"]},
   {"topic": "Application.isEqualMatrix", "file": "community-types/illustrator/application/is-equal-matrix.md", "summary": "Open when looking up Application.isEqualMatrix in Shared Adobe platform.", "keywords": ["Application.isEqualMatrix"]},
-  {"topic": "Application.isSingularMatrix", "file": "community-types/illustrator/application/is-singular-matrix.md", "summary": "Open when looking up Application.isSingularMatrix in Shared Adobe platform.", "keywords": ["Application.isSingularMatrix"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.isSingularMatrix", "file": "community-types/illustrator/application/is-singular-matrix.md", "summary": "Open when looking up Application.isSingularMatrix in Shared Adobe platform.", "keywords": ["Application.isSingularMatrix"]}
 ]}

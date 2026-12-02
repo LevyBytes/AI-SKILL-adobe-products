@@ -11,6 +11,5 @@
   {"topic": "EPSSaveOptions.postScript", "file": "scripting/eps-save-options/post-script.md", "summary": "Open when looking up EPSSaveOptions.postScript in Illustrator.", "keywords": ["EPSSaveOptions.postScript"]},
   {"topic": "EPSSaveOptions.preview", "file": "scripting/eps-save-options/preview.md", "summary": "Open when looking up EPSSaveOptions.preview in Illustrator.", "keywords": ["EPSSaveOptions.preview"]},
   {"topic": "EPSSaveOptions.saveMultipleArtboards", "file": "scripting/eps-save-options/save-multiple-artboards.md", "summary": "Open when looking up EPSSaveOptions.saveMultipleArtboards in Illustrator.", "keywords": ["EPSSaveOptions.saveMultipleArtboards"]},
-  {"topic": "EPSSaveOptions.typename", "file": "scripting/eps-save-options/typename.md", "summary": "Open when looking up EPSSaveOptions.typename in Illustrator.", "keywords": ["EPSSaveOptions.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EPSSaveOptions.typename", "file": "scripting/eps-save-options/typename.md", "summary": "Open when looking up EPSSaveOptions.typename in Illustrator.", "keywords": ["EPSSaveOptions.typename"]}
 ]}

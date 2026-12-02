@@ -14,6 +14,5 @@
   {"topic": "Cell.split", "file": "community-types/indesign/cell/split.md", "summary": "Open when looking up Cell.split in Shared Adobe platform.", "keywords": ["Cell.split"]},
   {"topic": "Cell.startRow", "file": "community-types/indesign/cell/start-row.md", "summary": "Open when looking up Cell.startRow in Shared Adobe platform.", "keywords": ["Cell.startRow"]},
   {"topic": "Cell.tables", "file": "community-types/indesign/cell/tables.md", "summary": "Open when looking up Cell.tables in Shared Adobe platform.", "keywords": ["Cell.tables"]},
-  {"topic": "Cell.unmerge", "file": "community-types/indesign/cell/unmerge.md", "summary": "Open when looking up Cell.unmerge in Shared Adobe platform.", "keywords": ["Cell.unmerge"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Cell.unmerge", "file": "community-types/indesign/cell/unmerge.md", "summary": "Open when looking up Cell.unmerge in Shared Adobe platform.", "keywords": ["Cell.unmerge"]}
 ]}

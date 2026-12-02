@@ -7,6 +7,5 @@
   {"topic": "IntegerEditboxes.IndexSignature", "file": "community-types/indesign/integer-editboxes/index-signature.md", "summary": "Open when looking up IntegerEditboxes.IndexSignature in Shared Adobe platform.", "keywords": ["IntegerEditboxes.IndexSignature"]},
   {"topic": "IntegerEditboxes.itemByRange", "file": "community-types/indesign/integer-editboxes/item-by-range.md", "summary": "Open when looking up IntegerEditboxes.itemByRange in Shared Adobe platform.", "keywords": ["IntegerEditboxes.itemByRange"]},
   {"topic": "IntegerEditboxes.length", "file": "community-types/indesign/integer-editboxes/length.md", "summary": "Open when looking up IntegerEditboxes.length in Shared Adobe platform.", "keywords": ["IntegerEditboxes.length"]},
-  {"topic": "IntegerEditboxes.toSource", "file": "community-types/indesign/integer-editboxes/to-source.md", "summary": "Open when looking up IntegerEditboxes.toSource in Shared Adobe platform.", "keywords": ["IntegerEditboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "IntegerEditboxes.toSource", "file": "community-types/indesign/integer-editboxes/to-source.md", "summary": "Open when looking up IntegerEditboxes.toSource in Shared Adobe platform.", "keywords": ["IntegerEditboxes.toSource"]}
 ]}

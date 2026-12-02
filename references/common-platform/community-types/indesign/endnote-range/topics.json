@@ -9,6 +9,5 @@
   {"topic": "EndnoteRange.endnoteRangeEndIndex", "file": "community-types/indesign/endnote-range/endnote-range-end-index.md", "summary": "Open when looking up EndnoteRange.endnoteRangeEndIndex in Shared Adobe platform.", "keywords": ["EndnoteRange.endnoteRangeEndIndex"]},
   {"topic": "EndnoteRange.endnoteRangeStartIndex", "file": "community-types/indesign/endnote-range/endnote-range-start-index.md", "summary": "Open when looking up EndnoteRange.endnoteRangeStartIndex in Shared Adobe platform.", "keywords": ["EndnoteRange.endnoteRangeStartIndex"]},
   {"topic": "EndnoteRange.properties", "file": "community-types/indesign/endnote-range/properties.md", "summary": "Open when looking up EndnoteRange.properties in Shared Adobe platform.", "keywords": ["EndnoteRange.properties"]},
-  {"topic": "EndnoteRange.sourceEndnote", "file": "community-types/indesign/endnote-range/source-endnote.md", "summary": "Open when looking up EndnoteRange.sourceEndnote in Shared Adobe platform.", "keywords": ["EndnoteRange.sourceEndnote"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EndnoteRange.sourceEndnote", "file": "community-types/indesign/endnote-range/source-endnote.md", "summary": "Open when looking up EndnoteRange.sourceEndnote in Shared Adobe platform.", "keywords": ["EndnoteRange.sourceEndnote"]}
 ]}

@@ -11,6 +11,5 @@
   {"topic": "save", "file": "scripting/fdf/save.md", "summary": "Open when looking up save in Acrobat.", "keywords": ["save"]},
   {"topic": "signatureClear", "file": "scripting/fdf/signature-clear.md", "summary": "Open when looking up signatureClear in Acrobat.", "keywords": ["signatureClear"]},
   {"topic": "signatureSign", "file": "scripting/fdf/signature-sign.md", "summary": "Open when looking up signatureSign in Acrobat.", "keywords": ["signatureSign"]},
-  {"topic": "signatureValidate", "file": "scripting/fdf/signature-validate.md", "summary": "Open when looking up signatureValidate in Acrobat.", "keywords": ["signatureValidate"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "signatureValidate", "file": "scripting/fdf/signature-validate.md", "summary": "Open when looking up signatureValidate in Acrobat.", "keywords": ["signatureValidate"]}
 ]}

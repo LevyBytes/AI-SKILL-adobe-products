@@ -9,6 +9,5 @@
   {"topic": "Expression Controls effects", "file": "desktop/expressions/using-expression-controls/expression-controls-effects.md", "summary": "Open when looking up Expression Controls effects in After Effects.", "keywords": ["Expression Controls effects"]},
   {"topic": "Layer Control", "file": "desktop/expressions/using-expression-controls/layer-control.md", "summary": "Open when looking up Layer Control in After Effects.", "keywords": ["Layer Control"]},
   {"topic": "Point Control", "file": "desktop/expressions/using-expression-controls/point-control.md", "summary": "Open when looking up Point Control in After Effects.", "keywords": ["Point Control"]},
-  {"topic": "Slider Control", "file": "desktop/expressions/using-expression-controls/slider-control.md", "summary": "Open when looking up Slider Control in After Effects.", "keywords": ["Slider Control"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Slider Control", "file": "desktop/expressions/using-expression-controls/slider-control.md", "summary": "Open when looking up Slider Control in After Effects.", "keywords": ["Slider Control"]}
 ]}

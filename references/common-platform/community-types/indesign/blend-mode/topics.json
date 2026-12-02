@@ -15,6 +15,5 @@
   {"topic": "BlendMode.OVERLAY", "file": "community-types/indesign/blend-mode/overlay.md", "summary": "Open when looking up BlendMode.OVERLAY in Shared Adobe platform.", "keywords": ["BlendMode.OVERLAY"]},
   {"topic": "BlendMode.SATURATION", "file": "community-types/indesign/blend-mode/saturation.md", "summary": "Open when looking up BlendMode.SATURATION in Shared Adobe platform.", "keywords": ["BlendMode.SATURATION"]},
   {"topic": "BlendMode.SCREEN", "file": "community-types/indesign/blend-mode/screen.md", "summary": "Open when looking up BlendMode.SCREEN in Shared Adobe platform.", "keywords": ["BlendMode.SCREEN"]},
-  {"topic": "BlendMode.SOFT_LIGHT", "file": "community-types/indesign/blend-mode/softlight.md", "summary": "Open when looking up BlendMode.SOFT_LIGHT in Shared Adobe platform.", "keywords": ["BlendMode.SOFT_LIGHT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BlendMode.SOFT_LIGHT", "file": "community-types/indesign/blend-mode/softlight.md", "summary": "Open when looking up BlendMode.SOFT_LIGHT in Shared Adobe platform.", "keywords": ["BlendMode.SOFT_LIGHT"]}
 ]}

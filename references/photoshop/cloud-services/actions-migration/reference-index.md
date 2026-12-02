@@ -7,16 +7,16 @@
 - Open when looking up Benefits of the unified endpoint in Photoshop. [Benefits of the unified endpoint](benefits-of-the-unified-endpoint.md).
 - Open when looking up Common migration issues in Photoshop. [Common migration issues references](common-migration-issues/reference-index.md).
 - Open when looking up Complete V1 parity reference in Photoshop. [Complete V1 parity reference](complete-v1-parity-reference.md).
-- Open when looking up Inline content usage in Photoshop. [Inline content usage](inline-content-usage.md).
-- Open when looking up Inline content usage in Photoshop. [Inline content usage references](inline-content-usage/reference-index.md).
+- Open when looking up Inline content usage in Photoshop: The /v2/execute-actions endpoint accepts inline content, meaning content embedded directly in the request, for text-based resources only. [Inline content usage](inline-content-usage.md).
+- Open when choosing among the Inline content usage topics in Photoshop: Inline-supported resources: Actions and UXP scripts and Not supported: Binary resources. [Inline content usage references](inline-content-usage/reference-index.md).
 - Open when looking up JPEG quality and pixel fidelity in Photoshop. [JPEG quality and pixel fidelity](jpeg-quality-and-pixel-fidelity.md).
-- Open when looking up Migrating Convenience APIs in Photoshop. [Migrating Convenience APIs](migrating-convenience-apis.md).
-- Open when looking up Migrating Convenience APIs in Photoshop. [Migrating Convenience APIs references](migrating-convenience-apis/reference-index.md).
+- Open when looking up Migrating Convenience APIs in Photoshop: V1 included several convenience APIs backed by predefined action files on the server. [Migrating Convenience APIs](migrating-convenience-apis.md).
+- Open when choosing among the Migrating Convenience APIs topics in Photoshop: Available convenience APIs. [Migrating Convenience APIs references](migrating-convenience-apis/reference-index.md).
 - Open when looking up Multiple outputs in Photoshop. [Multiple outputs](multiple-outputs.md).
 - Open when looking up Next steps in Photoshop. [Next steps](next-steps.md).
 - Open when looking up Script-based output discovery in Photoshop. [Script-based output discovery](script-based-output-discovery.md).
 - Open when looking up Traditional photoshop actions in Photoshop. [Traditional photoshop actions references](traditional-photoshop-actions/reference-index.md).
 - Open when looking up Using inline ActionJSON in Photoshop. [Using inline ActionJSON](using-inline-action-json.md).
-- Open when looking up UXP scripts (limited availability) in Photoshop. [UXP scripts (limited availability)](uxp-scripts-limited-availability.md).
-- Open when looking up UXP scripts (limited availability) in Photoshop. [UXP scripts (limited availability) references](uxp-scripts-limited-availability/reference-index.md).
+- Open when looking up UXP scripts (limited availability) in Photoshop: UXP scripts enable modern JavaScript automation. [UXP scripts (limited availability)](uxp-scripts-limited-availability.md).
+- Open when choosing among the UXP scripts (limited availability) topics in Photoshop: Additional contents in UXP scripts, UXP output configuration and UXP Script Basics. [UXP scripts (limited availability) references](uxp-scripts-limited-availability/reference-index.md).
 - Open when looking up Validation caveats: stochastic filters in Photoshop. [Validation caveats: stochastic filters](validation-caveats-stochastic-filters.md).

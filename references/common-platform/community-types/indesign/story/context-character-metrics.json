@@ -10,6 +10,5 @@
   {"topic": "Story.scaleAffectsLineHeight", "file": "community-types/indesign/story/scale-affects-line-height.md", "summary": "Open when looking up Story.scaleAffectsLineHeight in Shared Adobe platform.", "keywords": ["Story.scaleAffectsLineHeight"]},
   {"topic": "Story.skew", "file": "community-types/indesign/story/skew.md", "summary": "Open when looking up Story.skew in Shared Adobe platform.", "keywords": ["Story.skew"]},
   {"topic": "Story.tracking", "file": "community-types/indesign/story/tracking.md", "summary": "Open when looking up Story.tracking in Shared Adobe platform.", "keywords": ["Story.tracking"]},
-  {"topic": "Story.verticalScale", "file": "community-types/indesign/story/vertical-scale.md", "summary": "Open when looking up Story.verticalScale in Shared Adobe platform.", "keywords": ["Story.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.verticalScale", "file": "community-types/indesign/story/vertical-scale.md", "summary": "Open when looking up Story.verticalScale in Shared Adobe platform.", "keywords": ["Story.verticalScale"]}
 ]}

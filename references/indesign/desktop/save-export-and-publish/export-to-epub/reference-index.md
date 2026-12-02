@@ -2,19 +2,19 @@
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Accessibility enhancements for indexes in InDesign. [Accessibility enhancements for indexes](accessibility-enhancements-for-indexes.md).
-- Open when looking up Accessibility features while exporting to EPUB in InDesign. [Accessibility features while exporting to EPUB](accessibility-features-while-exporting-to-epub.md).
-- Open when looking up Accessibility features while exporting to EPUB in InDesign. [Accessibility features while exporting to EPUB references](accessibility-features-while-exporting-to-epub/reference-index.md).
-- Open when looking up Add ARIA labels to objects in InDesign. [Add ARIA labels to objects](add-aria-labels-to-objects.md).
-- Open when looking up Add ARIA labels to objects in InDesign. [Add ARIA labels to objects references](add-aria-labels-to-objects/reference-index.md).
-- Open when looking up Add ARIA role while exporting to EPUB in InDesign. [Add ARIA role while exporting to EPUB](add-aria-role-while-exporting-to-epub.md).
-- Open when looking up Add ARIA role while exporting to EPUB in InDesign. [Add ARIA role while exporting to EPUB references](add-aria-role-while-exporting-to-epub/reference-index.md).
-- Open when looking up Adjust text resizing for accessibility in InDesign. [Adjust text resizing for accessibility](adjust-text-resizing-for-accessibility.md).
-- Open when looking up Adjust text resizing for accessibility in InDesign. [Adjust text resizing for accessibility references](adjust-text-resizing-for-accessibility/reference-index.md).
-- Open when looking up Create accessible glossaries in InDesign. [Create accessible glossaries](create-accessible-glossaries.md).
-- Open when looking up Create accessible glossaries in InDesign. [Create accessible glossaries references](create-accessible-glossaries/reference-index.md).
-- Open when looking up EPUB export options in InDesign in InDesign. [EPUB export options in InDesign](epub-export-options-in-in-design.md).
-- Open when looking up EPUB export options in InDesign in InDesign. [EPUB export options in InDesign references](epub-export-options-in-in-design/reference-index.md).
-- Open when looking up EPUB export support and limitations in InDesign. [EPUB export support and limitations](epub-export-support-and-limitations.md).
-- Open when looking up EPUB export support and limitations in InDesign. [EPUB export support and limitations references](epub-export-support-and-limitations/reference-index.md).
+- Open when looking up Accessibility features while exporting to EPUB in InDesign: When exporting Adobe InDesign documents to EPUB, use this topic to map available accessibility metadata, ARIA roles, and structural enhancements. [Accessibility features while exporting to EPUB](accessibility-features-while-exporting-to-epub.md).
+- Open when choosing among the Accessibility features while exporting to EPUB topics in InDesign: More Accessibility enhancements. [Accessibility features while exporting to EPUB references](accessibility-features-while-exporting-to-epub/reference-index.md).
+- Open when looking up Add ARIA labels to objects in InDesign: In Adobe InDesign, add ARIA roles and labels to objects so EPUB (Reflowable) files can provide better accessibility information. [Add ARIA labels to objects](add-aria-labels-to-objects.md).
+- Open when choosing among the 2 Add ARIA labels to objects topics in InDesign, such as Add ARIA labels to objects in the Object Export Options panel. [Add ARIA labels to objects references](add-aria-labels-to-objects/reference-index.md).
+- Open when looking up Add ARIA role while exporting to EPUB in InDesign: Use Adobe InDesign to assign ARIA roles and labels to hyperlinks and cross-references, helping EPUB (Reflowable) output meet accessibility needs. [Add ARIA role while exporting to EPUB](add-aria-role-while-exporting-to-epub.md).
+- Open when choosing among the Add ARIA role while exporting to EPUB topics in InDesign: Add ARIA Role for cross-references and Add ARIA Role for hyperlinks. [Add ARIA role while exporting to EPUB references](add-aria-role-while-exporting-to-epub/reference-index.md).
+- Open when looking up Adjust text resizing for accessibility in InDesign: Configure text resizing options for Adobe InDesign exports to EPUB (Reflowable) format. [Adjust text resizing for accessibility](adjust-text-resizing-for-accessibility.md).
+- Open when choosing among the 3 Adjust text resizing for accessibility topics in InDesign, such as Enhancements and limitations and Prevent text clipping across the document. [Adjust text resizing for accessibility references](adjust-text-resizing-for-accessibility/reference-index.md).
+- Open when looking up Create accessible glossaries in InDesign: Build accessible glossaries in Adobe InDesign so EPUB (Reflowable) readers retain the glossary structure and offer improved navigation. [Create accessible glossaries](create-accessible-glossaries.md).
+- Open when choosing among the Create accessible glossaries topics in InDesign: Create a glossary using dfn tags, Create paragraph styles and Create the glossary list. [Create accessible glossaries references](create-accessible-glossaries/reference-index.md).
+- Open when looking up EPUB export options in InDesign in InDesign: When exporting Adobe InDesign documents to EPUB format, review the available accessibility metadata, ARIA roles, and structural improvements. [EPUB export options in InDesign](epub-export-options-in-in-design.md).
+- Open when choosing among the 15 EPUB export options in InDesign topics in InDesign, such as Content (Reflowable Format only), Cover and Export options for EPUB (Fixed Layout) and EPUB (Reflowable) formats. [EPUB export options in InDesign references](epub-export-options-in-in-design/reference-index.md).
+- Open when looking up EPUB export support and limitations in InDesign: Review the features and technical limits that apply when Adobe InDesign documents are exported to EPUB formats. [EPUB export support and limitations](epub-export-support-and-limitations.md).
+- Open when choosing among the 6 EPUB export support and limitations topics in InDesign, such as Hyperlink support, Japanese text support and Limitations. [EPUB export support and limitations references](epub-export-support-and-limitations/reference-index.md).
 - Open when looking up EPUB Interactivity Preview panel options in InDesign. [EPUB Interactivity Preview panel options](epub-interactivity-preview-panel-options.md).
 - Open when looking up Export to EPUB in InDesign. [Export to EPUB](export-to-epub.md).

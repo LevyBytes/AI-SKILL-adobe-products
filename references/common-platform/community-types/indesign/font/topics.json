@@ -28,6 +28,5 @@
   {"topic": "Font.restrictedPrinting", "file": "community-types/indesign/font/restricted-printing.md", "summary": "Open when looking up Font.restrictedPrinting in Shared Adobe platform.", "keywords": ["Font.restrictedPrinting"]},
   {"topic": "Font.status", "file": "community-types/indesign/font/status.md", "summary": "Open when looking up Font.status in Shared Adobe platform.", "keywords": ["Font.status"]},
   {"topic": "Font.version", "file": "community-types/indesign/font/version.md", "summary": "Open when looking up Font.version in Shared Adobe platform.", "keywords": ["Font.version"]},
-  {"topic": "Font.writingScript", "file": "community-types/indesign/font/writing-script.md", "summary": "Open when looking up Font.writingScript in Shared Adobe platform.", "keywords": ["Font.writingScript"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Font.writingScript", "file": "community-types/indesign/font/writing-script.md", "summary": "Open when looking up Font.writingScript in Shared Adobe platform.", "keywords": ["Font.writingScript"]}
 ]}

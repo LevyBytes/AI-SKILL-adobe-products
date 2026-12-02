@@ -20,6 +20,5 @@
   {"topic": "spellingVendor", "file": "document-model/language/spelling-vendor.md", "summary": "Open when looking up spellingVendor in InDesign.", "keywords": ["spellingVendor"]},
   {"topic": "toSource", "file": "document-model/language/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/language/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "untranslatedName", "file": "document-model/language/untranslated-name.md", "summary": "Open when looking up untranslatedName in InDesign.", "keywords": ["untranslatedName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "untranslatedName", "file": "document-model/language/untranslated-name.md", "summary": "Open when looking up untranslatedName in InDesign.", "keywords": ["untranslatedName"]}
 ]}

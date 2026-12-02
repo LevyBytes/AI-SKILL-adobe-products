@@ -49,6 +49,5 @@
   {"topic": "startAt", "file": "document-model/footnote-option/start-at.md", "summary": "Open when looking up startAt in InDesign.", "keywords": ["startAt"]},
   {"topic": "suffix", "file": "document-model/footnote-option/suffix.md", "summary": "Open when looking up suffix in InDesign.", "keywords": ["suffix"]},
   {"topic": "toSource", "file": "document-model/footnote-option/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/footnote-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/footnote-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

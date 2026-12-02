@@ -7,14 +7,13 @@
   {"topic": "Faq", "file": "uxp/faq.md", "summary": "Open when looking up Faq in Premiere Pro.", "keywords": ["Faq"]},
   {"topic": "Faqs references", "file": "uxp/faqs/reference-index.md", "summary": "Open when looking up Faqs in Premiere Pro.", "keywords": ["Faqs references"]},
   {"topic": "GitHub repository", "file": "uxp/git-hub-repository.md", "summary": "Open when looking up GitHub repository in Premiere Pro.", "keywords": ["GitHub repository"]},
-  {"topic": "Plugin Tutorials", "file": "uxp/plugin-tutorials.md", "summary": "Open when looking up Plugin Tutorials in Premiere Pro.", "keywords": ["Plugin Tutorials"]},
-  {"topic": "Plugin Tutorials references", "file": "uxp/plugin-tutorials/reference-index.md", "summary": "Open when looking up Plugin Tutorials in Premiere Pro.", "keywords": ["Plugin Tutorials references"]},
+  {"topic": "Plugin Tutorials", "file": "uxp/plugin-tutorials.md", "summary": "Open when looking up Plugin Tutorials in Premiere Pro: Guided walkthroughs for typical UXP plugin development work.", "keywords": ["Plugin Tutorials"]},
+  {"topic": "Plugin Tutorials references", "file": "uxp/plugin-tutorials/reference-index.md", "summary": "Open when choosing among the Plugin Tutorials topics in Premiere Pro: Other resources and What you will learn.", "keywords": ["Plugin Tutorials references"]},
   {"topic": "Questions references", "file": "uxp/questions/reference-index.md", "summary": "Open when looking up Questions in Premiere Pro.", "keywords": ["Questions references"]},
-  {"topic": "Recipes", "file": "uxp/recipes.md", "summary": "Open when looking up Recipes in Premiere Pro.", "keywords": ["Recipes"]},
-  {"topic": "Recipes references", "file": "uxp/recipes/reference-index.md", "summary": "Open when looking up Recipes in Premiere Pro.", "keywords": ["Recipes references"]},
-  {"topic": "Resources", "file": "uxp/resources.md", "summary": "Open when looking up Resources in Premiere Pro.", "keywords": ["Resources"]},
-  {"topic": "Resources references", "file": "uxp/resources/reference-index.md", "summary": "Open when looking up Resources in Premiere Pro.", "keywords": ["Resources references"]},
+  {"topic": "Recipes", "file": "uxp/recipes.md", "summary": "Open when looking up Recipes in Premiere Pro: Common UXP patterns shown through practical code examples.", "keywords": ["Recipes"]},
+  {"topic": "Recipes references", "file": "uxp/recipes/reference-index.md", "summary": "Open when choosing among the Recipes topics in Premiere Pro: General UXP recipes, Language Basics and Other resources.", "keywords": ["Recipes references"]},
+  {"topic": "Resources", "file": "uxp/resources.md", "summary": "Open when looking up Resources in Premiere Pro: Explore UXP plugin development in more depth.", "keywords": ["Resources"]},
+  {"topic": "Resources references", "file": "uxp/resources/reference-index.md", "summary": "Open when choosing among the Resources topics in Premiere Pro: Content overview.", "keywords": ["Resources references"]},
   {"topic": "Starters Samples", "file": "uxp/starters-samples.md", "summary": "Open when looking up Starters Samples in Premiere Pro.", "keywords": ["Starters Samples"]},
-  {"topic": "Tutorials", "file": "uxp/tutorials.md", "summary": "Open when looking up Tutorials in Premiere Pro.", "keywords": ["Tutorials"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tutorials", "file": "uxp/tutorials.md", "summary": "Open when looking up Tutorials in Premiere Pro.", "keywords": ["Tutorials"]}
 ]}

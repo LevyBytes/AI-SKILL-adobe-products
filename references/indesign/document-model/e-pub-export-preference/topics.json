@@ -54,6 +54,5 @@
   {"topic": "useExistingImageOnExport", "file": "document-model/e-pub-export-preference/use-existing-image-on-export.md", "summary": "Open when looking up useExistingImageOnExport in InDesign.", "keywords": ["useExistingImageOnExport"]},
   {"topic": "useImagePageBreak", "file": "document-model/e-pub-export-preference/use-image-page-break.md", "summary": "Open when looking up useImagePageBreak in InDesign.", "keywords": ["useImagePageBreak"]},
   {"topic": "useSVGAs", "file": "document-model/e-pub-export-preference/use-svg-as.md", "summary": "Open when looking up useSVGAs in InDesign.", "keywords": ["useSVGAs"]},
-  {"topic": "version", "file": "document-model/e-pub-export-preference/version.md", "summary": "Open when looking up version in InDesign.", "keywords": ["version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "version", "file": "document-model/e-pub-export-preference/version.md", "summary": "Open when looking up version in InDesign.", "keywords": ["version"]}
 ]}

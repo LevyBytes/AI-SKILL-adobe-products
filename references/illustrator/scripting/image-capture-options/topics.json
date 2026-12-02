@@ -4,6 +4,5 @@
   {"topic": "ImageCaptureOptions.matteColor", "file": "scripting/image-capture-options/matte-color.md", "summary": "Open when looking up ImageCaptureOptions.matteColor in Illustrator.", "keywords": ["ImageCaptureOptions.matteColor"]},
   {"topic": "ImageCaptureOptions.resolution", "file": "scripting/image-capture-options/resolution.md", "summary": "Open when looking up ImageCaptureOptions.resolution in Illustrator.", "keywords": ["ImageCaptureOptions.resolution"]},
   {"topic": "ImageCaptureOptions.transparency", "file": "scripting/image-capture-options/transparency.md", "summary": "Open when looking up ImageCaptureOptions.transparency in Illustrator.", "keywords": ["ImageCaptureOptions.transparency"]},
-  {"topic": "ImageCaptureOptions.typename", "file": "scripting/image-capture-options/typename.md", "summary": "Open when looking up ImageCaptureOptions.typename in Illustrator.", "keywords": ["ImageCaptureOptions.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ImageCaptureOptions.typename", "file": "scripting/image-capture-options/typename.md", "summary": "Open when looking up ImageCaptureOptions.typename in Illustrator.", "keywords": ["ImageCaptureOptions.typename"]}
 ]}

@@ -13,6 +13,5 @@
   {"topic": "Java proxy fields", "file": "pdf-services/how-tos/java-proxy-server-configuration.md", "summary": "Open when choosing Java proxy builder methods and authentication.", "keywords": ["Java proxy fields"]},
   {"topic": "Node.js proxy fields", "file": "pdf-services/how-tos/node-proxy-server-configuration.md", "summary": "Open when nesting Node.js proxy credentials correctly.", "keywords": ["Node.js proxy fields"]},
   {"topic": "Python proxy fields", "file": "pdf-services/how-tos/python-proxy-server-configuration.md", "summary": "Open when distinguishing Python proxy arguments from JSON keys.", "keywords": ["Python proxy fields"]},
-  {"topic": "PDF Extract output", "file": "pdf-services/how-tos/how-it-works.md", "summary": "Open when interpreting extraction JSON, table data and image renditions.", "keywords": ["PDF Extract output"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when selecting a reference language.", "keywords": ["Reference Language Selection"]}
+  {"topic": "PDF Extract output", "file": "pdf-services/how-tos/how-it-works.md", "summary": "Open when interpreting extraction JSON, table data and image renditions.", "keywords": ["PDF Extract output"]}
 ]}

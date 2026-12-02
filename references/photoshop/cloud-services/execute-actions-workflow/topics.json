@@ -14,6 +14,5 @@
   {"topic": "Script output patterns", "file": "cloud-services/execute-actions-workflow/script-output-patterns.md", "summary": "Open when looking up Script output patterns in Photoshop.", "keywords": ["Script output patterns"]},
   {"topic": "Using additional contents", "file": "cloud-services/execute-actions-workflow/using-additional-contents.md", "summary": "Open when looking up Using additional contents in Photoshop.", "keywords": ["Using additional contents"]},
   {"topic": "Working with actions", "file": "cloud-services/execute-actions-workflow/working-with-actions.md", "summary": "Open when looking up Working with actions in Photoshop.", "keywords": ["Working with actions"]},
-  {"topic": "Working with UXP scripts", "file": "cloud-services/execute-actions-workflow/working-with-uxp-scripts.md", "summary": "Open when looking up Working with UXP scripts in Photoshop.", "keywords": ["Working with UXP scripts"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Working with UXP scripts", "file": "cloud-services/execute-actions-workflow/working-with-uxp-scripts.md", "summary": "Open when looking up Working with UXP scripts in Photoshop.", "keywords": ["Working with UXP scripts"]}
 ]}

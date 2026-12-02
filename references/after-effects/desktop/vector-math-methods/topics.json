@@ -8,6 +8,5 @@
   {"topic": "lookAt(fromPoint, atPoint)", "file": "desktop/vector-math-methods/look-at.md", "summary": "Open when looking up lookAt(fromPoint, atPoint) in After Effects.", "keywords": ["lookAt(fromPoint, atPoint)"]},
   {"topic": "mul(vec, amount)", "file": "desktop/vector-math-methods/mul.md", "summary": "Open when looking up mul(vec, amount) in After Effects.", "keywords": ["mul(vec, amount)"]},
   {"topic": "normalize(vec)", "file": "desktop/vector-math-methods/normalize.md", "summary": "Open when looking up normalize(vec) in After Effects.", "keywords": ["normalize(vec)"]},
-  {"topic": "sub(vec1, vec2)", "file": "desktop/vector-math-methods/sub.md", "summary": "Open when looking up sub(vec1, vec2) in After Effects.", "keywords": ["sub(vec1, vec2)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "sub(vec1, vec2)", "file": "desktop/vector-math-methods/sub.md", "summary": "Open when looking up sub(vec1, vec2) in After Effects.", "keywords": ["sub(vec1, vec2)"]}
 ]}

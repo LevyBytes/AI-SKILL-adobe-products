@@ -8,6 +8,5 @@
   {"topic": "Story.recompose", "file": "community-types/indesign/story/recompose.md", "summary": "Open when looking up Story.recompose in Shared Adobe platform.", "keywords": ["Story.recompose"]},
   {"topic": "Story.storyEdit", "file": "community-types/indesign/story/story-edit.md", "summary": "Open when looking up Story.storyEdit in Shared Adobe platform.", "keywords": ["Story.storyEdit"]},
   {"topic": "Story.textVariableInstances", "file": "community-types/indesign/story/text-variable-instances.md", "summary": "Open when looking up Story.textVariableInstances in Shared Adobe platform.", "keywords": ["Story.textVariableInstances"]},
-  {"topic": "Story.userText", "file": "community-types/indesign/story/user-text.md", "summary": "Open when looking up Story.userText in Shared Adobe platform.", "keywords": ["Story.userText"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.userText", "file": "community-types/indesign/story/user-text.md", "summary": "Open when looking up Story.userText in Shared Adobe platform.", "keywords": ["Story.userText"]}
 ]}

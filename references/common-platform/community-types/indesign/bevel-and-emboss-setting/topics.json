@@ -15,6 +15,5 @@
   {"topic": "BevelAndEmbossSetting.soften", "file": "community-types/indesign/bevel-and-emboss-setting/soften.md", "summary": "Open when looking up BevelAndEmbossSetting.soften in Shared Adobe platform.", "keywords": ["BevelAndEmbossSetting.soften"]},
   {"topic": "BevelAndEmbossSetting.style", "file": "community-types/indesign/bevel-and-emboss-setting/style.md", "summary": "Open when looking up BevelAndEmbossSetting.style in Shared Adobe platform.", "keywords": ["BevelAndEmbossSetting.style"]},
   {"topic": "BevelAndEmbossSetting.technique", "file": "community-types/indesign/bevel-and-emboss-setting/technique.md", "summary": "Open when looking up BevelAndEmbossSetting.technique in Shared Adobe platform.", "keywords": ["BevelAndEmbossSetting.technique"]},
-  {"topic": "BevelAndEmbossSetting.useGlobalLight", "file": "community-types/indesign/bevel-and-emboss-setting/use-global-light.md", "summary": "Open when looking up BevelAndEmbossSetting.useGlobalLight in Shared Adobe platform.", "keywords": ["BevelAndEmbossSetting.useGlobalLight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BevelAndEmbossSetting.useGlobalLight", "file": "community-types/indesign/bevel-and-emboss-setting/use-global-light.md", "summary": "Open when looking up BevelAndEmbossSetting.useGlobalLight in Shared Adobe platform.", "keywords": ["BevelAndEmbossSetting.useGlobalLight"]}
 ]}

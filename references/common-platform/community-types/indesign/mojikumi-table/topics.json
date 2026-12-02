@@ -7,6 +7,5 @@
   {"topic": "MojikumiTable.basedOnMojikumiSet", "file": "community-types/indesign/mojikumi-table/based-on-mojikumi-set.md", "summary": "Open when looking up MojikumiTable.basedOnMojikumiSet in Shared Adobe platform.", "keywords": ["MojikumiTable.basedOnMojikumiSet"]},
   {"topic": "MojikumiTable.overrideMojikumiAkiList", "file": "community-types/indesign/mojikumi-table/override-mojikumi-aki-list.md", "summary": "Open when looking up MojikumiTable.overrideMojikumiAkiList in Shared Adobe platform.", "keywords": ["MojikumiTable.overrideMojikumiAkiList"]},
   {"topic": "MojikumiTable.properties", "file": "community-types/indesign/mojikumi-table/properties.md", "summary": "Open when looking up MojikumiTable.properties in Shared Adobe platform.", "keywords": ["MojikumiTable.properties"]},
-  {"topic": "MojikumiTable.remove", "file": "community-types/indesign/mojikumi-table/remove.md", "summary": "Open when looking up MojikumiTable.remove in Shared Adobe platform.", "keywords": ["MojikumiTable.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MojikumiTable.remove", "file": "community-types/indesign/mojikumi-table/remove.md", "summary": "Open when looking up MojikumiTable.remove in Shared Adobe platform.", "keywords": ["MojikumiTable.remove"]}
 ]}

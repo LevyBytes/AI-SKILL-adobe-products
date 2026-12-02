@@ -17,6 +17,5 @@
   {"topic": "ActionReference.putName", "file": "community-types/photoshop/action-reference/put-name.md", "summary": "Open when looking up ActionReference.putName in Shared Adobe platform.", "keywords": ["ActionReference.putName"]},
   {"topic": "ActionReference.putOffset", "file": "community-types/photoshop/action-reference/put-offset.md", "summary": "Open when looking up ActionReference.putOffset in Shared Adobe platform.", "keywords": ["ActionReference.putOffset"]},
   {"topic": "ActionReference.putProperty", "file": "community-types/photoshop/action-reference/put-property.md", "summary": "Open when looking up ActionReference.putProperty in Shared Adobe platform.", "keywords": ["ActionReference.putProperty"]},
-  {"topic": "ActionReference.typename", "file": "community-types/photoshop/action-reference/typename.md", "summary": "Open when looking up ActionReference.typename in Shared Adobe platform.", "keywords": ["ActionReference.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ActionReference.typename", "file": "community-types/photoshop/action-reference/typename.md", "summary": "Open when looking up ActionReference.typename in Shared Adobe platform.", "keywords": ["ActionReference.typename"]}
 ]}

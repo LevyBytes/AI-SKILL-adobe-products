@@ -5,6 +5,5 @@
   {"topic": "Pf effect world structure references", "file": "plugin-sdk/pf-effect-world-structure/reference-index.md", "summary": "Open when looking up Pf effect world structure in After Effects.", "keywords": ["Pf effect world structure references"]},
   {"topic": "Pf pixel ptr accessor macros references", "file": "plugin-sdk/pf-pixel-ptr-accessor-macros/reference-index.md", "summary": "Open when looking up Pf pixel ptr accessor macros in After Effects.", "keywords": ["Pf pixel ptr accessor macros references"]},
   {"topic": "PF_EffectWorld / PF_LayerDef", "file": "plugin-sdk/pf-effect-world-pf-layer-def.md", "summary": "Open when looking up PF_EffectWorld / PF_LayerDef in After Effects.", "keywords": ["PF_EffectWorld / PF_LayerDef"]},
-  {"topic": "Rowbytes in pf effect worlds references", "file": "plugin-sdk/rowbytes-in-pf-effect-worlds/reference-index.md", "summary": "Open when looking up Rowbytes in pf effect worlds in After Effects.", "keywords": ["Rowbytes in pf effect worlds references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Rowbytes in pf effect worlds references", "file": "plugin-sdk/rowbytes-in-pf-effect-worlds/reference-index.md", "summary": "Open when looking up Rowbytes in pf effect worlds in After Effects.", "keywords": ["Rowbytes in pf effect worlds references"]}
 ]}

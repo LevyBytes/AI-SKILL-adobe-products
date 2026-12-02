@@ -7,6 +7,5 @@
   {"topic": "ON_ROLLOVER", "file": "document-model/dynamic-trigger-events/onrollover.md", "summary": "Open when looking up ON_ROLLOVER in InDesign.", "keywords": ["ON_ROLLOVER"]},
   {"topic": "ON_SELF_CLICK", "file": "document-model/dynamic-trigger-events/onselfclick.md", "summary": "Open when looking up ON_SELF_CLICK in InDesign.", "keywords": ["ON_SELF_CLICK"]},
   {"topic": "ON_SELF_ROLLOVER", "file": "document-model/dynamic-trigger-events/onselfrollover.md", "summary": "Open when looking up ON_SELF_ROLLOVER in InDesign.", "keywords": ["ON_SELF_ROLLOVER"]},
-  {"topic": "ON_STATE_LOAD", "file": "document-model/dynamic-trigger-events/onstateload.md", "summary": "Open when looking up ON_STATE_LOAD in InDesign.", "keywords": ["ON_STATE_LOAD"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ON_STATE_LOAD", "file": "document-model/dynamic-trigger-events/onstateload.md", "summary": "Open when looking up ON_STATE_LOAD in InDesign.", "keywords": ["ON_STATE_LOAD"]}
 ]}

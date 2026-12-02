@@ -20,6 +20,5 @@
   {"topic": "Text and typography references", "file": "desktop/text-and-typography/reference-index.md", "summary": "Open when looking up Text and typography in Photoshop.", "keywords": ["Text and typography references"]},
   {"topic": "Troubleshoot references", "file": "desktop/troubleshoot/reference-index.md", "summary": "Open when looking up Troubleshoot in Photoshop.", "keywords": ["Troubleshoot references"]},
   {"topic": "Use grids and measurement guides references", "file": "desktop/grids-and-measurement/reference-index.md", "summary": "Open when looking up Use grids and measurement guides in Photoshop.", "keywords": ["Use grids and measurement guides references"]},
-  {"topic": "What s new references", "file": "desktop/what-s-new/reference-index.md", "summary": "Open when looking up What s new in Photoshop.", "keywords": ["What s new references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What s new references", "file": "desktop/what-s-new/reference-index.md", "summary": "Open when looking up What s new in Photoshop.", "keywords": ["What s new references"]}
 ]}

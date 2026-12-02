@@ -46,6 +46,5 @@
   {"topic": "File.tell()", "file": "scripting/file/tell.md", "summary": "Open when looking up File.tell() in Shared Adobe platform.", "keywords": ["File.tell()"]},
   {"topic": "File.type", "file": "scripting/file/type.md", "summary": "Open when looking up File.type in Shared Adobe platform.", "keywords": ["File.type"]},
   {"topic": "File.write()", "file": "scripting/file/write.md", "summary": "Open when looking up File.write() in Shared Adobe platform.", "keywords": ["File.write()"]},
-  {"topic": "File.writeln()", "file": "scripting/file/writeln.md", "summary": "Open when looking up File.writeln() in Shared Adobe platform.", "keywords": ["File.writeln()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "File.writeln()", "file": "scripting/file/writeln.md", "summary": "Open when looking up File.writeln() in Shared Adobe platform.", "keywords": ["File.writeln()"]}
 ]}

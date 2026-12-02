@@ -15,7 +15,7 @@
 - Open when looking up Joint Photographic Experts Group (JPEG) in Photoshop. [Joint Photographic Experts Group (JPEG)](joint-photographic-experts-group-jpeg.md).
 - Open when looking up Large Document Format (PSB) in Photoshop. [Large Document Format (PSB)](large-document-format-psb.md).
 - Open when looking up Photoshop (PSD) in Photoshop. [Photoshop (PSD)](photoshop-psd.md).
-- Open when looking up Photoshop 2.0 in Photoshop. [Photoshop 2.0](photoshop-2-0.md).
+- Open when looking up Photoshop 2.0 in Photoshop. [Photoshop 2.0](photoshop-2-0-file-format.md).
 - Open when looking up Photoshop Raw in Photoshop. [Photoshop Raw](photoshop-raw.md).
 - Open when looking up PICT File and PICT Resource in Photoshop. [PICT File and PICT Resource](pict-file-and-pict-resource.md).
 - Open when looking up Pixar in Photoshop. [Pixar](pixar.md).

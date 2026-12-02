@@ -5,6 +5,5 @@
   {"topic": "Document.setElementTextAttr", "file": "community-types/animate/document/set-element-text-attr.md", "summary": "Open when looking up Document.setElementTextAttr in Shared Adobe platform.", "keywords": ["Document.setElementTextAttr"]},
   {"topic": "Document.setTextRectangle", "file": "community-types/animate/document/set-text-rectangle.md", "summary": "Open when looking up Document.setTextRectangle in Shared Adobe platform.", "keywords": ["Document.setTextRectangle"]},
   {"topic": "Document.setTextSelection", "file": "community-types/animate/document/set-text-selection.md", "summary": "Open when looking up Document.setTextSelection in Shared Adobe platform.", "keywords": ["Document.setTextSelection"]},
-  {"topic": "Document.setTextString", "file": "community-types/animate/document/set-text-string.md", "summary": "Open when looking up Document.setTextString in Shared Adobe platform.", "keywords": ["Document.setTextString"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.setTextString", "file": "community-types/animate/document/set-text-string.md", "summary": "Open when looking up Document.setTextString in Shared Adobe platform.", "keywords": ["Document.setTextString"]}
 ]}

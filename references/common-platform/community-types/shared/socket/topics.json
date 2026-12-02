@@ -13,6 +13,5 @@
   {"topic": "Socket.readln", "file": "community-types/shared/socket/readln.md", "summary": "Open when looking up Socket.readln in Shared Adobe platform.", "keywords": ["Socket.readln"]},
   {"topic": "Socket.timeout", "file": "community-types/shared/socket/timeout.md", "summary": "Open when looking up Socket.timeout in Shared Adobe platform.", "keywords": ["Socket.timeout"]},
   {"topic": "Socket.write", "file": "community-types/shared/socket/write.md", "summary": "Open when looking up Socket.write in Shared Adobe platform.", "keywords": ["Socket.write"]},
-  {"topic": "Socket.writeln", "file": "community-types/shared/socket/writeln.md", "summary": "Open when looking up Socket.writeln in Shared Adobe platform.", "keywords": ["Socket.writeln"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Socket.writeln", "file": "community-types/shared/socket/writeln.md", "summary": "Open when looking up Socket.writeln in Shared Adobe platform.", "keywords": ["Socket.writeln"]}
 ]}

@@ -1,13 +1,12 @@
 {"schema_version": 1, "owner": "references/photoshop", "topics": [
   {"topic": "background", "file": "uxp/css/properties/background.md", "summary": "Open when looking up background in Photoshop.", "keywords": ["background"]},
   {"topic": "background-attachment", "file": "uxp/css/properties/background-attachment.md", "summary": "Open when looking up background-attachment in Photoshop.", "keywords": ["background-attachment"]},
-  {"topic": "background-color", "file": "uxp/css/properties/background-color.md", "summary": "Open when looking up background-color in Photoshop.", "keywords": ["background-color"]},
-  {"topic": "background-color references", "file": "uxp/css/properties/background-color/reference-index.md", "summary": "Open when looking up background-color in Photoshop.", "keywords": ["background-color references"]},
-  {"topic": "background-image", "file": "uxp/css/properties/background-image.md", "summary": "Open when looking up background-image in Photoshop.", "keywords": ["background-image"]},
-  {"topic": "background-image references", "file": "uxp/css/properties/background-image/reference-index.md", "summary": "Open when looking up background-image in Photoshop.", "keywords": ["background-image references"]},
+  {"topic": "background-color", "file": "uxp/css/properties/background-color.md", "summary": "Open when looking up background-color in Photoshop: Use this property to set an element background color.", "keywords": ["background-color"]},
+  {"topic": "background-color references", "file": "uxp/css/properties/background-color/reference-index.md", "summary": "Open when choosing among the background-color topics in Photoshop: Quirks and Exceptions.", "keywords": ["background-color references"]},
+  {"topic": "background-image", "file": "uxp/css/properties/background-image.md", "summary": "Open when looking up background-image in Photoshop: Use this for a background image.", "keywords": ["background-image"]},
+  {"topic": "background-image references", "file": "uxp/css/properties/background-image/reference-index.md", "summary": "Open when choosing among the background-image topics in Photoshop: Quirks and Exceptions.", "keywords": ["background-image references"]},
   {"topic": "background-repeat", "file": "uxp/css/properties/background-repeat.md", "summary": "Open when looking up background-repeat in Photoshop.", "keywords": ["background-repeat"]},
   {"topic": "background-size", "file": "uxp/css/properties/background-size.md", "summary": "Open when looking up background-size in Photoshop.", "keywords": ["background-size"]},
-  {"topic": "opacity", "file": "uxp/css/properties/opacity.md", "summary": "Open when looking up opacity in Photoshop.", "keywords": ["opacity"]},
-  {"topic": "opacity references", "file": "uxp/css/properties/opacity/reference-index.md", "summary": "Open when looking up opacity in Photoshop.", "keywords": ["opacity references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "opacity", "file": "uxp/css/properties/opacity.md", "summary": "Open when looking up opacity in Photoshop: Since : UXP v2.0.", "keywords": ["opacity"]},
+  {"topic": "opacity references", "file": "uxp/css/properties/opacity/reference-index.md", "summary": "Open when choosing among the opacity topics in Photoshop: Quirks and Exceptions.", "keywords": ["opacity references"]}
 ]}

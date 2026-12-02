@@ -8,6 +8,5 @@
   {"topic": "OPENTYPE_TT", "file": "document-model/font-types/opentypett.md", "summary": "Open when looking up OPENTYPE_TT in InDesign.", "keywords": ["OPENTYPE_TT"]},
   {"topic": "TRUETYPE", "file": "document-model/font-types/truetype.md", "summary": "Open when looking up TRUETYPE in InDesign.", "keywords": ["TRUETYPE"]},
   {"topic": "TYPE_1", "file": "document-model/font-types/type1.md", "summary": "Open when looking up TYPE_1 in InDesign.", "keywords": ["TYPE_1"]},
-  {"topic": "UNKNOWN", "file": "document-model/font-types/unknown.md", "summary": "Open when looking up UNKNOWN in InDesign.", "keywords": ["UNKNOWN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UNKNOWN", "file": "document-model/font-types/unknown.md", "summary": "Open when looking up UNKNOWN in InDesign.", "keywords": ["UNKNOWN"]}
 ]}

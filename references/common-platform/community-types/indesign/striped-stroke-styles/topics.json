@@ -7,6 +7,5 @@
   {"topic": "StripedStrokeStyles.IndexSignature", "file": "community-types/indesign/striped-stroke-styles/index-signature.md", "summary": "Open when looking up StripedStrokeStyles.IndexSignature in Shared Adobe platform.", "keywords": ["StripedStrokeStyles.IndexSignature"]},
   {"topic": "StripedStrokeStyles.itemByRange", "file": "community-types/indesign/striped-stroke-styles/item-by-range.md", "summary": "Open when looking up StripedStrokeStyles.itemByRange in Shared Adobe platform.", "keywords": ["StripedStrokeStyles.itemByRange"]},
   {"topic": "StripedStrokeStyles.length", "file": "community-types/indesign/striped-stroke-styles/length.md", "summary": "Open when looking up StripedStrokeStyles.length in Shared Adobe platform.", "keywords": ["StripedStrokeStyles.length"]},
-  {"topic": "StripedStrokeStyles.toSource", "file": "community-types/indesign/striped-stroke-styles/to-source.md", "summary": "Open when looking up StripedStrokeStyles.toSource in Shared Adobe platform.", "keywords": ["StripedStrokeStyles.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "StripedStrokeStyles.toSource", "file": "community-types/indesign/striped-stroke-styles/to-source.md", "summary": "Open when looking up StripedStrokeStyles.toSource in Shared Adobe platform.", "keywords": ["StripedStrokeStyles.toSource"]}
 ]}

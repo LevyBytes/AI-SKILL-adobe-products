@@ -23,6 +23,5 @@
   {"topic": "Cell.textTopInset", "file": "community-types/indesign/cell/text-top-inset.md", "summary": "Open when looking up Cell.textTopInset in Shared Adobe platform.", "keywords": ["Cell.textTopInset"]},
   {"topic": "Cell.topInset", "file": "community-types/indesign/cell/top-inset.md", "summary": "Open when looking up Cell.topInset in Shared Adobe platform.", "keywords": ["Cell.topInset"]},
   {"topic": "Cell.verticalJustification", "file": "community-types/indesign/cell/vertical-justification.md", "summary": "Open when looking up Cell.verticalJustification in Shared Adobe platform.", "keywords": ["Cell.verticalJustification"]},
-  {"topic": "Cell.width", "file": "community-types/indesign/cell/width.md", "summary": "Open when looking up Cell.width in Shared Adobe platform.", "keywords": ["Cell.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Cell.width", "file": "community-types/indesign/cell/width.md", "summary": "Open when looking up Cell.width in Shared Adobe platform.", "keywords": ["Cell.width"]}
 ]}

@@ -25,6 +25,5 @@
   {"topic": "timeStamp", "file": "document-model/import-export-event/time-stamp.md", "summary": "Open when looking up timeStamp in InDesign.", "keywords": ["timeStamp"]},
   {"topic": "toSource", "file": "document-model/import-export-event/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/import-export-event/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "userInteractionLevel", "file": "document-model/import-export-event/user-interaction-level.md", "summary": "Open when looking up userInteractionLevel in InDesign.", "keywords": ["userInteractionLevel"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "userInteractionLevel", "file": "document-model/import-export-event/user-interaction-level.md", "summary": "Open when looking up userInteractionLevel in InDesign.", "keywords": ["userInteractionLevel"]}
 ]}

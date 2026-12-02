@@ -7,6 +7,5 @@
   {"topic": "PageReferences.IndexSignature", "file": "community-types/indesign/page-references/index-signature.md", "summary": "Open when looking up PageReferences.IndexSignature in Shared Adobe platform.", "keywords": ["PageReferences.IndexSignature"]},
   {"topic": "PageReferences.itemByRange", "file": "community-types/indesign/page-references/item-by-range.md", "summary": "Open when looking up PageReferences.itemByRange in Shared Adobe platform.", "keywords": ["PageReferences.itemByRange"]},
   {"topic": "PageReferences.length", "file": "community-types/indesign/page-references/length.md", "summary": "Open when looking up PageReferences.length in Shared Adobe platform.", "keywords": ["PageReferences.length"]},
-  {"topic": "PageReferences.toSource", "file": "community-types/indesign/page-references/to-source.md", "summary": "Open when looking up PageReferences.toSource in Shared Adobe platform.", "keywords": ["PageReferences.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PageReferences.toSource", "file": "community-types/indesign/page-references/to-source.md", "summary": "Open when looking up PageReferences.toSource in Shared Adobe platform.", "keywords": ["PageReferences.toSource"]}
 ]}

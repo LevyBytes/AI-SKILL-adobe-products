@@ -18,6 +18,5 @@
   {"topic": "Synthetic aperture references", "file": "scripting/synthetic-aperture/reference-index.md", "summary": "Open when looking up Synthetic aperture in After Effects.", "keywords": ["Synthetic aperture references"]},
   {"topic": "Time references", "file": "scripting/time/reference-index.md", "summary": "Open when looking up Time in After Effects.", "keywords": ["Time references"]},
   {"topic": "Transition references", "file": "scripting/transition/reference-index.md", "summary": "Open when looking up Transition in After Effects.", "keywords": ["Transition references"]},
-  {"topic": "Utility references", "file": "scripting/utility/reference-index.md", "summary": "Open when looking up Utility in After Effects.", "keywords": ["Utility references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Utility references", "file": "scripting/utility/reference-index.md", "summary": "Open when looking up Utility in After Effects.", "keywords": ["Utility references"]}
 ]}

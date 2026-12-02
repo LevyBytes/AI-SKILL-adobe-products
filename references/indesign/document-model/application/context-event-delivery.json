@@ -12,6 +12,5 @@
   {"topic": "BEFORE_QUIT", "file": "document-model/application/beforequit.md", "summary": "Open when looking up BEFORE_QUIT in InDesign.", "keywords": ["BEFORE_QUIT"]},
   {"topic": "eventListeners", "file": "document-model/application/event-listeners.md", "summary": "Open when looking up eventListeners in InDesign.", "keywords": ["eventListeners"]},
   {"topic": "events", "file": "document-model/application/events.md", "summary": "Open when looking up events in InDesign.", "keywords": ["events"]},
-  {"topic": "removeEventListener", "file": "document-model/application/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "removeEventListener", "file": "document-model/application/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]}
 ]}

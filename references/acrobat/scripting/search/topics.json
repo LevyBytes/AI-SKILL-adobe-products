@@ -24,6 +24,5 @@
   {"topic": "refine", "file": "scripting/search/refine.md", "summary": "Open when looking up refine in Acrobat.", "keywords": ["refine"]},
   {"topic": "removeIndex", "file": "scripting/search/remove-index.md", "summary": "Open when looking up removeIndex in Acrobat.", "keywords": ["removeIndex"]},
   {"topic": "stem", "file": "scripting/search/stem.md", "summary": "Open when looking up stem in Acrobat.", "keywords": ["stem"]},
-  {"topic": "wordMatching", "file": "scripting/search/word-matching.md", "summary": "Open when looking up wordMatching in Acrobat.", "keywords": ["wordMatching"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "wordMatching", "file": "scripting/search/word-matching.md", "summary": "Open when looking up wordMatching in Acrobat.", "keywords": ["wordMatching"]}
 ]}

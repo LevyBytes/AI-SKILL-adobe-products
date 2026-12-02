@@ -11,6 +11,5 @@
   {"topic": "textDefaults", "file": "document-model/application/text-defaults.md", "summary": "Open when looking up textDefaults in InDesign.", "keywords": ["textDefaults"]},
   {"topic": "textEditingPreferences", "file": "document-model/application/text-editing-preferences.md", "summary": "Open when looking up textEditingPreferences in InDesign.", "keywords": ["textEditingPreferences"]},
   {"topic": "textPreferences", "file": "document-model/application/text-preferences.md", "summary": "Open when looking up textPreferences in InDesign.", "keywords": ["textPreferences"]},
-  {"topic": "textVariables", "file": "document-model/application/text-variables.md", "summary": "Open when looking up textVariables in InDesign.", "keywords": ["textVariables"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "textVariables", "file": "document-model/application/text-variables.md", "summary": "Open when looking up textVariables in InDesign.", "keywords": ["textVariables"]}
 ]}

@@ -34,6 +34,5 @@
   {"topic": "toSource", "file": "document-model/font/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/font/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "version", "file": "document-model/font/version.md", "summary": "Open when looking up version in InDesign.", "keywords": ["version"]},
-  {"topic": "writingScript", "file": "document-model/font/writing-script.md", "summary": "Open when looking up writingScript in InDesign.", "keywords": ["writingScript"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "writingScript", "file": "document-model/font/writing-script.md", "summary": "Open when looking up writingScript in InDesign.", "keywords": ["writingScript"]}
 ]}

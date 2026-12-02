@@ -19,6 +19,5 @@
   {"topic": "Library.selectNone", "file": "community-types/animate/library/select-none.md", "summary": "Open when looking up Library.selectNone in Shared Adobe platform.", "keywords": ["Library.selectNone"]},
   {"topic": "Library.setItemProperty", "file": "community-types/animate/library/set-item-property.md", "summary": "Open when looking up Library.setItemProperty in Shared Adobe platform.", "keywords": ["Library.setItemProperty"]},
   {"topic": "Library.unusedItems", "file": "community-types/animate/library/unused-items.md", "summary": "Open when looking up Library.unusedItems in Shared Adobe platform.", "keywords": ["Library.unusedItems"]},
-  {"topic": "Library.updateItem", "file": "community-types/animate/library/update-item.md", "summary": "Open when looking up Library.updateItem in Shared Adobe platform.", "keywords": ["Library.updateItem"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Library.updateItem", "file": "community-types/animate/library/update-item.md", "summary": "Open when looking up Library.updateItem in Shared Adobe platform.", "keywords": ["Library.updateItem"]}
 ]}

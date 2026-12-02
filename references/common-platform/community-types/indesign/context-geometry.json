@@ -26,6 +26,5 @@
   {"topic": "TransformPositionReference", "file": "community-types/indesign/transform-position-reference.md", "summary": "Open when looking up TransformPositionReference in Shared Adobe platform.", "keywords": ["TransformPositionReference"]},
   {"topic": "TransformPreference", "file": "community-types/indesign/transform-preference.md", "summary": "Open when looking up TransformPreference in Shared Adobe platform.", "keywords": ["TransformPreference"]},
   {"topic": "VerticallyRelativeTo", "file": "community-types/indesign/vertically-relative-to.md", "summary": "Open when looking up VerticallyRelativeTo in Shared Adobe platform.", "keywords": ["VerticallyRelativeTo"]},
-  {"topic": "WhenScalingOptions", "file": "community-types/indesign/when-scaling-options.md", "summary": "Open when looking up WhenScalingOptions in Shared Adobe platform.", "keywords": ["WhenScalingOptions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WhenScalingOptions", "file": "community-types/indesign/when-scaling-options.md", "summary": "Open when looking up WhenScalingOptions in Shared Adobe platform.", "keywords": ["WhenScalingOptions"]}
 ]}

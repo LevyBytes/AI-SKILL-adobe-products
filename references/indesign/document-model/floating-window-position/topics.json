@@ -7,6 +7,5 @@
   {"topic": "LOWER_RIGHT", "file": "document-model/floating-window-position/lowerright.md", "summary": "Open when looking up LOWER_RIGHT in InDesign.", "keywords": ["LOWER_RIGHT"]},
   {"topic": "UPPER_LEFT", "file": "document-model/floating-window-position/upperleft.md", "summary": "Open when looking up UPPER_LEFT in InDesign.", "keywords": ["UPPER_LEFT"]},
   {"topic": "UPPER_MIDDLE", "file": "document-model/floating-window-position/uppermiddle.md", "summary": "Open when looking up UPPER_MIDDLE in InDesign.", "keywords": ["UPPER_MIDDLE"]},
-  {"topic": "UPPER_RIGHT", "file": "document-model/floating-window-position/upperright.md", "summary": "Open when looking up UPPER_RIGHT in InDesign.", "keywords": ["UPPER_RIGHT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UPPER_RIGHT", "file": "document-model/floating-window-position/upperright.md", "summary": "Open when looking up UPPER_RIGHT in InDesign.", "keywords": ["UPPER_RIGHT"]}
 ]}

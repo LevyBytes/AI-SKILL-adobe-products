@@ -11,6 +11,5 @@
   {"topic": "FindTextPreference.keepWithNext", "file": "community-types/indesign/find-text-preference/keep-with-next.md", "summary": "Open when looking up FindTextPreference.keepWithNext in Shared Adobe platform.", "keywords": ["FindTextPreference.keepWithNext"]},
   {"topic": "FindTextPreference.keepWithPrevious", "file": "community-types/indesign/find-text-preference/keep-with-previous.md", "summary": "Open when looking up FindTextPreference.keepWithPrevious in Shared Adobe platform.", "keywords": ["FindTextPreference.keepWithPrevious"]},
   {"topic": "FindTextPreference.noBreak", "file": "community-types/indesign/find-text-preference/no-break.md", "summary": "Open when looking up FindTextPreference.noBreak in Shared Adobe platform.", "keywords": ["FindTextPreference.noBreak"]},
-  {"topic": "FindTextPreference.startParagraph", "file": "community-types/indesign/find-text-preference/start-paragraph.md", "summary": "Open when looking up FindTextPreference.startParagraph in Shared Adobe platform.", "keywords": ["FindTextPreference.startParagraph"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindTextPreference.startParagraph", "file": "community-types/indesign/find-text-preference/start-paragraph.md", "summary": "Open when looking up FindTextPreference.startParagraph in Shared Adobe platform.", "keywords": ["FindTextPreference.startParagraph"]}
 ]}

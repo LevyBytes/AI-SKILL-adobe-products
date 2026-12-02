@@ -15,6 +15,5 @@
   {"topic": "FLfileClass.remove", "file": "community-types/animate/f-lfile-class/remove.md", "summary": "Open when looking up FLfileClass.remove in Shared Adobe platform.", "keywords": ["FLfileClass.remove"]},
   {"topic": "FLfileClass.setAttributes", "file": "community-types/animate/f-lfile-class/set-attributes.md", "summary": "Open when looking up FLfileClass.setAttributes in Shared Adobe platform.", "keywords": ["FLfileClass.setAttributes"]},
   {"topic": "FLfileClass.uriToPlatformPath", "file": "community-types/animate/f-lfile-class/uri-to-platform-path.md", "summary": "Open when looking up FLfileClass.uriToPlatformPath in Shared Adobe platform.", "keywords": ["FLfileClass.uriToPlatformPath"]},
-  {"topic": "FLfileClass.write", "file": "community-types/animate/f-lfile-class/write.md", "summary": "Open when looking up FLfileClass.write in Shared Adobe platform.", "keywords": ["FLfileClass.write"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FLfileClass.write", "file": "community-types/animate/f-lfile-class/write.md", "summary": "Open when looking up FLfileClass.write in Shared Adobe platform.", "keywords": ["FLfileClass.write"]}
 ]}

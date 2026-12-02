@@ -12,6 +12,5 @@
   {"topic": "DataMergeTextPlaceholders references", "file": "community-types/indesign/data-merge-text-placeholders/reference-index.md", "summary": "Open when looking up DataMergeTextPlaceholders in Shared Adobe platform.", "keywords": ["DataMergeTextPlaceholders references"]},
   {"topic": "RecordSelection", "file": "community-types/indesign/record-selection.md", "summary": "Open when looking up RecordSelection in Shared Adobe platform.", "keywords": ["RecordSelection"]},
   {"topic": "RecordsPerPage", "file": "community-types/indesign/records-per-page.md", "summary": "Open when looking up RecordsPerPage in Shared Adobe platform.", "keywords": ["RecordsPerPage"]},
-  {"topic": "SourceFieldType", "file": "community-types/indesign/source-field-type.md", "summary": "Open when looking up SourceFieldType in Shared Adobe platform.", "keywords": ["SourceFieldType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SourceFieldType", "file": "community-types/indesign/source-field-type.md", "summary": "Open when looking up SourceFieldType in Shared Adobe platform.", "keywords": ["SourceFieldType"]}
 ]}

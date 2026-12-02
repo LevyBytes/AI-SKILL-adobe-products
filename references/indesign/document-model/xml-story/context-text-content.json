@@ -6,6 +6,5 @@
   {"topic": "hiddenTexts", "file": "document-model/xml-story/hidden-texts.md", "summary": "Open when looking up hiddenTexts in InDesign.", "keywords": ["hiddenTexts"]},
   {"topic": "length", "file": "document-model/xml-story/length.md", "summary": "Open when looking up length in InDesign.", "keywords": ["length"]},
   {"topic": "textVariableInstances", "file": "document-model/xml-story/text-variable-instances.md", "summary": "Open when looking up textVariableInstances in InDesign.", "keywords": ["textVariableInstances"]},
-  {"topic": "userText", "file": "document-model/xml-story/user-text.md", "summary": "Open when looking up userText in InDesign.", "keywords": ["userText"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "userText", "file": "document-model/xml-story/user-text.md", "summary": "Open when looking up userText in InDesign.", "keywords": ["userText"]}
 ]}

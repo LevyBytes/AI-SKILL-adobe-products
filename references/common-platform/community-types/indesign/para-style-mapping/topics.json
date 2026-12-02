@@ -7,6 +7,5 @@
   {"topic": "ParaStyleMapping.mappingRuleType", "file": "community-types/indesign/para-style-mapping/mapping-rule-type.md", "summary": "Open when looking up ParaStyleMapping.mappingRuleType in Shared Adobe platform.", "keywords": ["ParaStyleMapping.mappingRuleType"]},
   {"topic": "ParaStyleMapping.properties", "file": "community-types/indesign/para-style-mapping/properties.md", "summary": "Open when looking up ParaStyleMapping.properties in Shared Adobe platform.", "keywords": ["ParaStyleMapping.properties"]},
   {"topic": "ParaStyleMapping.remove", "file": "community-types/indesign/para-style-mapping/remove.md", "summary": "Open when looking up ParaStyleMapping.remove in Shared Adobe platform.", "keywords": ["ParaStyleMapping.remove"]},
-  {"topic": "ParaStyleMapping.sourceStyleName", "file": "community-types/indesign/para-style-mapping/source-style-name.md", "summary": "Open when looking up ParaStyleMapping.sourceStyleName in Shared Adobe platform.", "keywords": ["ParaStyleMapping.sourceStyleName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParaStyleMapping.sourceStyleName", "file": "community-types/indesign/para-style-mapping/source-style-name.md", "summary": "Open when looking up ParaStyleMapping.sourceStyleName in Shared Adobe platform.", "keywords": ["ParaStyleMapping.sourceStyleName"]}
 ]}

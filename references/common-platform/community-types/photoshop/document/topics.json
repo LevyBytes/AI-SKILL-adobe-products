@@ -61,6 +61,5 @@
   {"topic": "Document.trap", "file": "community-types/photoshop/document/trap.md", "summary": "Open when looking up Document.trap in Shared Adobe platform.", "keywords": ["Document.trap"]},
   {"topic": "Document.trim", "file": "community-types/photoshop/document/trim.md", "summary": "Open when looking up Document.trim in Shared Adobe platform.", "keywords": ["Document.trim"]},
   {"topic": "Document.width", "file": "community-types/photoshop/document/width.md", "summary": "Open when looking up Document.width in Shared Adobe platform.", "keywords": ["Document.width"]},
-  {"topic": "Document.xmpMetadata", "file": "community-types/photoshop/document/xmp-metadata.md", "summary": "Open when looking up Document.xmpMetadata in Shared Adobe platform.", "keywords": ["Document.xmpMetadata"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.xmpMetadata", "file": "community-types/photoshop/document/xmp-metadata.md", "summary": "Open when looking up Document.xmpMetadata in Shared Adobe platform.", "keywords": ["Document.xmpMetadata"]}
 ]}

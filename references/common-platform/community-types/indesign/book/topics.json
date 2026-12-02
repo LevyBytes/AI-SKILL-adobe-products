@@ -45,6 +45,5 @@
   {"topic": "Book.synchronizeTrapStyle", "file": "community-types/indesign/book/synchronize-trap-style.md", "summary": "Open when looking up Book.synchronizeTrapStyle in Shared Adobe platform.", "keywords": ["Book.synchronizeTrapStyle"]},
   {"topic": "Book.updateAllCrossReferences", "file": "community-types/indesign/book/update-all-cross-references.md", "summary": "Open when looking up Book.updateAllCrossReferences in Shared Adobe platform.", "keywords": ["Book.updateAllCrossReferences"]},
   {"topic": "Book.updateAllNumbers", "file": "community-types/indesign/book/update-all-numbers.md", "summary": "Open when looking up Book.updateAllNumbers in Shared Adobe platform.", "keywords": ["Book.updateAllNumbers"]},
-  {"topic": "Book.updateChapterAndParagraphNumbers", "file": "community-types/indesign/book/update-chapter-and-paragraph-numbers.md", "summary": "Open when looking up Book.updateChapterAndParagraphNumbers in Shared Adobe platform.", "keywords": ["Book.updateChapterAndParagraphNumbers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Book.updateChapterAndParagraphNumbers", "file": "community-types/indesign/book/update-chapter-and-paragraph-numbers.md", "summary": "Open when looking up Book.updateChapterAndParagraphNumbers in Shared Adobe platform.", "keywords": ["Book.updateChapterAndParagraphNumbers"]}
 ]}

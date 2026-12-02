@@ -57,6 +57,5 @@
   {"topic": "Clipboard, autocorrection and spelling", "file": "document-model/context-editing-defaults.md", "summary": "Open when working with clipboard, autocorrection and spelling in InDesign - InDesign document object model.", "keywords": ["Clipboard, autocorrection and spelling"]},
   {"topic": "Shared API values and sorting", "file": "document-model/context-api-values.md", "summary": "Open when working with shared api values and sorting in InDesign - InDesign document object model.", "keywords": ["Shared API values and sorting"]},
   {"topic": "Text on paths", "file": "document-model/context-text-paths.md", "summary": "Open when working with text on paths in InDesign - InDesign document object model.", "keywords": ["Text on paths"]},
-  {"topic": "Watermarks", "file": "document-model/context-watermarks.md", "summary": "Open when working with watermarks in InDesign - InDesign document object model.", "keywords": ["Watermarks"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Watermarks", "file": "document-model/context-watermarks.md", "summary": "Open when working with watermarks in InDesign - InDesign document object model.", "keywords": ["Watermarks"]}
 ]}

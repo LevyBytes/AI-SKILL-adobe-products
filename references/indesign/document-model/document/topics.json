@@ -44,6 +44,5 @@
   {"topic": "Image conversion and web export", "file": "document-model/document/context-image-web-export.md", "summary": "Open when checking image conversion and web export in InDesign - Document.", "keywords": ["Image conversion and web export"]},
   {"topic": "Print job, printer and page selection", "file": "document-model/document/context-print-job.md", "summary": "Open when checking print job, printer and page selection in InDesign - Document.", "keywords": ["Print job, printer and page selection"]},
   {"topic": "Output color, screening and overprint", "file": "document-model/document/context-print-color.md", "summary": "Open when checking output color, screening and overprint in InDesign - Document.", "keywords": ["Output color, screening and overprint"]},
-  {"topic": "Events and listeners", "file": "document-model/document/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Document.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/document/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Document.", "keywords": ["Events and listeners"]}
 ]}

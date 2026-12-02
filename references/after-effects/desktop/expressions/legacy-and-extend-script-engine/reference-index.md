@@ -4,7 +4,7 @@
 - Open when looking up .value is no longer required when linking to other properties from Source Text in After Effects. [.value is no longer required when linking to other properties from Source Text](source-text-property-links.md).
 - Open when looking up Ending an expression in an if statement without an else is not allowed in After Effects. [Ending an expression in an if statement without an else is not allowed](terminal-if-expression-requires-else.md).
 - Open when looking up Explicitly prefix native methods and attributes with thisLayer. or thisProperty. in After Effects. [Explicitly prefix native methods and attributes with thisLayer. or thisProperty.](thislayer-and-thisproperty-prefixes.md).
-- Open when looking up Expressions can use JavaScript syntax from ECMAScript 2018 in After Effects. [Expressions can use JavaScript syntax from ECMAScript 2018](expressions-can-use-java-script-syntax-from-ecma-script-2018.md).
+- Open when looking up Expressions can use JavaScript syntax from ECMAScript 2018 in After Effects. [Expressions can use JavaScript syntax from ECMAScript 2018](ecma-script-2018-syntax-in-expressions.md).
 - Open when looking up Expressions cannot end in a function declaration in After Effects. [Expressions cannot end in a function declaration](expressions-cannot-end-in-a-function-declaration.md).
 - Open when looking up Freezing property values with posterizeTime in After Effects. [Freezing property values with posterizeTime](freezing-property-values-with-posterize-time.md).
 - Open when looking up if and else cannot be on the same line without brackets in After Effects. [if and else cannot be on the same line without brackets](if-and-else-cannot-be-on-the-same-line-without-brackets.md).

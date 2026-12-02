@@ -12,6 +12,5 @@
   {"topic": "Item.removeGuide()", "file": "scripting/item/remove-guide.md", "summary": "Open when looking up Item.removeGuide() in After Effects.", "keywords": ["Item.removeGuide()"]},
   {"topic": "Item.selected", "file": "scripting/item/selected.md", "summary": "Open when looking up Item.selected in After Effects.", "keywords": ["Item.selected"]},
   {"topic": "Item.setGuide()", "file": "scripting/item/set-guide.md", "summary": "Open when looking up Item.setGuide() in After Effects.", "keywords": ["Item.setGuide()"]},
-  {"topic": "Item.typeName", "file": "scripting/item/type-name.md", "summary": "Open when looking up Item.typeName in After Effects.", "keywords": ["Item.typeName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Item.typeName", "file": "scripting/item/type-name.md", "summary": "Open when looking up Item.typeName in After Effects.", "keywords": ["Item.typeName"]}
 ]}

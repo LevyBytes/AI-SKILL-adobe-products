@@ -5,6 +5,5 @@
   {"topic": "Document.exportPerspectiveGridPreset", "file": "community-types/illustrator/document/export-perspective-grid-preset.md", "summary": "Open when looking up Document.exportPerspectiveGridPreset in Shared Adobe platform.", "keywords": ["Document.exportPerspectiveGridPreset"]},
   {"topic": "Document.selectPerspectivePreset", "file": "community-types/illustrator/document/select-perspective-preset.md", "summary": "Open when looking up Document.selectPerspectivePreset in Shared Adobe platform.", "keywords": ["Document.selectPerspectivePreset"]},
   {"topic": "Document.setPerspectiveActivePlane", "file": "community-types/illustrator/document/set-perspective-active-plane.md", "summary": "Open when looking up Document.setPerspectiveActivePlane in Shared Adobe platform.", "keywords": ["Document.setPerspectiveActivePlane"]},
-  {"topic": "Document.showPerspectiveGrid", "file": "community-types/illustrator/document/show-perspective-grid.md", "summary": "Open when looking up Document.showPerspectiveGrid in Shared Adobe platform.", "keywords": ["Document.showPerspectiveGrid"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.showPerspectiveGrid", "file": "community-types/illustrator/document/show-perspective-grid.md", "summary": "Open when looking up Document.showPerspectiveGrid in Shared Adobe platform.", "keywords": ["Document.showPerspectiveGrid"]}
 ]}

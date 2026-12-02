@@ -1,46 +1,46 @@
 # Premiere Pro - Color mode fundamentals
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About Comparison View in Premiere Pro. [About Comparison View](about-comparison-view.md).
-- Open when looking up About Comparison View in Premiere Pro. [About Comparison View references](about-comparison-view/reference-index.md).
-- Open when looking up About the Clip Grid in Premiere Pro. [About the Clip Grid](about-the-clip-grid.md).
-- Open when looking up About the Clip Grid in Premiere Pro. [About the Clip Grid references](about-the-clip-grid/reference-index.md).
-- Open when looking up Applying clip operations in Premiere Pro. [Applying clip operations](applying-clip-operations.md).
-- Open when looking up Applying clip operations in Premiere Pro. [Applying clip operations references](applying-clip-operations/reference-index.md).
-- Open when looking up Applying operations to the Sequence in Premiere Pro. [Applying operations to the Sequence](applying-operations-to-the-sequence.md).
-- Open when looking up Applying operations to the Sequence in Premiere Pro. [Applying operations to the Sequence references](applying-operations-to-the-sequence/reference-index.md).
-- Open when looking up Available Style Modules in Premiere Pro. [Available Style Modules](available-style-modules.md).
-- Open when looking up Available Style Modules in Premiere Pro. [Available Style Modules references](available-style-modules/reference-index.md).
+- Open when looking up About Comparison View in Premiere Pro: Learn how Comparison View helps evaluate and match clips in Color mode with side-by-side visual feedback and scope-based feedback. [About Comparison View](about-comparison-view.md).
+- Open when choosing among the 9 About Comparison View topics in Premiere Pro, such as Changing the Comparison Frame of items in the Reference List and Comparing a graded clip to the ungraded original. [About Comparison View references](about-comparison-view/reference-index.md).
+- Open when looking up About the Clip Grid in Premiere Pro: The Clip Grid helps you inspect, move through, and manage sequence clips while working in Color mode. [About the Clip Grid](about-the-clip-grid.md).
+- Open when choosing among the 14 About the Clip Grid topics in Premiere Pro, such as Copying and pasting grades, Customizing the Clip Grid and Filter and sort in the Clip Grid. [About the Clip Grid references](about-the-clip-grid/reference-index.md).
+- Open when looking up Applying clip operations in Premiere Pro: Clip-specific operations are useful for focused adjustments, and they fit into editing workflows in Adobe Premiere (beta). [Applying clip operations](applying-clip-operations.md).
+- Open when choosing among the Applying clip operations topics in Premiere Pro: Editing the first Adjust Operation in Edit mode and Why add clip specific operations?. [Applying clip operations references](applying-clip-operations/reference-index.md).
+- Open when looking up Applying operations to the Sequence in Premiere Pro: Across a full timeline, Sequence operations help apply adjustments and maintain a consistent overall look in Adobe Premiere (beta). [Applying operations to the Sequence](applying-operations-to-the-sequence.md).
+- Open when choosing among the 4 Applying operations to the Sequence topics in Premiere Pro, such as How Sequence operations work and Limitations of Sequence operations. [Applying operations to the Sequence references](applying-operations-to-the-sequence/reference-index.md).
+- Open when looking up Available Style Modules in Premiere Pro: Style modules give you flexible controls for building and tailoring looks with advanced color, contrast, and texture adjustments. [Available Style Modules](available-style-modules.md).
+- Open when choosing among the 9 Available Style Modules topics in Premiere Pro, such as Advanced use of Texture and Sharpness, Choose a color to adjust using Hue Swatches and Color & Contrast. [Available Style Modules references](available-style-modules/reference-index.md).
 - Open when looking up Color adjustment in Edit mode in Premiere Pro. [Color adjustment in Edit mode](color-adjustment-in-edit-mode.md).
-- Open when looking up Color Controls panel overview in Premiere Pro. [Color Controls panel overview](color-controls-panel-overview.md).
-- Open when looking up Color Controls panel overview in Premiere Pro. [Color Controls panel overview references](color-controls-panel-overview/reference-index.md).
-- Open when looking up Color mode in Premiere (beta) in Premiere Pro. [Color mode in Premiere (beta)](color-mode-in-premiere-beta.md).
-- Open when looking up Color mode in Premiere (beta) in Premiere Pro. [Color mode in Premiere (beta) references](color-mode-in-premiere-beta/reference-index.md).
+- Open when looking up Color Controls panel overview in Premiere Pro: The Color Controls panel is where Color mode clips receive and manage their color adjustments. [Color Controls panel overview](color-controls-panel-overview.md).
+- Open when choosing among the 13 Color Controls panel overview topics in Premiere Pro, such as Adding operations, Color adjustment controls and Heads-Up Displays (HUDs) and Color Control options. [Color Controls panel overview references](color-controls-panel-overview/reference-index.md).
+- Open when looking up Color mode in Premiere (beta) in Premiere Pro: Color mode in Adobe Premiere (beta) provides a workflow view for color adjustments shaped around accessibility needs and personal editing preferences. [Color mode in Premiere (beta)](color-mode-in-premiere-beta.md).
+- Open when choosing among the 12 Color mode in Premiere (beta) topics in Premiere Pro, such as About Public Beta, Avoid using Lumetri Color and Color mode together and Clip Grid. [Color mode in Premiere (beta) references](color-mode-in-premiere-beta/reference-index.md).
 - Open when looking up Color mode workflow in Premiere Pro. [Color mode workflow](color-mode-workflow.md).
-- Open when looking up Color monitor overview in Premiere Pro. [Color monitor overview](color-monitor-overview.md).
-- Open when looking up Color monitor overview in Premiere Pro. [Color monitor overview references](color-monitor-overview/reference-index.md).
-- Open when looking up Copy and paste for Grade Management in Premiere Pro. [Copy and paste for Grade Management](copy-and-paste-for-grade-management.md).
-- Open when looking up Copy and paste for Grade Management in Premiere Pro. [Copy and paste for Grade Management references](grade-management/reference-index.md).
-- Open when looking up Default Adjust Operation in Premiere Pro. [Default Adjust Operation](default-adjust-operation.md).
-- Open when looking up Default Adjust Operation in Premiere Pro. [Default Adjust Operation references](default-adjust-operation/reference-index.md).
-- Open when looking up Grading Clips Using Adjust in Premiere Pro. [Grading Clips Using Adjust](grading-clips-using-adjust.md).
-- Open when looking up Grading Clips Using Adjust in Premiere Pro. [Grading Clips Using Adjust references](grading-clips-using-adjust/reference-index.md).
-- Open when looking up Grading Clips Using Style in Premiere Pro. [Grading Clips Using Style](grading-clips-using-style.md).
-- Open when looking up Grading Clips Using Style in Premiere Pro. [Grading Clips Using Style references](grading-clips-using-style/reference-index.md).
-- Open when looking up Isolated adjustments using masks in Premiere Pro. [Isolated adjustments using masks](isolated-adjustments-using-masks.md).
-- Open when looking up Isolated adjustments using masks in Premiere Pro. [Isolated adjustments using masks references](isolated-adjustments-using-masks/reference-index.md).
-- Open when looking up Managing multiple color operations in Premiere Pro. [Managing multiple color operations](managing-multiple-color-operations.md).
-- Open when looking up Managing multiple color operations in Premiere Pro. [Managing multiple color operations references](managing-multiple-color-operations/reference-index.md).
+- Open when looking up Color monitor overview in Premiere Pro: Learn how the Color monitor supports color work through compact controls plus features for accurate clip review and navigation. [Color monitor overview](color-monitor-overview.md).
+- Open when choosing among the 7 Color monitor overview topics in Premiere Pro, such as Clip Navigation, Color-specific features and Default Monitor Controls. [Color monitor overview references](color-monitor-overview/reference-index.md).
+- Open when looking up Copy and paste for Grade Management in Premiere Pro: Copy and paste workflows in Color mode let you reuse and manage color adjustments across clips, operations, and groups. [Copy and paste for Grade Management](copy-and-paste-for-grade-management.md).
+- Open when choosing among the 14 Copy and paste for Grade Management topics in Premiere Pro, such as Color Controls are organized into Segments, Zones or Swatches. [Copy and paste for Grade Management references](grade-management/reference-index.md).
+- Open when looking up Default Adjust Operation in Premiere Pro: Learn how the default Adjust operation supports clip correction and refinement with Color Controls in Color mode. [Default Adjust Operation](default-adjust-operation.md).
+- Open when choosing among the 12 Default Adjust Operation topics in Premiere Pro, such as Adjust Saturation, After Global adjustments, use Zones and Before you start: The Heads-Up Displays (HUDs). [Default Adjust Operation references](default-adjust-operation/reference-index.md).
+- Open when looking up Grading Clips Using Adjust in Premiere Pro: Adjust operations in Color mode are used for focused color and tonal correction so clips can be cleaned up and refined. [Grading Clips Using Adjust](grading-clips-using-adjust.md).
+- Open when choosing among the 12 Grading Clips Using Adjust topics in Premiere Pro, such as Advanced use of Texture and Sharpness and Basic use of Texture and Sharpness. [Grading Clips Using Adjust references](grading-clips-using-adjust/reference-index.md).
+- Open when looking up Grading Clips Using Style in Premiere Pro: Style operations in Color mode let you build and apply creative looks from customizable modules. [Grading Clips Using Style](grading-clips-using-style.md).
+- Open when choosing among the 18 Grading Clips Using Style topics in Premiere Pro, such as Adding a Style, Collapsing and expanding Modules and Copy and pasting all Style Modules. [Grading Clips Using Style references](grading-clips-using-style/reference-index.md).
+- Open when looking up Isolated adjustments using masks in Premiere Pro: In Adobe Premiere (beta), isolated adjustments use masks to limit color correction to chosen parts of a clip for more exact grading work. [Isolated adjustments using masks](isolated-adjustments-using-masks.md).
+- Open when choosing among the 10 Isolated adjustments using masks topics in Premiere Pro, such as Copy and paste masks, Creating isolated operations and Deleting masks. [Isolated adjustments using masks references](isolated-adjustments-using-masks/reference-index.md).
+- Open when looking up Managing multiple color operations in Premiere Pro: Using multiple operations in Color mode helps build flexible, organized, layered color adjustments. [Managing multiple color operations](managing-multiple-color-operations.md).
+- Open when choosing among the 10 Managing multiple color operations topics in Premiere Pro, such as Change an operation name, Change operation order and Create another operation. [Managing multiple color operations references](managing-multiple-color-operations/reference-index.md).
 - Open when looking up Open a sequence in Color mode in Premiere Pro. [Open a sequence in Color mode](open-a-sequence-in-color-mode.md).
-- Open when looking up Understanding Heads-Up Displays (HUDs) in Premiere Pro. [Understanding Heads-Up Displays (HUDs)](understanding-heads-up-displays-huds.md).
-- Open when looking up Understanding Heads-Up Displays (HUDs) in Premiere Pro. [Understanding Heads-Up Displays (HUDs) references](understanding-heads-up-displays-huds/reference-index.md).
-- Open when looking up Using Color mode with Color Management in Premiere Pro. [Using Color mode with Color Management](using-color-mode-with-color-management.md).
-- Open when looking up Using Color mode with Color Management in Premiere Pro. [Using Color mode with Color Management references](using-color-mode-with-color-management/reference-index.md).
-- Open when looking up Using Custom Groups in Premiere Pro. [Using Custom Groups](using-custom-groups.md).
-- Open when looking up Using Custom Groups in Premiere Pro. [Using Custom Groups references](using-custom-groups/reference-index.md).
-- Open when looking up Work in Color mode in Premiere Pro. [Work in Color mode](work-in-color-mode.md).
-- Open when looking up Work in Color mode in Premiere Pro. [Work in Color mode references](work-in-color-mode/reference-index.md).
-- Open when looking up Working with the Clip Grid in Premiere Pro. [Working with the Clip Grid](working-with-the-clip-grid.md).
-- Open when looking up Working with the Clip Grid in Premiere Pro. [Working with the Clip Grid references](working-with-the-clip-grid/reference-index.md).
-- Open when looking up Working with Video Scopes in Premiere Pro. [Working with Video Scopes](working-with-video-scopes.md).
-- Open when looking up Working with Video Scopes in Premiere Pro. [Working with Video Scopes references](working-with-video-scopes/reference-index.md).
+- Open when looking up Understanding Heads-Up Displays (HUDs) in Premiere Pro: Learn how Heads Up Displays (HUDs) supply real-time visual feedback for Color mode adjustments in Adobe Premiere (beta). [Understanding Heads-Up Displays (HUDs)](understanding-heads-up-displays-huds.md).
+- Open when choosing among the 7 Understanding Heads-Up Displays (HUDs) topics in Premiere Pro, such as Customizing the HUDs, How to read HUDs and Individual customization. [Understanding Heads-Up Displays (HUDs) references](understanding-heads-up-displays-huds/reference-index.md).
+- Open when looking up Using Color mode with Color Management in Premiere Pro: See how Color mode and Color Management work together in Adobe Premiere (beta) to make color workflows simpler and help produce consistent, high-quality results. [Using Color mode with Color Management](using-color-mode-with-color-management.md).
+- Open when choosing among the Using Color mode with Color Management topics in Premiere Pro: Choosing and maintaining a color setup and How Color mode works with Color Management. [Using Color mode with Color Management references](using-color-mode-with-color-management/reference-index.md).
+- Open when looking up Using Custom Groups in Premiere Pro: Custom Groups in Adobe Premiere (beta) are for applying shared adjustments to multiple clips so related shots can be graded faster and more consistently. [Using Custom Groups](using-custom-groups.md).
+- Open when choosing among the 15 Using Custom Groups topics in Premiere Pro, such as Add an additional clip to a group by copying entire grade. [Using Custom Groups references](using-custom-groups/reference-index.md).
+- Open when looking up Work in Color mode in Premiere Pro: Start Color mode in Adobe Premiere (beta) and learn the basic sequence-color workflow. [Work in Color mode](work-in-color-mode.md).
+- Open when choosing among the 4 Work in Color mode topics in Premiere Pro, such as Basic workflow, Choosing and managing mode workspaces and Color mode workspace. [Work in Color mode references](work-in-color-mode/reference-index.md).
+- Open when looking up Working with the Clip Grid in Premiere Pro: Learn how Clip Grid supports navigation, organization, and clip management in a sequence while you work in Color mode in Adobe Premiere (beta). [Working with the Clip Grid](working-with-the-clip-grid.md).
+- Open when choosing among the 19 Working with the Clip Grid topics in Premiere Pro, such as Clip Grid layout, Clip Grid options and Clip Grid overview. [Working with the Clip Grid references](working-with-the-clip-grid/reference-index.md).
+- Open when looking up Working with Video Scopes in Premiere Pro: Learn how the Video Scopes panel can be used to inspect color, luminance, and signal levels for precise color correction and quality control. [Working with Video Scopes](working-with-video-scopes.md).
+- Open when choosing among the 6 Working with Video Scopes topics in Premiere Pro, such as Add Scopes, Layout options and Using the Video Scopes panel. [Working with Video Scopes references](working-with-video-scopes/reference-index.md).

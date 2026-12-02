@@ -76,6 +76,5 @@
   {"topic": "Flash.version", "file": "community-types/animate/flash/version.md", "summary": "Open when looking up Flash.version in Shared Adobe platform.", "keywords": ["Flash.version"]},
   {"topic": "Flash.xmlPanel", "file": "community-types/animate/flash/xml-panel.md", "summary": "Open when looking up Flash.xmlPanel in Shared Adobe platform.", "keywords": ["Flash.xmlPanel"]},
   {"topic": "Flash.xmlPanelFromString", "file": "community-types/animate/flash/xml-panel-from-string.md", "summary": "Open when looking up Flash.xmlPanelFromString in Shared Adobe platform.", "keywords": ["Flash.xmlPanelFromString"]},
-  {"topic": "Flash.xmlui", "file": "community-types/animate/flash/xmlui.md", "summary": "Open when looking up Flash.xmlui in Shared Adobe platform.", "keywords": ["Flash.xmlui"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Flash.xmlui", "file": "community-types/animate/flash/xmlui.md", "summary": "Open when looking up Flash.xmlui in Shared Adobe platform.", "keywords": ["Flash.xmlui"]}
 ]}

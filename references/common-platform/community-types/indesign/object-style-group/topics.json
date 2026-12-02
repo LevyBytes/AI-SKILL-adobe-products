@@ -8,6 +8,5 @@
   {"topic": "ObjectStyleGroup.allObjectStyles", "file": "community-types/indesign/object-style-group/all-object-styles.md", "summary": "Open when looking up ObjectStyleGroup.allObjectStyles in Shared Adobe platform.", "keywords": ["ObjectStyleGroup.allObjectStyles"]},
   {"topic": "ObjectStyleGroup.objectStyleGroups", "file": "community-types/indesign/object-style-group/object-style-groups.md", "summary": "Open when looking up ObjectStyleGroup.objectStyleGroups in Shared Adobe platform.", "keywords": ["ObjectStyleGroup.objectStyleGroups"]},
   {"topic": "ObjectStyleGroup.objectStyles", "file": "community-types/indesign/object-style-group/object-styles.md", "summary": "Open when looking up ObjectStyleGroup.objectStyles in Shared Adobe platform.", "keywords": ["ObjectStyleGroup.objectStyles"]},
-  {"topic": "ObjectStyleGroup.properties", "file": "community-types/indesign/object-style-group/properties.md", "summary": "Open when looking up ObjectStyleGroup.properties in Shared Adobe platform.", "keywords": ["ObjectStyleGroup.properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ObjectStyleGroup.properties", "file": "community-types/indesign/object-style-group/properties.md", "summary": "Open when looking up ObjectStyleGroup.properties in Shared Adobe platform.", "keywords": ["ObjectStyleGroup.properties"]}
 ]}

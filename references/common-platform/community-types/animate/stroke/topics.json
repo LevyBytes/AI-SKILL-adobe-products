@@ -24,6 +24,5 @@
   {"topic": "Stroke.thickness", "file": "community-types/animate/stroke/thickness.md", "summary": "Open when looking up Stroke.thickness in Shared Adobe platform.", "keywords": ["Stroke.thickness"]},
   {"topic": "Stroke.variation", "file": "community-types/animate/stroke/variation.md", "summary": "Open when looking up Stroke.variation in Shared Adobe platform.", "keywords": ["Stroke.variation"]},
   {"topic": "Stroke.waveHeight", "file": "community-types/animate/stroke/wave-height.md", "summary": "Open when looking up Stroke.waveHeight in Shared Adobe platform.", "keywords": ["Stroke.waveHeight"]},
-  {"topic": "Stroke.waveLength", "file": "community-types/animate/stroke/wave-length.md", "summary": "Open when looking up Stroke.waveLength in Shared Adobe platform.", "keywords": ["Stroke.waveLength"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Stroke.waveLength", "file": "community-types/animate/stroke/wave-length.md", "summary": "Open when looking up Stroke.waveLength in Shared Adobe platform.", "keywords": ["Stroke.waveLength"]}
 ]}

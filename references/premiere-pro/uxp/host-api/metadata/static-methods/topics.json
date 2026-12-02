@@ -6,6 +6,5 @@
   {"topic": "getProjectMetadata", "file": "uxp/host-api/metadata/static-methods/get-project-metadata.md", "summary": "Open when looking up getProjectMetadata in Premiere Pro.", "keywords": ["getProjectMetadata"]},
   {"topic": "getProjectPanelMetadata", "file": "uxp/host-api/metadata/static-methods/get-project-panel-metadata.md", "summary": "Open when looking up getProjectPanelMetadata in Premiere Pro.", "keywords": ["getProjectPanelMetadata"]},
   {"topic": "getXMPMetadata", "file": "uxp/host-api/metadata/static-methods/get-xmp-metadata.md", "summary": "Open when looking up getXMPMetadata in Premiere Pro.", "keywords": ["getXMPMetadata"]},
-  {"topic": "setProjectPanelMetadata", "file": "uxp/host-api/metadata/static-methods/set-project-panel-metadata.md", "summary": "Open when looking up setProjectPanelMetadata in Premiere Pro.", "keywords": ["setProjectPanelMetadata"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setProjectPanelMetadata", "file": "uxp/host-api/metadata/static-methods/set-project-panel-metadata.md", "summary": "Open when looking up setProjectPanelMetadata in Premiere Pro.", "keywords": ["setProjectPanelMetadata"]}
 ]}

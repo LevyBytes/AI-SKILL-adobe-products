@@ -5,6 +5,5 @@
   {"topic": "Printer marks, bleed and slug", "file": "document-model/printer-preset/context-print-marks-bleed.md", "summary": "Open when checking printer marks, bleed and slug in InDesign - PrinterPreset.", "keywords": ["Printer marks, bleed and slug"]},
   {"topic": "Output color, screening and overprint", "file": "document-model/printer-preset/context-print-color.md", "summary": "Open when checking output color, screening and overprint in InDesign - PrinterPreset.", "keywords": ["Output color, screening and overprint"]},
   {"topic": "Print rendering, fonts and image data", "file": "document-model/printer-preset/context-print-rendering.md", "summary": "Open when checking print rendering, fonts and image data in InDesign - PrinterPreset.", "keywords": ["Print rendering, fonts and image data"]},
-  {"topic": "Events and listeners", "file": "document-model/printer-preset/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - PrinterPreset.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/printer-preset/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - PrinterPreset.", "keywords": ["Events and listeners"]}
 ]}

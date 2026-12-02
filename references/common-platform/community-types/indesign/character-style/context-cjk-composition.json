@@ -11,6 +11,5 @@
   {"topic": "CharacterStyle.tatechuyokoXOffset", "file": "community-types/indesign/character-style/tatechuyoko-x-offset.md", "summary": "Open when looking up CharacterStyle.tatechuyokoXOffset in Shared Adobe platform.", "keywords": ["CharacterStyle.tatechuyokoXOffset"]},
   {"topic": "CharacterStyle.tatechuyokoYOffset", "file": "community-types/indesign/character-style/tatechuyoko-y-offset.md", "summary": "Open when looking up CharacterStyle.tatechuyokoYOffset in Shared Adobe platform.", "keywords": ["CharacterStyle.tatechuyokoYOffset"]},
   {"topic": "CharacterStyle.trailingAki", "file": "community-types/indesign/character-style/trailing-aki.md", "summary": "Open when looking up CharacterStyle.trailingAki in Shared Adobe platform.", "keywords": ["CharacterStyle.trailingAki"]},
-  {"topic": "CharacterStyle.tsume", "file": "community-types/indesign/character-style/tsume.md", "summary": "Open when looking up CharacterStyle.tsume in Shared Adobe platform.", "keywords": ["CharacterStyle.tsume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.tsume", "file": "community-types/indesign/character-style/tsume.md", "summary": "Open when looking up CharacterStyle.tsume in Shared Adobe platform.", "keywords": ["CharacterStyle.tsume"]}
 ]}

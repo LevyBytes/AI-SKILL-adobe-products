@@ -7,6 +7,5 @@
   {"topic": "CharStyleMapping.mappingRuleType", "file": "community-types/indesign/char-style-mapping/mapping-rule-type.md", "summary": "Open when looking up CharStyleMapping.mappingRuleType in Shared Adobe platform.", "keywords": ["CharStyleMapping.mappingRuleType"]},
   {"topic": "CharStyleMapping.properties", "file": "community-types/indesign/char-style-mapping/properties.md", "summary": "Open when looking up CharStyleMapping.properties in Shared Adobe platform.", "keywords": ["CharStyleMapping.properties"]},
   {"topic": "CharStyleMapping.remove", "file": "community-types/indesign/char-style-mapping/remove.md", "summary": "Open when looking up CharStyleMapping.remove in Shared Adobe platform.", "keywords": ["CharStyleMapping.remove"]},
-  {"topic": "CharStyleMapping.sourceStyleName", "file": "community-types/indesign/char-style-mapping/source-style-name.md", "summary": "Open when looking up CharStyleMapping.sourceStyleName in Shared Adobe platform.", "keywords": ["CharStyleMapping.sourceStyleName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharStyleMapping.sourceStyleName", "file": "community-types/indesign/char-style-mapping/source-style-name.md", "summary": "Open when looking up CharStyleMapping.sourceStyleName in Shared Adobe platform.", "keywords": ["CharStyleMapping.sourceStyleName"]}
 ]}

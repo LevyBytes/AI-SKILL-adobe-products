@@ -17,6 +17,5 @@
   {"topic": "TextDefault.numberingFormat", "file": "community-types/indesign/text-default/numbering-format.md", "summary": "Open when looking up TextDefault.numberingFormat in Shared Adobe platform.", "keywords": ["TextDefault.numberingFormat"]},
   {"topic": "TextDefault.numberingLevel", "file": "community-types/indesign/text-default/numbering-level.md", "summary": "Open when looking up TextDefault.numberingLevel in Shared Adobe platform.", "keywords": ["TextDefault.numberingLevel"]},
   {"topic": "TextDefault.numberingRestartPolicies", "file": "community-types/indesign/text-default/numbering-restart-policies.md", "summary": "Open when looking up TextDefault.numberingRestartPolicies in Shared Adobe platform.", "keywords": ["TextDefault.numberingRestartPolicies"]},
-  {"topic": "TextDefault.numberingStartAt", "file": "community-types/indesign/text-default/numbering-start-at.md", "summary": "Open when looking up TextDefault.numberingStartAt in Shared Adobe platform.", "keywords": ["TextDefault.numberingStartAt"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.numberingStartAt", "file": "community-types/indesign/text-default/numbering-start-at.md", "summary": "Open when looking up TextDefault.numberingStartAt in Shared Adobe platform.", "keywords": ["TextDefault.numberingStartAt"]}
 ]}

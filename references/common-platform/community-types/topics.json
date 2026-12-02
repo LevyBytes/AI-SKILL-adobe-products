@@ -7,6 +7,5 @@
   {"topic": "Mediaencoder references", "file": "community-types/mediaencoder/reference-index.md", "summary": "Open when looking up Mediaencoder in Shared Adobe platform.", "keywords": ["Mediaencoder references"]},
   {"topic": "Photoshop references", "file": "community-types/photoshop/reference-index.md", "summary": "Open when looking up Photoshop in Shared Adobe platform.", "keywords": ["Photoshop references"]},
   {"topic": "Premiere references", "file": "community-types/premiere/reference-index.md", "summary": "Open when looking up Premiere in Shared Adobe platform.", "keywords": ["Premiere references"]},
-  {"topic": "Shared references", "file": "community-types/shared/reference-index.md", "summary": "Open when looking up Shared in Shared Adobe platform.", "keywords": ["Shared references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Shared references", "file": "community-types/shared/reference-index.md", "summary": "Open when looking up Shared in Shared Adobe platform.", "keywords": ["Shared references"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "Input examples", "file": "cloud-services/custom-script-guide/input-examples.md", "summary": "Open when looking up Input examples in Illustrator.", "keywords": ["Input examples"]},
   {"topic": "Logging", "file": "cloud-services/custom-script-guide/logging.md", "summary": "Open when looking up Logging in Illustrator.", "keywords": ["Logging"]},
   {"topic": "Providing output from a custom script", "file": "cloud-services/custom-script-guide/providing-output-from-a-custom-script.md", "summary": "Open when looking up Providing output from a custom script in Illustrator.", "keywords": ["Providing output from a custom script"]},
-  {"topic": "Required input in a custom script", "file": "cloud-services/custom-script-guide/required-input-in-a-custom-script.md", "summary": "Open when looking up Required input in a custom script in Illustrator.", "keywords": ["Required input in a custom script"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Required input in a custom script", "file": "cloud-services/custom-script-guide/required-input-in-a-custom-script.md", "summary": "Open when looking up Required input in a custom script in Illustrator.", "keywords": ["Required input in a custom script"]}
 ]}

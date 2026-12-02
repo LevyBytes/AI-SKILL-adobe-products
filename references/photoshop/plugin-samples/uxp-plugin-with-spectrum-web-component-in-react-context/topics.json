@@ -9,6 +9,5 @@
   {"topic": "manifest.json", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component-in-react-context/manifest-json.md", "summary": "Open when looking up manifest.json in Photoshop.", "keywords": ["manifest.json"]},
   {"topic": "package.json", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component-in-react-context/package-json.md", "summary": "Open when looking up package.json in Photoshop.", "keywords": ["package.json"]},
   {"topic": "src/index.js", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component-in-react-context/src-index-js.md", "summary": "Open when looking up src/index.js in Photoshop.", "keywords": ["src/index.js"]},
-  {"topic": "webpack.config.js", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component-in-react-context/webpack-config-js.md", "summary": "Open when looking up webpack.config.js in Photoshop.", "keywords": ["webpack.config.js"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "webpack.config.js", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component-in-react-context/webpack-config-js.md", "summary": "Open when looking up webpack.config.js in Photoshop.", "keywords": ["webpack.config.js"]}
 ]}

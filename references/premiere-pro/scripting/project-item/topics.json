@@ -54,6 +54,5 @@
   {"topic": "ProjectItem.teamProjectsAssetId", "file": "scripting/project-item/team-projects-asset-id.md", "summary": "Open when looking up ProjectItem.teamProjectsAssetId in Premiere Pro.", "keywords": ["ProjectItem.teamProjectsAssetId"]},
   {"topic": "ProjectItem.treePath", "file": "scripting/project-item/tree-path.md", "summary": "Open when looking up ProjectItem.treePath in Premiere Pro.", "keywords": ["ProjectItem.treePath"]},
   {"topic": "ProjectItem.type", "file": "scripting/project-item/type.md", "summary": "Open when looking up ProjectItem.type in Premiere Pro.", "keywords": ["ProjectItem.type"]},
-  {"topic": "ProjectItem.videoComponents()", "file": "scripting/project-item/video-components.md", "summary": "Open when looking up ProjectItem.videoComponents() in Premiere Pro.", "keywords": ["ProjectItem.videoComponents()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ProjectItem.videoComponents()", "file": "scripting/project-item/video-components.md", "summary": "Open when looking up ProjectItem.videoComponents() in Premiere Pro.", "keywords": ["ProjectItem.videoComponents()"]}
 ]}

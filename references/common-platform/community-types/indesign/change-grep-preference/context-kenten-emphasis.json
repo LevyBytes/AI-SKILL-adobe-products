@@ -16,6 +16,5 @@
   {"topic": "ChangeGrepPreference.kentenTint", "file": "community-types/indesign/change-grep-preference/kenten-tint.md", "summary": "Open when looking up ChangeGrepPreference.kentenTint in Shared Adobe platform.", "keywords": ["ChangeGrepPreference.kentenTint"]},
   {"topic": "ChangeGrepPreference.kentenWeight", "file": "community-types/indesign/change-grep-preference/kenten-weight.md", "summary": "Open when looking up ChangeGrepPreference.kentenWeight in Shared Adobe platform.", "keywords": ["ChangeGrepPreference.kentenWeight"]},
   {"topic": "ChangeGrepPreference.kentenXScale", "file": "community-types/indesign/change-grep-preference/kenten-x-scale.md", "summary": "Open when looking up ChangeGrepPreference.kentenXScale in Shared Adobe platform.", "keywords": ["ChangeGrepPreference.kentenXScale"]},
-  {"topic": "ChangeGrepPreference.kentenYScale", "file": "community-types/indesign/change-grep-preference/kenten-y-scale.md", "summary": "Open when looking up ChangeGrepPreference.kentenYScale in Shared Adobe platform.", "keywords": ["ChangeGrepPreference.kentenYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ChangeGrepPreference.kentenYScale", "file": "community-types/indesign/change-grep-preference/kenten-y-scale.md", "summary": "Open when looking up ChangeGrepPreference.kentenYScale in Shared Adobe platform.", "keywords": ["ChangeGrepPreference.kentenYScale"]}
 ]}

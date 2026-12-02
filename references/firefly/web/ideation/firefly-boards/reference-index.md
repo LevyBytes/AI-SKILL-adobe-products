@@ -1,32 +1,32 @@
 # Firefly - Firefly boards
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About Firefly Boards in Firefly. [About Firefly Boards](about-firefly-boards.md).
-- Open when looking up About Firefly Boards in Firefly. [About Firefly Boards references](about-firefly-boards/reference-index.md).
+- Open when looking up About Firefly Boards in Firefly: Use Firefly Boards for early idea exploration, moodboards, storyboards, and pitch materials. [About Firefly Boards](about-firefly-boards.md).
+- Open when choosing among the About Firefly Boards topics in Firefly: What can I do with Firefly Boards?. [About Firefly Boards references](about-firefly-boards/reference-index.md).
 - Open when looking up Add and edit shapes in Firefly. [Add and edit shapes](add-and-edit-shapes.md).
 - Open when looking up Add and edit texts in Firefly. [Add and edit texts](add-and-edit-texts.md).
 - Open when looking up Add artboards to the canvas in Firefly. [Add artboards to the canvas](add-artboards-to-the-canvas.md).
 - Open when looking up Add images in Firefly. [Add images](add-images.md).
 - Open when looking up Add videos in Firefly. [Add videos](add-videos.md).
-- Open when looking up Collect, arrange, and align elements in canvas in Firefly. [Collect, arrange, and align elements in canvas](collect-arrange-and-align-elements-in-canvas.md).
-- Open when looking up Collect, arrange, and align elements in canvas in Firefly. [Collect, arrange, and align elements in canvas references](collect-arrange-and-align-elements-in-canvas/reference-index.md).
+- Open when looking up Collect, arrange, and align elements in canvas in Firefly: Collect, arrange, and align visual elements on the canvas with layouts, layers, and spacing controls. [Collect, arrange, and align elements in canvas](collect-arrange-and-align-elements-in-canvas.md).
+- Open when choosing among the 5 Collect, arrange, and align elements in canvas topics in Firefly, such as Align images, videos, and shapes, Arrange images, videos, and shapes and Collect visual elements in the canvas. [Collect, arrange, and align elements in canvas references](collect-arrange-and-align-elements-in-canvas/reference-index.md).
 - Open when looking up Convert 2D images into 3D assets in Firefly. [Convert 2D images into 3D assets](convert-2-d-images-into-3-d-assets.md).
-- Open when looking up Create boards in Firefly. [Create boards](create-boards.md).
-- Open when looking up Create boards in Firefly. [Create boards references](create-boards/reference-index.md).
-- Open when looking up Generate image variations in Firefly. [Generate image variations](generate-image-variations.md).
-- Open when looking up Generate image variations in Firefly. [Generate image variations references](generate-image-variations/reference-index.md).
+- Open when looking up Create boards in Firefly: Build a Firefly Boards board by collecting visual material and placing it on the board. [Create boards](create-boards.md).
+- Open when choosing among the 6 Create boards topics in Firefly, such as Add images to the canvas, Add shapes to the canvas and Add text to the canvas. [Create boards references](create-boards/reference-index.md).
+- Open when looking up Generate image variations in Firefly: Use an image already on the canvas to produce new images that keep a related style or composition with slight variations. [Generate image variations](generate-image-variations.md).
+- Open when choosing among the Generate image variations topics in Firefly: Before you begin. [Generate image variations references](generate-image-variations/reference-index.md).
 - Open when looking up Generative Text Edit in Firefly. [Generative Text Edit](generative-text-edit.md).
-- Open when looking up Partner models to generate images in Firefly. [Partner models to generate images](partner-models-to-generate-images.md).
-- Open when looking up Partner models to generate images in Firefly. [Partner models to generate images references](partner-models-to-generate-images/reference-index.md).
-- Open when looking up Partner models to generate videos in Firefly. [Partner models to generate videos](partner-models-to-generate-videos.md).
-- Open when looking up Partner models to generate videos in Firefly. [Partner models to generate videos references](partner-models-to-generate-videos/reference-index.md).
-- Open when looking up Quick Guides overview in Firefly. [Quick Guides overview](quick-guides-overview.md).
-- Open when looking up Quick Guides overview in Firefly. [Quick Guides overview references](quick-guides-overview/reference-index.md).
-- Open when looking up Remix images in Firefly. [Remix images](remix-images.md).
-- Open when looking up Remix images in Firefly. [Remix images references](remix-images/reference-index.md).
+- Open when looking up Partner models to generate images in Firefly: Generate image variations in Firefly Boards with Adobe models and partner models. [Partner models to generate images](partner-models-to-generate-images.md).
+- Open when choosing among the 8 Partner models to generate images topics in Firefly, such as Generate images using FLUX Kontext MAX and FLUX Kontext Pro and Generate images using FLUX.2. [Partner models to generate images references](partner-models-to-generate-images/reference-index.md).
+- Open when looking up Partner models to generate videos in Firefly: Use partner models in Firefly Boards to create videos. [Partner models to generate videos](partner-models-to-generate-videos.md).
+- Open when choosing among the 7 Partner models to generate videos topics in Firefly, such as Generate a video using Marey and Generate a video using Ray2, Ray3, and Ray3.14. [Partner models to generate videos references](partner-models-to-generate-videos/reference-index.md).
+- Open when looking up Quick Guides overview in Firefly: Quick Guides in Firefly Boards show how ready-made workflows can take a creative idea through to a finished output. [Quick Guides overview](quick-guides-overview.md).
+- Open when choosing among the Quick Guides overview topics in Firefly: How guided workflows help you. [Quick Guides overview references](quick-guides-overview/reference-index.md).
+- Open when looking up Remix images in Firefly: Remix material from several images directly on the canvas to produce original visuals. [Remix images](remix-images.md).
+- Open when choosing among the Remix images topics in Firefly: Before you begin. [Remix images references](remix-images/reference-index.md).
 - Open when looking up Upscale images with Topaz Bloom in Firefly. [Upscale images with Topaz Bloom](upscale-images-with-topaz-bloom.md).
 - Open when looking up Upscale videos with Topaz Astra in Firefly. [Upscale videos with Topaz Astra](upscale-videos-with-topaz-astra.md).
-- Open when looking up Use Boards Presets for complex workflows in Firefly. [Use Boards Presets for complex workflows](use-boards-presets-for-complex-workflows.md).
-- Open when looking up Use Boards Presets for complex workflows in Firefly. [Use Boards Presets for complex workflows references](use-boards-presets-for-complex-workflows/reference-index.md).
-- Open when looking up Use Quick Guides in Firefly. [Use Quick Guides](use-quick-guides.md).
-- Open when looking up Use Quick Guides in Firefly. [Use Quick Guides references](use-quick-guides/reference-index.md).
+- Open when looking up Use Boards Presets for complex workflows in Firefly: Review the available Boards presets for transforming images and generating new visuals that fit your creative direction. [Use Boards Presets for complex workflows](use-boards-presets-for-complex-workflows.md).
+- Open when choosing among the 28 Use Boards Presets for complex workflows topics in Firefly, such as 3D Illustration by Firefly Image 4, Add to scene by Gemini 2.5 Flash Image and Candid by Gemini 2.5 Flash Image. [Use Boards Presets for complex workflows references](use-boards-presets-for-complex-workflows/reference-index.md).
+- Open when looking up Use Quick Guides in Firefly: Use guided workflows in Boards to make the creative process simpler and generate custom iterations. [Use Quick Guides](use-quick-guides.md).
+- Open when choosing among the Use Quick Guides topics in Firefly: Learn and generate simultaneously. [Use Quick Guides references](use-quick-guides/reference-index.md).

@@ -8,6 +8,5 @@
   {"topic": "TabStop.leader", "file": "community-types/indesign/tab-stop/leader.md", "summary": "Open when looking up TabStop.leader in Shared Adobe platform.", "keywords": ["TabStop.leader"]},
   {"topic": "TabStop.position", "file": "community-types/indesign/tab-stop/position.md", "summary": "Open when looking up TabStop.position in Shared Adobe platform.", "keywords": ["TabStop.position"]},
   {"topic": "TabStop.properties", "file": "community-types/indesign/tab-stop/properties.md", "summary": "Open when looking up TabStop.properties in Shared Adobe platform.", "keywords": ["TabStop.properties"]},
-  {"topic": "TabStop.remove", "file": "community-types/indesign/tab-stop/remove.md", "summary": "Open when looking up TabStop.remove in Shared Adobe platform.", "keywords": ["TabStop.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TabStop.remove", "file": "community-types/indesign/tab-stop/remove.md", "summary": "Open when looking up TabStop.remove in Shared Adobe platform.", "keywords": ["TabStop.remove"]}
 ]}

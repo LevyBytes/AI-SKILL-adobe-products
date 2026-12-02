@@ -11,6 +11,5 @@
   {"topic": "Samples", "file": "plugin-samples/premiere-pro-uxp-samples/samples.md", "summary": "Open when looking up Samples in Premiere Pro.", "keywords": ["Samples"]},
   {"topic": "TypeScript support", "file": "plugin-samples/premiere-pro-uxp-samples/type-script-support.md", "summary": "Open when looking up TypeScript support in Premiere Pro.", "keywords": ["TypeScript support"]},
   {"topic": "Version compatibility", "file": "plugin-samples/premiere-pro-uxp-samples/version-compatibility.md", "summary": "Open when looking up Version compatibility in Premiere Pro.", "keywords": ["Version compatibility"]},
-  {"topic": "Which sample should I start with?", "file": "plugin-samples/premiere-pro-uxp-samples/which-sample-should-i-start-with.md", "summary": "Open when looking up Which sample should I start with? in Premiere Pro.", "keywords": ["Which sample should I start with?"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Which sample should I start with?", "file": "plugin-samples/premiere-pro-uxp-samples/which-sample-should-i-start-with.md", "summary": "Open when looking up Which sample should I start with? in Premiere Pro.", "keywords": ["Which sample should I start with?"]}
 ]}

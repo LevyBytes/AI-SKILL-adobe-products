@@ -6,6 +6,5 @@
   {"topic": "MarkerCollection.getLastMarker()", "file": "scripting/marker-collection/get-last-marker.md", "summary": "Open when looking up MarkerCollection.getLastMarker() in Premiere Pro.", "keywords": ["MarkerCollection.getLastMarker()"]},
   {"topic": "MarkerCollection.getNextMarker()", "file": "scripting/marker-collection/get-next-marker.md", "summary": "Open when looking up MarkerCollection.getNextMarker() in Premiere Pro.", "keywords": ["MarkerCollection.getNextMarker()"]},
   {"topic": "MarkerCollection.getPrevMarker()", "file": "scripting/marker-collection/get-prev-marker.md", "summary": "Open when looking up MarkerCollection.getPrevMarker() in Premiere Pro.", "keywords": ["MarkerCollection.getPrevMarker()"]},
-  {"topic": "MarkerCollection.numMarkers", "file": "scripting/marker-collection/num-markers.md", "summary": "Open when looking up MarkerCollection.numMarkers in Premiere Pro.", "keywords": ["MarkerCollection.numMarkers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MarkerCollection.numMarkers", "file": "scripting/marker-collection/num-markers.md", "summary": "Open when looking up MarkerCollection.numMarkers in Premiere Pro.", "keywords": ["MarkerCollection.numMarkers"]}
 ]}

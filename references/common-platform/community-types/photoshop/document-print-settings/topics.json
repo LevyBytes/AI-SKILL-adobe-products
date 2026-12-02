@@ -27,6 +27,5 @@
   {"topic": "DocumentPrintSettings.renderIntent", "file": "community-types/photoshop/document-print-settings/render-intent.md", "summary": "Open when looking up DocumentPrintSettings.renderIntent in Shared Adobe platform.", "keywords": ["DocumentPrintSettings.renderIntent"]},
   {"topic": "DocumentPrintSettings.scale", "file": "community-types/photoshop/document-print-settings/scale.md", "summary": "Open when looking up DocumentPrintSettings.scale in Shared Adobe platform.", "keywords": ["DocumentPrintSettings.scale"]},
   {"topic": "DocumentPrintSettings.setPagePosition", "file": "community-types/photoshop/document-print-settings/set-page-position.md", "summary": "Open when looking up DocumentPrintSettings.setPagePosition in Shared Adobe platform.", "keywords": ["DocumentPrintSettings.setPagePosition"]},
-  {"topic": "DocumentPrintSettings.vectorData", "file": "community-types/photoshop/document-print-settings/vector-data.md", "summary": "Open when looking up DocumentPrintSettings.vectorData in Shared Adobe platform.", "keywords": ["DocumentPrintSettings.vectorData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DocumentPrintSettings.vectorData", "file": "community-types/photoshop/document-print-settings/vector-data.md", "summary": "Open when looking up DocumentPrintSettings.vectorData in Shared Adobe platform.", "keywords": ["DocumentPrintSettings.vectorData"]}
 ]}

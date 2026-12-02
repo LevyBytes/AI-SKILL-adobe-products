@@ -7,6 +7,5 @@
   {"topic": "inverse", "file": "document-model/change-object-preference/inverse.md", "summary": "Open when looking up inverse in InDesign.", "keywords": ["inverse"]},
   {"topic": "leftCrop", "file": "document-model/change-object-preference/left-crop.md", "summary": "Open when looking up leftCrop in InDesign.", "keywords": ["leftCrop"]},
   {"topic": "rightCrop", "file": "document-model/change-object-preference/right-crop.md", "summary": "Open when looking up rightCrop in InDesign.", "keywords": ["rightCrop"]},
-  {"topic": "topCrop", "file": "document-model/change-object-preference/top-crop.md", "summary": "Open when looking up topCrop in InDesign.", "keywords": ["topCrop"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "topCrop", "file": "document-model/change-object-preference/top-crop.md", "summary": "Open when looking up topCrop in InDesign.", "keywords": ["topCrop"]}
 ]}

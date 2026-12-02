@@ -13,6 +13,5 @@
   {"topic": "UI Libraries", "file": "uxp/code-samples/ui-libraries.md", "summary": "Open when looking up UI Libraries in Photoshop.", "keywords": ["UI Libraries"]},
   {"topic": "UXP Core APIs", "file": "uxp/code-samples/uxp-core-apis.md", "summary": "Open when looking up UXP Core APIs in Photoshop.", "keywords": ["UXP Core APIs"]},
   {"topic": "Vue", "file": "uxp/code-samples/vue.md", "summary": "Open when looking up Vue in Photoshop.", "keywords": ["Vue"]},
-  {"topic": "Web Requests", "file": "uxp/code-samples/web-requests.md", "summary": "Open when looking up Web Requests in Photoshop.", "keywords": ["Web Requests"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Web Requests", "file": "uxp/code-samples/web-requests.md", "summary": "Open when looking up Web Requests in Photoshop.", "keywords": ["Web Requests"]}
 ]}

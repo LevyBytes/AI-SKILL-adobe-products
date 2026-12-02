@@ -21,6 +21,5 @@
   {"topic": "Note.textStyleRanges", "file": "community-types/indesign/note/text-style-ranges.md", "summary": "Open when looking up Note.textStyleRanges in Shared Adobe platform.", "keywords": ["Note.textStyleRanges"]},
   {"topic": "Note.textVariableInstances", "file": "community-types/indesign/note/text-variable-instances.md", "summary": "Open when looking up Note.textVariableInstances in Shared Adobe platform.", "keywords": ["Note.textVariableInstances"]},
   {"topic": "Note.userName", "file": "community-types/indesign/note/user-name.md", "summary": "Open when looking up Note.userName in Shared Adobe platform.", "keywords": ["Note.userName"]},
-  {"topic": "Note.words", "file": "community-types/indesign/note/words.md", "summary": "Open when looking up Note.words in Shared Adobe platform.", "keywords": ["Note.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Note.words", "file": "community-types/indesign/note/words.md", "summary": "Open when looking up Note.words in Shared Adobe platform.", "keywords": ["Note.words"]}
 ]}

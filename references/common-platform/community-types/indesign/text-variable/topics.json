@@ -9,6 +9,5 @@
   {"topic": "TextVariable.properties", "file": "community-types/indesign/text-variable/properties.md", "summary": "Open when looking up TextVariable.properties in Shared Adobe platform.", "keywords": ["TextVariable.properties"]},
   {"topic": "TextVariable.remove", "file": "community-types/indesign/text-variable/remove.md", "summary": "Open when looking up TextVariable.remove in Shared Adobe platform.", "keywords": ["TextVariable.remove"]},
   {"topic": "TextVariable.variableOptions", "file": "community-types/indesign/text-variable/variable-options.md", "summary": "Open when looking up TextVariable.variableOptions in Shared Adobe platform.", "keywords": ["TextVariable.variableOptions"]},
-  {"topic": "TextVariable.variableType", "file": "community-types/indesign/text-variable/variable-type.md", "summary": "Open when looking up TextVariable.variableType in Shared Adobe platform.", "keywords": ["TextVariable.variableType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextVariable.variableType", "file": "community-types/indesign/text-variable/variable-type.md", "summary": "Open when looking up TextVariable.variableType in Shared Adobe platform.", "keywords": ["TextVariable.variableType"]}
 ]}

@@ -11,6 +11,5 @@
   {"topic": "Render at Maximum Depth", "file": "desktop/basic-video-settings/render-at-maximum-depth.md", "summary": "Open when looking up Render at Maximum Depth in Premiere Pro.", "keywords": ["Render at Maximum Depth"]},
   {"topic": "Time Interpolation", "file": "desktop/basic-video-settings/time-interpolation.md", "summary": "Open when looking up Time Interpolation in Premiere Pro.", "keywords": ["Time Interpolation"]},
   {"topic": "Transparency", "file": "desktop/basic-video-settings/transparency.md", "summary": "Open when looking up Transparency in Premiere Pro.", "keywords": ["Transparency"]},
-  {"topic": "Use Maximum Render Quality", "file": "desktop/basic-video-settings/use-maximum-render-quality.md", "summary": "Open when looking up Use Maximum Render Quality in Premiere Pro.", "keywords": ["Use Maximum Render Quality"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Use Maximum Render Quality", "file": "desktop/basic-video-settings/use-maximum-render-quality.md", "summary": "Open when looking up Use Maximum Render Quality in Premiere Pro.", "keywords": ["Use Maximum Render Quality"]}
 ]}

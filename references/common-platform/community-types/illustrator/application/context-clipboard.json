@@ -6,6 +6,5 @@
   {"topic": "Application.selection", "file": "community-types/illustrator/application/selection.md", "summary": "Open when looking up Application.selection in Shared Adobe platform.", "keywords": ["Application.selection"]},
   {"topic": "Application.undo", "file": "community-types/illustrator/application/undo.md", "summary": "Open when looking up Application.undo in Shared Adobe platform.", "keywords": ["Application.undo"]},
   {"topic": "Application.redo", "file": "community-types/illustrator/application/redo.md", "summary": "Open when looking up Application.redo in Shared Adobe platform.", "keywords": ["Application.redo"]},
-  {"topic": "Application.redraw", "file": "community-types/illustrator/application/redraw.md", "summary": "Open when looking up Application.redraw in Shared Adobe platform.", "keywords": ["Application.redraw"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.redraw", "file": "community-types/illustrator/application/redraw.md", "summary": "Open when looking up Application.redraw in Shared Adobe platform.", "keywords": ["Application.redraw"]}
 ]}

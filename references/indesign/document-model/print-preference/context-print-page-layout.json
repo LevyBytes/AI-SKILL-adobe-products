@@ -16,6 +16,5 @@
   {"topic": "thumbnailsPerPage", "file": "document-model/print-preference/thumbnails-per-page.md", "summary": "Open when looking up thumbnailsPerPage in InDesign.", "keywords": ["thumbnailsPerPage"]},
   {"topic": "tile", "file": "document-model/print-preference/tile.md", "summary": "Open when looking up tile in InDesign.", "keywords": ["tile"]},
   {"topic": "tilingOverlap", "file": "document-model/print-preference/tiling-overlap.md", "summary": "Open when looking up tilingOverlap in InDesign.", "keywords": ["tilingOverlap"]},
-  {"topic": "tilingType", "file": "document-model/print-preference/tiling-type.md", "summary": "Open when looking up tilingType in InDesign.", "keywords": ["tilingType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "tilingType", "file": "document-model/print-preference/tiling-type.md", "summary": "Open when looking up tilingType in InDesign.", "keywords": ["tilingType"]}
 ]}

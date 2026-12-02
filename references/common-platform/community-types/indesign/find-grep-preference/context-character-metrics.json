@@ -11,6 +11,5 @@
   {"topic": "FindGrepPreference.scaleAffectsLineHeight", "file": "community-types/indesign/find-grep-preference/scale-affects-line-height.md", "summary": "Open when looking up FindGrepPreference.scaleAffectsLineHeight in Shared Adobe platform.", "keywords": ["FindGrepPreference.scaleAffectsLineHeight"]},
   {"topic": "FindGrepPreference.skew", "file": "community-types/indesign/find-grep-preference/skew.md", "summary": "Open when looking up FindGrepPreference.skew in Shared Adobe platform.", "keywords": ["FindGrepPreference.skew"]},
   {"topic": "FindGrepPreference.tracking", "file": "community-types/indesign/find-grep-preference/tracking.md", "summary": "Open when looking up FindGrepPreference.tracking in Shared Adobe platform.", "keywords": ["FindGrepPreference.tracking"]},
-  {"topic": "FindGrepPreference.verticalScale", "file": "community-types/indesign/find-grep-preference/vertical-scale.md", "summary": "Open when looking up FindGrepPreference.verticalScale in Shared Adobe platform.", "keywords": ["FindGrepPreference.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindGrepPreference.verticalScale", "file": "community-types/indesign/find-grep-preference/vertical-scale.md", "summary": "Open when looking up FindGrepPreference.verticalScale in Shared Adobe platform.", "keywords": ["FindGrepPreference.verticalScale"]}
 ]}

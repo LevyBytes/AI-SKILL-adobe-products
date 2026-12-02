@@ -3,6 +3,5 @@
   {"topic": "Cell.contents", "file": "community-types/indesign/cell/contents.md", "summary": "Open when looking up Cell.contents in Shared Adobe platform.", "keywords": ["Cell.contents"]},
   {"topic": "Cell.hiddenTexts", "file": "community-types/indesign/cell/hidden-texts.md", "summary": "Open when looking up Cell.hiddenTexts in Shared Adobe platform.", "keywords": ["Cell.hiddenTexts"]},
   {"topic": "Cell.recompose", "file": "community-types/indesign/cell/recompose.md", "summary": "Open when looking up Cell.recompose in Shared Adobe platform.", "keywords": ["Cell.recompose"]},
-  {"topic": "Cell.textVariableInstances", "file": "community-types/indesign/cell/text-variable-instances.md", "summary": "Open when looking up Cell.textVariableInstances in Shared Adobe platform.", "keywords": ["Cell.textVariableInstances"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Cell.textVariableInstances", "file": "community-types/indesign/cell/text-variable-instances.md", "summary": "Open when looking up Cell.textVariableInstances in Shared Adobe platform.", "keywords": ["Cell.textVariableInstances"]}
 ]}

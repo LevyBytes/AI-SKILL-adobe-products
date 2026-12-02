@@ -1,8 +1,8 @@
 {"schema_version": 1, "owner": "references/illustrator", "topics": [
-  {"topic": "Artboard", "file": "scripting/artboard.md", "summary": "Open when looking up Artboard in Illustrator.", "keywords": ["Artboard"]},
-  {"topic": "Artboard references", "file": "scripting/artboard/reference-index.md", "summary": "Open when looking up Artboard in Illustrator.", "keywords": ["Artboard references"]},
-  {"topic": "Artboards", "file": "scripting/artboards.md", "summary": "Open when looking up Artboards in Illustrator.", "keywords": ["Artboards"]},
-  {"topic": "Artboards references", "file": "scripting/artboards/reference-index.md", "summary": "Open when looking up Artboards in Illustrator.", "keywords": ["Artboards references"]},
+  {"topic": "Artboard", "file": "scripting/artboard.md", "summary": "Open when looking up Artboard in Illustrator: In a document, an Artboard object corresponds to one artboard.", "keywords": ["Artboard"]},
+  {"topic": "Artboard references", "file": "scripting/artboard/reference-index.md", "summary": "Open when choosing among the 10 Artboard topics in Illustrator, such as Artboard.artboardRect, Artboard.name and Artboard.parent.", "keywords": ["Artboard references"]},
+  {"topic": "Artboards", "file": "scripting/artboards.md", "summary": "Open when looking up Artboards in Illustrator: Collection containing Artboard objects.", "keywords": ["Artboards"]},
+  {"topic": "Artboards references", "file": "scripting/artboards/reference-index.md", "summary": "Open when choosing among the 9 Artboards topics in Illustrator, such as Artboards.add(), Artboards.getActiveArtboardIndex() and Artboards.getByName().", "keywords": ["Artboards references"]},
   {"topic": "Art item bounds references", "file": "scripting/art-item-bounds/reference-index.md", "summary": "Open when looking up Art item bounds in Illustrator.", "keywords": ["Art item bounds references"]},
   {"topic": "Art clipping option references", "file": "scripting/art-clipping-option/reference-index.md", "summary": "Open when looking up Art clipping option in Illustrator.", "keywords": ["Art clipping option references"]},
   {"topic": "Coordinate system references", "file": "scripting/coordinate-system/reference-index.md", "summary": "Open when looking up Coordinate system in Illustrator.", "keywords": ["Coordinate system references"]},
@@ -12,8 +12,7 @@
   {"topic": "Ruler units references", "file": "scripting/ruler-units/reference-index.md", "summary": "Open when looking up Ruler units in Illustrator.", "keywords": ["Ruler units references"]},
   {"topic": "Transformation references", "file": "scripting/transformation/reference-index.md", "summary": "Open when looking up Transformation in Illustrator.", "keywords": ["Transformation references"]},
   {"topic": "Transformations", "file": "scripting/transformations.md", "summary": "Open when looking up Transformations in Illustrator.", "keywords": ["Transformations"]},
-  {"topic": "Matrix", "file": "scripting/matrix.md", "summary": "Open when looking up Matrix in Illustrator.", "keywords": ["Matrix"]},
+  {"topic": "Matrix", "file": "scripting/matrix.md", "summary": "Open when looking up Matrix in Illustrator: Specification for a transformation matrix, used when object geometry needs to be transformed.", "keywords": ["Matrix"]},
   {"topic": "Matrix example references", "file": "scripting/matrix-example/reference-index.md", "summary": "Open when looking up Matrix example in Illustrator.", "keywords": ["Matrix example references"]},
-  {"topic": "Matrix references", "file": "scripting/matrix/reference-index.md", "summary": "Open when looking up Matrix in Illustrator.", "keywords": ["Matrix references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Matrix references", "file": "scripting/matrix/reference-index.md", "summary": "Open when choosing among the 7 Matrix members in Illustrator, such as Matrix.mValueA, Matrix.mValueB and Matrix.mValueC.", "keywords": ["Matrix references"]}
 ]}

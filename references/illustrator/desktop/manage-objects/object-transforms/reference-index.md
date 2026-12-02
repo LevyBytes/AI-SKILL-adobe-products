@@ -1,42 +1,42 @@
 # Illustrator - Reshape and transform objects
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About perspective drawing in Illustrator. [About perspective drawing](about-perspective-drawing.md).
-- Open when looking up About perspective drawing in Illustrator. [About perspective drawing references](about-perspective-drawing/reference-index.md).
-- Open when looking up Adjust grid cell size and grid extent in Illustrator. [Adjust grid cell size and grid extent](adjust-grid-cell-size-and-grid-extent.md).
-- Open when looking up Adjust grid cell size and grid extent in Illustrator. [Adjust grid cell size and grid extent references](adjust-grid-cell-size-and-grid-extent/reference-index.md).
-- Open when looking up Adjust horizon heights and grid planes in Illustrator. [Adjust horizon heights and grid planes](adjust-horizon-heights-and-grid-planes.md).
-- Open when looking up Adjust horizon heights and grid planes in Illustrator. [Adjust horizon heights and grid planes references](adjust-horizon-heights-and-grid-planes/reference-index.md).
-- Open when looking up Adjust the perspective grid and the active plane widget in Illustrator. [Adjust the perspective grid and the active plane widget](adjust-the-perspective-grid-and-the-active-plane-widget.md).
-- Open when looking up Adjust the perspective grid and the active plane widget in Illustrator. [Adjust the perspective grid and the active plane widget references](perspective-grid-planes/reference-index.md).
-- Open when looking up Create compound paths in Illustrator. [Create compound paths](create-compound-paths.md).
-- Open when looking up Create compound paths in Illustrator. [Create compound paths references](create-compound-paths/reference-index.md).
-- Open when looking up Create compound shapes with Pathfinder in Illustrator. [Create compound shapes with Pathfinder](create-compound-shapes-with-pathfinder.md).
-- Open when looking up Create compound shapes with Pathfinder in Illustrator. [Create compound shapes with Pathfinder references](pathfinder-compound-shapes/reference-index.md).
-- Open when looking up Define and manage perspective grid preset in Illustrator. [Define and manage perspective grid preset](define-and-manage-perspective-grid-preset.md).
-- Open when looking up Define and manage perspective grid preset in Illustrator. [Define and manage perspective grid preset references](define-and-manage-perspective-grid-preset/reference-index.md).
-- Open when looking up Distort object in Illustrator. [Distort object](distort-object.md).
-- Open when looking up Distort object in Illustrator. [Distort object references](distort-object/reference-index.md).
+- Open when looking up About perspective drawing in Illustrator: Review perspective drawing and the available perspective drawing options in Adobe Illustrator. [About perspective drawing](about-perspective-drawing.md).
+- Open when choosing among the About perspective drawing topics in Illustrator: Perspective grid and Types of perspective. [About perspective drawing references](about-perspective-drawing/reference-index.md).
+- Open when looking up Adjust grid cell size and grid extent in Illustrator: Adjust grid cell size and grid extent when you need the perspective grid to cover more or less of the artwork and use a different scale. [Adjust grid cell size and grid extent](adjust-grid-cell-size-and-grid-extent.md).
+- Open when choosing among the Adjust grid cell size and grid extent topics in Illustrator: Adjust grid cell size and Adjust grid extent. [Adjust grid cell size and grid extent references](adjust-grid-cell-size-and-grid-extent/reference-index.md).
+- Open when looking up Adjust horizon heights and grid planes in Illustrator: Use horizon height and grid plane adjustments to match the perspective grid to the artwork's viewpoint and alignment. [Adjust horizon heights and grid planes](adjust-horizon-heights-and-grid-planes.md).
+- Open when choosing among the Adjust horizon heights and grid planes topics in Illustrator: Adjust grid planes and Adjust horizon height. [Adjust horizon heights and grid planes references](adjust-horizon-heights-and-grid-planes/reference-index.md).
+- Open when looking up Adjust the perspective grid and the active plane widget in Illustrator: Change the perspective grid and active plane widget settings when you need a different grid view or plane-control placement. [Adjust the perspective grid and the active plane widget](adjust-the-perspective-grid-and-the-active-plane-widget.md).
+- Open when choosing among the Adjust the perspective grid and the active plane widget topics in Illustrator: Adjust the active plane widget and plane positioning and Adjust the perspective grid. [Adjust the perspective grid and the active plane widget references](perspective-grid-planes/reference-index.md).
+- Open when looking up Create compound paths in Illustrator: Build filled and transparent regions from overlapping paths by combining them into compound paths that follow fill rules. [Create compound paths](create-compound-paths.md).
+- Open when choosing among the 4 Create compound paths topics in Illustrator, such as Change the areas containing fills and holes and Change the fill rule for a compound path. [Create compound paths references](create-compound-paths/reference-index.md).
+- Open when looking up Create compound shapes with Pathfinder in Illustrator: Create editable compound shapes by applying Pathfinder options that unite, subtract, intersect, or exclude overlapping objects. [Create compound shapes with Pathfinder](create-compound-shapes-with-pathfinder.md).
+- Open when choosing among the 4 Create compound shapes with Pathfinder topics in Illustrator, such as Change the shape mode of objects within a compound shape, Create a compound shape and Expand the compound shape. [Create compound shapes with Pathfinder references](pathfinder-compound-shapes/reference-index.md).
+- Open when looking up Define and manage perspective grid preset in Illustrator: Define and manage grid presets to make perspective drawing setup faster and tailor grids for accurate, precise artwork. [Define and manage perspective grid preset](define-and-manage-perspective-grid-preset.md).
+- Open when choosing among the Define and manage perspective grid preset topics in Illustrator: Define grid presets and Manage grid presets. [Define and manage perspective grid preset references](define-and-manage-perspective-grid-preset/reference-index.md).
+- Open when looking up Distort object in Illustrator: Use Adobe Illustrator distortion tools to reshape or design objects while leaving the paths unaffected. [Distort object](distort-object.md).
+- Open when choosing among the Distort object topics in Illustrator: Distort objects using a liquify tool and Distort objects with the Free Transform tool. [Distort object references](distort-object/reference-index.md).
 - Open when looking up Distort objects with envelopes in Illustrator. [Distort objects with envelopes](distort-objects-with-envelopes.md).
 - Open when looking up Draw objects in perspective in Illustrator. [Draw objects in perspective](draw-objects-in-perspective.md).
-- Open when looking up Edit areas of overlapping objects with Pathfinder in Illustrator. [Edit areas of overlapping objects with Pathfinder](edit-areas-of-overlapping-objects-with-pathfinder.md).
-- Open when looking up Edit areas of overlapping objects with Pathfinder in Illustrator. [Edit areas of overlapping objects with Pathfinder references](edit-areas-of-overlapping-objects-with-pathfinder/reference-index.md).
-- Open when looking up Edit the contents of envelopes in Illustrator. [Edit the contents of envelopes](edit-the-contents-of-envelopes.md).
-- Open when looking up Edit the contents of envelopes in Illustrator. [Edit the contents of envelopes references](edit-the-contents-of-envelopes/reference-index.md).
+- Open when looking up Edit areas of overlapping objects with Pathfinder in Illustrator: Use Pathfinder options and effects when overlapping objects need to be joined, subtracted, or divided by the areas where they cross. [Edit areas of overlapping objects with Pathfinder](edit-areas-of-overlapping-objects-with-pathfinder.md).
+- Open when choosing among the Edit areas of overlapping objects with Pathfinder topics in Illustrator: Apply Pathfinder effects and Set Pathfinder options. [Edit areas of overlapping objects with Pathfinder references](edit-areas-of-overlapping-objects-with-pathfinder/reference-index.md).
+- Open when looking up Edit the contents of envelopes in Illustrator: Edit envelope contents, reset an envelope, or remove one. [Edit the contents of envelopes](edit-the-contents-of-envelopes.md).
+- Open when choosing among the Edit the contents of envelopes topics in Illustrator: Remove an envelope and Reset an envelope. [Edit the contents of envelopes references](edit-the-contents-of-envelopes/reference-index.md).
 - Open when looking up Envelope panel options in Illustrator. [Envelope panel options](envelope-panel-options.md).
-- Open when looking up Intertwine objects in Illustrator. [Intertwine objects](intertwine-objects.md).
-- Open when looking up Intertwine objects in Illustrator. [Intertwine objects references](intertwine-objects/reference-index.md).
-- Open when looking up Move the perspective grid and adjust its vanishing points in Illustrator. [Move the perspective grid and adjust its vanishing points](move-the-perspective-grid-and-adjust-its-vanishing-points.md).
-- Open when looking up Move the perspective grid and adjust its vanishing points in Illustrator. [Move the perspective grid and adjust its vanishing points references](move-the-perspective-grid-and-adjust-its-vanishing-points/reference-index.md).
-- Open when looking up Pathfinder panel overview in Illustrator. [Pathfinder panel overview](pathfinder-panel-overview.md).
-- Open when looking up Pathfinder panel overview in Illustrator. [Pathfinder panel overview references](pathfinder-panel-overview/reference-index.md).
+- Open when looking up Intertwine objects in Illustrator: Use Intertwine to weave overlapped object areas without destructive edits. [Intertwine objects](intertwine-objects.md).
+- Open when choosing among the 4 Intertwine objects topics in Illustrator, such as Edit intertwined objects and Intertwine an area where multiple objects overlap. [Intertwine objects references](intertwine-objects/reference-index.md).
+- Open when looking up Move the perspective grid and adjust its vanishing points in Illustrator: In Adobe Illustrator, control design depth and alignment by repositioning the perspective grid and changing its vanishing points. [Move the perspective grid and adjust its vanishing points](move-the-perspective-grid-and-adjust-its-vanishing-points.md).
+- Open when choosing among the Move the perspective grid and adjust its vanishing points topics in Illustrator: Adjust vanishing points and Move the perspective grid. [Move the perspective grid and adjust its vanishing points references](move-the-perspective-grid-and-adjust-its-vanishing-points/reference-index.md).
+- Open when looking up Pathfinder panel overview in Illustrator: Review the Pathfinder panel controls that combine, subtract, or split objects according to their overlaps. [Pathfinder panel overview](pathfinder-panel-overview.md).
+- Open when choosing among the Pathfinder panel overview topics in Illustrator: Pathfinder panel and Pathfinder panel menu. [Pathfinder panel overview references](pathfinder-panel-overview/reference-index.md).
 - Open when looking up Perspective grid options in Illustrator. [Perspective grid options](perspective-grid-options.md).
 - Open when looking up Scale multiple objects in Illustrator. [Scale multiple objects](scale-multiple-objects.md).
-- Open when looking up Scale objects in Illustrator. [Scale objects](scale-objects.md).
-- Open when looking up Scale objects in Illustrator. [Scale objects references](scale-objects/reference-index.md).
-- Open when looking up Shear objects in Illustrator. [Shear objects](shear-objects.md).
-- Open when looking up Shear objects in Illustrator. [Shear objects references](shear-objects/reference-index.md).
-- Open when looking up Transform objects in Illustrator. [Transform objects](transform-objects.md).
-- Open when looking up Transform objects in Illustrator. [Transform objects references](transform-objects/reference-index.md).
-- Open when looking up Transform panel overview in Illustrator. [Transform panel overview](transform-panel-overview.md).
-- Open when looking up Transform panel overview in Illustrator. [Transform panel overview references](transform-panel-overview/reference-index.md).
+- Open when looking up Scale objects in Illustrator: Scale objects to organize a design while varying object sizes. [Scale objects](scale-objects.md).
+- Open when choosing among the 4 Scale objects topics in Illustrator, such as Scale objects by a specific percentage and Scale objects to a specific width and height. [Scale objects references](scale-objects/reference-index.md).
+- Open when looking up Shear objects in Illustrator: Shear objects along horizontal, vertical, or custom axes. [Shear objects](shear-objects.md).
+- Open when choosing among the 4 Shear objects topics in Illustrator, such as Shear objects with the Free Transform tool and Shear objects with the Shear command. [Shear objects references](shear-objects/reference-index.md).
+- Open when looking up Transform objects in Illustrator: Adjust object position, dimensions, rotation, and pattern fills. [Transform objects](transform-objects.md).
+- Open when choosing among the 4 Transform objects topics in Illustrator, such as Prevent patterns from transforming when using transform tools and Specify transform patterns. [Transform objects references](transform-objects/reference-index.md).
+- Open when looking up Transform panel overview in Illustrator: Use the Transform panel when you need numeric control over object size, position, rotation, scaling, and pattern behavior. [Transform panel overview](transform-panel-overview.md).
+- Open when choosing among the Transform panel overview topics in Illustrator: Transform panel features and Transform panel menu features. [Transform panel overview references](transform-panel-overview/reference-index.md).

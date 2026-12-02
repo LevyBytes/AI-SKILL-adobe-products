@@ -6,6 +6,5 @@
   {"topic": "Print rendering, fonts and image data", "file": "document-model/pdf-export-preset/context-print-rendering.md", "summary": "Open when checking print rendering, fonts and image data in InDesign - PDFExportPreset.", "keywords": ["Print rendering, fonts and image data"]},
   {"topic": "PDF image compression and sampling", "file": "document-model/pdf-export-preset/context-pdf-compression.md", "summary": "Open when checking pdf image compression and sampling in InDesign - PDFExportPreset.", "keywords": ["PDF image compression and sampling"]},
   {"topic": "PDF pages, structure and output profiles", "file": "document-model/pdf-export-preset/context-pdf-output.md", "summary": "Open when checking pdf pages, structure and output profiles in InDesign - PDFExportPreset.", "keywords": ["PDF pages, structure and output profiles"]},
-  {"topic": "Events and listeners", "file": "document-model/pdf-export-preset/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - PDFExportPreset.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/pdf-export-preset/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - PDFExportPreset.", "keywords": ["Events and listeners"]}
 ]}

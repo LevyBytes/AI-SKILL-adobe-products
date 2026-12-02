@@ -42,6 +42,5 @@
   {"topic": "AEGP_SetCompWorkAreaStartAndDuration", "file": "plugin-sdk/aegp-comp-suite11/aegp-set-comp-work-area-start-and-duration.md", "summary": "Open when looking up AEGP_SetCompWorkAreaStartAndDuration in After Effects.", "keywords": ["AEGP_SetCompWorkAreaStartAndDuration"]},
   {"topic": "AEGP_SetSelection", "file": "plugin-sdk/aegp-comp-suite11/aegp-set-selection.md", "summary": "Open when looking up AEGP_SetSelection in After Effects.", "keywords": ["AEGP_SetSelection"]},
   {"topic": "AEGP_SetShowBlendModes", "file": "plugin-sdk/aegp-comp-suite11/aegp-set-show-blend-modes.md", "summary": "Open when looking up AEGP_SetShowBlendModes in After Effects.", "keywords": ["AEGP_SetShowBlendModes"]},
-  {"topic": "AEGP_SetShowLayerNameOrSourceName", "file": "plugin-sdk/aegp-comp-suite11/aegp-set-show-layer-name-or-source-name.md", "summary": "Open when looking up AEGP_SetShowLayerNameOrSourceName in After Effects.", "keywords": ["AEGP_SetShowLayerNameOrSourceName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetShowLayerNameOrSourceName", "file": "plugin-sdk/aegp-comp-suite11/aegp-set-show-layer-name-or-source-name.md", "summary": "Open when looking up AEGP_SetShowLayerNameOrSourceName in After Effects.", "keywords": ["AEGP_SetShowLayerNameOrSourceName"]}
 ]}

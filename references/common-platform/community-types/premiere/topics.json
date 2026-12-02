@@ -44,6 +44,5 @@
   {"topic": "TrackCollection", "file": "community-types/premiere/track-collection.md", "summary": "Open when looking up TrackCollection in Shared Adobe platform.", "keywords": ["TrackCollection"]},
   {"topic": "TrackItem references", "file": "community-types/premiere/track-item/reference-index.md", "summary": "Open when looking up TrackItem in Shared Adobe platform.", "keywords": ["TrackItem references"]},
   {"topic": "TrackItemCollection", "file": "community-types/premiere/track-item-collection.md", "summary": "Open when looking up TrackItemCollection in Shared Adobe platform.", "keywords": ["TrackItemCollection"]},
-  {"topic": "WorkAreaType", "file": "community-types/premiere/work-area-type.md", "summary": "Open when looking up WorkAreaType in Shared Adobe platform.", "keywords": ["WorkAreaType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WorkAreaType", "file": "community-types/premiere/work-area-type.md", "summary": "Open when looking up WorkAreaType in Shared Adobe platform.", "keywords": ["WorkAreaType"]}
 ]}

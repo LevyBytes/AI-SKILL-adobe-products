@@ -8,6 +8,5 @@
   {"topic": "Text.pageItems", "file": "community-types/indesign/text/page-items.md", "summary": "Open when looking up Text.pageItems in Shared Adobe platform.", "keywords": ["Text.pageItems"]},
   {"topic": "Text.polygons", "file": "community-types/indesign/text/polygons.md", "summary": "Open when looking up Text.polygons in Shared Adobe platform.", "keywords": ["Text.polygons"]},
   {"topic": "Text.rectangles", "file": "community-types/indesign/text/rectangles.md", "summary": "Open when looking up Text.rectangles in Shared Adobe platform.", "keywords": ["Text.rectangles"]},
-  {"topic": "Text.splineItems", "file": "community-types/indesign/text/spline-items.md", "summary": "Open when looking up Text.splineItems in Shared Adobe platform.", "keywords": ["Text.splineItems"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text.splineItems", "file": "community-types/indesign/text/spline-items.md", "summary": "Open when looking up Text.splineItems in Shared Adobe platform.", "keywords": ["Text.splineItems"]}
 ]}

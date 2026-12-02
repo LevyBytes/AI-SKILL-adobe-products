@@ -10,6 +10,5 @@
   {"topic": "CharacterRange.strokeOverFill", "file": "scripting/character-range/stroke-over-fill.md", "summary": "Open when looking up CharacterRange.strokeOverFill in After Effects.", "keywords": ["CharacterRange.strokeOverFill"]},
   {"topic": "CharacterRange.text", "file": "scripting/character-range/text.md", "summary": "Open when looking up CharacterRange.text in After Effects.", "keywords": ["CharacterRange.text"]},
   {"topic": "CharacterRange.toString()", "file": "scripting/character-range/to-string.md", "summary": "Open when looking up CharacterRange.toString() in After Effects.", "keywords": ["CharacterRange.toString()"]},
-  {"topic": "Differences from TextDocument", "file": "scripting/character-range/differences-from-text-document.md", "summary": "Open when looking up Differences from TextDocument in After Effects.", "keywords": ["Differences from TextDocument"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Differences from TextDocument", "file": "scripting/character-range/differences-from-text-document.md", "summary": "Open when looking up Differences from TextDocument in After Effects.", "keywords": ["Differences from TextDocument"]}
 ]}

@@ -25,6 +25,5 @@
   {"topic": "ChangeTextPreference.rubyXOffset", "file": "community-types/indesign/change-text-preference/ruby-x-offset.md", "summary": "Open when looking up ChangeTextPreference.rubyXOffset in Shared Adobe platform.", "keywords": ["ChangeTextPreference.rubyXOffset"]},
   {"topic": "ChangeTextPreference.rubyXScale", "file": "community-types/indesign/change-text-preference/ruby-x-scale.md", "summary": "Open when looking up ChangeTextPreference.rubyXScale in Shared Adobe platform.", "keywords": ["ChangeTextPreference.rubyXScale"]},
   {"topic": "ChangeTextPreference.rubyYOffset", "file": "community-types/indesign/change-text-preference/ruby-y-offset.md", "summary": "Open when looking up ChangeTextPreference.rubyYOffset in Shared Adobe platform.", "keywords": ["ChangeTextPreference.rubyYOffset"]},
-  {"topic": "ChangeTextPreference.rubyYScale", "file": "community-types/indesign/change-text-preference/ruby-y-scale.md", "summary": "Open when looking up ChangeTextPreference.rubyYScale in Shared Adobe platform.", "keywords": ["ChangeTextPreference.rubyYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ChangeTextPreference.rubyYScale", "file": "community-types/indesign/change-text-preference/ruby-y-scale.md", "summary": "Open when looking up ChangeTextPreference.rubyYScale in Shared Adobe platform.", "keywords": ["ChangeTextPreference.rubyYScale"]}
 ]}

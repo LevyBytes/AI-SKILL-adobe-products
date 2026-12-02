@@ -6,6 +6,5 @@
   {"topic": "Supported devices and browsers", "file": "ai-assistant/generative-ai-technical-requirements/supported-devices-and-browsers.md", "summary": "Open when looking up Supported devices and browsers in Acrobat.", "keywords": ["Supported devices and browsers"]},
   {"topic": "Supported file languages", "file": "ai-assistant/generative-ai-technical-requirements/supported-file-languages.md", "summary": "Open when looking up Supported file languages in Acrobat.", "keywords": ["Supported file languages"]},
   {"topic": "Supported languages for GenAI features", "file": "ai-assistant/generative-ai-technical-requirements/supported-languages-for-gen-ai-features.md", "summary": "Open when looking up Supported languages for GenAI features in Acrobat.", "keywords": ["Supported languages for GenAI features"]},
-  {"topic": "Usage limitations", "file": "ai-assistant/generative-ai-technical-requirements/usage-limitations.md", "summary": "Open when looking up Usage limitations in Acrobat.", "keywords": ["Usage limitations"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Usage limitations", "file": "ai-assistant/generative-ai-technical-requirements/usage-limitations.md", "summary": "Open when looking up Usage limitations in Acrobat.", "keywords": ["Usage limitations"]}
 ]}

@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/indesign", "topics": [
-  {"topic": "Clipboard", "file": "uxp/clipboard.md", "summary": "Open when looking up Clipboard in InDesign.", "keywords": ["Clipboard"]},
-  {"topic": "Clipboard references", "file": "uxp/clipboard/reference-index.md", "summary": "Open when looking up Clipboard in InDesign.", "keywords": ["Clipboard references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Clipboard", "file": "uxp/clipboard.md", "summary": "Open when looking up Clipboard in InDesign: Access clipboard data for both reading and writing.", "keywords": ["Clipboard"]},
+  {"topic": "Clipboard references", "file": "uxp/clipboard/reference-index.md", "summary": "Open when choosing among the 5 Clipboard topics in InDesign, such as Additional notes, JavaScript and manifest.", "keywords": ["Clipboard references"]}
 ]}

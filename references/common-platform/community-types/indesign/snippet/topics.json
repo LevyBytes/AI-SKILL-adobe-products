@@ -31,6 +31,5 @@
   {"topic": "Snippet.svgs", "file": "community-types/indesign/snippet/svgs.md", "summary": "Open when looking up Snippet.svgs in Shared Adobe platform.", "keywords": ["Snippet.svgs"]},
   {"topic": "Snippet.textBoxes", "file": "community-types/indesign/snippet/text-boxes.md", "summary": "Open when looking up Snippet.textBoxes in Shared Adobe platform.", "keywords": ["Snippet.textBoxes"]},
   {"topic": "Snippet.textFrames", "file": "community-types/indesign/snippet/text-frames.md", "summary": "Open when looking up Snippet.textFrames in Shared Adobe platform.", "keywords": ["Snippet.textFrames"]},
-  {"topic": "Snippet.wmfs", "file": "community-types/indesign/snippet/wmfs.md", "summary": "Open when looking up Snippet.wmfs in Shared Adobe platform.", "keywords": ["Snippet.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Snippet.wmfs", "file": "community-types/indesign/snippet/wmfs.md", "summary": "Open when looking up Snippet.wmfs in Shared Adobe platform.", "keywords": ["Snippet.wmfs"]}
 ]}

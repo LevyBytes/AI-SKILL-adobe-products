@@ -20,6 +20,5 @@
   {"topic": "EnablingGroup.staticLabel", "file": "community-types/indesign/enabling-group/static-label.md", "summary": "Open when looking up EnablingGroup.staticLabel in Shared Adobe platform.", "keywords": ["EnablingGroup.staticLabel"]},
   {"topic": "EnablingGroup.staticTexts", "file": "community-types/indesign/enabling-group/static-texts.md", "summary": "Open when looking up EnablingGroup.staticTexts in Shared Adobe platform.", "keywords": ["EnablingGroup.staticTexts"]},
   {"topic": "EnablingGroup.textEditboxes", "file": "community-types/indesign/enabling-group/text-editboxes.md", "summary": "Open when looking up EnablingGroup.textEditboxes in Shared Adobe platform.", "keywords": ["EnablingGroup.textEditboxes"]},
-  {"topic": "EnablingGroup.widgets", "file": "community-types/indesign/enabling-group/widgets.md", "summary": "Open when looking up EnablingGroup.widgets in Shared Adobe platform.", "keywords": ["EnablingGroup.widgets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EnablingGroup.widgets", "file": "community-types/indesign/enabling-group/widgets.md", "summary": "Open when looking up EnablingGroup.widgets in Shared Adobe platform.", "keywords": ["EnablingGroup.widgets"]}
 ]}

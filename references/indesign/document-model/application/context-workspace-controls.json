@@ -22,6 +22,5 @@
   {"topic": "toolBoxTools", "file": "document-model/application/tool-box-tools.md", "summary": "Open when looking up toolBoxTools in InDesign.", "keywords": ["toolBoxTools"]},
   {"topic": "typeContextualUiPrefs", "file": "document-model/application/type-contextual-ui-prefs.md", "summary": "Open when looking up typeContextualUiPrefs in InDesign.", "keywords": ["typeContextualUiPrefs"]},
   {"topic": "viewPreferences", "file": "document-model/application/view-preferences.md", "summary": "Open when looking up viewPreferences in InDesign.", "keywords": ["viewPreferences"]},
-  {"topic": "windows", "file": "document-model/application/windows.md", "summary": "Open when looking up windows in InDesign.", "keywords": ["windows"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "windows", "file": "document-model/application/windows.md", "summary": "Open when looking up windows in InDesign.", "keywords": ["windows"]}
 ]}

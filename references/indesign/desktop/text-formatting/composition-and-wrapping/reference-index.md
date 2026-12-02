@@ -1,17 +1,17 @@
 # InDesign - Composition and text wrapping
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add or remove paragraph rules in InDesign. [Add or remove paragraph rules](add-or-remove-paragraph-rules.md).
-- Open when looking up Add or remove paragraph rules in InDesign. [Add or remove paragraph rules references](add-or-remove-paragraph-rules/reference-index.md).
-- Open when looking up Apply and manage text formatting in InDesign. [Apply and manage text formatting](apply-and-manage-text-formatting.md).
-- Open when looking up Apply and manage text formatting in InDesign. [Apply and manage text formatting references](apply-and-manage-text-formatting/reference-index.md).
-- Open when looking up Apply paragraph borders and backgrounds in InDesign. [Apply paragraph borders and backgrounds](apply-paragraph-borders-and-backgrounds.md).
-- Open when looking up Apply paragraph borders and backgrounds in InDesign. [Apply paragraph borders and backgrounds references](paragraph-borders-and-shading/reference-index.md).
-- Open when looking up Apply text wrap in InDesign. [Apply text wrap](apply-text-wrap.md).
-- Open when looking up Apply text wrap in InDesign. [Apply text wrap references](apply-text-wrap/reference-index.md).
-- Open when looking up Control hyphenation and word breaks in InDesign. [Control hyphenation and word breaks](control-hyphenation-and-word-breaks.md).
-- Open when looking up Control hyphenation and word breaks in InDesign. [Control hyphenation and word breaks references](control-hyphenation-and-word-breaks/reference-index.md).
-- Open when looking up Paragraph break options in InDesign. [Paragraph break options](paragraph-break-options.md).
-- Open when looking up Paragraph break options in InDesign. [Paragraph break options references](paragraph-break-options/reference-index.md).
-- Open when looking up Set text composition in InDesign. [Set text composition](set-text-composition.md).
-- Open when looking up Set text composition in InDesign. [Set text composition references](set-text-composition/reference-index.md).
+- Open when looking up Add or remove paragraph rules in InDesign: In Adobe InDesign, add and customize horizontal rules above or below paragraphs so the lines travel with the text. [Add or remove paragraph rules](add-or-remove-paragraph-rules.md).
+- Open when choosing among the Add or remove paragraph rules topics in InDesign: Add a rule above or below a paragraph, Adjust paragraph spacing and Remove a paragraph rule. [Add or remove paragraph rules references](add-or-remove-paragraph-rules/reference-index.md).
+- Open when looking up Apply and manage text formatting in InDesign: Learn how Adobe InDesign applies character and paragraph formatting when text is selected or the insertion point is active. [Apply and manage text formatting](apply-and-manage-text-formatting.md).
+- Open when choosing among the 6 Apply and manage text formatting topics in InDesign, such as Access dedicated formatting panels, Apply a character style to a drop cap and Create hanging punctuation. [Apply and manage text formatting references](apply-and-manage-text-formatting/reference-index.md).
+- Open when looking up Apply paragraph borders and backgrounds in InDesign: In Adobe InDesign, apply paragraph borders and backgrounds with custom colors, strokes, and corner effects. [Apply paragraph borders and backgrounds](apply-paragraph-borders-and-backgrounds.md).
+- Open when choosing among the 5 Apply paragraph borders and backgrounds topics in InDesign, such as Apply a border to selected paragraphs, Apply background shading and Behavior options for paragraph shading. [Apply paragraph borders and backgrounds references](paragraph-borders-and-shading/reference-index.md).
+- Open when looking up Apply text wrap in InDesign: Use text wrap boundaries in Adobe InDesign when text needs to route around frames, images, or drawn shapes. [Apply text wrap](apply-text-wrap.md).
+- Open when choosing among the 9 Apply text wrap topics in InDesign, such as Adjust offset distances, Apply text wrap to irregular shapes and Apply text wrap to simple objects. [Apply text wrap references](apply-text-wrap/reference-index.md).
+- Open when looking up Control hyphenation and word breaks in InDesign: Learn ways to handle manual and automatic hyphenation, stop undesirable word breaks, and tune text flow in Adobe InDesign. [Control hyphenation and word breaks](control-hyphenation-and-word-breaks.md).
+- Open when choosing among the 9 Control hyphenation and word breaks topics in InDesign, such as Add a nonbreaking hyphen, Add a nonbreaking space and Disable hyphenation from the Paragraph panel. [Control hyphenation and word breaks references](control-hyphenation-and-word-breaks/reference-index.md).
+- Open when looking up Paragraph break options in InDesign: Review the paragraph break characters available in Adobe InDesign and how each one changes text flow in a layout. [Paragraph break options](paragraph-break-options.md).
+- Open when choosing among the Paragraph break options topics in InDesign: Break character types and Break insertion location. [Paragraph break options references](paragraph-break-options/reference-index.md).
+- Open when looking up Set text composition in InDesign: Review how Adobe InDesign lets you choose text composers and manage text flow in layouts. [Set text composition](set-text-composition.md).
+- Open when choosing among the 7 Set text composition topics in InDesign, such as Adobe Paragraph Composer, Adobe Single-line Composer and How composition methods work. [Set text composition references](set-text-composition/reference-index.md).

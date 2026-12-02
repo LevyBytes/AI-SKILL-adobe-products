@@ -11,6 +11,5 @@
   {"topic": "FindGrepPreference.keepWithNext", "file": "community-types/indesign/find-grep-preference/keep-with-next.md", "summary": "Open when looking up FindGrepPreference.keepWithNext in Shared Adobe platform.", "keywords": ["FindGrepPreference.keepWithNext"]},
   {"topic": "FindGrepPreference.keepWithPrevious", "file": "community-types/indesign/find-grep-preference/keep-with-previous.md", "summary": "Open when looking up FindGrepPreference.keepWithPrevious in Shared Adobe platform.", "keywords": ["FindGrepPreference.keepWithPrevious"]},
   {"topic": "FindGrepPreference.noBreak", "file": "community-types/indesign/find-grep-preference/no-break.md", "summary": "Open when looking up FindGrepPreference.noBreak in Shared Adobe platform.", "keywords": ["FindGrepPreference.noBreak"]},
-  {"topic": "FindGrepPreference.startParagraph", "file": "community-types/indesign/find-grep-preference/start-paragraph.md", "summary": "Open when looking up FindGrepPreference.startParagraph in Shared Adobe platform.", "keywords": ["FindGrepPreference.startParagraph"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindGrepPreference.startParagraph", "file": "community-types/indesign/find-grep-preference/start-paragraph.md", "summary": "Open when looking up FindGrepPreference.startParagraph in Shared Adobe platform.", "keywords": ["FindGrepPreference.startParagraph"]}
 ]}

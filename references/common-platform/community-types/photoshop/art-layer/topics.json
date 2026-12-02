@@ -76,6 +76,5 @@
   {"topic": "ArtLayer.threshold", "file": "community-types/photoshop/art-layer/threshold.md", "summary": "Open when looking up ArtLayer.threshold in Shared Adobe platform.", "keywords": ["ArtLayer.threshold"]},
   {"topic": "ArtLayer.transparentPixelsLocked", "file": "community-types/photoshop/art-layer/transparent-pixels-locked.md", "summary": "Open when looking up ArtLayer.transparentPixelsLocked in Shared Adobe platform.", "keywords": ["ArtLayer.transparentPixelsLocked"]},
   {"topic": "ArtLayer.vectorMaskDensity", "file": "community-types/photoshop/art-layer/vector-mask-density.md", "summary": "Open when looking up ArtLayer.vectorMaskDensity in Shared Adobe platform.", "keywords": ["ArtLayer.vectorMaskDensity"]},
-  {"topic": "ArtLayer.vectorMaskFeather", "file": "community-types/photoshop/art-layer/vector-mask-feather.md", "summary": "Open when looking up ArtLayer.vectorMaskFeather in Shared Adobe platform.", "keywords": ["ArtLayer.vectorMaskFeather"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ArtLayer.vectorMaskFeather", "file": "community-types/photoshop/art-layer/vector-mask-feather.md", "summary": "Open when looking up ArtLayer.vectorMaskFeather in Shared Adobe platform.", "keywords": ["ArtLayer.vectorMaskFeather"]}
 ]}

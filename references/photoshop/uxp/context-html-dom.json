@@ -15,9 +15,8 @@
   {"topic": "Pointer event references", "file": "uxp/pointer-event/reference-index.md", "summary": "Open when looking up Pointer event in Photoshop.", "keywords": ["Pointer event references"]},
   {"topic": "Progress event references", "file": "uxp/progress-event/reference-index.md", "summary": "Open when looking up Progress event in Photoshop.", "keywords": ["Progress event references"]},
   {"topic": "Unsupported", "file": "uxp/unsupported.md", "summary": "Open when looking up Unsupported in Photoshop.", "keywords": ["Unsupported"]},
-  {"topic": "User Interface", "file": "uxp/user-interface.md", "summary": "Open when looking up User Interface in Photoshop.", "keywords": ["User Interface"]},
-  {"topic": "User Interface references", "file": "uxp/user-interface/reference-index.md", "summary": "Open when looking up User Interface in Photoshop.", "keywords": ["User Interface references"]},
+  {"topic": "User Interface", "file": "uxp/user-interface.md", "summary": "Open when looking up User Interface in Photoshop: For plugin UI construction, the user interface section explains the available UXP Spectrum components.", "keywords": ["User Interface"]},
+  {"topic": "User Interface references", "file": "uxp/user-interface/reference-index.md", "summary": "Open when choosing among the User Interface topics in Photoshop: UXP Spectrum Components.", "keywords": ["User Interface references"]},
   {"topic": "Web features", "file": "uxp/web-features.md", "summary": "Open when looking up Web features in Photoshop.", "keywords": ["Web features"]},
-  {"topic": "Window references", "file": "uxp/window/reference-index.md", "summary": "Open when looking up Window in Photoshop.", "keywords": ["Window references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Window references", "file": "uxp/window/reference-index.md", "summary": "Open when looking up Window in Photoshop.", "keywords": ["Window references"]}
 ]}

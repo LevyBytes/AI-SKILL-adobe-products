@@ -18,6 +18,5 @@
   {"topic": "require('uxp').xmp.XMPDateTime - tzMinute : number", "file": "uxp/xmp/xmp-date-time/tz-minute.md", "summary": "Open when looking up require('uxp').xmp.XMPDateTime - tzMinute : number in Photoshop.", "keywords": ["require('uxp').xmp.XMPDateTime - tzMinute : number"]},
   {"topic": "require('uxp').xmp.XMPDateTime - tzSign : number", "file": "uxp/xmp/xmp-date-time/tz-sign.md", "summary": "Open when looking up require('uxp').xmp.XMPDateTime - tzSign : number in Photoshop.", "keywords": ["require('uxp').xmp.XMPDateTime - tzSign : number"]},
   {"topic": "require('uxp').xmp.XMPDateTime - XMPDateTime()", "file": "uxp/xmp/xmp-date-time/xmp-date-time.md", "summary": "Open when looking up require('uxp').xmp.XMPDateTime - XMPDateTime() in Photoshop.", "keywords": ["require('uxp').xmp.XMPDateTime - XMPDateTime()"]},
-  {"topic": "require('uxp').xmp.XMPDateTime - year : number", "file": "uxp/xmp/xmp-date-time/year.md", "summary": "Open when looking up require('uxp').xmp.XMPDateTime - year : number in Photoshop.", "keywords": ["require('uxp').xmp.XMPDateTime - year : number"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "require('uxp').xmp.XMPDateTime - year : number", "file": "uxp/xmp/xmp-date-time/year.md", "summary": "Open when looking up require('uxp').xmp.XMPDateTime - year : number in Photoshop.", "keywords": ["require('uxp').xmp.XMPDateTime - year : number"]}
 ]}

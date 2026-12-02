@@ -9,6 +9,5 @@
   {"topic": "Layout", "file": "uxp/known-issues/layout.md", "summary": "Open when looking up Layout in Premiere Pro.", "keywords": ["Layout"]},
   {"topic": "Network I/O", "file": "uxp/known-issues/network-i-o.md", "summary": "Open when looking up Network I/O in Premiere Pro.", "keywords": ["Network I/O"]},
   {"topic": "Spectrum UXP Components", "file": "uxp/known-issues/spectrum-uxp-components.md", "summary": "Open when looking up Spectrum UXP Components in Premiere Pro.", "keywords": ["Spectrum UXP Components"]},
-  {"topic": "User Interface", "file": "uxp/known-issues/user-interface.md", "summary": "Open when looking up User Interface in Premiere Pro.", "keywords": ["User Interface"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "User Interface", "file": "uxp/known-issues/user-interface.md", "summary": "Open when looking up User Interface in Premiere Pro.", "keywords": ["User Interface"]}
 ]}

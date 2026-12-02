@@ -4,6 +4,5 @@
   {"topic": "AEGP_DisposeCollection", "file": "plugin-sdk/aegp-collection-suite2/aegp-dispose-collection.md", "summary": "Open when looking up AEGP_DisposeCollection in After Effects.", "keywords": ["AEGP_DisposeCollection"]},
   {"topic": "AEGP_GetCollectionItemByIndex", "file": "plugin-sdk/aegp-collection-suite2/aegp-get-collection-item-by-index.md", "summary": "Open when looking up AEGP_GetCollectionItemByIndex in After Effects.", "keywords": ["AEGP_GetCollectionItemByIndex"]},
   {"topic": "AEGP_GetCollectionNumItems", "file": "plugin-sdk/aegp-collection-suite2/aegp-get-collection-num-items.md", "summary": "Open when looking up AEGP_GetCollectionNumItems in After Effects.", "keywords": ["AEGP_GetCollectionNumItems"]},
-  {"topic": "AEGP_NewCollection", "file": "plugin-sdk/aegp-collection-suite2/aegp-new-collection.md", "summary": "Open when looking up AEGP_NewCollection in After Effects.", "keywords": ["AEGP_NewCollection"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_NewCollection", "file": "plugin-sdk/aegp-collection-suite2/aegp-new-collection.md", "summary": "Open when looking up AEGP_NewCollection in After Effects.", "keywords": ["AEGP_NewCollection"]}
 ]}

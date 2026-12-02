@@ -15,6 +15,5 @@
   {"topic": "Hyperlink.showSource", "file": "community-types/indesign/hyperlink/show-source.md", "summary": "Open when looking up Hyperlink.showSource in Shared Adobe platform.", "keywords": ["Hyperlink.showSource"]},
   {"topic": "Hyperlink.source", "file": "community-types/indesign/hyperlink/source.md", "summary": "Open when looking up Hyperlink.source in Shared Adobe platform.", "keywords": ["Hyperlink.source"]},
   {"topic": "Hyperlink.visible", "file": "community-types/indesign/hyperlink/visible.md", "summary": "Open when looking up Hyperlink.visible in Shared Adobe platform.", "keywords": ["Hyperlink.visible"]},
-  {"topic": "Hyperlink.width", "file": "community-types/indesign/hyperlink/width.md", "summary": "Open when looking up Hyperlink.width in Shared Adobe platform.", "keywords": ["Hyperlink.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Hyperlink.width", "file": "community-types/indesign/hyperlink/width.md", "summary": "Open when looking up Hyperlink.width in Shared Adobe platform.", "keywords": ["Hyperlink.width"]}
 ]}

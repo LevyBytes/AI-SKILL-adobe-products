@@ -9,6 +9,5 @@
   {"topic": "PatternColor.shearAxis", "file": "scripting/pattern-color/shear-axis.md", "summary": "Open when looking up PatternColor.shearAxis in Illustrator.", "keywords": ["PatternColor.shearAxis"]},
   {"topic": "PatternColor.shiftAngle", "file": "scripting/pattern-color/shift-angle.md", "summary": "Open when looking up PatternColor.shiftAngle in Illustrator.", "keywords": ["PatternColor.shiftAngle"]},
   {"topic": "PatternColor.shiftDistance", "file": "scripting/pattern-color/shift-distance.md", "summary": "Open when looking up PatternColor.shiftDistance in Illustrator.", "keywords": ["PatternColor.shiftDistance"]},
-  {"topic": "PatternColor.typename", "file": "scripting/pattern-color/typename.md", "summary": "Open when looking up PatternColor.typename in Illustrator.", "keywords": ["PatternColor.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PatternColor.typename", "file": "scripting/pattern-color/typename.md", "summary": "Open when looking up PatternColor.typename in Illustrator.", "keywords": ["PatternColor.typename"]}
 ]}

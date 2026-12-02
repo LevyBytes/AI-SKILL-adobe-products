@@ -16,6 +16,5 @@
   {"topic": "scriptArgs", "file": "document-model/application/script-args.md", "summary": "Open when looking up scriptArgs in InDesign.", "keywords": ["scriptArgs"]},
   {"topic": "scriptMenuActions", "file": "document-model/application/script-menu-actions.md", "summary": "Open when looking up scriptMenuActions in InDesign.", "keywords": ["scriptMenuActions"]},
   {"topic": "scriptPreferences", "file": "document-model/application/script-preferences.md", "summary": "Open when looking up scriptPreferences in InDesign.", "keywords": ["scriptPreferences"]},
-  {"topic": "waitForAllTasks", "file": "document-model/application/wait-for-all-tasks.md", "summary": "Open when looking up waitForAllTasks in InDesign.", "keywords": ["waitForAllTasks"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "waitForAllTasks", "file": "document-model/application/wait-for-all-tasks.md", "summary": "Open when looking up waitForAllTasks in InDesign.", "keywords": ["waitForAllTasks"]}
 ]}

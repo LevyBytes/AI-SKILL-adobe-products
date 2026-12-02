@@ -19,6 +19,5 @@
   {"topic": "AEGP_SetFootageInterpretation", "file": "plugin-sdk/aegp-footage-suite5/aegp-set-footage-interpretation.md", "summary": "Open when looking up AEGP_SetFootageInterpretation in After Effects.", "keywords": ["AEGP_SetFootageInterpretation"]},
   {"topic": "AEGP_SetItemProxyFootage", "file": "plugin-sdk/aegp-footage-suite5/aegp-set-item-proxy-footage.md", "summary": "Open when looking up AEGP_SetItemProxyFootage in After Effects.", "keywords": ["AEGP_SetItemProxyFootage"]},
   {"topic": "AEGP_SetSolidFootageColor", "file": "plugin-sdk/aegp-footage-suite5/aegp-set-solid-footage-color.md", "summary": "Open when looking up AEGP_SetSolidFootageColor in After Effects.", "keywords": ["AEGP_SetSolidFootageColor"]},
-  {"topic": "AEGP_SetSolidFootageDimensions", "file": "plugin-sdk/aegp-footage-suite5/aegp-set-solid-footage-dimensions.md", "summary": "Open when looking up AEGP_SetSolidFootageDimensions in After Effects.", "keywords": ["AEGP_SetSolidFootageDimensions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetSolidFootageDimensions", "file": "plugin-sdk/aegp-footage-suite5/aegp-set-solid-footage-dimensions.md", "summary": "Open when looking up AEGP_SetSolidFootageDimensions in After Effects.", "keywords": ["AEGP_SetSolidFootageDimensions"]}
 ]}

@@ -21,6 +21,5 @@
   {"topic": "PNGExportRangeEnum", "file": "community-types/indesign/png-export-range-enum.md", "summary": "Open when looking up PNGExportRangeEnum in Shared Adobe platform.", "keywords": ["PNGExportRangeEnum"]},
   {"topic": "PNGQualityEnum", "file": "community-types/indesign/png-quality-enum.md", "summary": "Open when looking up PNGQualityEnum in Shared Adobe platform.", "keywords": ["PNGQualityEnum"]},
   {"topic": "RasterResolutionOptions", "file": "community-types/indesign/raster-resolution-options.md", "summary": "Open when looking up RasterResolutionOptions in Shared Adobe platform.", "keywords": ["RasterResolutionOptions"]},
-  {"topic": "Sampling", "file": "community-types/indesign/sampling.md", "summary": "Open when looking up Sampling in Shared Adobe platform.", "keywords": ["Sampling"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Sampling", "file": "community-types/indesign/sampling.md", "summary": "Open when looking up Sampling in Shared Adobe platform.", "keywords": ["Sampling"]}
 ]}

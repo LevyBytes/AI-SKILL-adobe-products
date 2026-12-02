@@ -28,6 +28,5 @@
   {"topic": "TextDefault.splitColumnInsideGutter", "file": "community-types/indesign/text-default/split-column-inside-gutter.md", "summary": "Open when looking up TextDefault.splitColumnInsideGutter in Shared Adobe platform.", "keywords": ["TextDefault.splitColumnInsideGutter"]},
   {"topic": "TextDefault.splitColumnOutsideGutter", "file": "community-types/indesign/text-default/split-column-outside-gutter.md", "summary": "Open when looking up TextDefault.splitColumnOutsideGutter in Shared Adobe platform.", "keywords": ["TextDefault.splitColumnOutsideGutter"]},
   {"topic": "TextDefault.tabList", "file": "community-types/indesign/text-default/tab-list.md", "summary": "Open when looking up TextDefault.tabList in Shared Adobe platform.", "keywords": ["TextDefault.tabList"]},
-  {"topic": "TextDefault.tabStops", "file": "community-types/indesign/text-default/tab-stops.md", "summary": "Open when looking up TextDefault.tabStops in Shared Adobe platform.", "keywords": ["TextDefault.tabStops"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.tabStops", "file": "community-types/indesign/text-default/tab-stops.md", "summary": "Open when looking up TextDefault.tabStops in Shared Adobe platform.", "keywords": ["TextDefault.tabStops"]}
 ]}

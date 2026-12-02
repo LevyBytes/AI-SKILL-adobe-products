@@ -9,6 +9,5 @@
   {"topic": "ExportOptionsPhotoshop.saveMultipleArtboards", "file": "scripting/export-options-photoshop/save-multiple-artboards.md", "summary": "Open when looking up ExportOptionsPhotoshop.saveMultipleArtboards in Illustrator.", "keywords": ["ExportOptionsPhotoshop.saveMultipleArtboards"]},
   {"topic": "ExportOptionsPhotoshop.typename", "file": "scripting/export-options-photoshop/typename.md", "summary": "Open when looking up ExportOptionsPhotoshop.typename in Illustrator.", "keywords": ["ExportOptionsPhotoshop.typename"]},
   {"topic": "ExportOptionsPhotoshop.warnings", "file": "scripting/export-options-photoshop/warnings.md", "summary": "Open when looking up ExportOptionsPhotoshop.warnings in Illustrator.", "keywords": ["ExportOptionsPhotoshop.warnings"]},
-  {"topic": "ExportOptionsPhotoshop.writeLayers", "file": "scripting/export-options-photoshop/write-layers.md", "summary": "Open when looking up ExportOptionsPhotoshop.writeLayers in Illustrator.", "keywords": ["ExportOptionsPhotoshop.writeLayers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ExportOptionsPhotoshop.writeLayers", "file": "scripting/export-options-photoshop/write-layers.md", "summary": "Open when looking up ExportOptionsPhotoshop.writeLayers in Illustrator.", "keywords": ["ExportOptionsPhotoshop.writeLayers"]}
 ]}

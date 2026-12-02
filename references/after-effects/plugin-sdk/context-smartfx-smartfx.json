@@ -13,6 +13,5 @@
   {"topic": "The way things are now references", "file": "plugin-sdk/the-way-things-are-now/reference-index.md", "summary": "Open when looking up The way things are now in After Effects.", "keywords": ["The way things are now references"]},
   {"topic": "The way things were references", "file": "plugin-sdk/the-way-things-were/reference-index.md", "summary": "Open when looking up The way things were in After Effects.", "keywords": ["The way things were references"]},
   {"topic": "Wait gimme that layer back references", "file": "plugin-sdk/wait-gimme-that-layer-back/reference-index.md", "summary": "Open when looking up Wait gimme that layer back in After Effects.", "keywords": ["Wait gimme that layer back references"]},
-  {"topic": "When to access layer parameters references", "file": "plugin-sdk/when-to-access-layer-parameters/reference-index.md", "summary": "Open when looking up When to access layer parameters in After Effects.", "keywords": ["When to access layer parameters references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "When to access layer parameters references", "file": "plugin-sdk/when-to-access-layer-parameters/reference-index.md", "summary": "Open when looking up When to access layer parameters in After Effects.", "keywords": ["When to access layer parameters references"]}
 ]}

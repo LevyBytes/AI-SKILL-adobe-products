@@ -9,6 +9,5 @@
   {"topic": "MarkerValue.getParameters()", "file": "scripting/marker-value/get-parameters.md", "summary": "Open when looking up MarkerValue.getParameters() in After Effects.", "keywords": ["MarkerValue.getParameters()"]},
   {"topic": "MarkerValue.label", "file": "scripting/marker-value/label.md", "summary": "Open when looking up MarkerValue.label in After Effects.", "keywords": ["MarkerValue.label"]},
   {"topic": "MarkerValue.setParameters()", "file": "scripting/marker-value/set-parameters.md", "summary": "Open when looking up MarkerValue.setParameters() in After Effects.", "keywords": ["MarkerValue.setParameters()"]},
-  {"topic": "MarkerValue.url", "file": "scripting/marker-value/url.md", "summary": "Open when looking up MarkerValue.url in After Effects.", "keywords": ["MarkerValue.url"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MarkerValue.url", "file": "scripting/marker-value/url.md", "summary": "Open when looking up MarkerValue.url in After Effects.", "keywords": ["MarkerValue.url"]}
 ]}

@@ -28,6 +28,5 @@
   {"topic": "SpriteSheetExporter.sheetHeight", "file": "community-types/animate/sprite-sheet-exporter/sheet-height.md", "summary": "Open when looking up SpriteSheetExporter.sheetHeight in Shared Adobe platform.", "keywords": ["SpriteSheetExporter.sheetHeight"]},
   {"topic": "SpriteSheetExporter.sheetWidth", "file": "community-types/animate/sprite-sheet-exporter/sheet-width.md", "summary": "Open when looking up SpriteSheetExporter.sheetWidth in Shared Adobe platform.", "keywords": ["SpriteSheetExporter.sheetWidth"]},
   {"topic": "SpriteSheetExporter.stackDuplicateFrames", "file": "community-types/animate/sprite-sheet-exporter/stack-duplicate-frames.md", "summary": "Open when looking up SpriteSheetExporter.stackDuplicateFrames in Shared Adobe platform.", "keywords": ["SpriteSheetExporter.stackDuplicateFrames"]},
-  {"topic": "SpriteSheetExporter.version", "file": "community-types/animate/sprite-sheet-exporter/version.md", "summary": "Open when looking up SpriteSheetExporter.version in Shared Adobe platform.", "keywords": ["SpriteSheetExporter.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SpriteSheetExporter.version", "file": "community-types/animate/sprite-sheet-exporter/version.md", "summary": "Open when looking up SpriteSheetExporter.version in Shared Adobe platform.", "keywords": ["SpriteSheetExporter.version"]}
 ]}

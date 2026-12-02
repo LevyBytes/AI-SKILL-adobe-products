@@ -19,6 +19,5 @@
   {"topic": "StrokeStyle references", "file": "community-types/indesign/stroke-style/reference-index.md", "summary": "Open when looking up StrokeStyle in Shared Adobe platform.", "keywords": ["StrokeStyle references"]},
   {"topic": "StrokeStyles references", "file": "community-types/indesign/stroke-styles/reference-index.md", "summary": "Open when looking up StrokeStyles in Shared Adobe platform.", "keywords": ["StrokeStyles references"]},
   {"topic": "StrokeTransparencySetting", "file": "community-types/indesign/stroke-transparency-setting.md", "summary": "Open when looking up StrokeTransparencySetting in Shared Adobe platform.", "keywords": ["StrokeTransparencySetting"]},
-  {"topic": "TextStrokeAlign", "file": "community-types/indesign/text-stroke-align.md", "summary": "Open when looking up TextStrokeAlign in Shared Adobe platform.", "keywords": ["TextStrokeAlign"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextStrokeAlign", "file": "community-types/indesign/text-stroke-align.md", "summary": "Open when looking up TextStrokeAlign in Shared Adobe platform.", "keywords": ["TextStrokeAlign"]}
 ]}

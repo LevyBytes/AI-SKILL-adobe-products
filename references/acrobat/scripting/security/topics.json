@@ -12,6 +12,5 @@
   {"topic": "security constants", "file": "scripting/security/security-constants.md", "summary": "Open when looking up security constants in Acrobat.", "keywords": ["security constants"]},
   {"topic": "security.chooseRecipientsDialog", "file": "scripting/security/choose-recipients-dialog.md", "summary": "Open when looking up security.chooseRecipientsDialog in Acrobat.", "keywords": ["security.chooseRecipientsDialog"]},
   {"topic": "Selecting a recipient name", "file": "scripting/security/recipient-name-example.md", "summary": "Open when looking up Selecting a recipient name in Acrobat.", "keywords": ["Selecting a recipient name"]},
-  {"topic": "validateSignaturesOnOpen", "file": "scripting/security/validate-signatures-on-open.md", "summary": "Open when looking up validateSignaturesOnOpen in Acrobat.", "keywords": ["validateSignaturesOnOpen"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "validateSignaturesOnOpen", "file": "scripting/security/validate-signatures-on-open.md", "summary": "Open when looking up validateSignaturesOnOpen in Acrobat.", "keywords": ["validateSignaturesOnOpen"]}
 ]}

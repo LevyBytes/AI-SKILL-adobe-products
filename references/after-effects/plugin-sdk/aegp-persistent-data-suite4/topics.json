@@ -20,6 +20,5 @@
   {"topic": "AEGP_SetFpLong", "file": "plugin-sdk/aegp-persistent-data-suite4/aegp-set-fp-long.md", "summary": "Open when looking up AEGP_SetFpLong in After Effects.", "keywords": ["AEGP_SetFpLong"]},
   {"topic": "AEGP_SetLong", "file": "plugin-sdk/aegp-persistent-data-suite4/aegp-set-long.md", "summary": "Open when looking up AEGP_SetLong in After Effects.", "keywords": ["AEGP_SetLong"]},
   {"topic": "AEGP_SetString", "file": "plugin-sdk/aegp-persistent-data-suite4/aegp-set-string.md", "summary": "Open when looking up AEGP_SetString in After Effects.", "keywords": ["AEGP_SetString"]},
-  {"topic": "AEGP_SetTime", "file": "plugin-sdk/aegp-persistent-data-suite4/aegp-set-time.md", "summary": "Open when looking up AEGP_SetTime in After Effects.", "keywords": ["AEGP_SetTime"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetTime", "file": "plugin-sdk/aegp-persistent-data-suite4/aegp-set-time.md", "summary": "Open when looking up AEGP_SetTime in After Effects.", "keywords": ["AEGP_SetTime"]}
 ]}

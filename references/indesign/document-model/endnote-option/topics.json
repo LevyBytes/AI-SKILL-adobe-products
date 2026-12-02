@@ -22,6 +22,5 @@
   {"topic": "showEndnotePrefixSuffix", "file": "document-model/endnote-option/show-endnote-prefix-suffix.md", "summary": "Open when looking up showEndnotePrefixSuffix in InDesign.", "keywords": ["showEndnotePrefixSuffix"]},
   {"topic": "startEndnoteNumberAt", "file": "document-model/endnote-option/start-endnote-number-at.md", "summary": "Open when looking up startEndnoteNumberAt in InDesign.", "keywords": ["startEndnoteNumberAt"]},
   {"topic": "toSource", "file": "document-model/endnote-option/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/endnote-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/endnote-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

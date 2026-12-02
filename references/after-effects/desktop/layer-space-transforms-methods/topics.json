@@ -7,6 +7,5 @@
   {"topic": "toComp(point, t=time)", "file": "desktop/layer-space-transforms-methods/to-comp.md", "summary": "Open when looking up toComp(point, t=time) in After Effects.", "keywords": ["toComp(point, t=time)"]},
   {"topic": "toCompVec(vec, t=time)", "file": "desktop/layer-space-transforms-methods/to-comp-vec.md", "summary": "Open when looking up toCompVec(vec, t=time) in After Effects.", "keywords": ["toCompVec(vec, t=time)"]},
   {"topic": "toWorld(point, t=time)", "file": "desktop/layer-space-transforms-methods/to-world.md", "summary": "Open when looking up toWorld(point, t=time) in After Effects.", "keywords": ["toWorld(point, t=time)"]},
-  {"topic": "toWorldVec(vec, t=time)", "file": "desktop/layer-space-transforms-methods/to-world-vec.md", "summary": "Open when looking up toWorldVec(vec, t=time) in After Effects.", "keywords": ["toWorldVec(vec, t=time)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toWorldVec(vec, t=time)", "file": "desktop/layer-space-transforms-methods/to-world-vec.md", "summary": "Open when looking up toWorldVec(vec, t=time) in After Effects.", "keywords": ["toWorldVec(vec, t=time)"]}
 ]}

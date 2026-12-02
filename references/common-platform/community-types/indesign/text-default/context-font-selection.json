@@ -28,6 +28,5 @@
   {"topic": "TextDefault.otfTitling", "file": "community-types/indesign/text-default/otf-titling.md", "summary": "Open when looking up TextDefault.otfTitling in Shared Adobe platform.", "keywords": ["TextDefault.otfTitling"]},
   {"topic": "TextDefault.pointSize", "file": "community-types/indesign/text-default/point-size.md", "summary": "Open when looking up TextDefault.pointSize in Shared Adobe platform.", "keywords": ["TextDefault.pointSize"]},
   {"topic": "TextDefault.positionalForm", "file": "community-types/indesign/text-default/positional-form.md", "summary": "Open when looking up TextDefault.positionalForm in Shared Adobe platform.", "keywords": ["TextDefault.positionalForm"]},
-  {"topic": "TextDefault.setNthDesignAxis", "file": "community-types/indesign/text-default/set-nth-design-axis.md", "summary": "Open when looking up TextDefault.setNthDesignAxis in Shared Adobe platform.", "keywords": ["TextDefault.setNthDesignAxis"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.setNthDesignAxis", "file": "community-types/indesign/text-default/set-nth-design-axis.md", "summary": "Open when looking up TextDefault.setNthDesignAxis in Shared Adobe platform.", "keywords": ["TextDefault.setNthDesignAxis"]}
 ]}

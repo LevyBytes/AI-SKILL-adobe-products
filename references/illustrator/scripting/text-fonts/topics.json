@@ -3,6 +3,5 @@
   {"topic": "TextFonts.index()", "file": "scripting/text-fonts/index.md", "summary": "Open when looking up TextFonts.index() in Illustrator.", "keywords": ["TextFonts.index()"]},
   {"topic": "TextFonts.length", "file": "scripting/text-fonts/length.md", "summary": "Open when looking up TextFonts.length in Illustrator.", "keywords": ["TextFonts.length"]},
   {"topic": "TextFonts.parent", "file": "scripting/text-fonts/parent.md", "summary": "Open when looking up TextFonts.parent in Illustrator.", "keywords": ["TextFonts.parent"]},
-  {"topic": "TextFonts.typename", "file": "scripting/text-fonts/typename.md", "summary": "Open when looking up TextFonts.typename in Illustrator.", "keywords": ["TextFonts.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextFonts.typename", "file": "scripting/text-fonts/typename.md", "summary": "Open when looking up TextFonts.typename in Illustrator.", "keywords": ["TextFonts.typename"]}
 ]}

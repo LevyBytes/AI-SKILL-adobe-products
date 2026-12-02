@@ -8,6 +8,5 @@
   {"topic": "image_jobs.py", "file": "api-examples/image_jobs.py", "summary": "Open when looking up image_jobs.py in Firefly.", "keywords": ["image_jobs.py"]},
   {"topic": "job_status.py", "file": "api-examples/job_status.py", "summary": "Open when looking up job_status.py in Firefly.", "keywords": ["job_status.py"]},
   {"topic": "Node references", "file": "api-examples/node/reference-index.md", "summary": "Open when looking up Node in Firefly.", "keywords": ["Node references"]},
-  {"topic": "Python references", "file": "api-examples/python/reference-index.md", "summary": "Open when looking up Python in Firefly.", "keywords": ["Python references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Python references", "file": "api-examples/python/reference-index.md", "summary": "Open when looking up Python in Firefly.", "keywords": ["Python references"]}
 ]}

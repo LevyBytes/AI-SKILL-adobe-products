@@ -14,6 +14,5 @@
   {"topic": "TextRange references", "file": "community-types/illustrator/text-range/reference-index.md", "summary": "Open when looking up TextRange in Shared Adobe platform.", "keywords": ["TextRange references"]},
   {"topic": "TextRanges", "file": "community-types/illustrator/text-ranges.md", "summary": "Open when looking up TextRanges in Shared Adobe platform.", "keywords": ["TextRanges"]},
   {"topic": "TextType", "file": "community-types/illustrator/text-type.md", "summary": "Open when looking up TextType in Shared Adobe platform.", "keywords": ["TextType"]},
-  {"topic": "Words", "file": "community-types/illustrator/words.md", "summary": "Open when looking up Words in Shared Adobe platform.", "keywords": ["Words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Words", "file": "community-types/illustrator/words.md", "summary": "Open when looking up Words in Shared Adobe platform.", "keywords": ["Words"]}
 ]}

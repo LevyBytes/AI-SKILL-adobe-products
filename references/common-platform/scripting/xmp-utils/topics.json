@@ -9,6 +9,5 @@
   {"topic": "XMPUtils.duplicateSubtree()", "file": "scripting/xmp-utils/duplicate-subtree.md", "summary": "Open when looking up XMPUtils.duplicateSubtree() in Shared Adobe platform.", "keywords": ["XMPUtils.duplicateSubtree()"]},
   {"topic": "XMPUtils.removeProperties()", "file": "scripting/xmp-utils/remove-properties.md", "summary": "Open when looking up XMPUtils.removeProperties() in Shared Adobe platform.", "keywords": ["XMPUtils.removeProperties()"]},
   {"topic": "XMPUtils.catenateArrayItems()", "file": "scripting/xmp-utils/catenate-array-items.md", "summary": "Open when looking up XMPUtils.catenateArrayItems() in Shared Adobe platform.", "keywords": ["XMPUtils.catenateArrayItems()"]},
-  {"topic": "XMPUtils.separateArrayItems()", "file": "scripting/xmp-utils/separate-array-items.md", "summary": "Open when looking up XMPUtils.separateArrayItems() in Shared Adobe platform.", "keywords": ["XMPUtils.separateArrayItems()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMPUtils.separateArrayItems()", "file": "scripting/xmp-utils/separate-array-items.md", "summary": "Open when looking up XMPUtils.separateArrayItems() in Shared Adobe platform.", "keywords": ["XMPUtils.separateArrayItems()"]}
 ]}

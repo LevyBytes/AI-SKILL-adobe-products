@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Converting movies", "file": "desktop/render-and-export/convert-and-reformat-video-footage/converting-movies.md", "summary": "Open when looking up Converting movies in After Effects.", "keywords": ["Converting movies"]},
-  {"topic": "Converting movies references", "file": "desktop/render-and-export/convert-and-reformat-video-footage/converting-movies/reference-index.md", "summary": "Open when looking up Converting movies in After Effects.", "keywords": ["Converting movies references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Converting movies", "file": "desktop/render-and-export/convert-and-reformat-video-footage/converting-movies.md", "summary": "Open when looking up Converting movies in After Effects: Pick up the skills for converting and reformatting video footage right inside After Effects.", "keywords": ["Converting movies"]},
+  {"topic": "Converting movies references", "file": "desktop/render-and-export/convert-and-reformat-video-footage/converting-movies/reference-index.md", "summary": "Open when choosing among the 12 Converting movies topics in After Effects, such as Convert DV footage from PAL to NTSC using pulldown and Convert footage items between video formats.", "keywords": ["Converting movies references"]}
 ]}

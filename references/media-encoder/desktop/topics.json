@@ -6,6 +6,5 @@
   {"topic": "Export settings references", "file": "desktop/export-settings/reference-index.md", "summary": "Open when looking up Export settings in Media Encoder.", "keywords": ["Export settings references"]},
   {"topic": "Get started references", "file": "desktop/get-started/reference-index.md", "summary": "Open when looking up Get started in Media Encoder.", "keywords": ["Get started references"]},
   {"topic": "Introduction references", "file": "desktop/introduction/reference-index.md", "summary": "Open when looking up Introduction in Media Encoder.", "keywords": ["Introduction references"]},
-  {"topic": "Release history references", "file": "desktop/release-history/reference-index.md", "summary": "Open when looking up Release history in Media Encoder.", "keywords": ["Release history references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Release history references", "file": "desktop/release-history/reference-index.md", "summary": "Open when looking up Release history in Media Encoder.", "keywords": ["Release history references"]}
 ]}

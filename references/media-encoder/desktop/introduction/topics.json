@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/media-encoder", "topics": [
-  {"topic": "What's new in Adobe Media Encoder", "file": "desktop/introduction/what-s-new-in-adobe-media-encoder.md", "summary": "Open when looking up What's new in Adobe Media Encoder in Media Encoder.", "keywords": ["What's new in Adobe Media Encoder"]},
-  {"topic": "What's new in Adobe Media Encoder references", "file": "desktop/introduction/what-s-new-in-adobe-media-encoder/reference-index.md", "summary": "Open when looking up What's new in Adobe Media Encoder in Media Encoder.", "keywords": ["What's new in Adobe Media Encoder references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What's new in Adobe Media Encoder", "file": "desktop/introduction/what-s-new-in-adobe-media-encoder.md", "summary": "Open when looking up What's new in Adobe Media Encoder in Media Encoder: Review what changed in the latest Adobe Media Encoder release.", "keywords": ["What's new in Adobe Media Encoder"]},
+  {"topic": "What's new in Adobe Media Encoder references", "file": "desktop/introduction/what-s-new-in-adobe-media-encoder/reference-index.md", "summary": "Open when choosing among the What's new in Adobe Media Encoder topics in Media Encoder: April 2026 release (version 26.2) and Previous releases of Adobe Media Encoder.", "keywords": ["What's new in Adobe Media Encoder references"]}
 ]}

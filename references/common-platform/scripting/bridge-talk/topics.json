@@ -16,6 +16,5 @@
   {"topic": "BridgeTalk.loadAppScript()", "file": "scripting/bridge-talk/load-app-script.md", "summary": "Open when looking up BridgeTalk.loadAppScript() in Shared Adobe platform.", "keywords": ["BridgeTalk.loadAppScript()"]},
   {"topic": "BridgeTalk.onReceive", "file": "scripting/bridge-talk/on-receive.md", "summary": "Open when looking up BridgeTalk.onReceive in Shared Adobe platform.", "keywords": ["BridgeTalk.onReceive"]},
   {"topic": "BridgeTalk.ping()", "file": "scripting/bridge-talk/ping.md", "summary": "Open when looking up BridgeTalk.ping() in Shared Adobe platform.", "keywords": ["BridgeTalk.ping()"]},
-  {"topic": "BridgeTalk.pump()", "file": "scripting/bridge-talk/pump.md", "summary": "Open when looking up BridgeTalk.pump() in Shared Adobe platform.", "keywords": ["BridgeTalk.pump()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BridgeTalk.pump()", "file": "scripting/bridge-talk/pump.md", "summary": "Open when looking up BridgeTalk.pump() in Shared Adobe platform.", "keywords": ["BridgeTalk.pump()"]}
 ]}

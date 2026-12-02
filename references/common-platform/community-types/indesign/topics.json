@@ -57,6 +57,5 @@
   {"topic": "Clipboard, autocorrection and spelling", "file": "community-types/indesign/context-editing-defaults.md", "summary": "Open when working with clipboard, autocorrection and spelling in Shared Adobe platform - Indesign.", "keywords": ["Clipboard, autocorrection and spelling"]},
   {"topic": "Shared API values and sorting", "file": "community-types/indesign/context-api-values.md", "summary": "Open when working with shared api values and sorting in Shared Adobe platform - Indesign.", "keywords": ["Shared API values and sorting"]},
   {"topic": "Text on paths", "file": "community-types/indesign/context-text-paths.md", "summary": "Open when working with text on paths in Shared Adobe platform - Indesign.", "keywords": ["Text on paths"]},
-  {"topic": "Watermarks", "file": "community-types/indesign/context-watermarks.md", "summary": "Open when working with watermarks in Shared Adobe platform - Indesign.", "keywords": ["Watermarks"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Watermarks", "file": "community-types/indesign/context-watermarks.md", "summary": "Open when working with watermarks in Shared Adobe platform - Indesign.", "keywords": ["Watermarks"]}
 ]}

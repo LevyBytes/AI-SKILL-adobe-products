@@ -4,6 +4,5 @@
   {"topic": "COMPOSITE_LEAVE_UNCHANGED", "file": "document-model/color-output-modes/compositeleaveunchanged.md", "summary": "Open when looking up COMPOSITE_LEAVE_UNCHANGED in InDesign.", "keywords": ["COMPOSITE_LEAVE_UNCHANGED"]},
   {"topic": "COMPOSITE_RGB", "file": "document-model/color-output-modes/compositergb.md", "summary": "Open when looking up COMPOSITE_RGB in InDesign.", "keywords": ["COMPOSITE_RGB"]},
   {"topic": "INRIP_SEPARATIONS", "file": "document-model/color-output-modes/inripseparations.md", "summary": "Open when looking up INRIP_SEPARATIONS in InDesign.", "keywords": ["INRIP_SEPARATIONS"]},
-  {"topic": "SEPARATIONS", "file": "document-model/color-output-modes/separations.md", "summary": "Open when looking up SEPARATIONS in InDesign.", "keywords": ["SEPARATIONS"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SEPARATIONS", "file": "document-model/color-output-modes/separations.md", "summary": "Open when looking up SEPARATIONS in InDesign.", "keywords": ["SEPARATIONS"]}
 ]}

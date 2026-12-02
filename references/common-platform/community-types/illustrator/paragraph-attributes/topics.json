@@ -35,6 +35,5 @@
   {"topic": "ParagraphAttributes.singleWordJustification", "file": "community-types/illustrator/paragraph-attributes/single-word-justification.md", "summary": "Open when looking up ParagraphAttributes.singleWordJustification in Shared Adobe platform.", "keywords": ["ParagraphAttributes.singleWordJustification"]},
   {"topic": "ParagraphAttributes.spaceAfter", "file": "community-types/illustrator/paragraph-attributes/space-after.md", "summary": "Open when looking up ParagraphAttributes.spaceAfter in Shared Adobe platform.", "keywords": ["ParagraphAttributes.spaceAfter"]},
   {"topic": "ParagraphAttributes.spaceBefore", "file": "community-types/illustrator/paragraph-attributes/space-before.md", "summary": "Open when looking up ParagraphAttributes.spaceBefore in Shared Adobe platform.", "keywords": ["ParagraphAttributes.spaceBefore"]},
-  {"topic": "ParagraphAttributes.tabStops", "file": "community-types/illustrator/paragraph-attributes/tab-stops.md", "summary": "Open when looking up ParagraphAttributes.tabStops in Shared Adobe platform.", "keywords": ["ParagraphAttributes.tabStops"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphAttributes.tabStops", "file": "community-types/illustrator/paragraph-attributes/tab-stops.md", "summary": "Open when looking up ParagraphAttributes.tabStops in Shared Adobe platform.", "keywords": ["ParagraphAttributes.tabStops"]}
 ]}

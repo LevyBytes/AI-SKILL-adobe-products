@@ -21,6 +21,5 @@
   {"topic": "Movie.showController", "file": "community-types/indesign/movie/show-controller.md", "summary": "Open when looking up Movie.showController in Shared Adobe platform.", "keywords": ["Movie.showController"]},
   {"topic": "Movie.showControls", "file": "community-types/indesign/movie/show-controls.md", "summary": "Open when looking up Movie.showControls in Shared Adobe platform.", "keywords": ["Movie.showControls"]},
   {"topic": "Movie.url", "file": "community-types/indesign/movie/url.md", "summary": "Open when looking up Movie.url in Shared Adobe platform.", "keywords": ["Movie.url"]},
-  {"topic": "Movie.verifyURL", "file": "community-types/indesign/movie/verify-url.md", "summary": "Open when looking up Movie.verifyURL in Shared Adobe platform.", "keywords": ["Movie.verifyURL"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Movie.verifyURL", "file": "community-types/indesign/movie/verify-url.md", "summary": "Open when looking up Movie.verifyURL in Shared Adobe platform.", "keywords": ["Movie.verifyURL"]}
 ]}

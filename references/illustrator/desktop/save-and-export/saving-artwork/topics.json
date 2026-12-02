@@ -9,6 +9,5 @@
   {"topic": "Save the artwork in a legacy version", "file": "desktop/save-and-export/saving-artwork/save-the-artwork-in-a-legacy-version.md", "summary": "Open when looking up Save the artwork in a legacy version in Illustrator.", "keywords": ["Save the artwork in a legacy version"]},
   {"topic": "Saving SVG and choosing profiles", "file": "desktop/save-and-export/saving-artwork/save-in-svg-format.md", "summary": "Open when looking up Saving SVG and choosing profiles in Illustrator.", "keywords": ["Saving SVG and choosing profiles"]},
   {"topic": "SVG code and output options", "file": "desktop/save-and-export/saving-artwork/svg-code-and-output-options.md", "summary": "Open when looking up SVG code and output options in Illustrator.", "keywords": ["SVG code and output options"]},
-  {"topic": "SVG fonts, images and editing data", "file": "desktop/save-and-export/saving-artwork/svg-fonts-and-images.md", "summary": "Open when looking up SVG fonts, images and editing data in Illustrator.", "keywords": ["SVG fonts, images and editing data"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SVG fonts, images and editing data", "file": "desktop/save-and-export/saving-artwork/svg-fonts-and-images.md", "summary": "Open when looking up SVG fonts, images and editing data in Illustrator.", "keywords": ["SVG fonts, images and editing data"]}
 ]}

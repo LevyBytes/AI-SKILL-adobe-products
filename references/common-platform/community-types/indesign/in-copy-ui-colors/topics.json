@@ -64,6 +64,5 @@
   {"topic": "InCopyUIColors.VIOLET", "file": "community-types/indesign/in-copy-ui-colors/violet.md", "summary": "Open when looking up InCopyUIColors.VIOLET in Shared Adobe platform.", "keywords": ["InCopyUIColors.VIOLET"]},
   {"topic": "InCopyUIColors.WHEAT", "file": "community-types/indesign/in-copy-ui-colors/wheat.md", "summary": "Open when looking up InCopyUIColors.WHEAT in Shared Adobe platform.", "keywords": ["InCopyUIColors.WHEAT"]},
   {"topic": "InCopyUIColors.WHITE", "file": "community-types/indesign/in-copy-ui-colors/white.md", "summary": "Open when looking up InCopyUIColors.WHITE in Shared Adobe platform.", "keywords": ["InCopyUIColors.WHITE"]},
-  {"topic": "InCopyUIColors.YELLOW", "file": "community-types/indesign/in-copy-ui-colors/yellow.md", "summary": "Open when looking up InCopyUIColors.YELLOW in Shared Adobe platform.", "keywords": ["InCopyUIColors.YELLOW"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "InCopyUIColors.YELLOW", "file": "community-types/indesign/in-copy-ui-colors/yellow.md", "summary": "Open when looking up InCopyUIColors.YELLOW in Shared Adobe platform.", "keywords": ["InCopyUIColors.YELLOW"]}
 ]}

@@ -1,13 +1,13 @@
 # InCopy - Work with xml
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Exporting to XML - Export an InCopy file to XML in InCopy. [Exporting to XML - Export an InCopy file to XML](exporting-to-xml-export-an-in-copy-file-to-xml.md).
-- Open when looking up Exporting to XML - Export an InCopy file to XML in InCopy. [Exporting to XML - Export an InCopy file to XML references](exporting-to-xml-export-an-in-copy-file-to-xml/reference-index.md).
-- Open when looking up Structuring documents for XML - Structure pane overview in InCopy. [Structuring documents for XML - Structure pane overview](structuring-documents-for-xml-structure-pane-overview.md).
-- Open when looking up Structuring documents for XML - Structure pane overview in InCopy. [Structuring documents for XML - Structure pane overview references](structuring-documents-for-xml-structure-pane-overview/reference-index.md).
-- Open when looking up Tagging content for XML - Create and load XML tags in InCopy. [Tagging content for XML - Create and load XML tags](tagging-content-for-xml-create-and-load-xml-tags.md).
-- Open when looking up Tagging content for XML - Create and load XML tags in InCopy. [Tagging content for XML - Create and load XML tags references](tagging-content-for-xml-create-and-load-xml-tags/reference-index.md).
-- Open when looking up Using XML files - Open an XML file in InCopy in InCopy. [Using XML files - Open an XML file in InCopy](using-xml-files-open-an-xml-file-in-in-copy.md).
-- Open when looking up Using XML files - Open an XML file in InCopy in InCopy. [Using XML files - Open an XML file in InCopy references](using-xml-files-open-an-xml-file-in-in-copy/reference-index.md).
-- Open when looking up Working with XML in InCopy. [Working with XML](working-with-xml.md).
-- Open when looking up Working with XML in InCopy. [Working with XML references](working-with-xml/reference-index.md).
+- Open when looking up Exporting to XML - Export an InCopy file to XML in InCopy: Before converting InCopy stories to XML data, complete these tasks. [Exporting to XML - Export an InCopy file to XML](exporting-to-xml-export-an-in-copy-file-to-xml.md).
+- Open when choosing among the Exporting to XML - Export an InCopy file to XML topics in InCopy: Export tags only. [Exporting to XML - Export an InCopy file to XML references](exporting-to-xml-export-an-in-copy-file-to-xml/reference-index.md).
+- Open when looking up Structuring documents for XML - Structure pane overview in InCopy: In the Structure pane, XML-tagged document items are shown as a hierarchy. [Structuring documents for XML - Structure pane overview](structuring-documents-for-xml-structure-pane-overview.md).
+- Open when choosing among the 19 Structuring documents for XML - Structure pane overview topics in InCopy, such as Add a comment, Add a processing instruction and Add an attribute. [Structuring documents for XML - Structure pane overview references](structuring-documents-for-xml-structure-pane-overview/reference-index.md).
+- Open when looking up Tagging content for XML - Create and load XML tags in InCopy: Set up or import tags before assigning them to page items, so each document item or content category has an XML identifier. [Tagging content for XML - Create and load XML tags](tagging-content-for-xml-create-and-load-xml-tags.md).
+- Open when choosing among the 13 Tagging content for XML - Create and load XML tags topics in InCopy, such as Change tag name or color, Create an XML tag and Delete tags or elements. [Tagging content for XML - Create and load XML tags references](tagging-content-for-xml-create-and-load-xml-tags/reference-index.md).
+- Open when looking up Using XML files - Open an XML file in InCopy in InCopy: Any existing XML file can be opened in InCopy for editing and tagging. [Using XML files - Open an XML file in InCopy](using-xml-files-open-an-xml-file-in-in-copy.md).
+- Open when choosing among the Using XML files - Open an XML file in InCopy topics in InCopy: Save an XML file as an InCopy story. [Using XML files - Open an XML file in InCopy references](using-xml-files-open-an-xml-file-in-in-copy/reference-index.md).
+- Open when looking up Working with XML in InCopy: Adobe InDesign CS5 can both create and use XML, as can many other applications. [Working with XML](working-with-xml.md).
+- Open when choosing among the 5 Working with XML topics in InCopy, such as About DTD files, About XML and Preparing XML files for K4 or InCopy workflows. [Working with XML references](working-with-xml/reference-index.md).

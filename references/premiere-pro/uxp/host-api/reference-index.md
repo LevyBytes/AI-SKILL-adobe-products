@@ -15,8 +15,8 @@
 - Open when looking up Component param in Premiere Pro. [Component param references](component-param/reference-index.md).
 - Open when looking up Component in Premiere Pro. [Component references](component/reference-index.md).
 - Open when looking up Compound action in Premiere Pro. [Compound action references](compound-action/reference-index.md).
-- Open when looking up Constants in Premiere Pro. [Constants](constants.md).
-- Open when looking up Constants in Premiere Pro. [Constants references](constants/reference-index.md).
+- Open when looking up Constants in Premiere Pro: Before using constants, first import the constants object from the Premiere Pro module. [Constants](constants.md).
+- Open when choosing among the 27 Constants members in Premiere Pro, such as AudioChannelType, AudioDisplayFormatType and AudioTrackEvent. [Constants references](constants/reference-index.md).
 - Open when looking up Encoder manager in Premiere Pro. [Encoder manager references](encoder-manager/reference-index.md).
 - Open when looking up Event manager in Premiere Pro. [Event manager references](event-manager/reference-index.md).
 - Open when looking up Exporter in Premiere Pro. [Exporter references](exporter/reference-index.md).
@@ -30,14 +30,14 @@
 - Open when looking up Markers in Premiere Pro. [Markers references](markers/reference-index.md).
 - Open when looking up Media in Premiere Pro. [Media references](media/reference-index.md).
 - Open when looking up Metadata in Premiere Pro. [Metadata references](metadata/reference-index.md).
-- Open when looking up Objects in Premiere Pro. [Objects](objects.md).
-- Open when looking up Objects in Premiere Pro. [Objects references](objects/reference-index.md).
+- Open when looking up Objects in Premiere Pro: API root, available through require("premierepro"). [Objects](objects.md).
+- Open when choosing among the Objects members in Premiere Pro: constants and core. [Objects references](objects/reference-index.md).
 - Open when looking up Open project options in Premiere Pro. [Open project options references](open-project-options/reference-index.md).
 - Open when looking up Operation complete event in Premiere Pro. [Operation complete event references](operation-complete-event/reference-index.md).
 - Open when looking up Point f in Premiere Pro. [Point f references](point-f/reference-index.md).
 - Open when looking up Pr production in Premiere Pro. [Pr production references](pr-production/reference-index.md).
-- Open when looking up Premiere API - Overview in Premiere Pro. [Premiere API - Overview](premiere-api-overview.md).
-- Open when looking up Premiere API - Overview in Premiere Pro. [Premiere API - Overview references](premiere-api-overview/reference-index.md).
+- Open when looking up Premiere API - Overview in Premiere Pro: Use the following line to access the Premiere DOM through UXP. [Premiere API - Overview](premiere-api-overview.md).
+- Open when choosing among the Premiere API - Overview topics in Premiere Pro: Synchronous vs Asynchronous, Useful links and Premiere Application. [Premiere API - Overview references](premiere-api-overview/reference-index.md).
 - Open when looking up Project closed event in Premiere Pro. [Project closed event references](project-closed-event/reference-index.md).
 - Open when looking up Project color settings in Premiere Pro. [Project color settings references](project-color-settings/reference-index.md).
 - Open when looking up Project converter in Premiere Pro. [Project converter references](project-converter/reference-index.md).

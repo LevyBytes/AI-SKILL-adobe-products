@@ -21,6 +21,5 @@
   {"topic": "TrackItem.remove()", "file": "scripting/track-item/remove.md", "summary": "Open when looking up TrackItem.remove() in Premiere Pro.", "keywords": ["TrackItem.remove()"]},
   {"topic": "TrackItem.setSelected()", "file": "scripting/track-item/set-selected.md", "summary": "Open when looking up TrackItem.setSelected() in Premiere Pro.", "keywords": ["TrackItem.setSelected()"]},
   {"topic": "TrackItem.start", "file": "scripting/track-item/start.md", "summary": "Open when looking up TrackItem.start in Premiere Pro.", "keywords": ["TrackItem.start"]},
-  {"topic": "TrackItem.type", "file": "scripting/track-item/type.md", "summary": "Open when looking up TrackItem.type in Premiere Pro.", "keywords": ["TrackItem.type"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TrackItem.type", "file": "scripting/track-item/type.md", "summary": "Open when looking up TrackItem.type in Premiere Pro.", "keywords": ["TrackItem.type"]}
 ]}

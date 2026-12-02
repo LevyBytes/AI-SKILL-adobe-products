@@ -11,6 +11,5 @@
   {"topic": "setDefaultXMLNamespace", "file": "community-types/shared/set-default-xml-namespace.md", "summary": "Open when looking up setDefaultXMLNamespace in Shared Adobe platform.", "keywords": ["setDefaultXMLNamespace"]},
   {"topic": "XML references", "file": "community-types/shared/xml/reference-index.md", "summary": "Open when looking up XML in Shared Adobe platform.", "keywords": ["XML references"]},
   {"topic": "XMLConstructor", "file": "community-types/shared/xml-constructor.md", "summary": "Open when looking up XMLConstructor in Shared Adobe platform.", "keywords": ["XMLConstructor"]},
-  {"topic": "XMLList", "file": "community-types/shared/xml-list.md", "summary": "Open when looking up XMLList in Shared Adobe platform.", "keywords": ["XMLList"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLList", "file": "community-types/shared/xml-list.md", "summary": "Open when looking up XMLList in Shared Adobe platform.", "keywords": ["XMLList"]}
 ]}

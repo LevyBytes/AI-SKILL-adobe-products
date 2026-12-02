@@ -22,6 +22,5 @@
   {"topic": "Stop encoding", "file": "desktop/encoding-and-exporting/video-audio-encoding/stop-encoding.md", "summary": "Open when looking up Stop encoding in Media Encoder.", "keywords": ["Stop encoding"]},
   {"topic": "The encoding process", "file": "desktop/encoding-and-exporting/video-audio-encoding/the-encoding-process.md", "summary": "Open when looking up The encoding process in Media Encoder.", "keywords": ["The encoding process"]},
   {"topic": "Track encoding progress of files using job count", "file": "desktop/encoding-and-exporting/video-audio-encoding/track-encoding-progress-of-files-using-job-count.md", "summary": "Open when looking up Track encoding progress of files using job count in Media Encoder.", "keywords": ["Track encoding progress of files using job count"]},
-  {"topic": "Watch folder", "file": "desktop/encoding-and-exporting/video-audio-encoding/watch-folder.md", "summary": "Open when looking up Watch folder in Media Encoder.", "keywords": ["Watch folder"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Watch folder", "file": "desktop/encoding-and-exporting/video-audio-encoding/watch-folder.md", "summary": "Open when looking up Watch folder in Media Encoder.", "keywords": ["Watch folder"]}
 ]}

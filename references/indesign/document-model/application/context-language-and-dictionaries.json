@@ -9,6 +9,5 @@
   {"topic": "mojikumiUIPreferences", "file": "document-model/application/mojikumi-ui-preferences.md", "summary": "Open when looking up mojikumiUIPreferences in InDesign.", "keywords": ["mojikumiUIPreferences"]},
   {"topic": "spellPreferences", "file": "document-model/application/spell-preferences.md", "summary": "Open when looking up spellPreferences in InDesign.", "keywords": ["spellPreferences"]},
   {"topic": "translateKeyString", "file": "document-model/application/translate-key-string.md", "summary": "Open when looking up translateKeyString in InDesign.", "keywords": ["translateKeyString"]},
-  {"topic": "userDictionaries", "file": "document-model/application/user-dictionaries.md", "summary": "Open when looking up userDictionaries in InDesign.", "keywords": ["userDictionaries"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "userDictionaries", "file": "document-model/application/user-dictionaries.md", "summary": "Open when looking up userDictionaries in InDesign.", "keywords": ["userDictionaries"]}
 ]}

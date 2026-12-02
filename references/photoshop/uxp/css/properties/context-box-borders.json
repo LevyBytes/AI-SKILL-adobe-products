@@ -1,11 +1,11 @@
 {"schema_version": 1, "owner": "references/photoshop", "topics": [
   {"topic": "border-bottom", "file": "uxp/css/properties/border-bottom.md", "summary": "Open when looking up border-bottom in Photoshop.", "keywords": ["border-bottom"]},
-  {"topic": "border-bottom-color", "file": "uxp/css/properties/border-bottom-color.md", "summary": "Open when looking up border-bottom-color in Photoshop.", "keywords": ["border-bottom-color"]},
-  {"topic": "border-bottom-color references", "file": "uxp/css/properties/border-bottom-color/reference-index.md", "summary": "Open when looking up border-bottom-color in Photoshop.", "keywords": ["border-bottom-color references"]},
-  {"topic": "border-bottom-style", "file": "uxp/css/properties/border-bottom-style.md", "summary": "Open when looking up border-bottom-style in Photoshop.", "keywords": ["border-bottom-style"]},
-  {"topic": "border-bottom-style references", "file": "uxp/css/properties/border-bottom-style/reference-index.md", "summary": "Open when looking up border-bottom-style in Photoshop.", "keywords": ["border-bottom-style references"]},
-  {"topic": "border-bottom-width", "file": "uxp/css/properties/border-bottom-width.md", "summary": "Open when looking up border-bottom-width in Photoshop.", "keywords": ["border-bottom-width"]},
-  {"topic": "border-bottom-width references", "file": "uxp/css/properties/border-bottom-width/reference-index.md", "summary": "Open when looking up border-bottom-width in Photoshop.", "keywords": ["border-bottom-width references"]},
+  {"topic": "border-bottom-color", "file": "uxp/css/properties/border-bottom-color.md", "summary": "Open when looking up border-bottom-color in Photoshop: For an element, this defines the top border color.", "keywords": ["border-bottom-color"]},
+  {"topic": "border-bottom-color references", "file": "uxp/css/properties/border-bottom-color/reference-index.md", "summary": "Open when choosing among the border-bottom-color topics in Photoshop: Quirks and Exceptions.", "keywords": ["border-bottom-color references"]},
+  {"topic": "border-bottom-style", "file": "uxp/css/properties/border-bottom-style.md", "summary": "Open when looking up border-bottom-style in Photoshop: Use this to choose the bottom border style that gets rendered.", "keywords": ["border-bottom-style"]},
+  {"topic": "border-bottom-style references", "file": "uxp/css/properties/border-bottom-style/reference-index.md", "summary": "Open when choosing among the border-bottom-style topics in Photoshop: Quirks and Exceptions.", "keywords": ["border-bottom-style references"]},
+  {"topic": "border-bottom-width", "file": "uxp/css/properties/border-bottom-width.md", "summary": "Open when looking up border-bottom-width in Photoshop: Controls how wide the bottom border is.", "keywords": ["border-bottom-width"]},
+  {"topic": "border-bottom-width references", "file": "uxp/css/properties/border-bottom-width/reference-index.md", "summary": "Open when choosing among the border-bottom-width topics in Photoshop: Quirks and Exceptions.", "keywords": ["border-bottom-width references"]},
   {"topic": "border-color", "file": "uxp/css/properties/border-color.md", "summary": "Open when looking up border-color in Photoshop.", "keywords": ["border-color"]},
   {"topic": "border-left", "file": "uxp/css/properties/border-left.md", "summary": "Open when looking up border-left in Photoshop.", "keywords": ["border-left"]},
   {"topic": "border-left-color", "file": "uxp/css/properties/border-left-color.md", "summary": "Open when looking up border-left-color in Photoshop.", "keywords": ["border-left-color"]},
@@ -20,6 +20,5 @@
   {"topic": "border-top-color", "file": "uxp/css/properties/border-top-color.md", "summary": "Open when looking up border-top-color in Photoshop.", "keywords": ["border-top-color"]},
   {"topic": "border-top-style", "file": "uxp/css/properties/border-top-style.md", "summary": "Open when looking up border-top-style in Photoshop.", "keywords": ["border-top-style"]},
   {"topic": "border-top-width", "file": "uxp/css/properties/border-top-width.md", "summary": "Open when looking up border-top-width in Photoshop.", "keywords": ["border-top-width"]},
-  {"topic": "border-width", "file": "uxp/css/properties/border-width.md", "summary": "Open when looking up border-width in Photoshop.", "keywords": ["border-width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "border-width", "file": "uxp/css/properties/border-width.md", "summary": "Open when looking up border-width in Photoshop.", "keywords": ["border-width"]}
 ]}

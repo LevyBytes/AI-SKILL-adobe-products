@@ -1,18 +1,18 @@
 # InDesign - Buttons
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Change and manage button appearance in InDesign. [Change and manage button appearance](change-and-manage-button-appearance.md).
-- Open when looking up Change and manage button appearance in InDesign. [Change and manage button appearance references](change-and-manage-button-appearance/reference-index.md).
+- Open when looking up Change and manage button appearance in InDesign: In Adobe InDesign, button states let you decide how buttons visually respond while a viewer interacts with them. [Change and manage button appearance](change-and-manage-button-appearance.md).
+- Open when choosing among the Change and manage button appearance topics in InDesign: Activate and customize button states and Manage and remove button states. [Change and manage button appearance references](change-and-manage-button-appearance/reference-index.md).
 - Open when looking up Convert buttons to objects in InDesign. [Convert buttons to objects](convert-buttons-to-objects.md).
-- Open when looking up Create and add buttons in InDesign. [Create and add buttons](create-and-add-buttons.md).
-- Open when looking up Create and add buttons in InDesign. [Create and add buttons references](create-and-add-buttons/reference-index.md).
-- Open when looking up Create hidden buttons with rollover effects in InDesign. [Create hidden buttons with rollover effects](create-hidden-buttons-with-rollover-effects.md).
-- Open when looking up Create hidden buttons with rollover effects in InDesign. [Create hidden buttons with rollover effects references](create-hidden-buttons-with-rollover-effects/reference-index.md).
-- Open when looking up Create interactive buttons in InDesign. [Create interactive buttons](create-interactive-buttons.md).
-- Open when looking up Create interactive buttons in InDesign. [Create interactive buttons references](create-interactive-buttons/reference-index.md).
-- Open when looking up Create multiple versions of an object in InDesign. [Create multiple versions of an object](create-multiple-versions-of-an-object.md).
-- Open when looking up Create multiple versions of an object in InDesign. [Create multiple versions of an object references](create-multiple-versions-of-an-object/reference-index.md).
-- Open when looking up Creating cross-document button jumps in InDesign. [Creating cross-document button jumps](creating-cross-document-button-jumps.md).
-- Open when looking up Creating cross-document button jumps in InDesign. [Creating cross-document button jumps references](creating-cross-document-button-jumps/reference-index.md).
-- Open when looking up Set the tab order in InDesign. [Set the tab order](set-the-tab-order.md).
-- Open when looking up Set the tab order in InDesign. [Set the tab order references](set-the-tab-order/reference-index.md).
+- Open when looking up Create and add buttons in InDesign: Adobe InDesign can turn drawn objects into interactive buttons. [Create and add buttons](create-and-add-buttons.md).
+- Open when choosing among the Create and add buttons topics in InDesign: Add a button from the Sample Buttons panel and Create a button from a drawn shape. [Create and add buttons references](create-and-add-buttons/reference-index.md).
+- Open when looking up Create hidden buttons with rollover effects in InDesign: Adobe InDesign can reveal hidden content through button rollover states. [Create hidden buttons with rollover effects](create-hidden-buttons-with-rollover-effects.md).
+- Open when choosing among the Create hidden buttons with rollover effects topics in InDesign: Create a hidden button with image rollover and Set up source and target buttons. [Create hidden buttons with rollover effects references](create-hidden-buttons-with-rollover-effects/reference-index.md).
+- Open when looking up Create interactive buttons in InDesign: Adobe InDesign buttons use actions to define how they behave interactively. [Create interactive buttons](create-interactive-buttons.md).
+- Open when choosing among the Create interactive buttons topics in InDesign: Add actions to a button, Convert an object to a button and Test button interactivity. [Create interactive buttons references](create-interactive-buttons/reference-index.md).
+- Open when looking up Create multiple versions of an object in InDesign: Adobe InDesign can place alternate versions of one object in a single location by using states. [Create multiple versions of an object](create-multiple-versions-of-an-object.md).
+- Open when choosing among the 4 Create multiple versions of an object topics in InDesign, such as Add navigation controls, Configure multi-state object options and Create a multi-state object. [Create multiple versions of an object references](create-multiple-versions-of-an-object/reference-index.md).
+- Open when looking up Creating cross-document button jumps in InDesign: Adobe InDesign text anchors can link buttons to exact locations in another document. [Creating cross-document button jumps](creating-cross-document-button-jumps.md).
+- Open when choosing among the 3 Creating cross-document button jumps topics in InDesign, such as Create the button with the Go To Destination action and Create the text anchor destination. [Creating cross-document button jumps references](creating-cross-document-button-jumps/reference-index.md).
+- Open when looking up Set the tab order in InDesign: In Adobe InDesign, tab order settings determine how buttons participate in keyboard navigation. [Set the tab order](set-the-tab-order.md).
+- Open when choosing among the Set the tab order topics in InDesign: Set tab order using the Articles panel and Set tab order using the Set Tab Order command. [Set the tab order references](set-the-tab-order/reference-index.md).

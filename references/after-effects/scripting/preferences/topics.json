@@ -12,6 +12,5 @@
   {"topic": "Preferences.savePrefAsLong()", "file": "scripting/preferences/save-pref-as-long.md", "summary": "Open when looking up Preferences.savePrefAsLong() in After Effects.", "keywords": ["Preferences.savePrefAsLong()"]},
   {"topic": "Preferences.savePrefAsString()", "file": "scripting/preferences/save-pref-as-string.md", "summary": "Open when looking up Preferences.savePrefAsString() in After Effects.", "keywords": ["Preferences.savePrefAsString()"]},
   {"topic": "Preferences.saveToDisk()", "file": "scripting/preferences/save-to-disk.md", "summary": "Open when looking up Preferences.saveToDisk() in After Effects.", "keywords": ["Preferences.saveToDisk()"]},
-  {"topic": "PREFType Enum", "file": "scripting/preferences/pref-type-enum.md", "summary": "Open when looking up PREFType Enum in After Effects.", "keywords": ["PREFType Enum"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PREFType Enum", "file": "scripting/preferences/pref-type-enum.md", "summary": "Open when looking up PREFType Enum in After Effects.", "keywords": ["PREFType Enum"]}
 ]}

@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Blur Sharpen Effects", "file": "desktop/effects/blur-and-sharpen/blur-sharpen-effects.md", "summary": "Open when looking up Blur Sharpen Effects in After Effects.", "keywords": ["Blur Sharpen Effects"]},
-  {"topic": "Blur Sharpen Effects references", "file": "desktop/effects/blur-and-sharpen/blur-sharpen-effects/reference-index.md", "summary": "Open when looking up Blur Sharpen Effects in After Effects.", "keywords": ["Blur Sharpen Effects references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Blur Sharpen Effects", "file": "desktop/effects/blur-and-sharpen/blur-sharpen-effects.md", "summary": "Open when looking up Blur Sharpen Effects in After Effects: Broadly, a blur effect samples the region surrounding a pixel and hands that pixel a fresh value, the average of everything it sampled.", "keywords": ["Blur Sharpen Effects"]},
+  {"topic": "Blur Sharpen Effects references", "file": "desktop/effects/blur-and-sharpen/blur-sharpen-effects/reference-index.md", "summary": "Open when choosing among the 17 Blur Sharpen Effects topics in After Effects, such as Applying an effect or preset, Applying Camera-Shake Deblur effect and Bilateral Blur effect.", "keywords": ["Blur Sharpen Effects references"]}
 ]}

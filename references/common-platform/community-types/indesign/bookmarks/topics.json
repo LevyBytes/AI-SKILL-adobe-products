@@ -7,6 +7,5 @@
   {"topic": "Bookmarks.IndexSignature", "file": "community-types/indesign/bookmarks/index-signature.md", "summary": "Open when looking up Bookmarks.IndexSignature in Shared Adobe platform.", "keywords": ["Bookmarks.IndexSignature"]},
   {"topic": "Bookmarks.itemByRange", "file": "community-types/indesign/bookmarks/item-by-range.md", "summary": "Open when looking up Bookmarks.itemByRange in Shared Adobe platform.", "keywords": ["Bookmarks.itemByRange"]},
   {"topic": "Bookmarks.length", "file": "community-types/indesign/bookmarks/length.md", "summary": "Open when looking up Bookmarks.length in Shared Adobe platform.", "keywords": ["Bookmarks.length"]},
-  {"topic": "Bookmarks.toSource", "file": "community-types/indesign/bookmarks/to-source.md", "summary": "Open when looking up Bookmarks.toSource in Shared Adobe platform.", "keywords": ["Bookmarks.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Bookmarks.toSource", "file": "community-types/indesign/bookmarks/to-source.md", "summary": "Open when looking up Bookmarks.toSource in Shared Adobe platform.", "keywords": ["Bookmarks.toSource"]}
 ]}

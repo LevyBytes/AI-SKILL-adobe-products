@@ -6,8 +6,8 @@ Open when selecting an exact reference: [Topic catalog](context-box-size-spacing
 
 - Open when looking up height in InDesign [height](height.md).
 - Open when looking up margin in InDesign [margin](margin.md).
-- Open when looking up margin-bottom in InDesign [margin-bottom](margin-bottom.md).
-- Open when looking up margin-bottom in InDesign [margin-bottom references](margin-bottom/reference-index.md).
+- Open when looking up margin-bottom in InDesign: Defines the bottom margin for a UI node [margin-bottom](margin-bottom.md).
+- Open when choosing among the margin-bottom topics in InDesign: Quirks and Exceptions [margin-bottom references](margin-bottom/reference-index.md).
 - Open when looking up margin-left in InDesign [margin-left](margin-left.md).
 - Open when looking up margin-right in InDesign [margin-right](margin-right.md).
 - Open when looking up margin-top in InDesign [margin-top](margin-top.md).

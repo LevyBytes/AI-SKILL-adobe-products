@@ -4,6 +4,5 @@
   {"topic": "Gradient.parent", "file": "scripting/gradient/parent.md", "summary": "Open when looking up Gradient.parent in Illustrator.", "keywords": ["Gradient.parent"]},
   {"topic": "Gradient.remove()", "file": "scripting/gradient/remove.md", "summary": "Open when looking up Gradient.remove() in Illustrator.", "keywords": ["Gradient.remove()"]},
   {"topic": "Gradient.type", "file": "scripting/gradient/type.md", "summary": "Open when looking up Gradient.type in Illustrator.", "keywords": ["Gradient.type"]},
-  {"topic": "Gradient.typename", "file": "scripting/gradient/typename.md", "summary": "Open when looking up Gradient.typename in Illustrator.", "keywords": ["Gradient.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Gradient.typename", "file": "scripting/gradient/typename.md", "summary": "Open when looking up Gradient.typename in Illustrator.", "keywords": ["Gradient.typename"]}
 ]}

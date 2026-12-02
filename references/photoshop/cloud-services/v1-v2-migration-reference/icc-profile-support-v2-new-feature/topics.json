@@ -3,6 +3,5 @@
   {"topic": "Custom profiles (enables CMYK)", "file": "cloud-services/v1-v2-migration-reference/icc-profile-support-v2-new-feature/custom-profiles-enables-cmyk.md", "summary": "Open when looking up Custom profiles (enables CMYK) in Photoshop.", "keywords": ["Custom profiles (enables CMYK)"]},
   {"topic": "Format support table", "file": "cloud-services/v1-v2-migration-reference/icc-profile-support-v2-new-feature/format-support-table.md", "summary": "Open when looking up Format support table in Photoshop.", "keywords": ["Format support table"]},
   {"topic": "Output migration checklist", "file": "cloud-services/v1-v2-migration-reference/icc-profile-support-v2-new-feature/output-migration-checklist.md", "summary": "Open when looking up Output migration checklist in Photoshop.", "keywords": ["Output migration checklist"]},
-  {"topic": "Standard profiles", "file": "cloud-services/v1-v2-migration-reference/icc-profile-support-v2-new-feature/standard-profiles.md", "summary": "Open when looking up Standard profiles in Photoshop.", "keywords": ["Standard profiles"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Standard profiles", "file": "cloud-services/v1-v2-migration-reference/icc-profile-support-v2-new-feature/standard-profiles.md", "summary": "Open when looking up Standard profiles in Photoshop.", "keywords": ["Standard profiles"]}
 ]}

@@ -8,6 +8,5 @@
   {"topic": "Removed V1 options", "file": "cloud-services/v1-v2-migration-reference/action-breaking-changes/removed-v1-options.md", "summary": "Open when looking up Removed V1 options in Photoshop.", "keywords": ["Removed V1 options"]},
   {"topic": "Request envelope (breaking)", "file": "cloud-services/v1-v2-migration-reference/action-breaking-changes/request-envelope-breaking.md", "summary": "Open when looking up Request envelope (breaking) in Photoshop.", "keywords": ["Request envelope (breaking)"]},
   {"topic": "Resource limits", "file": "cloud-services/v1-v2-migration-reference/action-breaking-changes/resource-limits.md", "summary": "Open when looking up Resource limits in Photoshop.", "keywords": ["Resource limits"]},
-  {"topic": "Stochastic filter validation caveats", "file": "cloud-services/v1-v2-migration-reference/action-breaking-changes/stochastic-filter-validation-caveats.md", "summary": "Open when looking up Stochastic filter validation caveats in Photoshop.", "keywords": ["Stochastic filter validation caveats"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Stochastic filter validation caveats", "file": "cloud-services/v1-v2-migration-reference/action-breaking-changes/stochastic-filter-validation-caveats.md", "summary": "Open when looking up Stochastic filter validation caveats in Photoshop.", "keywords": ["Stochastic filter validation caveats"]}
 ]}

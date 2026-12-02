@@ -14,6 +14,5 @@
   {"topic": "PIXELS", "file": "document-model/measurement-units/pixels.md", "summary": "Open when looking up PIXELS in InDesign.", "keywords": ["PIXELS"]},
   {"topic": "POINTS", "file": "document-model/measurement-units/points.md", "summary": "Open when looking up POINTS in InDesign.", "keywords": ["POINTS"]},
   {"topic": "Q", "file": "document-model/measurement-units/q.md", "summary": "Open when looking up Q in InDesign.", "keywords": ["Q"]},
-  {"topic": "U", "file": "document-model/measurement-units/u.md", "summary": "Open when looking up U in InDesign.", "keywords": ["U"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "U", "file": "document-model/measurement-units/u.md", "summary": "Open when looking up U in InDesign.", "keywords": ["U"]}
 ]}

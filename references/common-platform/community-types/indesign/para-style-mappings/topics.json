@@ -7,6 +7,5 @@
   {"topic": "ParaStyleMappings.item", "file": "community-types/indesign/para-style-mappings/item.md", "summary": "Open when looking up ParaStyleMappings.item in Shared Adobe platform.", "keywords": ["ParaStyleMappings.item"]},
   {"topic": "ParaStyleMappings.itemByRange", "file": "community-types/indesign/para-style-mappings/item-by-range.md", "summary": "Open when looking up ParaStyleMappings.itemByRange in Shared Adobe platform.", "keywords": ["ParaStyleMappings.itemByRange"]},
   {"topic": "ParaStyleMappings.length", "file": "community-types/indesign/para-style-mappings/length.md", "summary": "Open when looking up ParaStyleMappings.length in Shared Adobe platform.", "keywords": ["ParaStyleMappings.length"]},
-  {"topic": "ParaStyleMappings.toSource", "file": "community-types/indesign/para-style-mappings/to-source.md", "summary": "Open when looking up ParaStyleMappings.toSource in Shared Adobe platform.", "keywords": ["ParaStyleMappings.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParaStyleMappings.toSource", "file": "community-types/indesign/para-style-mappings/to-source.md", "summary": "Open when looking up ParaStyleMappings.toSource in Shared Adobe platform.", "keywords": ["ParaStyleMappings.toSource"]}
 ]}

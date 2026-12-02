@@ -17,6 +17,5 @@
   {"topic": "textPaths", "file": "document-model/text-frame/text-paths.md", "summary": "Open when looking up textPaths in InDesign.", "keywords": ["textPaths"]},
   {"topic": "texts", "file": "document-model/text-frame/texts.md", "summary": "Open when looking up texts in InDesign.", "keywords": ["texts"]},
   {"topic": "textStyleRanges", "file": "document-model/text-frame/text-style-ranges.md", "summary": "Open when looking up textStyleRanges in InDesign.", "keywords": ["textStyleRanges"]},
-  {"topic": "words", "file": "document-model/text-frame/words.md", "summary": "Open when looking up words in InDesign.", "keywords": ["words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "words", "file": "document-model/text-frame/words.md", "summary": "Open when looking up words in InDesign.", "keywords": ["words"]}
 ]}

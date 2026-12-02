@@ -16,6 +16,5 @@
   {"topic": "strokeStyles", "file": "document-model/document/stroke-styles.md", "summary": "Open when looking up strokeStyles in InDesign.", "keywords": ["strokeStyles"]},
   {"topic": "swatches", "file": "document-model/document/swatches.md", "summary": "Open when looking up swatches in InDesign.", "keywords": ["swatches"]},
   {"topic": "tints", "file": "document-model/document/tints.md", "summary": "Open when looking up tints in InDesign.", "keywords": ["tints"]},
-  {"topic": "unusedSwatches", "file": "document-model/document/unused-swatches.md", "summary": "Open when looking up unusedSwatches in InDesign.", "keywords": ["unusedSwatches"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "unusedSwatches", "file": "document-model/document/unused-swatches.md", "summary": "Open when looking up unusedSwatches in InDesign.", "keywords": ["unusedSwatches"]}
 ]}

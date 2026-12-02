@@ -8,6 +8,5 @@
   {"topic": "importStyles", "file": "document-model/document/import-styles.md", "summary": "Open when looking up importStyles in InDesign.", "keywords": ["importStyles"]},
   {"topic": "paragraphStyleGroups", "file": "document-model/document/paragraph-style-groups.md", "summary": "Open when looking up paragraphStyleGroups in InDesign.", "keywords": ["paragraphStyleGroups"]},
   {"topic": "paragraphStyles", "file": "document-model/document/paragraph-styles.md", "summary": "Open when looking up paragraphStyles in InDesign.", "keywords": ["paragraphStyles"]},
-  {"topic": "paraStyleMappings", "file": "document-model/document/para-style-mappings.md", "summary": "Open when looking up paraStyleMappings in InDesign.", "keywords": ["paraStyleMappings"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "paraStyleMappings", "file": "document-model/document/para-style-mappings.md", "summary": "Open when looking up paraStyleMappings in InDesign.", "keywords": ["paraStyleMappings"]}
 ]}

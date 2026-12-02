@@ -7,6 +7,5 @@
   {"topic": "TableStyleGroups.IndexSignature", "file": "community-types/indesign/table-style-groups/index-signature.md", "summary": "Open when looking up TableStyleGroups.IndexSignature in Shared Adobe platform.", "keywords": ["TableStyleGroups.IndexSignature"]},
   {"topic": "TableStyleGroups.itemByRange", "file": "community-types/indesign/table-style-groups/item-by-range.md", "summary": "Open when looking up TableStyleGroups.itemByRange in Shared Adobe platform.", "keywords": ["TableStyleGroups.itemByRange"]},
   {"topic": "TableStyleGroups.length", "file": "community-types/indesign/table-style-groups/length.md", "summary": "Open when looking up TableStyleGroups.length in Shared Adobe platform.", "keywords": ["TableStyleGroups.length"]},
-  {"topic": "TableStyleGroups.toSource", "file": "community-types/indesign/table-style-groups/to-source.md", "summary": "Open when looking up TableStyleGroups.toSource in Shared Adobe platform.", "keywords": ["TableStyleGroups.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TableStyleGroups.toSource", "file": "community-types/indesign/table-style-groups/to-source.md", "summary": "Open when looking up TableStyleGroups.toSource in Shared Adobe platform.", "keywords": ["TableStyleGroups.toSource"]}
 ]}

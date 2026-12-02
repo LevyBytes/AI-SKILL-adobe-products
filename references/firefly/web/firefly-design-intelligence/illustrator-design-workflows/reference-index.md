@@ -1,18 +1,18 @@
 # Firefly - Firefly Design Intelligence for Illustator
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Assign channels to layouts in Firefly. [Assign channels to layouts](assign-channels-to-layouts.md).
-- Open when looking up Assign channels to layouts in Firefly. [Assign channels to layouts references](assign-channels-to-layouts/reference-index.md).
-- Open when looking up Best practices for using channels in Firefly. [Best practices for using channels](best-practices-for-using-channels.md).
-- Open when looking up Best practices for using channels in Firefly. [Best practices for using channels references](best-practices-for-using-channels/reference-index.md).
-- Open when looking up Create Style IDs in Firefly. [Create Style IDs](create-style-ids.md).
-- Open when looking up Create Style IDs in Firefly. [Create Style IDs references](create-style-ids/reference-index.md).
-- Open when looking up Generate new designs using Style IDs in Firefly. [Generate new designs using Style IDs](generate-new-designs-using-style-ids.md).
-- Open when looking up Generate new designs using Style IDs in Firefly. [Generate new designs using Style IDs references](generate-new-designs-using-style-ids/reference-index.md).
-- Open when looking up Known and fixed issues in Firefly. [Known and fixed issues](known-and-fixed-issues.md).
-- Open when looking up Known and fixed issues in Firefly. [Known and fixed issues references](known-issues/reference-index.md).
-- Open when looking up Refresh, Resize, and Clone generated designs in Firefly. [Refresh, Resize, and Clone generated designs](refresh-resize-and-clone-generated-designs.md).
-- Open when looking up Refresh, Resize, and Clone generated designs in Firefly. [Refresh, Resize, and Clone generated designs references](design-refresh-resize-clone/reference-index.md).
+- Open when looking up Assign channels to layouts in Firefly: Learn how platform identifiers on layouts determine which designs are offered during content generation. [Assign channels to layouts](assign-channels-to-layouts.md).
+- Open when choosing among the Assign channels to layouts topics in Firefly: Add channels to layouts and Remove channels from layouts. [Assign channels to layouts references](assign-channels-to-layouts/reference-index.md).
+- Open when looking up Best practices for using channels in Firefly: Find out how channel tags determine which layouts appear during generation, and when blank channels are appropriate. [Best practices for using channels](best-practices-for-using-channels.md).
+- Open when choosing among the Best practices for using channels topics in Firefly: Channel assignment guidelines, How channel selection works and Universal layouts with ‘Blank Channels’. [Best practices for using channels references](best-practices-for-using-channels/reference-index.md).
+- Open when looking up Create Style IDs in Firefly: Create Style IDs for training Firefly Design Intelligence with existing brand creatives in Adobe Illustrator. [Create Style IDs](create-style-ids.md).
+- Open when choosing among the Create Style IDs topics in Firefly: Create and define a unique Style ID. [Create Style IDs references](create-style-ids/reference-index.md).
+- Open when looking up Generate new designs using Style IDs in Firefly: Create new brand-consistent designs from text prompts by using Style IDs in Firefly Design Intelligence. [Generate new designs using Style IDs](generate-new-designs-using-style-ids.md).
+- Open when choosing among the Generate new designs using Style IDs topics in Firefly: Customize generated designs and Generate designs using text prompts. [Generate new designs using Style IDs references](generate-new-designs-using-style-ids/reference-index.md).
+- Open when looking up Known and fixed issues in Firefly: Review where Firefly Design Intelligence issues currently stand, including items already known or fixed. [Known and fixed issues](known-and-fixed-issues.md).
+- Open when choosing among the 8 Known and fixed issues topics in Firefly, such as Copy-pasted artboards can create element name collisions. [Known and fixed issues references](known-issues/reference-index.md).
+- Open when looking up Refresh, Resize, and Clone generated designs in Firefly: Learn how to change designs by making layout variations, adjusting dimensions, and duplicating them while preserving brand standards. [Refresh, Resize, and Clone generated designs](refresh-resize-and-clone-generated-designs.md).
+- Open when choosing among the 4 Refresh, Resize, and Clone generated designs topics in Firefly, such as Before you begin, Clone generated designs and Refresh generated layout variations. [Refresh, Resize, and Clone generated designs references](design-refresh-resize-clone/reference-index.md).
 - Open when looking up Supported and unsupported elements in Firefly. [Supported and unsupported elements](supported-and-unsupported-elements.md).
-- Open when looking up Train Style IDs in Firefly. [Train Style IDs](train-style-ids.md).
-- Open when looking up Train Style IDs in Firefly. [Train Style IDs references](train-style-ids/reference-index.md).
+- Open when looking up Train Style IDs in Firefly: Train and test Style IDs to define layouts and spatial rules, maintain brand consistency in generated designs, and publish them with Firefly Design Intelligence. [Train Style IDs](train-style-ids.md).
+- Open when choosing among the Train Style IDs topics in Firefly: Test and publish your trained Style ID and Work with Visual elements, Layouts, and Spatial rules. [Train Style IDs references](train-style-ids/reference-index.md).

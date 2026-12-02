@@ -14,6 +14,5 @@
   {"topic": "Rename a marker", "file": "desktop/editing-audio-files/working-with-markers/rename-a-marker.md", "summary": "Open when looking up Rename a marker in Audition.", "keywords": ["Rename a marker"]},
   {"topic": "Reposition markers", "file": "desktop/editing-audio-files/working-with-markers/reposition-markers.md", "summary": "Open when looking up Reposition markers in Audition.", "keywords": ["Reposition markers"]},
   {"topic": "Save audio between markers to new files", "file": "desktop/editing-audio-files/working-with-markers/save-audio-between-markers-to-new-files.md", "summary": "Open when looking up Save audio between markers to new files in Audition.", "keywords": ["Save audio between markers to new files"]},
-  {"topic": "Select markers", "file": "desktop/editing-audio-files/working-with-markers/select-markers.md", "summary": "Open when looking up Select markers in Audition.", "keywords": ["Select markers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Select markers", "file": "desktop/editing-audio-files/working-with-markers/select-markers.md", "summary": "Open when looking up Select markers in Audition.", "keywords": ["Select markers"]}
 ]}

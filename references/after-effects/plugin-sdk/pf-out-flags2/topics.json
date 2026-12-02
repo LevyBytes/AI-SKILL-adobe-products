@@ -53,6 +53,5 @@
   {"topic": "PF_Pixel", "file": "plugin-sdk/pf-out-flags2/pf-pixel.md", "summary": "Open when looking up PF_Pixel in After Effects.", "keywords": ["PF_Pixel"]},
   {"topic": "PF_PointDef", "file": "plugin-sdk/pf-out-flags2/pf-point-def.md", "summary": "Open when looking up PF_PointDef in After Effects.", "keywords": ["PF_PointDef"]},
   {"topic": "PF_PopupDef", "file": "plugin-sdk/pf-out-flags2/pf-popup-def.md", "summary": "Open when looking up PF_PopupDef in After Effects.", "keywords": ["PF_PopupDef"]},
-  {"topic": "PF_SliderDef", "file": "plugin-sdk/pf-out-flags2/pf-slider-def.md", "summary": "Open when looking up PF_SliderDef in After Effects.", "keywords": ["PF_SliderDef"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_SliderDef", "file": "plugin-sdk/pf-out-flags2/pf-slider-def.md", "summary": "Open when looking up PF_SliderDef in After Effects.", "keywords": ["PF_SliderDef"]}
 ]}

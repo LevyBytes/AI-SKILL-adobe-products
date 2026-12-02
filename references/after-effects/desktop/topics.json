@@ -52,6 +52,5 @@
   {"topic": "Work with 3 d composition references", "file": "desktop/3d-composition/reference-index.md", "summary": "Open when looking up Work with 3 d composition in After Effects.", "keywords": ["Work with 3 d composition references"]},
   {"topic": "Work with footage items references", "file": "desktop/work-with-footage-items/reference-index.md", "summary": "Open when looking up Work with footage items in After Effects.", "keywords": ["Work with footage items references"]},
   {"topic": "Work with projects references", "file": "desktop/work-with-projects/reference-index.md", "summary": "Open when looking up Work with projects in After Effects.", "keywords": ["Work with projects references"]},
-  {"topic": "Work with transparency and compositing references", "file": "desktop/compositing/reference-index.md", "summary": "Open when looking up Work with transparency and compositing in After Effects.", "keywords": ["Work with transparency and compositing references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Work with transparency and compositing references", "file": "desktop/compositing/reference-index.md", "summary": "Open when looking up Work with transparency and compositing in After Effects.", "keywords": ["Work with transparency and compositing references"]}
 ]}

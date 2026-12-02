@@ -1,24 +1,24 @@
 # Illustrator - Edit and format text
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adjust kerning and tracking in Illustrator. [Adjust kerning and tracking](adjust-kerning-and-tracking.md).
-- Open when looking up Adjust kerning and tracking in Illustrator. [Adjust kerning and tracking references](adjust-kerning-and-tracking/reference-index.md).
+- Open when looking up Adjust kerning and tracking in Illustrator: Use Illustrator kerning and tracking controls to refine character spacing. [Adjust kerning and tracking](adjust-kerning-and-tracking.md).
+- Open when choosing among the Adjust kerning and tracking topics in Illustrator: Adjust kerning and Adjust tracking. [Adjust kerning and tracking references](adjust-kerning-and-tracking/reference-index.md).
 - Open when looking up Adjust paragraph spacing in Illustrator. [Adjust paragraph spacing](adjust-paragraph-spacing.md).
-- Open when looking up Adjust text alignment and spacing on paths in Illustrator. [Adjust text alignment and spacing on paths](adjust-text-alignment-and-spacing-on-paths.md).
-- Open when looking up Adjust text alignment and spacing on paths in Illustrator. [Adjust text alignment and spacing on paths references](adjust-text-alignment-and-spacing-on-paths/reference-index.md).
+- Open when looking up Adjust text alignment and spacing on paths in Illustrator: Use path-text alignment and spacing controls to get tighter control over typographic layout on curved or shaped paths. [Adjust text alignment and spacing on paths](adjust-text-alignment-and-spacing-on-paths.md).
+- Open when choosing among the Adjust text alignment and spacing on paths topics in Illustrator: Adjust alignment and Adjust spacing. [Adjust text alignment and spacing on paths references](adjust-text-alignment-and-spacing-on-paths/reference-index.md).
 - Open when looking up Adjust word and letterspacing in justified text in Illustrator. [Adjust word and letterspacing in justified text](adjust-word-and-letterspacing-in-justified-text.md).
-- Open when looking up Align text in Illustrator. [Align text](align-text.md).
-- Open when looking up Align text in Illustrator. [Align text references](align-text/reference-index.md).
-- Open when looking up Change case and capitalization styles in Illustrator. [Change case and capitalization styles](change-case-and-capitalization-styles.md).
-- Open when looking up Change case and capitalization styles in Illustrator. [Change case and capitalization styles references](change-case-and-capitalization-styles/reference-index.md).
+- Open when looking up Align text in Illustrator: Align text to keep the text layout consistent. [Align text](align-text.md).
+- Open when choosing among the Align text topics in Illustrator: Align objects with glyph bounds and Align text vertically. [Align text references](align-text/reference-index.md).
+- Open when looking up Change case and capitalization styles in Illustrator: Learn to adjust case and capitalization so text reads better and fits the design flow. [Change case and capitalization styles](change-case-and-capitalization-styles.md).
+- Open when choosing among the Change case and capitalization styles topics in Illustrator: Apply All Caps and Small Caps formatting and Change capitalization styles. [Change case and capitalization styles references](change-case-and-capitalization-styles/reference-index.md).
 - Open when looking up Character panel overview in Illustrator. [Character panel overview](character-panel-overview.md).
 - Open when looking up Create bulleted or numbered lists in Illustrator. [Create bulleted or numbered lists](create-bulleted-or-numbered-lists.md).
-- Open when looking up Indent text in Illustrator. [Indent text](indent-text.md).
-- Open when looking up Indent text in Illustrator. [Indent text references](indent-text/reference-index.md).
-- Open when looking up Paragraph panel overview in Illustrator. [Paragraph panel overview](paragraph-panel-overview.md).
-- Open when looking up Paragraph panel overview in Illustrator. [Paragraph panel overview references](paragraph-panel-overview/reference-index.md).
-- Open when looking up Transform text in Illustrator. [Transform text](transform-text.md).
-- Open when looking up Transform text in Illustrator. [Transform text references](transform-text/reference-index.md).
+- Open when looking up Indent text in Illustrator: Use the Paragraph and Tabs panels to create paragraph indents and hanging indents. [Indent text](indent-text.md).
+- Open when choosing among the Indent text topics in Illustrator: Create a hanging indent, Set an indent using the Tabs panel and Set indents using the Paragraph panel. [Indent text references](indent-text/reference-index.md).
+- Open when looking up Paragraph panel overview in Illustrator: Use the Paragraph panel in Illustrator to manage text alignment, spacing, and formatting for orderly layouts. [Paragraph panel overview](paragraph-panel-overview.md).
+- Open when choosing among the Paragraph panel overview topics in Illustrator: Control panel and Paragraph panel. [Paragraph panel overview references](paragraph-panel-overview/reference-index.md).
+- Open when looking up Transform text in Illustrator: Learn to transform text by scaling, rotating, or skewing it so it aligns better with a design. [Transform text](transform-text.md).
+- Open when choosing among the Transform text topics in Illustrator: Adjust the scale of type, Rotate type and Selecting type for transformations. [Transform text references](transform-text/reference-index.md).
 - Open when looking up Turn fractional character widths off or on in Illustrator. [Turn fractional character widths off or on](turn-fractional-character-widths-off-or-on.md).
 - Open when looking up Underline or strikethrough text in Illustrator. [Underline or strikethrough text](underline-or-strikethrough-text.md).
 - Open when looking up Vary font height in Illustrator. [Vary font height](vary-font-height.md).

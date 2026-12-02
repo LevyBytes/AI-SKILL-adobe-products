@@ -10,6 +10,5 @@
   {"topic": "Images panel options", "file": "desktop/create-documents/conversion-settings/pdf-settings-overview/images-panel-options.md", "summary": "Open when looking up Images panel options in Acrobat.", "keywords": ["Images panel options"]},
   {"topic": "Images settings", "file": "desktop/create-documents/conversion-settings/pdf-settings-overview/images-settings.md", "summary": "Open when looking up Images settings in Acrobat.", "keywords": ["Images settings"]},
   {"topic": "Standards options", "file": "desktop/create-documents/conversion-settings/pdf-settings-overview/standards-options.md", "summary": "Open when looking up Standards options in Acrobat.", "keywords": ["Standards options"]},
-  {"topic": "Standards panel options", "file": "desktop/create-documents/conversion-settings/pdf-settings-overview/standards-panel-options.md", "summary": "Open when looking up Standards panel options in Acrobat.", "keywords": ["Standards panel options"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Standards panel options", "file": "desktop/create-documents/conversion-settings/pdf-settings-overview/standards-panel-options.md", "summary": "Open when looking up Standards panel options in Acrobat.", "keywords": ["Standards panel options"]}
 ]}

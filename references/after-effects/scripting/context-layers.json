@@ -10,6 +10,5 @@
   {"topic": "Parametric mesh layer references", "file": "scripting/parametric-mesh-layer/reference-index.md", "summary": "Open when looking up Parametric mesh layer in After Effects.", "keywords": ["Parametric mesh layer references"]},
   {"topic": "Shape layer references", "file": "scripting/shape-layer/reference-index.md", "summary": "Open when looking up Shape layer in After Effects.", "keywords": ["Shape layer references"]},
   {"topic": "Text layer references", "file": "scripting/text-layer/reference-index.md", "summary": "Open when looking up Text layer in After Effects.", "keywords": ["Text layer references"]},
-  {"topic": "Three d model layer references", "file": "scripting/three-d-model-layer/reference-index.md", "summary": "Open when looking up Three d model layer in After Effects.", "keywords": ["Three d model layer references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Three d model layer references", "file": "scripting/three-d-model-layer/reference-index.md", "summary": "Open when looking up Three d model layer in After Effects.", "keywords": ["Three d model layer references"]}
 ]}

@@ -14,6 +14,5 @@
   {"topic": "RTF", "file": "document-model/export-format/rtf.md", "summary": "Open when looking up RTF in InDesign.", "keywords": ["RTF"]},
   {"topic": "TAGGED_TEXT", "file": "document-model/export-format/taggedtext.md", "summary": "Open when looking up TAGGED_TEXT in InDesign.", "keywords": ["TAGGED_TEXT"]},
   {"topic": "TEXT_TYPE", "file": "document-model/export-format/texttype.md", "summary": "Open when looking up TEXT_TYPE in InDesign.", "keywords": ["TEXT_TYPE"]},
-  {"topic": "XML", "file": "document-model/export-format/xml.md", "summary": "Open when looking up XML in InDesign.", "keywords": ["XML"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XML", "file": "document-model/export-format/xml.md", "summary": "Open when looking up XML in InDesign.", "keywords": ["XML"]}
 ]}

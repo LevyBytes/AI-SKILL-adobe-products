@@ -13,6 +13,5 @@
   {"topic": "Screen", "file": "community-types/illustrator/screen.md", "summary": "Open when looking up Screen in Shared Adobe platform.", "keywords": ["Screen"]},
   {"topic": "ScreenInfo", "file": "community-types/illustrator/screen-info.md", "summary": "Open when looking up ScreenInfo in Shared Adobe platform.", "keywords": ["ScreenInfo"]},
   {"topic": "ScreenSpotFunction", "file": "community-types/illustrator/screen-spot-function.md", "summary": "Open when looking up ScreenSpotFunction in Shared Adobe platform.", "keywords": ["ScreenSpotFunction"]},
-  {"topic": "TrappingType", "file": "community-types/illustrator/trapping-type.md", "summary": "Open when looking up TrappingType in Shared Adobe platform.", "keywords": ["TrappingType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TrappingType", "file": "community-types/illustrator/trapping-type.md", "summary": "Open when looking up TrappingType in Shared Adobe platform.", "keywords": ["TrappingType"]}
 ]}

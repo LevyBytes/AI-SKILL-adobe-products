@@ -28,6 +28,5 @@
   {"topic": "TextRange.textRanges", "file": "scripting/text-range/text-ranges.md", "summary": "Open when looking up TextRange.textRanges in Illustrator.", "keywords": ["TextRange.textRanges"]},
   {"topic": "TextRange.textSelection", "file": "scripting/text-range/text-selection.md", "summary": "Open when looking up TextRange.textSelection in Illustrator.", "keywords": ["TextRange.textSelection"]},
   {"topic": "TextRange.typename", "file": "scripting/text-range/typename.md", "summary": "Open when looking up TextRange.typename in Illustrator.", "keywords": ["TextRange.typename"]},
-  {"topic": "TextRange.words", "file": "scripting/text-range/words.md", "summary": "Open when looking up TextRange.words in Illustrator.", "keywords": ["TextRange.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextRange.words", "file": "scripting/text-range/words.md", "summary": "Open when looking up TextRange.words in Illustrator.", "keywords": ["TextRange.words"]}
 ]}

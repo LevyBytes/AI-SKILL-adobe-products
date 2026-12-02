@@ -1,10 +1,9 @@
 {"schema_version": 1, "owner": "references/photoshop", "topics": [
   {"topic": "Advanced", "file": "uxp/advanced.md", "summary": "Open when looking up Advanced in Photoshop.", "keywords": ["Advanced"]},
-  {"topic": "Code Samples", "file": "uxp/code-samples.md", "summary": "Open when looking up Code Samples in Photoshop.", "keywords": ["Code Samples"]},
-  {"topic": "Code Samples references", "file": "uxp/code-samples/reference-index.md", "summary": "Open when looking up Code Samples in Photoshop.", "keywords": ["Code Samples references"]},
-  {"topic": "How Do I...", "file": "uxp/how-do-i.md", "summary": "Open when looking up How Do I... in Photoshop.", "keywords": ["How Do I..."]},
-  {"topic": "How Do I... references", "file": "uxp/how-do-i/reference-index.md", "summary": "Open when looking up How Do I... in Photoshop.", "keywords": ["How Do I... references"]},
+  {"topic": "Code Samples", "file": "uxp/code-samples.md", "summary": "Open when looking up Code Samples in Photoshop: The sections below link to starter projects and code samples that build on those examples.", "keywords": ["Code Samples"]},
+  {"topic": "Code Samples references", "file": "uxp/code-samples/reference-index.md", "summary": "Open when choosing among the 15 Code Samples topics in Photoshop, such as One Off Scripts, Cross Compatible JavaScript and External Processes.", "keywords": ["Code Samples references"]},
+  {"topic": "How Do I...", "file": "uxp/how-do-i.md", "summary": "Open when looking up How Do I... in Photoshop: Use this section as a grab bag of HTML, CMS, and JavaScript snippets for common plugin tasks.", "keywords": ["How Do I..."]},
+  {"topic": "How Do I... references", "file": "uxp/how-do-i/reference-index.md", "summary": "Open when choosing among the 10 How Do I... topics in Photoshop, such as Basic JavaScript, File I/O and How to #include An External JavaScript File.", "keywords": ["How Do I... references"]},
   {"topic": "Resources", "file": "uxp/resources.md", "summary": "Open when looking up Resources in Photoshop.", "keywords": ["Resources"]},
-  {"topic": "UXP: Other Topics", "file": "uxp/uxp-other-topics.md", "summary": "Open when looking up UXP: Other Topics in Photoshop.", "keywords": ["UXP: Other Topics"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UXP: Other Topics", "file": "uxp/uxp-other-topics.md", "summary": "Open when looking up UXP: Other Topics in Photoshop.", "keywords": ["UXP: Other Topics"]}
 ]}

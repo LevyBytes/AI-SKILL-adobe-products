@@ -1,7 +1,7 @@
 # Premiere Pro - Supported file formats
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up ARRI ALEXA 35 in Premiere Pro. [ARRI ALEXA 35](arri-alexa-35.md).
+- Open when looking up ARRI ALEXA 35 in Premiere Pro. [ARRI ALEXA 35](arri-alexa-thirty-five.md).
 - Open when looking up ARRI Alexa LF footage in Premiere Pro. [ARRI Alexa LF footage](arri-alexa-lf-footage.md).
 - Open when looking up ARRI AMIRA camera in Premiere Pro. [ARRI AMIRA camera](arri-amira-camera.md).
 - Open when looking up Canon XF, Canon RAW in Premiere Pro. [Canon XF, Canon RAW](canon-xf-canon-raw.md).

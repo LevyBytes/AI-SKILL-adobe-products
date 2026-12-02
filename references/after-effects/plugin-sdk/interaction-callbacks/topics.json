@@ -7,6 +7,5 @@
   {"topic": "PF_CHECKOUT_PARAM", "file": "plugin-sdk/interaction-callbacks/pfcheckoutparam.md", "summary": "Open when looking up PF_CHECKOUT_PARAM in After Effects.", "keywords": ["PF_CHECKOUT_PARAM"]},
   {"topic": "PF_GET_AUDIO_DATA", "file": "plugin-sdk/interaction-callbacks/pfgetaudiodata.md", "summary": "Open when looking up PF_GET_AUDIO_DATA in After Effects.", "keywords": ["PF_GET_AUDIO_DATA"]},
   {"topic": "PF_PROGRESS", "file": "plugin-sdk/interaction-callbacks/pfprogress.md", "summary": "Open when looking up PF_PROGRESS in After Effects.", "keywords": ["PF_PROGRESS"]},
-  {"topic": "PF_REGISTER_UI", "file": "plugin-sdk/interaction-callbacks/pfregisterui.md", "summary": "Open when looking up PF_REGISTER_UI in After Effects.", "keywords": ["PF_REGISTER_UI"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_REGISTER_UI", "file": "plugin-sdk/interaction-callbacks/pfregisterui.md", "summary": "Open when looking up PF_REGISTER_UI in After Effects.", "keywords": ["PF_REGISTER_UI"]}
 ]}

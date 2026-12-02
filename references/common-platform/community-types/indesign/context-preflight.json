@@ -14,6 +14,5 @@
   {"topic": "PreflightRuleInstance", "file": "community-types/indesign/preflight-rule-instance.md", "summary": "Open when looking up PreflightRuleInstance in Shared Adobe platform.", "keywords": ["PreflightRuleInstance"]},
   {"topic": "PreflightRuleInstances references", "file": "community-types/indesign/preflight-rule-instances/reference-index.md", "summary": "Open when looking up PreflightRuleInstances in Shared Adobe platform.", "keywords": ["PreflightRuleInstances references"]},
   {"topic": "PreflightRules references", "file": "community-types/indesign/preflight-rules/reference-index.md", "summary": "Open when looking up PreflightRules in Shared Adobe platform.", "keywords": ["PreflightRules references"]},
-  {"topic": "PreflightScopeOptions", "file": "community-types/indesign/preflight-scope-options.md", "summary": "Open when looking up PreflightScopeOptions in Shared Adobe platform.", "keywords": ["PreflightScopeOptions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PreflightScopeOptions", "file": "community-types/indesign/preflight-scope-options.md", "summary": "Open when looking up PreflightScopeOptions in Shared Adobe platform.", "keywords": ["PreflightScopeOptions"]}
 ]}

@@ -8,6 +8,5 @@
   {"topic": "CellStyleGroup.allCellStyles", "file": "community-types/indesign/cell-style-group/all-cell-styles.md", "summary": "Open when looking up CellStyleGroup.allCellStyles in Shared Adobe platform.", "keywords": ["CellStyleGroup.allCellStyles"]},
   {"topic": "CellStyleGroup.cellStyleGroups", "file": "community-types/indesign/cell-style-group/cell-style-groups.md", "summary": "Open when looking up CellStyleGroup.cellStyleGroups in Shared Adobe platform.", "keywords": ["CellStyleGroup.cellStyleGroups"]},
   {"topic": "CellStyleGroup.cellStyles", "file": "community-types/indesign/cell-style-group/cell-styles.md", "summary": "Open when looking up CellStyleGroup.cellStyles in Shared Adobe platform.", "keywords": ["CellStyleGroup.cellStyles"]},
-  {"topic": "CellStyleGroup.properties", "file": "community-types/indesign/cell-style-group/properties.md", "summary": "Open when looking up CellStyleGroup.properties in Shared Adobe platform.", "keywords": ["CellStyleGroup.properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CellStyleGroup.properties", "file": "community-types/indesign/cell-style-group/properties.md", "summary": "Open when looking up CellStyleGroup.properties in Shared Adobe platform.", "keywords": ["CellStyleGroup.properties"]}
 ]}

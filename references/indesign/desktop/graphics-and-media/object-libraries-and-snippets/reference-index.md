@@ -1,14 +1,14 @@
 # InDesign - Object libraries and snippets
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add and use objects in libraries in InDesign. [Add and use objects in libraries](add-and-use-objects-in-libraries.md).
-- Open when looking up Add and use objects in libraries in InDesign. [Add and use objects in libraries references](add-and-use-objects-in-libraries/reference-index.md).
-- Open when looking up Create and add snippets in InDesign. [Create and add snippets](create-and-add-snippets.md).
-- Open when looking up Create and add snippets in InDesign. [Create and add snippets references](create-and-add-snippets/reference-index.md).
+- Open when looking up Add and use objects in libraries in InDesign: Adobe InDesign libraries can hold reusable document objects for use in more than one project. [Add and use objects in libraries](add-and-use-objects-in-libraries.md).
+- Open when choosing among the Add and use objects in libraries topics in InDesign: Add an object from a library to a document and Add an object or page to a library. [Add and use objects in libraries references](add-and-use-objects-in-libraries/reference-index.md).
+- Open when looking up Create and add snippets in InDesign: In Adobe InDesign, reusable page elements can be saved as snippet files while retaining layout placement. [Create and add snippets](create-and-add-snippets.md).
+- Open when choosing among the Create and add snippets topics in InDesign: Choose how to place snippets, Create a snippet file and Place snippets in a document. [Create and add snippets references](create-and-add-snippets/reference-index.md).
 - Open when looking up Create object libraries in InDesign. [Create object libraries](create-object-libraries.md).
-- Open when looking up Manage library objects in InDesign. [Manage library objects](manage-library-objects.md).
-- Open when looking up Manage library objects in InDesign. [Manage library objects references](manage-library-objects/reference-index.md).
-- Open when looking up Migrate object library assets to CC Libraries in InDesign. [Migrate object library assets to CC Libraries](migrate-object-library-assets-to-cc-libraries.md).
-- Open when looking up Migrate object library assets to CC Libraries in InDesign. [Migrate object library assets to CC Libraries references](cc-library-migration/reference-index.md).
-- Open when looking up Open, close, or delete object libraries in InDesign. [Open, close, or delete object libraries](open-close-or-delete-object-libraries.md).
-- Open when looking up Open, close, or delete object libraries in InDesign. [Open, close, or delete object libraries references](open-close-or-delete-object-libraries/reference-index.md).
+- Open when looking up Manage library objects in InDesign: Adobe InDesign object libraries support routine maintenance, organization, searching, and migration work. [Manage library objects](manage-library-objects.md).
+- Open when choosing among the 6 Manage library objects topics in InDesign, such as Change view and sort, Copy or move objects between libraries and Edit item details. [Manage library objects references](manage-library-objects/reference-index.md).
+- Open when looking up Migrate object library assets to CC Libraries in InDesign: Adobe InDesign can move assets from local object libraries into Creative Cloud (CC) Libraries. [Migrate object library assets to CC Libraries](migrate-object-library-assets-to-cc-libraries.md).
+- Open when choosing among the Migrate object library assets to CC Libraries topics in InDesign: Migrate all assets from an object library and Migrate selected assets from an object library. [Migrate object library assets to CC Libraries references](cc-library-migration/reference-index.md).
+- Open when looking up Open, close, or delete object libraries in InDesign: Adobe InDesign lets you reopen library files, close their panels, or remove stored library files permanently. [Open, close, or delete object libraries](open-close-or-delete-object-libraries.md).
+- Open when choosing among the Open, close, or delete object libraries topics in InDesign: Close a library, Delete a library permanently and Open an existing library. [Open, close, or delete object libraries references](open-close-or-delete-object-libraries/reference-index.md).

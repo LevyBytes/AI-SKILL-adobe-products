@@ -16,6 +16,5 @@
   {"topic": "UI sizing, layout and alignment", "file": "community-types/shared/context-ui-layout.md", "summary": "Open when working with ui sizing, layout and alignment in Shared Adobe platform - Shared.", "keywords": ["UI sizing, layout and alignment"]},
   {"topic": "UI events and keyboard state", "file": "community-types/shared/context-ui-events.md", "summary": "Open when working with ui events and keyboard state in Shared Adobe platform - Shared.", "keywords": ["UI events and keyboard state"]},
   {"topic": "UI graphics, fonts and drawing", "file": "community-types/shared/context-ui-drawing.md", "summary": "Open when working with ui graphics, fonts and drawing in Shared Adobe platform - Shared.", "keywords": ["UI graphics, fonts and drawing"]},
-  {"topic": "Flash player interoperability", "file": "community-types/shared/context-flash.md", "summary": "Open when working with flash player interoperability in Shared Adobe platform - Shared.", "keywords": ["Flash player interoperability"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Flash player interoperability", "file": "community-types/shared/context-flash.md", "summary": "Open when working with flash player interoperability in Shared Adobe platform - Shared.", "keywords": ["Flash player interoperability"]}
 ]}

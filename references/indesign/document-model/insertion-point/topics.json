@@ -32,6 +32,5 @@
   {"topic": "Accessibility, tagging and XML", "file": "document-model/insertion-point/context-accessibility-and-markup.md", "summary": "Open when checking accessibility, tagging and xml in InDesign - Insertion point.", "keywords": ["Accessibility, tagging and XML"]},
   {"topic": "Footnotes and endnotes", "file": "document-model/insertion-point/context-notes-and-endnotes.md", "summary": "Open when checking footnotes and endnotes in InDesign - Insertion point.", "keywords": ["Footnotes and endnotes"]},
   {"topic": "Generate QR codes", "file": "document-model/insertion-point/context-qr-codes.md", "summary": "Open when checking generate qr codes in InDesign - Insertion point.", "keywords": ["Generate QR codes"]},
-  {"topic": "Events and listeners", "file": "document-model/insertion-point/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Insertion point.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/insertion-point/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Insertion point.", "keywords": ["Events and listeners"]}
 ]}

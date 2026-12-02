@@ -6,6 +6,5 @@
   {"topic": "RuleDataObject.dataType", "file": "community-types/indesign/rule-data-object/data-type.md", "summary": "Open when looking up RuleDataObject.dataType in Shared Adobe platform.", "keywords": ["RuleDataObject.dataType"]},
   {"topic": "RuleDataObject.dataValue", "file": "community-types/indesign/rule-data-object/data-value.md", "summary": "Open when looking up RuleDataObject.dataValue in Shared Adobe platform.", "keywords": ["RuleDataObject.dataValue"]},
   {"topic": "RuleDataObject.properties", "file": "community-types/indesign/rule-data-object/properties.md", "summary": "Open when looking up RuleDataObject.properties in Shared Adobe platform.", "keywords": ["RuleDataObject.properties"]},
-  {"topic": "RuleDataObject.remove", "file": "community-types/indesign/rule-data-object/remove.md", "summary": "Open when looking up RuleDataObject.remove in Shared Adobe platform.", "keywords": ["RuleDataObject.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RuleDataObject.remove", "file": "community-types/indesign/rule-data-object/remove.md", "summary": "Open when looking up RuleDataObject.remove in Shared Adobe platform.", "keywords": ["RuleDataObject.remove"]}
 ]}

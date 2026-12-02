@@ -10,6 +10,5 @@
   {"topic": "MODIFICATION_DATE_TYPE", "file": "document-model/variable-types/modificationdatetype.md", "summary": "Open when looking up MODIFICATION_DATE_TYPE in InDesign.", "keywords": ["MODIFICATION_DATE_TYPE"]},
   {"topic": "OUTPUT_DATE_TYPE", "file": "document-model/variable-types/outputdatetype.md", "summary": "Open when looking up OUTPUT_DATE_TYPE in InDesign.", "keywords": ["OUTPUT_DATE_TYPE"]},
   {"topic": "XREF_CHAPTER_NUMBER_TYPE", "file": "document-model/variable-types/xrefchapternumbertype.md", "summary": "Open when looking up XREF_CHAPTER_NUMBER_TYPE in InDesign.", "keywords": ["XREF_CHAPTER_NUMBER_TYPE"]},
-  {"topic": "XREF_PAGE_NUMBER_TYPE", "file": "document-model/variable-types/xrefpagenumbertype.md", "summary": "Open when looking up XREF_PAGE_NUMBER_TYPE in InDesign.", "keywords": ["XREF_PAGE_NUMBER_TYPE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XREF_PAGE_NUMBER_TYPE", "file": "document-model/variable-types/xrefpagenumbertype.md", "summary": "Open when looking up XREF_PAGE_NUMBER_TYPE in InDesign.", "keywords": ["XREF_PAGE_NUMBER_TYPE"]}
 ]}

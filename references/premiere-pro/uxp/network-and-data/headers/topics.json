@@ -9,6 +9,5 @@
   {"topic": "keys()", "file": "uxp/network-and-data/headers/keys.md", "summary": "Open when looking up keys() in Premiere Pro.", "keywords": ["keys()"]},
   {"topic": "set(name, value)", "file": "uxp/network-and-data/headers/set.md", "summary": "Open when looking up set(name, value) in Premiere Pro.", "keywords": ["set(name, value)"]},
   {"topic": "values()", "file": "uxp/network-and-data/headers/values.md", "summary": "Open when looking up values() in Premiere Pro.", "keywords": ["values()"]},
-  {"topic": "window.Headers", "file": "uxp/network-and-data/headers/overview.md", "summary": "Open when looking up window.Headers in Premiere Pro.", "keywords": ["window.Headers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Headers", "file": "uxp/network-and-data/headers/overview.md", "summary": "Open when looking up window.Headers in Premiere Pro.", "keywords": ["window.Headers"]}
 ]}

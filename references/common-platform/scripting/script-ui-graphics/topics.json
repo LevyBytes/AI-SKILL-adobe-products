@@ -26,6 +26,5 @@
   {"topic": "ScriptUIGraphics Class Attributes", "file": "scripting/script-ui-graphics/script-ui-graphics-class-attributes.md", "summary": "Open when looking up ScriptUIGraphics Class Attributes in Shared Adobe platform.", "keywords": ["ScriptUIGraphics Class Attributes"]},
   {"topic": "ScriptUIGraphics Object Attributes", "file": "scripting/script-ui-graphics/script-ui-graphics-object-attributes.md", "summary": "Open when looking up ScriptUIGraphics Object Attributes in Shared Adobe platform.", "keywords": ["ScriptUIGraphics Object Attributes"]},
   {"topic": "ScriptUIGraphics Object Methods", "file": "scripting/script-ui-graphics/script-ui-graphics-object-methods.md", "summary": "Open when looking up ScriptUIGraphics Object Methods in Shared Adobe platform.", "keywords": ["ScriptUIGraphics Object Methods"]},
-  {"topic": "strokePath()", "file": "scripting/script-ui-graphics/stroke-path.md", "summary": "Open when looking up strokePath() in Shared Adobe platform.", "keywords": ["strokePath()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "strokePath()", "file": "scripting/script-ui-graphics/stroke-path.md", "summary": "Open when looking up strokePath() in Shared Adobe platform.", "keywords": ["strokePath()"]}
 ]}

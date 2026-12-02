@@ -7,6 +7,5 @@
   {"topic": "CrossReferenceFormats.IndexSignature", "file": "community-types/indesign/cross-reference-formats/index-signature.md", "summary": "Open when looking up CrossReferenceFormats.IndexSignature in Shared Adobe platform.", "keywords": ["CrossReferenceFormats.IndexSignature"]},
   {"topic": "CrossReferenceFormats.itemByRange", "file": "community-types/indesign/cross-reference-formats/item-by-range.md", "summary": "Open when looking up CrossReferenceFormats.itemByRange in Shared Adobe platform.", "keywords": ["CrossReferenceFormats.itemByRange"]},
   {"topic": "CrossReferenceFormats.length", "file": "community-types/indesign/cross-reference-formats/length.md", "summary": "Open when looking up CrossReferenceFormats.length in Shared Adobe platform.", "keywords": ["CrossReferenceFormats.length"]},
-  {"topic": "CrossReferenceFormats.toSource", "file": "community-types/indesign/cross-reference-formats/to-source.md", "summary": "Open when looking up CrossReferenceFormats.toSource in Shared Adobe platform.", "keywords": ["CrossReferenceFormats.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CrossReferenceFormats.toSource", "file": "community-types/indesign/cross-reference-formats/to-source.md", "summary": "Open when looking up CrossReferenceFormats.toSource in Shared Adobe platform.", "keywords": ["CrossReferenceFormats.toSource"]}
 ]}

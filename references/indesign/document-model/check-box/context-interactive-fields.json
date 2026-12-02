@@ -24,6 +24,5 @@
   {"topic": "soundBehaviors", "file": "document-model/check-box/sound-behaviors.md", "summary": "Open when looking up soundBehaviors in InDesign.", "keywords": ["soundBehaviors"]},
   {"topic": "states", "file": "document-model/check-box/states.md", "summary": "Open when looking up states in InDesign.", "keywords": ["states"]},
   {"topic": "submitFormBehaviors", "file": "document-model/check-box/submit-form-behaviors.md", "summary": "Open when looking up submitFormBehaviors in InDesign.", "keywords": ["submitFormBehaviors"]},
-  {"topic": "viewZoomBehaviors", "file": "document-model/check-box/view-zoom-behaviors.md", "summary": "Open when looking up viewZoomBehaviors in InDesign.", "keywords": ["viewZoomBehaviors"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "viewZoomBehaviors", "file": "document-model/check-box/view-zoom-behaviors.md", "summary": "Open when looking up viewZoomBehaviors in InDesign.", "keywords": ["viewZoomBehaviors"]}
 ]}

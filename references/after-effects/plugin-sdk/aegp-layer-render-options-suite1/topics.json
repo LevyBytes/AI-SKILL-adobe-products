@@ -12,6 +12,5 @@
   {"topic": "AEGP_SetMatteMode", "file": "plugin-sdk/aegp-layer-render-options-suite1/aegp-set-matte-mode.md", "summary": "Open when looking up AEGP_SetMatteMode in After Effects.", "keywords": ["AEGP_SetMatteMode"]},
   {"topic": "AEGP_SetTime", "file": "plugin-sdk/aegp-layer-render-options-suite1/aegp-set-time.md", "summary": "Open when looking up AEGP_SetTime in After Effects.", "keywords": ["AEGP_SetTime"]},
   {"topic": "AEGP_SetTimeStep", "file": "plugin-sdk/aegp-layer-render-options-suite1/aegp-set-time-step.md", "summary": "Open when looking up AEGP_SetTimeStep in After Effects.", "keywords": ["AEGP_SetTimeStep"]},
-  {"topic": "AEGP_SetWorldType", "file": "plugin-sdk/aegp-layer-render-options-suite1/aegp-set-world-type.md", "summary": "Open when looking up AEGP_SetWorldType in After Effects.", "keywords": ["AEGP_SetWorldType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetWorldType", "file": "plugin-sdk/aegp-layer-render-options-suite1/aegp-set-world-type.md", "summary": "Open when looking up AEGP_SetWorldType in After Effects.", "keywords": ["AEGP_SetWorldType"]}
 ]}

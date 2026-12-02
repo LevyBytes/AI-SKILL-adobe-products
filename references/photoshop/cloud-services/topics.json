@@ -16,6 +16,5 @@
   {"topic": "Renditions, layer export and file formats", "file": "cloud-services/context-renditions-output.md", "summary": "Open when working with renditions, layer export and file formats in Photoshop - Cloud service APIs.", "keywords": ["Renditions, layer export and file formats"]},
   {"topic": "ICC profiles and color migration", "file": "cloud-services/context-color-profiles.md", "summary": "Open when working with icc profiles and color migration in Photoshop - Cloud service APIs.", "keywords": ["ICC profiles and color migration"]},
   {"topic": "API benchmark context and timings", "file": "cloud-services/context-benchmarks.md", "summary": "Open when working with api benchmark context and timings in Photoshop - Cloud service APIs.", "keywords": ["API benchmark context and timings"]},
-  {"topic": "Cross-operation request examples", "file": "cloud-services/context-examples.md", "summary": "Open when working with cross-operation request examples in Photoshop - Cloud service APIs.", "keywords": ["Cross-operation request examples"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Cross-operation request examples", "file": "cloud-services/context-examples.md", "summary": "Open when working with cross-operation request examples in Photoshop - Cloud service APIs.", "keywords": ["Cross-operation request examples"]}
 ]}

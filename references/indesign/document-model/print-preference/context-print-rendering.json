@@ -12,6 +12,5 @@
   {"topic": "opiImageReplacement", "file": "document-model/print-preference/opi-image-replacement.md", "summary": "Open when looking up opiImageReplacement in InDesign.", "keywords": ["opiImageReplacement"]},
   {"topic": "pdfPassthrough", "file": "document-model/print-preference/pdf-passthrough.md", "summary": "Open when looking up pdfPassthrough in InDesign.", "keywords": ["pdfPassthrough"]},
   {"topic": "postscriptLevel", "file": "document-model/print-preference/postscript-level.md", "summary": "Open when looking up postscriptLevel in InDesign.", "keywords": ["postscriptLevel"]},
-  {"topic": "sendImageData", "file": "document-model/print-preference/send-image-data.md", "summary": "Open when looking up sendImageData in InDesign.", "keywords": ["sendImageData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "sendImageData", "file": "document-model/print-preference/send-image-data.md", "summary": "Open when looking up sendImageData in InDesign.", "keywords": ["sendImageData"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "ParagraphStyles.IndexSignature", "file": "community-types/indesign/paragraph-styles/index-signature.md", "summary": "Open when looking up ParagraphStyles.IndexSignature in Shared Adobe platform.", "keywords": ["ParagraphStyles.IndexSignature"]},
   {"topic": "ParagraphStyles.itemByRange", "file": "community-types/indesign/paragraph-styles/item-by-range.md", "summary": "Open when looking up ParagraphStyles.itemByRange in Shared Adobe platform.", "keywords": ["ParagraphStyles.itemByRange"]},
   {"topic": "ParagraphStyles.length", "file": "community-types/indesign/paragraph-styles/length.md", "summary": "Open when looking up ParagraphStyles.length in Shared Adobe platform.", "keywords": ["ParagraphStyles.length"]},
-  {"topic": "ParagraphStyles.toSource", "file": "community-types/indesign/paragraph-styles/to-source.md", "summary": "Open when looking up ParagraphStyles.toSource in Shared Adobe platform.", "keywords": ["ParagraphStyles.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyles.toSource", "file": "community-types/indesign/paragraph-styles/to-source.md", "summary": "Open when looking up ParagraphStyles.toSource in Shared Adobe platform.", "keywords": ["ParagraphStyles.toSource"]}
 ]}

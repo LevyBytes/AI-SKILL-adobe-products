@@ -33,6 +33,5 @@
   {"topic": "TextPreference.useNewVerticalScaling", "file": "community-types/indesign/text-preference/use-new-vertical-scaling.md", "summary": "Open when looking up TextPreference.useNewVerticalScaling in Shared Adobe platform.", "keywords": ["TextPreference.useNewVerticalScaling"]},
   {"topic": "TextPreference.useOpticalSize", "file": "community-types/indesign/text-preference/use-optical-size.md", "summary": "Open when looking up TextPreference.useOpticalSize in Shared Adobe platform.", "keywords": ["TextPreference.useOpticalSize"]},
   {"topic": "TextPreference.useParagraphLeading", "file": "community-types/indesign/text-preference/use-paragraph-leading.md", "summary": "Open when looking up TextPreference.useParagraphLeading in Shared Adobe platform.", "keywords": ["TextPreference.useParagraphLeading"]},
-  {"topic": "TextPreference.zOrderTextWrap", "file": "community-types/indesign/text-preference/z-order-text-wrap.md", "summary": "Open when looking up TextPreference.zOrderTextWrap in Shared Adobe platform.", "keywords": ["TextPreference.zOrderTextWrap"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextPreference.zOrderTextWrap", "file": "community-types/indesign/text-preference/z-order-text-wrap.md", "summary": "Open when looking up TextPreference.zOrderTextWrap in Shared Adobe platform.", "keywords": ["TextPreference.zOrderTextWrap"]}
 ]}

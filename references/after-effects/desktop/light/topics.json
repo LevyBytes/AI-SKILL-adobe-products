@@ -5,6 +5,5 @@
   {"topic": "intensity", "file": "desktop/light/intensity.md", "summary": "Open when looking up intensity in After Effects.", "keywords": ["intensity"]},
   {"topic": "pointOfInterest", "file": "desktop/light/point-of-interest.md", "summary": "Open when looking up pointOfInterest in After Effects.", "keywords": ["pointOfInterest"]},
   {"topic": "shadowDarkness", "file": "desktop/light/shadow-darkness.md", "summary": "Open when looking up shadowDarkness in After Effects.", "keywords": ["shadowDarkness"]},
-  {"topic": "shadowDiffusion", "file": "desktop/light/shadow-diffusion.md", "summary": "Open when looking up shadowDiffusion in After Effects.", "keywords": ["shadowDiffusion"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "shadowDiffusion", "file": "desktop/light/shadow-diffusion.md", "summary": "Open when looking up shadowDiffusion in After Effects.", "keywords": ["shadowDiffusion"]}
 ]}

@@ -51,6 +51,5 @@
   {"topic": "RasterItem.wrapOffset", "file": "scripting/raster-item/wrap-offset.md", "summary": "Open when looking up RasterItem.wrapOffset in Illustrator.", "keywords": ["RasterItem.wrapOffset"]},
   {"topic": "RasterItem.wrapped", "file": "scripting/raster-item/wrapped.md", "summary": "Open when looking up RasterItem.wrapped in Illustrator.", "keywords": ["RasterItem.wrapped"]},
   {"topic": "RasterItem.zOrder()", "file": "scripting/raster-item/z-order.md", "summary": "Open when looking up RasterItem.zOrder() in Illustrator.", "keywords": ["RasterItem.zOrder()"]},
-  {"topic": "RasterItem.zOrderPosition", "file": "scripting/raster-item/z-order-position.md", "summary": "Open when looking up RasterItem.zOrderPosition in Illustrator.", "keywords": ["RasterItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RasterItem.zOrderPosition", "file": "scripting/raster-item/z-order-position.md", "summary": "Open when looking up RasterItem.zOrderPosition in Illustrator.", "keywords": ["RasterItem.zOrderPosition"]}
 ]}

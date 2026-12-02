@@ -38,6 +38,5 @@
   {"topic": "PageItem.wrapOffset", "file": "community-types/illustrator/page-item/wrap-offset.md", "summary": "Open when looking up PageItem.wrapOffset in Shared Adobe platform.", "keywords": ["PageItem.wrapOffset"]},
   {"topic": "PageItem.wrapped", "file": "community-types/illustrator/page-item/wrapped.md", "summary": "Open when looking up PageItem.wrapped in Shared Adobe platform.", "keywords": ["PageItem.wrapped"]},
   {"topic": "PageItem.zOrder", "file": "community-types/illustrator/page-item/z-order.md", "summary": "Open when looking up PageItem.zOrder in Shared Adobe platform.", "keywords": ["PageItem.zOrder"]},
-  {"topic": "PageItem.zOrderPosition", "file": "community-types/illustrator/page-item/z-order-position.md", "summary": "Open when looking up PageItem.zOrderPosition in Shared Adobe platform.", "keywords": ["PageItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PageItem.zOrderPosition", "file": "community-types/illustrator/page-item/z-order-position.md", "summary": "Open when looking up PageItem.zOrderPosition in Shared Adobe platform.", "keywords": ["PageItem.zOrderPosition"]}
 ]}

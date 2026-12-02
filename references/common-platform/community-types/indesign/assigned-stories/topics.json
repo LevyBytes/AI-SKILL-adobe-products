@@ -6,6 +6,5 @@
   {"topic": "AssignedStories.IndexSignature", "file": "community-types/indesign/assigned-stories/index-signature.md", "summary": "Open when looking up AssignedStories.IndexSignature in Shared Adobe platform.", "keywords": ["AssignedStories.IndexSignature"]},
   {"topic": "AssignedStories.itemByRange", "file": "community-types/indesign/assigned-stories/item-by-range.md", "summary": "Open when looking up AssignedStories.itemByRange in Shared Adobe platform.", "keywords": ["AssignedStories.itemByRange"]},
   {"topic": "AssignedStories.length", "file": "community-types/indesign/assigned-stories/length.md", "summary": "Open when looking up AssignedStories.length in Shared Adobe platform.", "keywords": ["AssignedStories.length"]},
-  {"topic": "AssignedStories.toSource", "file": "community-types/indesign/assigned-stories/to-source.md", "summary": "Open when looking up AssignedStories.toSource in Shared Adobe platform.", "keywords": ["AssignedStories.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AssignedStories.toSource", "file": "community-types/indesign/assigned-stories/to-source.md", "summary": "Open when looking up AssignedStories.toSource in Shared Adobe platform.", "keywords": ["AssignedStories.toSource"]}
 ]}

@@ -5,6 +5,5 @@
   {"topic": "Photoshop", "file": "plugin-samples/cross-compatible-js-sample/photoshop.md", "summary": "Open when looking up Photoshop in Photoshop.", "keywords": ["Photoshop"]},
   {"topic": "Production", "file": "plugin-samples/cross-compatible-js-sample/production.md", "summary": "Open when looking up Production in Photoshop.", "keywords": ["Production"]},
   {"topic": "What this plugin does", "file": "plugin-samples/cross-compatible-js-sample/what-this-plugin-does.md", "summary": "Open when looking up What this plugin does in Photoshop.", "keywords": ["What this plugin does"]},
-  {"topic": "XD", "file": "plugin-samples/cross-compatible-js-sample/xd.md", "summary": "Open when looking up XD in Photoshop.", "keywords": ["XD"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XD", "file": "plugin-samples/cross-compatible-js-sample/xd.md", "summary": "Open when looking up XD in Photoshop.", "keywords": ["XD"]}
 ]}

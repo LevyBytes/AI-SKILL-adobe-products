@@ -56,6 +56,5 @@
   {"topic": "Project.usedFonts", "file": "community-types/aftereffects/project/used-fonts.md", "summary": "Open when looking up Project.usedFonts in Shared Adobe platform.", "keywords": ["Project.usedFonts"]},
   {"topic": "Project.workingGamma", "file": "community-types/aftereffects/project/working-gamma.md", "summary": "Open when looking up Project.workingGamma in Shared Adobe platform.", "keywords": ["Project.workingGamma"]},
   {"topic": "Project.workingSpace", "file": "community-types/aftereffects/project/working-space.md", "summary": "Open when looking up Project.workingSpace in Shared Adobe platform.", "keywords": ["Project.workingSpace"]},
-  {"topic": "Project.xmpPacket", "file": "community-types/aftereffects/project/xmp-packet.md", "summary": "Open when looking up Project.xmpPacket in Shared Adobe platform.", "keywords": ["Project.xmpPacket"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Project.xmpPacket", "file": "community-types/aftereffects/project/xmp-packet.md", "summary": "Open when looking up Project.xmpPacket in Shared Adobe platform.", "keywords": ["Project.xmpPacket"]}
 ]}

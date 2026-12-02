@@ -7,6 +7,5 @@
   {"topic": "PrinterPresets.IndexSignature", "file": "community-types/indesign/printer-presets/index-signature.md", "summary": "Open when looking up PrinterPresets.IndexSignature in Shared Adobe platform.", "keywords": ["PrinterPresets.IndexSignature"]},
   {"topic": "PrinterPresets.itemByRange", "file": "community-types/indesign/printer-presets/item-by-range.md", "summary": "Open when looking up PrinterPresets.itemByRange in Shared Adobe platform.", "keywords": ["PrinterPresets.itemByRange"]},
   {"topic": "PrinterPresets.length", "file": "community-types/indesign/printer-presets/length.md", "summary": "Open when looking up PrinterPresets.length in Shared Adobe platform.", "keywords": ["PrinterPresets.length"]},
-  {"topic": "PrinterPresets.toSource", "file": "community-types/indesign/printer-presets/to-source.md", "summary": "Open when looking up PrinterPresets.toSource in Shared Adobe platform.", "keywords": ["PrinterPresets.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrinterPresets.toSource", "file": "community-types/indesign/printer-presets/to-source.md", "summary": "Open when looking up PrinterPresets.toSource in Shared Adobe platform.", "keywords": ["PrinterPresets.toSource"]}
 ]}

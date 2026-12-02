@@ -11,6 +11,5 @@
   {"topic": "PIUXPSuite", "file": "uxp/bridging-your-c-plugin-with-uxp/piuxp-suite.md", "summary": "Open when looking up PIUXPSuite in Photoshop.", "keywords": ["PIUXPSuite"]},
   {"topic": "Removing listener", "file": "uxp/bridging-your-c-plugin-with-uxp/removing-listener.md", "summary": "Open when looking up Removing listener in Photoshop.", "keywords": ["Removing listener"]},
   {"topic": "Sending the message from UXP", "file": "uxp/bridging-your-c-plugin-with-uxp/sending-the-message-from-uxp.md", "summary": "Open when looking up Sending the message from UXP in Photoshop.", "keywords": ["Sending the message from UXP"]},
-  {"topic": "UXP to CSDK messaging", "file": "uxp/bridging-your-c-plugin-with-uxp/uxp-to-csdk-messaging.md", "summary": "Open when looking up UXP to CSDK messaging in Photoshop.", "keywords": ["UXP to CSDK messaging"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UXP to CSDK messaging", "file": "uxp/bridging-your-c-plugin-with-uxp/uxp-to-csdk-messaging.md", "summary": "Open when looking up UXP to CSDK messaging in Photoshop.", "keywords": ["UXP to CSDK messaging"]}
 ]}

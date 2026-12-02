@@ -19,6 +19,5 @@
   {"topic": "MetadataPreference.replace", "file": "community-types/indesign/metadata-preference/replace.md", "summary": "Open when looking up MetadataPreference.replace in Shared Adobe platform.", "keywords": ["MetadataPreference.replace"]},
   {"topic": "MetadataPreference.save", "file": "community-types/indesign/metadata-preference/save.md", "summary": "Open when looking up MetadataPreference.save in Shared Adobe platform.", "keywords": ["MetadataPreference.save"]},
   {"topic": "MetadataPreference.serverURL", "file": "community-types/indesign/metadata-preference/server-url.md", "summary": "Open when looking up MetadataPreference.serverURL in Shared Adobe platform.", "keywords": ["MetadataPreference.serverURL"]},
-  {"topic": "MetadataPreference.setProperty", "file": "community-types/indesign/metadata-preference/set-property.md", "summary": "Open when looking up MetadataPreference.setProperty in Shared Adobe platform.", "keywords": ["MetadataPreference.setProperty"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MetadataPreference.setProperty", "file": "community-types/indesign/metadata-preference/set-property.md", "summary": "Open when looking up MetadataPreference.setProperty in Shared Adobe platform.", "keywords": ["MetadataPreference.setProperty"]}
 ]}

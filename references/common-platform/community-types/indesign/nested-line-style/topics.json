@@ -7,6 +7,5 @@
   {"topic": "NestedLineStyle.lineCount", "file": "community-types/indesign/nested-line-style/line-count.md", "summary": "Open when looking up NestedLineStyle.lineCount in Shared Adobe platform.", "keywords": ["NestedLineStyle.lineCount"]},
   {"topic": "NestedLineStyle.properties", "file": "community-types/indesign/nested-line-style/properties.md", "summary": "Open when looking up NestedLineStyle.properties in Shared Adobe platform.", "keywords": ["NestedLineStyle.properties"]},
   {"topic": "NestedLineStyle.remove", "file": "community-types/indesign/nested-line-style/remove.md", "summary": "Open when looking up NestedLineStyle.remove in Shared Adobe platform.", "keywords": ["NestedLineStyle.remove"]},
-  {"topic": "NestedLineStyle.repeatLast", "file": "community-types/indesign/nested-line-style/repeat-last.md", "summary": "Open when looking up NestedLineStyle.repeatLast in Shared Adobe platform.", "keywords": ["NestedLineStyle.repeatLast"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NestedLineStyle.repeatLast", "file": "community-types/indesign/nested-line-style/repeat-last.md", "summary": "Open when looking up NestedLineStyle.repeatLast in Shared Adobe platform.", "keywords": ["NestedLineStyle.repeatLast"]}
 ]}

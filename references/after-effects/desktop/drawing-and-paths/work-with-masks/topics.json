@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Create Masks", "file": "desktop/drawing-and-paths/work-with-masks/create-masks.md", "summary": "Open when looking up Create Masks in After Effects.", "keywords": ["Create Masks"]},
-  {"topic": "Create Masks references", "file": "desktop/drawing-and-paths/work-with-masks/create-masks/reference-index.md", "summary": "Open when looking up Create Masks in After Effects.", "keywords": ["Create Masks references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Create Masks", "file": "desktop/drawing-and-paths/work-with-masks/create-masks.md", "summary": "Open when looking up Create Masks in After Effects: In Adobe After Effects, build masks and fine-tune them to mark off visible regions, single out elements, and reach exact compositing outcomes.", "keywords": ["Create Masks"]},
+  {"topic": "Create Masks references", "file": "desktop/drawing-and-paths/work-with-masks/create-masks/reference-index.md", "summary": "Open when choosing among the 10 Create Masks topics in After Effects, such as Create a mask by dragging with shape tools and Create a mask from a motion path.", "keywords": ["Create Masks references"]}
 ]}

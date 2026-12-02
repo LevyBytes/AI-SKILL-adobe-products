@@ -15,6 +15,5 @@
   {"topic": "SaveOptions", "file": "community-types/indesign/save-options.md", "summary": "Open when looking up SaveOptions in Shared Adobe platform.", "keywords": ["SaveOptions"]},
   {"topic": "SyncConflictResolution", "file": "community-types/indesign/sync-conflict-resolution.md", "summary": "Open when looking up SyncConflictResolution in Shared Adobe platform.", "keywords": ["SyncConflictResolution"]},
   {"topic": "VersionCueSyncStatus", "file": "community-types/indesign/version-cue-sync-status.md", "summary": "Open when looking up VersionCueSyncStatus in Shared Adobe platform.", "keywords": ["VersionCueSyncStatus"]},
-  {"topic": "VersionState", "file": "community-types/indesign/version-state.md", "summary": "Open when looking up VersionState in Shared Adobe platform.", "keywords": ["VersionState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VersionState", "file": "community-types/indesign/version-state.md", "summary": "Open when looking up VersionState in Shared Adobe platform.", "keywords": ["VersionState"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "Topics.IndexSignature", "file": "community-types/indesign/topics/index-signature.md", "summary": "Open when looking up Topics.IndexSignature in Shared Adobe platform.", "keywords": ["Topics.IndexSignature"]},
   {"topic": "Topics.itemByRange", "file": "community-types/indesign/topics/item-by-range.md", "summary": "Open when looking up Topics.itemByRange in Shared Adobe platform.", "keywords": ["Topics.itemByRange"]},
   {"topic": "Topics.length", "file": "community-types/indesign/topics/length.md", "summary": "Open when looking up Topics.length in Shared Adobe platform.", "keywords": ["Topics.length"]},
-  {"topic": "Topics.toSource", "file": "community-types/indesign/topics/to-source.md", "summary": "Open when looking up Topics.toSource in Shared Adobe platform.", "keywords": ["Topics.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Topics.toSource", "file": "community-types/indesign/topics/to-source.md", "summary": "Open when looking up Topics.toSource in Shared Adobe platform.", "keywords": ["Topics.toSource"]}
 ]}

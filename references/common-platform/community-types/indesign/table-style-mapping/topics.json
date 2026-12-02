@@ -7,6 +7,5 @@
   {"topic": "TableStyleMapping.mappingRuleType", "file": "community-types/indesign/table-style-mapping/mapping-rule-type.md", "summary": "Open when looking up TableStyleMapping.mappingRuleType in Shared Adobe platform.", "keywords": ["TableStyleMapping.mappingRuleType"]},
   {"topic": "TableStyleMapping.properties", "file": "community-types/indesign/table-style-mapping/properties.md", "summary": "Open when looking up TableStyleMapping.properties in Shared Adobe platform.", "keywords": ["TableStyleMapping.properties"]},
   {"topic": "TableStyleMapping.remove", "file": "community-types/indesign/table-style-mapping/remove.md", "summary": "Open when looking up TableStyleMapping.remove in Shared Adobe platform.", "keywords": ["TableStyleMapping.remove"]},
-  {"topic": "TableStyleMapping.sourceStyleName", "file": "community-types/indesign/table-style-mapping/source-style-name.md", "summary": "Open when looking up TableStyleMapping.sourceStyleName in Shared Adobe platform.", "keywords": ["TableStyleMapping.sourceStyleName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TableStyleMapping.sourceStyleName", "file": "community-types/indesign/table-style-mapping/source-style-name.md", "summary": "Open when looking up TableStyleMapping.sourceStyleName in Shared Adobe platform.", "keywords": ["TableStyleMapping.sourceStyleName"]}
 ]}

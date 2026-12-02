@@ -17,6 +17,5 @@
   {"topic": "Layer.translate", "file": "community-types/photoshop/layer/translate.md", "summary": "Open when looking up Layer.translate in Shared Adobe platform.", "keywords": ["Layer.translate"]},
   {"topic": "Layer.unlink", "file": "community-types/photoshop/layer/unlink.md", "summary": "Open when looking up Layer.unlink in Shared Adobe platform.", "keywords": ["Layer.unlink"]},
   {"topic": "Layer.visible", "file": "community-types/photoshop/layer/visible.md", "summary": "Open when looking up Layer.visible in Shared Adobe platform.", "keywords": ["Layer.visible"]},
-  {"topic": "Layer.xmpMetadata", "file": "community-types/photoshop/layer/xmp-metadata.md", "summary": "Open when looking up Layer.xmpMetadata in Shared Adobe platform.", "keywords": ["Layer.xmpMetadata"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Layer.xmpMetadata", "file": "community-types/photoshop/layer/xmp-metadata.md", "summary": "Open when looking up Layer.xmpMetadata in Shared Adobe platform.", "keywords": ["Layer.xmpMetadata"]}
 ]}

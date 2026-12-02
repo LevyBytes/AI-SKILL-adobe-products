@@ -7,6 +7,5 @@
   {"topic": "Syntax checking", "file": "scripting/coding-aids/syntax-checking.md", "summary": "Open when looking up Syntax checking in Shared Adobe platform.", "keywords": ["Syntax checking"]},
   {"topic": "The Script Editor - Coding aids", "file": "scripting/coding-aids/the-script-editor-coding-aids.md", "summary": "Open when looking up The Script Editor - Coding aids in Shared Adobe platform.", "keywords": ["The Script Editor - Coding aids"]},
   {"topic": "Undo and redo", "file": "scripting/coding-aids/undo-and-redo.md", "summary": "Open when looking up Undo and redo in Shared Adobe platform.", "keywords": ["Undo and redo"]},
-  {"topic": "Version comments", "file": "scripting/coding-aids/version-comments.md", "summary": "Open when looking up Version comments in Shared Adobe platform.", "keywords": ["Version comments"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Version comments", "file": "scripting/coding-aids/version-comments.md", "summary": "Open when looking up Version comments in Shared Adobe platform.", "keywords": ["Version comments"]}
 ]}

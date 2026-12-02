@@ -1,4 +1,3 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Fonts object", "file": "scripting/fonts/fonts-object.md", "summary": "Open when looking up Fonts object in After Effects.", "keywords": ["Fonts object"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Fonts object", "file": "scripting/fonts/fonts-object.md", "summary": "Open when looking up Fonts object in After Effects.", "keywords": ["Fonts object"]}
 ]}

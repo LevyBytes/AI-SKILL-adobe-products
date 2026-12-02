@@ -26,6 +26,5 @@
   {"topic": "TextStyleRange", "file": "community-types/indesign/text-style-range.md", "summary": "Open when looking up TextStyleRange in Shared Adobe platform.", "keywords": ["TextStyleRange"]},
   {"topic": "TextStyleRanges", "file": "community-types/indesign/text-style-ranges.md", "summary": "Open when looking up TextStyleRanges in Shared Adobe platform.", "keywords": ["TextStyleRanges"]},
   {"topic": "Word", "file": "community-types/indesign/word.md", "summary": "Open when looking up Word in Shared Adobe platform.", "keywords": ["Word"]},
-  {"topic": "Words", "file": "community-types/indesign/words.md", "summary": "Open when looking up Words in Shared Adobe platform.", "keywords": ["Words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Words", "file": "community-types/indesign/words.md", "summary": "Open when looking up Words in Shared Adobe platform.", "keywords": ["Words"]}
 ]}

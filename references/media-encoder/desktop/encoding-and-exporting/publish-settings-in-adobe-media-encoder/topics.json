@@ -4,6 +4,5 @@
   {"topic": "FTP", "file": "desktop/encoding-and-exporting/publish-settings-in-adobe-media-encoder/ftp.md", "summary": "Open when looking up FTP in Media Encoder.", "keywords": ["FTP"]},
   {"topic": "Vimeo", "file": "desktop/encoding-and-exporting/publish-settings-in-adobe-media-encoder/vimeo.md", "summary": "Open when looking up Vimeo in Media Encoder.", "keywords": ["Vimeo"]},
   {"topic": "X", "file": "desktop/encoding-and-exporting/publish-settings-in-adobe-media-encoder/x.md", "summary": "Open when looking up X in Media Encoder.", "keywords": ["X"]},
-  {"topic": "YouTube", "file": "desktop/encoding-and-exporting/publish-settings-in-adobe-media-encoder/you-tube.md", "summary": "Open when looking up YouTube in Media Encoder.", "keywords": ["YouTube"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "YouTube", "file": "desktop/encoding-and-exporting/publish-settings-in-adobe-media-encoder/you-tube.md", "summary": "Open when looking up YouTube in Media Encoder.", "keywords": ["YouTube"]}
 ]}

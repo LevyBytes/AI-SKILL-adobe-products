@@ -1,22 +1,22 @@
 # InDesign - Transform and arrange objects
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About anchored objects in InDesign. [About anchored objects](about-anchored-objects.md).
-- Open when looking up About anchored objects in InDesign. [About anchored objects references](about-anchored-objects/reference-index.md).
-- Open when looking up Align or distribute objects in InDesign. [Align or distribute objects](align-or-distribute-objects.md).
-- Open when looking up Align or distribute objects in InDesign. [Align or distribute objects references](align-or-distribute-objects/reference-index.md).
-- Open when looking up Create and position anchored objects in InDesign. [Create and position anchored objects](create-and-position-anchored-objects.md).
-- Open when looking up Create and position anchored objects in InDesign. [Create and position anchored objects references](create-and-position-anchored-objects/reference-index.md).
-- Open when looking up Create hidden and nonprinting objects in InDesign. [Create hidden and nonprinting objects](create-hidden-and-nonprinting-objects.md).
-- Open when looking up Create hidden and nonprinting objects in InDesign. [Create hidden and nonprinting objects references](create-hidden-and-nonprinting-objects/reference-index.md).
-- Open when looking up Group and lock objects in InDesign. [Group and lock objects](group-and-lock-objects.md).
-- Open when looking up Group and lock objects in InDesign. [Group and lock objects references](group-and-lock-objects/reference-index.md).
-- Open when looking up Manage and update anchored objects in InDesign. [Manage and update anchored objects](manage-and-update-anchored-objects.md).
-- Open when looking up Manage and update anchored objects in InDesign. [Manage and update anchored objects references](manage-and-update-anchored-objects/reference-index.md).
-- Open when looking up Move, scale, rotate, shear, and flip objects in InDesign. [Move, scale, rotate, shear, and flip objects](move-scale-rotate-shear-and-flip-objects.md).
-- Open when looking up Move, scale, rotate, shear, and flip objects in InDesign. [Move, scale, rotate, shear, and flip objects references](move-scale-rotate-shear-and-flip-objects/reference-index.md).
-- Open when looking up Object transformation settings and options in InDesign. [Object transformation settings and options](object-transformation-settings-and-options.md).
-- Open when looking up Object transformation settings and options in InDesign. [Object transformation settings and options references](transform-settings/reference-index.md).
+- Open when looking up About anchored objects in InDesign: Understand how anchored objects in Adobe InDesign attach objects to text so their placement is preserved when text reflows. [About anchored objects](about-anchored-objects.md).
+- Open when choosing among the 6 About anchored objects topics in InDesign, such as Behavior with text frame properties, Common uses for anchored objects and How anchored objects work. [About anchored objects references](about-anchored-objects/reference-index.md).
+- Open when looking up Align or distribute objects in InDesign: Use Adobe InDesign alignment references and spacing controls to line up or distribute objects with precise layout placement. [Align or distribute objects](align-or-distribute-objects.md).
+- Open when choosing among the Align or distribute objects topics in InDesign: Adjust spacing using the Gap tool and Align and distribute objects using the Align panel. [Align or distribute objects references](align-or-distribute-objects/reference-index.md).
+- Open when looking up Create and position anchored objects in InDesign: Attach graphics or text frames to text in Adobe InDesign so they travel with the story as content reflows. [Create and position anchored objects](create-and-position-anchored-objects.md).
+- Open when choosing among the 4 Create and position anchored objects topics in InDesign, such as Adjust or release anchored objects and Anchor an existing object to text using drag-and-drop. [Create and position anchored objects references](create-and-position-anchored-objects/reference-index.md).
+- Open when looking up Create hidden and nonprinting objects in InDesign: Use the Attributes panel in Adobe InDesign to keep selected objects out of printed or exported output. [Create hidden and nonprinting objects](create-hidden-and-nonprinting-objects.md).
+- Open when choosing among the Create hidden and nonprinting objects topics in InDesign: Create nonprinting objects and Hide and reveal objects. [Create hidden and nonprinting objects references](create-hidden-and-nonprinting-objects/reference-index.md).
+- Open when looking up Group and lock objects in InDesign: Group and lock objects in Adobe InDesign so multiple layout elements can be handled as one unit and protected from accidental changes. [Group and lock objects](group-and-lock-objects.md).
+- Open when choosing among the 4 Group and lock objects topics in InDesign, such as Group objects, Lock objects and Ungroup objects. [Group and lock objects references](group-and-lock-objects/reference-index.md).
+- Open when looking up Manage and update anchored objects in InDesign: View, reposition, resize, or release anchored objects in Adobe InDesign while keeping their connection to the text flow. [Manage and update anchored objects](manage-and-update-anchored-objects.md).
+- Open when choosing among the 6 Manage and update anchored objects topics in InDesign, such as Release an anchored object, Reposition an anchored object manually and Reposition custom-positioned objects. [Manage and update anchored objects references](manage-and-update-anchored-objects/reference-index.md).
+- Open when looking up Move, scale, rotate, shear, and flip objects in InDesign: Use Adobe InDesign selection and transformation tools to place objects accurately and rotate them with control. [Move, scale, rotate, shear, and flip objects](move-scale-rotate-shear-and-flip-objects.md).
+- Open when choosing among the 6 Move, scale, rotate, shear, and flip objects topics in InDesign, such as Move objects by dragging, Move objects to precise coordinates and Move objects with the arrow keys. [Move, scale, rotate, shear, and flip objects references](move-scale-rotate-shear-and-flip-objects/reference-index.md).
+- Open when looking up Object transformation settings and options in InDesign: Use the Transform panel to decide which anchor point controls object rotation, scaling, and other transformations. [Object transformation settings and options](object-transformation-settings-and-options.md).
+- Open when choosing among the 4 Object transformation settings and options topics in InDesign, such as Change the reference point using the Transform panel. [Object transformation settings and options references](transform-settings/reference-index.md).
 - Open when looking up Transform anchored objects in InDesign. [Transform anchored objects](transform-anchored-objects.md).
-- Open when looking up Transform multiple objects and repeat transformations in InDesign. [Transform multiple objects and repeat transformations](transform-multiple-objects-and-repeat-transformations.md).
-- Open when looking up Transform multiple objects and repeat transformations in InDesign. [Transform multiple objects and repeat transformations references](multiple-and-repeated-transforms/reference-index.md).
+- Open when looking up Transform multiple objects and repeat transformations in InDesign: Use Adobe InDesign to resize, rotate, and duplicate several objects in one operation. [Transform multiple objects and repeat transformations](transform-multiple-objects-and-repeat-transformations.md).
+- Open when choosing among the 3 Transform multiple objects and repeat transformations topics in InDesign, such as Duplicate objects while transforming and Repeat transformations on other objects. [Transform multiple objects and repeat transformations references](multiple-and-repeated-transforms/reference-index.md).

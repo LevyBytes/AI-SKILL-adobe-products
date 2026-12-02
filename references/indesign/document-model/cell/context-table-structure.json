@@ -14,6 +14,5 @@
   {"topic": "split", "file": "document-model/cell/split.md", "summary": "Open when looking up split in InDesign.", "keywords": ["split"]},
   {"topic": "startRow", "file": "document-model/cell/start-row.md", "summary": "Open when looking up startRow in InDesign.", "keywords": ["startRow"]},
   {"topic": "tables", "file": "document-model/cell/tables.md", "summary": "Open when looking up tables in InDesign.", "keywords": ["tables"]},
-  {"topic": "unmerge", "file": "document-model/cell/unmerge.md", "summary": "Open when looking up unmerge in InDesign.", "keywords": ["unmerge"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "unmerge", "file": "document-model/cell/unmerge.md", "summary": "Open when looking up unmerge in InDesign.", "keywords": ["unmerge"]}
 ]}

@@ -10,6 +10,5 @@
   {"topic": "Edit comments", "file": "desktop/share-and-review-documents/review-documents/edit-comments.md", "summary": "Open when looking up Edit comments in Acrobat.", "keywords": ["Edit comments"]},
   {"topic": "Group and ungroup comments", "file": "desktop/share-and-review-documents/review-documents/group-and-ungroup-comments.md", "summary": "Open when looking up Group and ungroup comments in Acrobat.", "keywords": ["Group and ungroup comments"]},
   {"topic": "Insert text", "file": "desktop/share-and-review-documents/review-documents/insert-text.md", "summary": "Open when looking up Insert text in Acrobat.", "keywords": ["Insert text"]},
-  {"topic": "Replace text", "file": "desktop/share-and-review-documents/review-documents/replace-text.md", "summary": "Open when looking up Replace text in Acrobat.", "keywords": ["Replace text"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Replace text", "file": "desktop/share-and-review-documents/review-documents/replace-text.md", "summary": "Open when looking up Replace text in Acrobat.", "keywords": ["Replace text"]}
 ]}

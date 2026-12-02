@@ -6,6 +6,5 @@
   {"topic": "Generate Image Variations", "file": "cloud-services/firefly-expand-image-api-tutorial/generate-image-variations.md", "summary": "Open when looking up Generate Image Variations in Firefly.", "keywords": ["Generate Image Variations"]},
   {"topic": "Prerequisites", "file": "cloud-services/firefly-expand-image-api-tutorial/prerequisites.md", "summary": "Open when looking up Prerequisites in Firefly.", "keywords": ["Prerequisites"]},
   {"topic": "Set Up Your Environment", "file": "cloud-services/firefly-expand-image-api-tutorial/set-up-your-environment.md", "summary": "Open when looking up Set Up Your Environment in Firefly.", "keywords": ["Set Up Your Environment"]},
-  {"topic": "Upload the Source Image", "file": "cloud-services/firefly-expand-image-api-tutorial/upload-the-source-image.md", "summary": "Open when looking up Upload the Source Image in Firefly.", "keywords": ["Upload the Source Image"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Upload the Source Image", "file": "cloud-services/firefly-expand-image-api-tutorial/upload-the-source-image.md", "summary": "Open when looking up Upload the Source Image in Firefly.", "keywords": ["Upload the Source Image"]}
 ]}

@@ -27,6 +27,5 @@
   {"topic": "Element.transformY", "file": "community-types/animate/element/transform-y.md", "summary": "Open when looking up Element.transformY in Shared Adobe platform.", "keywords": ["Element.transformY"]},
   {"topic": "Element.width", "file": "community-types/animate/element/width.md", "summary": "Open when looking up Element.width in Shared Adobe platform.", "keywords": ["Element.width"]},
   {"topic": "Element.x", "file": "community-types/animate/element/x.md", "summary": "Open when looking up Element.x in Shared Adobe platform.", "keywords": ["Element.x"]},
-  {"topic": "Element.y", "file": "community-types/animate/element/y.md", "summary": "Open when looking up Element.y in Shared Adobe platform.", "keywords": ["Element.y"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Element.y", "file": "community-types/animate/element/y.md", "summary": "Open when looking up Element.y in Shared Adobe platform.", "keywords": ["Element.y"]}
 ]}

@@ -10,6 +10,5 @@
   {"topic": "SHIFT_JIS", "file": "document-model/tag-text-export-character-set/shiftjis.md", "summary": "Open when looking up SHIFT_JIS in InDesign.", "keywords": ["SHIFT_JIS"]},
   {"topic": "UNICODE", "file": "document-model/tag-text-export-character-set/unicode.md", "summary": "Open when looking up UNICODE in InDesign.", "keywords": ["UNICODE"]},
   {"topic": "WINDOWS_ARABIC", "file": "document-model/tag-text-export-character-set/windowsarabic.md", "summary": "Open when looking up WINDOWS_ARABIC in InDesign.", "keywords": ["WINDOWS_ARABIC"]},
-  {"topic": "WINDOWS_HEBREW", "file": "document-model/tag-text-export-character-set/windowshebrew.md", "summary": "Open when looking up WINDOWS_HEBREW in InDesign.", "keywords": ["WINDOWS_HEBREW"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WINDOWS_HEBREW", "file": "document-model/tag-text-export-character-set/windowshebrew.md", "summary": "Open when looking up WINDOWS_HEBREW in InDesign.", "keywords": ["WINDOWS_HEBREW"]}
 ]}

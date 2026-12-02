@@ -9,7 +9,7 @@
 - Open when looking up Sequence Locking in Premiere Pro. [Sequence Locking](sequence-locking.md).
 - Open when looking up Sequence Locking for offline editing in Premiere Pro. [Sequence Locking for offline editing](sequence-locking-for-offline-editing.md).
 - Open when looking up View versions of a Team Project in Premiere Pro. [View versions of a Team Project](view-versions-of-a-team-project.md).
-- Open when looking up Visual cues during collaboration in Premiere Pro. [Visual cues during collaboration](visual-cues-during-collaboration.md).
-- Open when looking up Visual cues during collaboration in Premiere Pro. [Visual cues during collaboration references](visual-cues-during-collaboration/reference-index.md).
-- Open when looking up When to use Team Projects and when to use Productions in Premiere Pro. [When to use Team Projects and when to use Productions](when-to-use-team-projects-and-when-to-use-productions.md).
-- Open when looking up When to use Team Projects and when to use Productions in Premiere Pro. [When to use Team Projects and when to use Productions references](when-to-use-team-projects-and-when-to-use-productions/reference-index.md).
+- Open when looking up Visual cues during collaboration in Premiere Pro: Visual cues that support collaboration between the current editor and other collaborators. [Visual cues during collaboration](visual-cues-during-collaboration.md).
+- Open when choosing among the 4 Visual cues during collaboration topics in Premiere Pro, such as Active collaborator, Other collaborators and Publish Status. [Visual cues during collaboration references](visual-cues-during-collaboration/reference-index.md).
+- Open when looking up When to use Team Projects and when to use Productions in Premiere Pro: Understand how Team Projects and Productions differ, and when each workflow fits. [When to use Team Projects and when to use Productions](when-to-use-team-projects-and-when-to-use-productions.md).
+- Open when choosing among the When to use Team Projects and when to use Productions topics in Premiere Pro: Productions and Team Projects. [When to use Team Projects and when to use Productions references](when-to-use-team-projects-and-when-to-use-productions/reference-index.md).

@@ -13,6 +13,5 @@
   {"topic": "matchSpaceTypeAll", "file": "scripting/color-convert-action/match-space-type-all.md", "summary": "Open when looking up matchSpaceTypeAll in Acrobat.", "keywords": ["matchSpaceTypeAll"]},
   {"topic": "matchSpaceTypeAny", "file": "scripting/color-convert-action/match-space-type-any.md", "summary": "Open when looking up matchSpaceTypeAny in Acrobat.", "keywords": ["matchSpaceTypeAny"]},
   {"topic": "preserveBlack", "file": "scripting/color-convert-action/preserve-black.md", "summary": "Open when looking up preserveBlack in Acrobat.", "keywords": ["preserveBlack"]},
-  {"topic": "useBlackPointCompensation", "file": "scripting/color-convert-action/use-black-point-compensation.md", "summary": "Open when looking up useBlackPointCompensation in Acrobat.", "keywords": ["useBlackPointCompensation"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "useBlackPointCompensation", "file": "scripting/color-convert-action/use-black-point-compensation.md", "summary": "Open when looking up useBlackPointCompensation in Acrobat.", "keywords": ["useBlackPointCompensation"]}
 ]}

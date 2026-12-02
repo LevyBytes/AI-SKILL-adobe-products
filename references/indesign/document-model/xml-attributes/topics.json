@@ -12,6 +12,5 @@
   {"topic": "middleItem", "file": "document-model/xml-attributes/middle-item.md", "summary": "Open when looking up middleItem in InDesign.", "keywords": ["middleItem"]},
   {"topic": "nextItem", "file": "document-model/xml-attributes/next-item.md", "summary": "Open when looking up nextItem in InDesign.", "keywords": ["nextItem"]},
   {"topic": "previousItem", "file": "document-model/xml-attributes/previous-item.md", "summary": "Open when looking up previousItem in InDesign.", "keywords": ["previousItem"]},
-  {"topic": "toSource", "file": "document-model/xml-attributes/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSource", "file": "document-model/xml-attributes/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]}
 ]}

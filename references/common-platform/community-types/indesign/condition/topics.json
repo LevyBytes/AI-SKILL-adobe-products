@@ -9,6 +9,5 @@
   {"topic": "Condition.properties", "file": "community-types/indesign/condition/properties.md", "summary": "Open when looking up Condition.properties in Shared Adobe platform.", "keywords": ["Condition.properties"]},
   {"topic": "Condition.remove", "file": "community-types/indesign/condition/remove.md", "summary": "Open when looking up Condition.remove in Shared Adobe platform.", "keywords": ["Condition.remove"]},
   {"topic": "Condition.underlineIndicatorAppearance", "file": "community-types/indesign/condition/underline-indicator-appearance.md", "summary": "Open when looking up Condition.underlineIndicatorAppearance in Shared Adobe platform.", "keywords": ["Condition.underlineIndicatorAppearance"]},
-  {"topic": "Condition.visible", "file": "community-types/indesign/condition/visible.md", "summary": "Open when looking up Condition.visible in Shared Adobe platform.", "keywords": ["Condition.visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Condition.visible", "file": "community-types/indesign/condition/visible.md", "summary": "Open when looking up Condition.visible in Shared Adobe platform.", "keywords": ["Condition.visible"]}
 ]}

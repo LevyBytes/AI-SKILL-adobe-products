@@ -39,6 +39,5 @@
   {"topic": "Transport", "file": "community-types/audition/transport.md", "summary": "Open when looking up Transport in Shared Adobe platform.", "keywords": ["Transport"]},
   {"topic": "TransportEvent", "file": "community-types/audition/transport-event.md", "summary": "Open when looking up TransportEvent in Shared Adobe platform.", "keywords": ["TransportEvent"]},
   {"topic": "UIControlEvent", "file": "community-types/audition/ui-control-event.md", "summary": "Open when looking up UIControlEvent in Shared Adobe platform.", "keywords": ["UIControlEvent"]},
-  {"topic": "WaveDocument references", "file": "community-types/audition/wave-document/reference-index.md", "summary": "Open when looking up WaveDocument in Shared Adobe platform.", "keywords": ["WaveDocument references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WaveDocument references", "file": "community-types/audition/wave-document/reference-index.md", "summary": "Open when looking up WaveDocument in Shared Adobe platform.", "keywords": ["WaveDocument references"]}
 ]}

@@ -50,6 +50,5 @@
   {"topic": "Treble", "file": "desktop/add-audio-effects/apply-audio-effects/audio-effects-library/treble.md", "summary": "Open when looking up Treble in Premiere Pro.", "keywords": ["Treble"]},
   {"topic": "Tube-modeled Compressor", "file": "desktop/add-audio-effects/apply-audio-effects/audio-effects-library/tube-modeled-compressor.md", "summary": "Open when looking up Tube-modeled Compressor in Premiere Pro.", "keywords": ["Tube-modeled Compressor"]},
   {"topic": "Types of audio effects", "file": "desktop/add-audio-effects/apply-audio-effects/audio-effects-library/types-of-audio-effects.md", "summary": "Open when looking up Types of audio effects in Premiere Pro.", "keywords": ["Types of audio effects"]},
-  {"topic": "Vocal Enhancer", "file": "desktop/add-audio-effects/apply-audio-effects/audio-effects-library/vocal-enhancer.md", "summary": "Open when looking up Vocal Enhancer in Premiere Pro.", "keywords": ["Vocal Enhancer"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Vocal Enhancer", "file": "desktop/add-audio-effects/apply-audio-effects/audio-effects-library/vocal-enhancer.md", "summary": "Open when looking up Vocal Enhancer in Premiere Pro.", "keywords": ["Vocal Enhancer"]}
 ]}

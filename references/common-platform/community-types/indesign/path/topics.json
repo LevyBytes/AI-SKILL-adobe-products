@@ -8,6 +8,5 @@
   {"topic": "Path.pathType", "file": "community-types/indesign/path/path-type.md", "summary": "Open when looking up Path.pathType in Shared Adobe platform.", "keywords": ["Path.pathType"]},
   {"topic": "Path.properties", "file": "community-types/indesign/path/properties.md", "summary": "Open when looking up Path.properties in Shared Adobe platform.", "keywords": ["Path.properties"]},
   {"topic": "Path.remove", "file": "community-types/indesign/path/remove.md", "summary": "Open when looking up Path.remove in Shared Adobe platform.", "keywords": ["Path.remove"]},
-  {"topic": "Path.reverse", "file": "community-types/indesign/path/reverse.md", "summary": "Open when looking up Path.reverse in Shared Adobe platform.", "keywords": ["Path.reverse"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Path.reverse", "file": "community-types/indesign/path/reverse.md", "summary": "Open when looking up Path.reverse in Shared Adobe platform.", "keywords": ["Path.reverse"]}
 ]}

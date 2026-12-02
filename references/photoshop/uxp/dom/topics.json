@@ -23,6 +23,5 @@
   {"topic": "Shadow root references", "file": "uxp/dom/shadow-root/reference-index.md", "summary": "Open when looking up Shadow root in Photoshop.", "keywords": ["Shadow root references"]},
   {"topic": "Text references", "file": "uxp/dom/text/reference-index.md", "summary": "Open when looking up Text in Photoshop.", "keywords": ["Text references"]},
   {"topic": "Tree walker references", "file": "uxp/dom/tree-walker/reference-index.md", "summary": "Open when looking up Tree walker in Photoshop.", "keywords": ["Tree walker references"]},
-  {"topic": "Window references", "file": "uxp/dom/window/reference-index.md", "summary": "Open when looking up Window in Photoshop.", "keywords": ["Window references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Window references", "file": "uxp/dom/window/reference-index.md", "summary": "Open when looking up Window in Photoshop.", "keywords": ["Window references"]}
 ]}

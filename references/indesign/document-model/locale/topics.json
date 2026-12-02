@@ -22,6 +22,5 @@
   {"topic": "SWEDISH_LOCALE", "file": "document-model/locale/swedishlocale.md", "summary": "Open when looking up SWEDISH_LOCALE in InDesign.", "keywords": ["SWEDISH_LOCALE"]},
   {"topic": "TRADITIONAL_CHINESE_LOCALE", "file": "document-model/locale/traditionalchineselocale.md", "summary": "Open when looking up TRADITIONAL_CHINESE_LOCALE in InDesign.", "keywords": ["TRADITIONAL_CHINESE_LOCALE"]},
   {"topic": "TURKISH_LOCALE", "file": "document-model/locale/turkishlocale.md", "summary": "Open when looking up TURKISH_LOCALE in InDesign.", "keywords": ["TURKISH_LOCALE"]},
-  {"topic": "UKRAINIAN_LOCALE", "file": "document-model/locale/ukrainianlocale.md", "summary": "Open when looking up UKRAINIAN_LOCALE in InDesign.", "keywords": ["UKRAINIAN_LOCALE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UKRAINIAN_LOCALE", "file": "document-model/locale/ukrainianlocale.md", "summary": "Open when looking up UKRAINIAN_LOCALE in InDesign.", "keywords": ["UKRAINIAN_LOCALE"]}
 ]}

@@ -9,6 +9,5 @@
   {"topic": "setActiveColor", "file": "uxp/host-api/count-items/set-active-color.md", "summary": "Open when looking up setActiveColor in Photoshop.", "keywords": ["setActiveColor"]},
   {"topic": "setActiveLabelSize", "file": "uxp/host-api/count-items/set-active-label-size.md", "summary": "Open when looking up setActiveLabelSize in Photoshop.", "keywords": ["setActiveLabelSize"]},
   {"topic": "setActiveMarkerSize", "file": "uxp/host-api/count-items/set-active-marker-size.md", "summary": "Open when looking up setActiveMarkerSize in Photoshop.", "keywords": ["setActiveMarkerSize"]},
-  {"topic": "toggleActiveGroupVisibility", "file": "uxp/host-api/count-items/toggle-active-group-visibility.md", "summary": "Open when looking up toggleActiveGroupVisibility in Photoshop.", "keywords": ["toggleActiveGroupVisibility"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toggleActiveGroupVisibility", "file": "uxp/host-api/count-items/toggle-active-group-visibility.md", "summary": "Open when looking up toggleActiveGroupVisibility in Photoshop.", "keywords": ["toggleActiveGroupVisibility"]}
 ]}

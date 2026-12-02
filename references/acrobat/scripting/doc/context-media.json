@@ -7,6 +7,5 @@
   {"topic": "getSound", "file": "scripting/doc/get-sound.md", "summary": "Open when looking up getSound in Acrobat.", "keywords": ["getSound"]},
   {"topic": "importSound", "file": "scripting/doc/import-sound.md", "summary": "Open when looking up importSound in Acrobat.", "keywords": ["importSound"]},
   {"topic": "media", "file": "scripting/doc/media.md", "summary": "Open when looking up media in Acrobat.", "keywords": ["media"]},
-  {"topic": "sounds", "file": "scripting/doc/sounds.md", "summary": "Open when looking up sounds in Acrobat.", "keywords": ["sounds"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "sounds", "file": "scripting/doc/sounds.md", "summary": "Open when looking up sounds in Acrobat.", "keywords": ["sounds"]}
 ]}

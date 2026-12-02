@@ -7,6 +7,5 @@
   {"topic": "ConditionSet.properties", "file": "community-types/indesign/condition-set/properties.md", "summary": "Open when looking up ConditionSet.properties in Shared Adobe platform.", "keywords": ["ConditionSet.properties"]},
   {"topic": "ConditionSet.redefine", "file": "community-types/indesign/condition-set/redefine.md", "summary": "Open when looking up ConditionSet.redefine in Shared Adobe platform.", "keywords": ["ConditionSet.redefine"]},
   {"topic": "ConditionSet.remove", "file": "community-types/indesign/condition-set/remove.md", "summary": "Open when looking up ConditionSet.remove in Shared Adobe platform.", "keywords": ["ConditionSet.remove"]},
-  {"topic": "ConditionSet.setConditions", "file": "community-types/indesign/condition-set/set-conditions.md", "summary": "Open when looking up ConditionSet.setConditions in Shared Adobe platform.", "keywords": ["ConditionSet.setConditions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ConditionSet.setConditions", "file": "community-types/indesign/condition-set/set-conditions.md", "summary": "Open when looking up ConditionSet.setConditions in Shared Adobe platform.", "keywords": ["ConditionSet.setConditions"]}
 ]}

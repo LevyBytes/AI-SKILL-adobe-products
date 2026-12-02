@@ -7,6 +7,5 @@
   {"topic": "max", "file": "scripting/reflection-info/max.md", "summary": "Open when looking up max in Shared Adobe platform.", "keywords": ["max"]},
   {"topic": "min", "file": "scripting/reflection-info/min.md", "summary": "Open when looking up min in Shared Adobe platform.", "keywords": ["min"]},
   {"topic": "name", "file": "scripting/reflection-info/name.md", "summary": "Open when looking up name in Shared Adobe platform.", "keywords": ["name"]},
-  {"topic": "ReflectionInfo Attributes", "file": "scripting/reflection-info/reflection-info-attributes.md", "summary": "Open when looking up ReflectionInfo Attributes in Shared Adobe platform.", "keywords": ["ReflectionInfo Attributes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ReflectionInfo Attributes", "file": "scripting/reflection-info/reflection-info-attributes.md", "summary": "Open when looking up ReflectionInfo Attributes in Shared Adobe platform.", "keywords": ["ReflectionInfo Attributes"]}
 ]}

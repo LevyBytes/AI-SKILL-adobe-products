@@ -24,6 +24,5 @@
   {"topic": "tatechuyokoYOffset", "file": "document-model/find-transliterate-preference/tatechuyoko-y-offset.md", "summary": "Open when looking up tatechuyokoYOffset in InDesign.", "keywords": ["tatechuyokoYOffset"]},
   {"topic": "trailingAki", "file": "document-model/find-transliterate-preference/trailing-aki.md", "summary": "Open when looking up trailingAki in InDesign.", "keywords": ["trailingAki"]},
   {"topic": "treatIdeographicSpaceAsSpace", "file": "document-model/find-transliterate-preference/treat-ideographic-space-as-space.md", "summary": "Open when looking up treatIdeographicSpaceAsSpace in InDesign.", "keywords": ["treatIdeographicSpaceAsSpace"]},
-  {"topic": "tsume", "file": "document-model/find-transliterate-preference/tsume.md", "summary": "Open when looking up tsume in InDesign.", "keywords": ["tsume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "tsume", "file": "document-model/find-transliterate-preference/tsume.md", "summary": "Open when looking up tsume in InDesign.", "keywords": ["tsume"]}
 ]}

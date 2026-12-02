@@ -14,6 +14,5 @@
   {"topic": "PointType", "file": "community-types/photoshop/point-type.md", "summary": "Open when looking up PointType in Shared Adobe platform.", "keywords": ["PointType"]},
   {"topic": "ShapeOperation", "file": "community-types/photoshop/shape-operation.md", "summary": "Open when looking up ShapeOperation in Shared Adobe platform.", "keywords": ["ShapeOperation"]},
   {"topic": "IllustratorPathType", "file": "community-types/photoshop/illustrator-path-type.md", "summary": "Open when looking up IllustratorPathType in Shared Adobe platform.", "keywords": ["IllustratorPathType"]},
-  {"topic": "StrokeLocation", "file": "community-types/photoshop/stroke-location.md", "summary": "Open when looking up StrokeLocation in Shared Adobe platform.", "keywords": ["StrokeLocation"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "StrokeLocation", "file": "community-types/photoshop/stroke-location.md", "summary": "Open when looking up StrokeLocation in Shared Adobe platform.", "keywords": ["StrokeLocation"]}
 ]}

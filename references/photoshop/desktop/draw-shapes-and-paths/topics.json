@@ -1,7 +1,6 @@
 {"schema_version": 1, "owner": "references/photoshop", "topics": [
-  {"topic": "Create shapes", "file": "desktop/draw-shapes-and-paths/create-shapes.md", "summary": "Open when looking up Create shapes in Photoshop.", "keywords": ["Create shapes"]},
-  {"topic": "Create shapes references", "file": "desktop/draw-shapes-and-paths/create-shapes/reference-index.md", "summary": "Open when looking up Create shapes in Photoshop.", "keywords": ["Create shapes references"]},
-  {"topic": "Draw lines and curves", "file": "desktop/draw-shapes-and-paths/draw-lines-and-curves.md", "summary": "Open when looking up Draw lines and curves in Photoshop.", "keywords": ["Draw lines and curves"]},
-  {"topic": "Draw lines and curves references", "file": "desktop/draw-shapes-and-paths/draw-lines-and-curves/reference-index.md", "summary": "Open when looking up Draw lines and curves in Photoshop.", "keywords": ["Draw lines and curves references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Create shapes", "file": "desktop/draw-shapes-and-paths/create-shapes.md", "summary": "Open when looking up Create shapes in Photoshop: Drawing tools overview.", "keywords": ["Create shapes"]},
+  {"topic": "Create shapes references", "file": "desktop/draw-shapes-and-paths/create-shapes/reference-index.md", "summary": "Open when choosing among the 6 Create shapes topics in Photoshop, such as Add legacy custom shapes, Create star shapes and Draw custom shapes.", "keywords": ["Create shapes references"]},
+  {"topic": "Draw lines and curves", "file": "desktop/draw-shapes-and-paths/draw-lines-and-curves.md", "summary": "Open when looking up Draw lines and curves in Photoshop: Draw a circle, square, or rectangle.", "keywords": ["Draw lines and curves"]},
+  {"topic": "Draw lines and curves references", "file": "desktop/draw-shapes-and-paths/draw-lines-and-curves/reference-index.md", "summary": "Open when choosing among the 8 Draw lines and curves topics in Photoshop, such as Draw a circle, square, or rectangle, Draw an arrow and Draw curves and straight segments.", "keywords": ["Draw lines and curves references"]}
 ]}

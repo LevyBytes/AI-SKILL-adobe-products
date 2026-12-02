@@ -16,6 +16,5 @@
   {"topic": "AEGP_GetNumJobItemRenderSettings", "file": "plugin-sdk/aegp-render-queue-monitor-suite1/aegp-get-num-job-item-render-settings.md", "summary": "Open when looking up AEGP_GetNumJobItemRenderSettings in After Effects.", "keywords": ["AEGP_GetNumJobItemRenderSettings"]},
   {"topic": "AEGP_GetNumJobItems", "file": "plugin-sdk/aegp-render-queue-monitor-suite1/aegp-get-num-job-items.md", "summary": "Open when looking up AEGP_GetNumJobItems in After Effects.", "keywords": ["AEGP_GetNumJobItems"]},
   {"topic": "AEGP_GetProjectName", "file": "plugin-sdk/aegp-render-queue-monitor-suite1/aegp-get-project-name.md", "summary": "Open when looking up AEGP_GetProjectName in After Effects.", "keywords": ["AEGP_GetProjectName"]},
-  {"topic": "AEGP_RegisterListener", "file": "plugin-sdk/aegp-render-queue-monitor-suite1/aegp-register-listener.md", "summary": "Open when looking up AEGP_RegisterListener in After Effects.", "keywords": ["AEGP_RegisterListener"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_RegisterListener", "file": "plugin-sdk/aegp-render-queue-monitor-suite1/aegp-register-listener.md", "summary": "Open when looking up AEGP_RegisterListener in After Effects.", "keywords": ["AEGP_RegisterListener"]}
 ]}

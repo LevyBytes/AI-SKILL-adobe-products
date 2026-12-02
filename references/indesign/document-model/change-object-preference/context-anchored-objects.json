@@ -9,6 +9,5 @@
   {"topic": "pinPosition", "file": "document-model/change-object-preference/pin-position.md", "summary": "Open when looking up pinPosition in InDesign.", "keywords": ["pinPosition"]},
   {"topic": "positionReferencePoint", "file": "document-model/change-object-preference/position-reference-point.md", "summary": "Open when looking up positionReferencePoint in InDesign.", "keywords": ["positionReferencePoint"]},
   {"topic": "spineRelative", "file": "document-model/change-object-preference/spine-relative.md", "summary": "Open when looking up spineRelative in InDesign.", "keywords": ["spineRelative"]},
-  {"topic": "verticalReferencePoint", "file": "document-model/change-object-preference/vertical-reference-point.md", "summary": "Open when looking up verticalReferencePoint in InDesign.", "keywords": ["verticalReferencePoint"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "verticalReferencePoint", "file": "document-model/change-object-preference/vertical-reference-point.md", "summary": "Open when looking up verticalReferencePoint in InDesign.", "keywords": ["verticalReferencePoint"]}
 ]}

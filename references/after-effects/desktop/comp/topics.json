@@ -13,6 +13,5 @@
   {"topic": "pixelAspect", "file": "desktop/comp/pixel-aspect.md", "summary": "Open when looking up pixelAspect in After Effects.", "keywords": ["pixelAspect"]},
   {"topic": "shutterAngle", "file": "desktop/comp/shutter-angle.md", "summary": "Open when looking up shutterAngle in After Effects.", "keywords": ["shutterAngle"]},
   {"topic": "shutterPhase", "file": "desktop/comp/shutter-phase.md", "summary": "Open when looking up shutterPhase in After Effects.", "keywords": ["shutterPhase"]},
-  {"topic": "width", "file": "desktop/comp/width.md", "summary": "Open when looking up width in After Effects.", "keywords": ["width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "width", "file": "desktop/comp/width.md", "summary": "Open when looking up width in After Effects.", "keywords": ["width"]}
 ]}

@@ -24,7 +24,7 @@
 - Open when looking up Viewing stories - About frames in InCopy. [Viewing stories - About frames](viewing-stories-about-frames.md).
 - Open when looking up Viewing stories - Show or hide frame edges in InCopy. [Viewing stories - Show or hide frame edges](viewing-stories-show-or-hide-frame-edges.md).
 - Open when looking up Viewing stories - Zoom in or out in InCopy. [Viewing stories - Zoom in or out](viewing-stories-zoom-in-or-out.md).
-- Open when looking up Viewing stories - Display the document at 100% in InCopy. [Viewing stories - Display the document at 100%](viewing-stories-display-the-document-at-100.md).
+- Open when looking up Viewing stories - Display the document at 100% in InCopy. [Viewing stories - Display the document at 100%](viewing-document-at-one-hundred-percent.md).
 - Open when looking up Viewing stories - Fit the page, spread, or pasteboard within the active window in InCopy. [Viewing stories - Fit the page, spread, or pasteboard within the active window](fit-the-page-spread-or-pasteboard-within-the-active-window.md).
 - Open when looking up Viewing stories - Magnify by dragging in InCopy. [Viewing stories - Magnify by dragging](viewing-stories-magnify-by-dragging.md).
 - Open when looking up Viewing stories - Use power zoom in InCopy. [Viewing stories - Use power zoom](viewing-stories-use-power-zoom.md).

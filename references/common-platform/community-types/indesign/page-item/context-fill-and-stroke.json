@@ -38,6 +38,5 @@
   {"topic": "PageItem.topLeftCornerRadius", "file": "community-types/indesign/page-item/top-left-corner-radius.md", "summary": "Open when looking up PageItem.topLeftCornerRadius in Shared Adobe platform.", "keywords": ["PageItem.topLeftCornerRadius"]},
   {"topic": "PageItem.topRightCornerOption", "file": "community-types/indesign/page-item/top-right-corner-option.md", "summary": "Open when looking up PageItem.topRightCornerOption in Shared Adobe platform.", "keywords": ["PageItem.topRightCornerOption"]},
   {"topic": "PageItem.topRightCornerRadius", "file": "community-types/indesign/page-item/top-right-corner-radius.md", "summary": "Open when looking up PageItem.topRightCornerRadius in Shared Adobe platform.", "keywords": ["PageItem.topRightCornerRadius"]},
-  {"topic": "PageItem.transparencySettings", "file": "community-types/indesign/page-item/transparency-settings.md", "summary": "Open when looking up PageItem.transparencySettings in Shared Adobe platform.", "keywords": ["PageItem.transparencySettings"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PageItem.transparencySettings", "file": "community-types/indesign/page-item/transparency-settings.md", "summary": "Open when looking up PageItem.transparencySettings in Shared Adobe platform.", "keywords": ["PageItem.transparencySettings"]}
 ]}

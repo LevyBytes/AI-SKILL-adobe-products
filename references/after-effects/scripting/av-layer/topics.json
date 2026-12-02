@@ -39,6 +39,5 @@
   {"topic": "AVLayer.timeRemapEnabled", "file": "scripting/av-layer/time-remap-enabled.md", "summary": "Open when looking up AVLayer.timeRemapEnabled in After Effects.", "keywords": ["AVLayer.timeRemapEnabled"]},
   {"topic": "AVLayer.trackMatteLayer", "file": "scripting/av-layer/track-matte-layer.md", "summary": "Open when looking up AVLayer.trackMatteLayer in After Effects.", "keywords": ["AVLayer.trackMatteLayer"]},
   {"topic": "AVLayer.trackMatteType", "file": "scripting/av-layer/track-matte-type.md", "summary": "Open when looking up AVLayer.trackMatteType in After Effects.", "keywords": ["AVLayer.trackMatteType"]},
-  {"topic": "AVLayer.width", "file": "scripting/av-layer/width.md", "summary": "Open when looking up AVLayer.width in After Effects.", "keywords": ["AVLayer.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AVLayer.width", "file": "scripting/av-layer/width.md", "summary": "Open when looking up AVLayer.width in After Effects.", "keywords": ["AVLayer.width"]}
 ]}

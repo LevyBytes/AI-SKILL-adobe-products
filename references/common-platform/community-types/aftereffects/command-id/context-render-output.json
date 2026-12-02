@@ -9,6 +9,5 @@
   {"topic": "_CommandID.SaveFrameAsPhotoshopLayers", "file": "community-types/aftereffects/command-id/save-frame-as-photoshop-layers.md", "summary": "Open when looking up _CommandID.SaveFrameAsPhotoshopLayers in Shared Adobe platform.", "keywords": ["_CommandID.SaveFrameAsPhotoshopLayers"]},
   {"topic": "_CommandID.TemplatesOutputModule", "file": "community-types/aftereffects/command-id/templates-output-module.md", "summary": "Open when looking up _CommandID.TemplatesOutputModule in Shared Adobe platform.", "keywords": ["_CommandID.TemplatesOutputModule"]},
   {"topic": "_CommandID.TemplatesRenderSettings", "file": "community-types/aftereffects/command-id/templates-render-settings.md", "summary": "Open when looking up _CommandID.TemplatesRenderSettings in Shared Adobe platform.", "keywords": ["_CommandID.TemplatesRenderSettings"]},
-  {"topic": "_CommandID.WatchFolder", "file": "community-types/aftereffects/command-id/watch-folder.md", "summary": "Open when looking up _CommandID.WatchFolder in Shared Adobe platform.", "keywords": ["_CommandID.WatchFolder"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.WatchFolder", "file": "community-types/aftereffects/command-id/watch-folder.md", "summary": "Open when looking up _CommandID.WatchFolder in Shared Adobe platform.", "keywords": ["_CommandID.WatchFolder"]}
 ]}

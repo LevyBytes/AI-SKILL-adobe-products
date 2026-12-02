@@ -7,6 +7,5 @@
   {"topic": "States.IndexSignature", "file": "community-types/indesign/states/index-signature.md", "summary": "Open when looking up States.IndexSignature in Shared Adobe platform.", "keywords": ["States.IndexSignature"]},
   {"topic": "States.itemByRange", "file": "community-types/indesign/states/item-by-range.md", "summary": "Open when looking up States.itemByRange in Shared Adobe platform.", "keywords": ["States.itemByRange"]},
   {"topic": "States.length", "file": "community-types/indesign/states/length.md", "summary": "Open when looking up States.length in Shared Adobe platform.", "keywords": ["States.length"]},
-  {"topic": "States.toSource", "file": "community-types/indesign/states/to-source.md", "summary": "Open when looking up States.toSource in Shared Adobe platform.", "keywords": ["States.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "States.toSource", "file": "community-types/indesign/states/to-source.md", "summary": "Open when looking up States.toSource in Shared Adobe platform.", "keywords": ["States.toSource"]}
 ]}

@@ -15,6 +15,5 @@
   {"topic": "UP", "file": "document-model/page-transition-direction-options/up.md", "summary": "Open when looking up UP in InDesign.", "keywords": ["UP"]},
   {"topic": "VERTICAL", "file": "document-model/page-transition-direction-options/vertical.md", "summary": "Open when looking up VERTICAL in InDesign.", "keywords": ["VERTICAL"]},
   {"topic": "VERTICAL_IN", "file": "document-model/page-transition-direction-options/verticalin.md", "summary": "Open when looking up VERTICAL_IN in InDesign.", "keywords": ["VERTICAL_IN"]},
-  {"topic": "VERTICAL_OUT", "file": "document-model/page-transition-direction-options/verticalout.md", "summary": "Open when looking up VERTICAL_OUT in InDesign.", "keywords": ["VERTICAL_OUT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VERTICAL_OUT", "file": "document-model/page-transition-direction-options/verticalout.md", "summary": "Open when looking up VERTICAL_OUT in InDesign.", "keywords": ["VERTICAL_OUT"]}
 ]}

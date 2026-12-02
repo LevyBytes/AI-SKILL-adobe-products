@@ -11,6 +11,5 @@
   {"topic": "ToolObj.setToolName", "file": "community-types/animate/tool-obj/set-tool-name.md", "summary": "Open when looking up ToolObj.setToolName in Shared Adobe platform.", "keywords": ["ToolObj.setToolName"]},
   {"topic": "ToolObj.setToolTip", "file": "community-types/animate/tool-obj/set-tool-tip.md", "summary": "Open when looking up ToolObj.setToolTip in Shared Adobe platform.", "keywords": ["ToolObj.setToolTip"]},
   {"topic": "ToolObj.showPIControl", "file": "community-types/animate/tool-obj/show-pi-control.md", "summary": "Open when looking up ToolObj.showPIControl in Shared Adobe platform.", "keywords": ["ToolObj.showPIControl"]},
-  {"topic": "ToolObj.showTransformHandles", "file": "community-types/animate/tool-obj/show-transform-handles.md", "summary": "Open when looking up ToolObj.showTransformHandles in Shared Adobe platform.", "keywords": ["ToolObj.showTransformHandles"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ToolObj.showTransformHandles", "file": "community-types/animate/tool-obj/show-transform-handles.md", "summary": "Open when looking up ToolObj.showTransformHandles in Shared Adobe platform.", "keywords": ["ToolObj.showTransformHandles"]}
 ]}

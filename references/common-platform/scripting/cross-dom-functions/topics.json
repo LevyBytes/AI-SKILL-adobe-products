@@ -5,6 +5,5 @@
   {"topic": "openAsNew()", "file": "scripting/cross-dom-functions/open-as-new.md", "summary": "Open when looking up openAsNew() in Shared Adobe platform.", "keywords": ["openAsNew()"]},
   {"topic": "print()", "file": "scripting/cross-dom-functions/print.md", "summary": "Open when looking up print() in Shared Adobe platform.", "keywords": ["print()"]},
   {"topic": "quit()", "file": "scripting/cross-dom-functions/quit.md", "summary": "Open when looking up quit() in Shared Adobe platform.", "keywords": ["quit()"]},
-  {"topic": "reveal()", "file": "scripting/cross-dom-functions/reveal.md", "summary": "Open when looking up reveal() in Shared Adobe platform.", "keywords": ["reveal()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "reveal()", "file": "scripting/cross-dom-functions/reveal.md", "summary": "Open when looking up reveal() in Shared Adobe platform.", "keywords": ["reveal()"]}
 ]}

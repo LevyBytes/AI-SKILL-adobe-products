@@ -5,6 +5,5 @@
   {"topic": "View", "file": "community-types/illustrator/view.md", "summary": "Open when looking up View in Shared Adobe platform.", "keywords": ["View"]},
   {"topic": "Views", "file": "community-types/illustrator/views.md", "summary": "Open when looking up Views in Shared Adobe platform.", "keywords": ["Views"]},
   {"topic": "ViewType", "file": "community-types/illustrator/view-type.md", "summary": "Open when looking up ViewType in Shared Adobe platform.", "keywords": ["ViewType"]},
-  {"topic": "ScreenMode", "file": "community-types/illustrator/screen-mode.md", "summary": "Open when looking up ScreenMode in Shared Adobe platform.", "keywords": ["ScreenMode"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ScreenMode", "file": "community-types/illustrator/screen-mode.md", "summary": "Open when looking up ScreenMode in Shared Adobe platform.", "keywords": ["ScreenMode"]}
 ]}

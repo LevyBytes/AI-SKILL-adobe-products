@@ -33,7 +33,7 @@
 - Open when looking up Supported languages in Acrobat. [Supported languages](supported-languages.md).
 - Open when looking up Technical requirements in Acrobat. [Technical requirements](technical-requirements.md).
 - Open when looking up Technical requirements for Acrobat Pro 2020 and Acrobat Standard 2020 in Acrobat. [Technical requirements for Acrobat Pro 2020 and Acrobat Standard 2020](acrobat-2020-system-requirements.md).
-- Open when looking up Technical requirements for Acrobat Pro 2024. [Technical requirements for Acrobat Pro 2024](technical-requirements-for-acrobat-pro-2024.md).
+- Open when looking up Technical requirements for Acrobat Pro 2024. [Technical requirements for Acrobat Pro 2024](acrobat-pro-2024-technical-requirements.md).
 - Open when looking up Unified starting point for your work in Acrobat. [Unified starting point for your work](unified-starting-point-for-your-work.md).
 - Open when looking up Video playback formats in Acrobat. [Video playback formats](video-playback-formats.md).
 - Open when looking up View multiple documents in Acrobat. [View multiple documents](view-multiple-documents.md).

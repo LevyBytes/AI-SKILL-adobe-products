@@ -35,6 +35,5 @@
   {"topic": "MeshItem.wrapOffset", "file": "scripting/mesh-item/wrap-offset.md", "summary": "Open when looking up MeshItem.wrapOffset in Illustrator.", "keywords": ["MeshItem.wrapOffset"]},
   {"topic": "MeshItem.wrapped", "file": "scripting/mesh-item/wrapped.md", "summary": "Open when looking up MeshItem.wrapped in Illustrator.", "keywords": ["MeshItem.wrapped"]},
   {"topic": "MeshItem.zOrder()", "file": "scripting/mesh-item/z-order.md", "summary": "Open when looking up MeshItem.zOrder() in Illustrator.", "keywords": ["MeshItem.zOrder()"]},
-  {"topic": "MeshItem.zOrderPosition", "file": "scripting/mesh-item/z-order-position.md", "summary": "Open when looking up MeshItem.zOrderPosition in Illustrator.", "keywords": ["MeshItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MeshItem.zOrderPosition", "file": "scripting/mesh-item/z-order-position.md", "summary": "Open when looking up MeshItem.zOrderPosition in Illustrator.", "keywords": ["MeshItem.zOrderPosition"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "StaticTexts.IndexSignature", "file": "community-types/indesign/static-texts/index-signature.md", "summary": "Open when looking up StaticTexts.IndexSignature in Shared Adobe platform.", "keywords": ["StaticTexts.IndexSignature"]},
   {"topic": "StaticTexts.itemByRange", "file": "community-types/indesign/static-texts/item-by-range.md", "summary": "Open when looking up StaticTexts.itemByRange in Shared Adobe platform.", "keywords": ["StaticTexts.itemByRange"]},
   {"topic": "StaticTexts.length", "file": "community-types/indesign/static-texts/length.md", "summary": "Open when looking up StaticTexts.length in Shared Adobe platform.", "keywords": ["StaticTexts.length"]},
-  {"topic": "StaticTexts.toSource", "file": "community-types/indesign/static-texts/to-source.md", "summary": "Open when looking up StaticTexts.toSource in Shared Adobe platform.", "keywords": ["StaticTexts.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "StaticTexts.toSource", "file": "community-types/indesign/static-texts/to-source.md", "summary": "Open when looking up StaticTexts.toSource in Shared Adobe platform.", "keywords": ["StaticTexts.toSource"]}
 ]}

@@ -18,6 +18,5 @@
   {"topic": "DropDownList.selection", "file": "community-types/shared/drop-down-list/selection.md", "summary": "Open when looking up DropDownList.selection in Shared Adobe platform.", "keywords": ["DropDownList.selection"]},
   {"topic": "DropDownList.shortcutKey", "file": "community-types/shared/drop-down-list/shortcut-key.md", "summary": "Open when looking up DropDownList.shortcutKey in Shared Adobe platform.", "keywords": ["DropDownList.shortcutKey"]},
   {"topic": "DropDownList.title", "file": "community-types/shared/drop-down-list/title.md", "summary": "Open when looking up DropDownList.title in Shared Adobe platform.", "keywords": ["DropDownList.title"]},
-  {"topic": "DropDownList.titleLayout", "file": "community-types/shared/drop-down-list/title-layout.md", "summary": "Open when looking up DropDownList.titleLayout in Shared Adobe platform.", "keywords": ["DropDownList.titleLayout"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DropDownList.titleLayout", "file": "community-types/shared/drop-down-list/title-layout.md", "summary": "Open when looking up DropDownList.titleLayout in Shared Adobe platform.", "keywords": ["DropDownList.titleLayout"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "SourceMonitor.getProjectItem()", "file": "scripting/source-monitor/get-project-item.md", "summary": "Open when looking up SourceMonitor.getProjectItem() in Premiere Pro.", "keywords": ["SourceMonitor.getProjectItem()"]},
   {"topic": "SourceMonitor.openFilePath()", "file": "scripting/source-monitor/open-file-path.md", "summary": "Open when looking up SourceMonitor.openFilePath() in Premiere Pro.", "keywords": ["SourceMonitor.openFilePath()"]},
   {"topic": "SourceMonitor.openProjectItem()", "file": "scripting/source-monitor/open-project-item.md", "summary": "Open when looking up SourceMonitor.openProjectItem() in Premiere Pro.", "keywords": ["SourceMonitor.openProjectItem()"]},
-  {"topic": "SourceMonitor.play()", "file": "scripting/source-monitor/play.md", "summary": "Open when looking up SourceMonitor.play() in Premiere Pro.", "keywords": ["SourceMonitor.play()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SourceMonitor.play()", "file": "scripting/source-monitor/play.md", "summary": "Open when looking up SourceMonitor.play() in Premiere Pro.", "keywords": ["SourceMonitor.play()"]}
 ]}

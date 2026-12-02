@@ -11,6 +11,5 @@
   {"topic": "Document.rulerOrigin", "file": "scripting/document/ruler-origin.md", "summary": "Open when looking up Document.rulerOrigin in Illustrator.", "keywords": ["Document.rulerOrigin"]},
   {"topic": "Document.rulerUnits", "file": "scripting/document/ruler-units.md", "summary": "Open when looking up Document.rulerUnits in Illustrator.", "keywords": ["Document.rulerUnits"]},
   {"topic": "Document.visibleBounds", "file": "scripting/document/visible-bounds.md", "summary": "Open when looking up Document.visibleBounds in Illustrator.", "keywords": ["Document.visibleBounds"]},
-  {"topic": "Document.width", "file": "scripting/document/width.md", "summary": "Open when looking up Document.width in Illustrator.", "keywords": ["Document.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.width", "file": "scripting/document/width.md", "summary": "Open when looking up Document.width in Illustrator.", "keywords": ["Document.width"]}
 ]}

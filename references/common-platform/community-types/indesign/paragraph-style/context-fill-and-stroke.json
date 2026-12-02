@@ -14,6 +14,5 @@
   {"topic": "ParagraphStyle.strokeAlignment", "file": "community-types/indesign/paragraph-style/stroke-alignment.md", "summary": "Open when looking up ParagraphStyle.strokeAlignment in Shared Adobe platform.", "keywords": ["ParagraphStyle.strokeAlignment"]},
   {"topic": "ParagraphStyle.strokeColor", "file": "community-types/indesign/paragraph-style/stroke-color.md", "summary": "Open when looking up ParagraphStyle.strokeColor in Shared Adobe platform.", "keywords": ["ParagraphStyle.strokeColor"]},
   {"topic": "ParagraphStyle.strokeTint", "file": "community-types/indesign/paragraph-style/stroke-tint.md", "summary": "Open when looking up ParagraphStyle.strokeTint in Shared Adobe platform.", "keywords": ["ParagraphStyle.strokeTint"]},
-  {"topic": "ParagraphStyle.strokeWeight", "file": "community-types/indesign/paragraph-style/stroke-weight.md", "summary": "Open when looking up ParagraphStyle.strokeWeight in Shared Adobe platform.", "keywords": ["ParagraphStyle.strokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.strokeWeight", "file": "community-types/indesign/paragraph-style/stroke-weight.md", "summary": "Open when looking up ParagraphStyle.strokeWeight in Shared Adobe platform.", "keywords": ["ParagraphStyle.strokeWeight"]}
 ]}

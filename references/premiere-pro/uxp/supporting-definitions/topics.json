@@ -42,6 +42,5 @@
   {"topic": "theme", "file": "uxp/supporting-definitions/theme.md", "summary": "Open when looking up theme in Premiere Pro.", "keywords": ["theme"]},
   {"topic": "webview", "file": "uxp/supporting-definitions/webview.md", "summary": "Open when looking up webview in Premiere Pro.", "keywords": ["webview"]},
   {"topic": "WebviewPermission", "file": "uxp/supporting-definitions/webview-permission.md", "summary": "Open when looking up WebviewPermission in Premiere Pro.", "keywords": ["WebviewPermission"]},
-  {"topic": "width", "file": "uxp/supporting-definitions/width.md", "summary": "Open when looking up width in Premiere Pro.", "keywords": ["width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "width", "file": "uxp/supporting-definitions/width.md", "summary": "Open when looking up width in Premiere Pro.", "keywords": ["width"]}
 ]}

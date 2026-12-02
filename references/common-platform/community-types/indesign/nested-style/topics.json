@@ -8,6 +8,5 @@
   {"topic": "NestedStyle.inclusive", "file": "community-types/indesign/nested-style/inclusive.md", "summary": "Open when looking up NestedStyle.inclusive in Shared Adobe platform.", "keywords": ["NestedStyle.inclusive"]},
   {"topic": "NestedStyle.properties", "file": "community-types/indesign/nested-style/properties.md", "summary": "Open when looking up NestedStyle.properties in Shared Adobe platform.", "keywords": ["NestedStyle.properties"]},
   {"topic": "NestedStyle.remove", "file": "community-types/indesign/nested-style/remove.md", "summary": "Open when looking up NestedStyle.remove in Shared Adobe platform.", "keywords": ["NestedStyle.remove"]},
-  {"topic": "NestedStyle.repetition", "file": "community-types/indesign/nested-style/repetition.md", "summary": "Open when looking up NestedStyle.repetition in Shared Adobe platform.", "keywords": ["NestedStyle.repetition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NestedStyle.repetition", "file": "community-types/indesign/nested-style/repetition.md", "summary": "Open when looking up NestedStyle.repetition in Shared Adobe platform.", "keywords": ["NestedStyle.repetition"]}
 ]}

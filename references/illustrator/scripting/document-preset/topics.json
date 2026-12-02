@@ -13,6 +13,5 @@
   {"topic": "DocumentPreset.transparencyGrid", "file": "scripting/document-preset/transparency-grid.md", "summary": "Open when looking up DocumentPreset.transparencyGrid in Illustrator.", "keywords": ["DocumentPreset.transparencyGrid"]},
   {"topic": "DocumentPreset.typename", "file": "scripting/document-preset/typename.md", "summary": "Open when looking up DocumentPreset.typename in Illustrator.", "keywords": ["DocumentPreset.typename"]},
   {"topic": "DocumentPreset.units", "file": "scripting/document-preset/units.md", "summary": "Open when looking up DocumentPreset.units in Illustrator.", "keywords": ["DocumentPreset.units"]},
-  {"topic": "DocumentPreset.width", "file": "scripting/document-preset/width.md", "summary": "Open when looking up DocumentPreset.width in Illustrator.", "keywords": ["DocumentPreset.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DocumentPreset.width", "file": "scripting/document-preset/width.md", "summary": "Open when looking up DocumentPreset.width in Illustrator.", "keywords": ["DocumentPreset.width"]}
 ]}

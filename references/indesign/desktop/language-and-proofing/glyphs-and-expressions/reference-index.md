@@ -1,23 +1,23 @@
 # InDesign - Glyphs, characters, and expressions
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Construct a GREP expression in InDesign. [Construct a GREP expression](construct-a-grep-expression.md).
-- Open when looking up Construct a GREP expression in InDesign. [Construct a GREP expression references](construct-a-grep-expression/reference-index.md).
-- Open when looking up Create and insert math expressions in InDesign. [Create and insert math expressions](create-and-insert-math-expressions.md).
-- Open when looking up Create and insert math expressions in InDesign. [Create and insert math expressions references](create-and-insert-math-expressions/reference-index.md).
-- Open when looking up Edit math expressions in InDesign. [Edit math expressions](edit-math-expressions.md).
-- Open when looking up Edit math expressions in InDesign. [Edit math expressions references](edit-math-expressions/reference-index.md).
+- Open when looking up Construct a GREP expression in InDesign: This section explains how GREP expressions can search for and replace complex text patterns in Adobe InDesign. [Construct a GREP expression](construct-a-grep-expression.md).
+- Open when choosing among the 3 Construct a GREP expression topics in InDesign, such as Find and change text using GREP expressions and Find text within quotation marks and reformat. [Construct a GREP expression references](construct-a-grep-expression/reference-index.md).
+- Open when looking up Create and insert math expressions in InDesign: Use MathML in Adobe InDesign documents to add and format mathematical equations. [Create and insert math expressions](create-and-insert-math-expressions.md).
+- Open when choosing among the Create and insert math expressions topics in InDesign: Create a math expression and Insert a math expression. [Create and insert math expressions references](create-and-insert-math-expressions/reference-index.md).
+- Open when looking up Edit math expressions in InDesign: Use on-canvas editing or MathML code to revise equations and formulas in Adobe InDesign. [Edit math expressions](edit-math-expressions.md).
+- Open when choosing among the Edit math expressions topics in InDesign: Edit directly on the canvas and Edit using MathML code. [Edit math expressions references](edit-math-expressions/reference-index.md).
 - Open when looking up Find and replace glyphs in InDesign. [Find and replace glyphs](find-and-replace-glyphs.md).
-- Open when looking up Find and replace items using queries in InDesign. [Find and replace items using queries](find-and-replace-items-using-queries.md).
-- Open when looking up Find and replace items using queries in InDesign. [Find and replace items using queries references](find-and-replace-items-using-queries/reference-index.md).
+- Open when looking up Find and replace items using queries in InDesign: This section explains how saved queries can automate repeated find-and-replace work in Adobe InDesign. [Find and replace items using queries](find-and-replace-items-using-queries.md).
+- Open when choosing among the 5 Find and replace items using queries topics in InDesign, such as Apply an existing query, Convert phone numbers with a preset query and Delete a saved query. [Find and replace items using queries references](find-and-replace-items-using-queries/reference-index.md).
 - Open when looking up Find and replace with text patterns (GREP) in InDesign. [Find and replace with text patterns (GREP)](find-and-replace-with-text-patterns-grep.md).
 - Open when looking up Hidden character glossary in InDesign. [Hidden character glossary](hidden-character-glossary.md).
-- Open when looking up Insert glyphs and special characters in InDesign. [Insert glyphs and special characters](insert-glyphs-and-special-characters.md).
-- Open when looking up Insert glyphs and special characters in InDesign. [Insert glyphs and special characters references](insert-glyphs-and-special-characters/reference-index.md).
+- Open when looking up Insert glyphs and special characters in InDesign: This section explains how to reach alternate character forms, special symbols, and OpenType features in Adobe InDesign. [Insert glyphs and special characters](insert-glyphs-and-special-characters.md).
+- Open when choosing among the 4 Insert glyphs and special characters topics in InDesign, such as Clear recently used glyphs, Insert glyphs from the Glyphs panel and Insert recently used glyphs. [Insert glyphs and special characters references](insert-glyphs-and-special-characters/reference-index.md).
 - Open when looking up Open and view glyphs in InDesign. [Open and view glyphs](open-and-view-glyphs.md).
 - Open when looking up Replace characters with glyphs in InDesign. [Replace characters with glyphs](replace-characters-with-glyphs.md).
-- Open when looking up Save and manage find and replace queries in InDesign. [Save and manage find and replace queries](save-and-manage-find-and-replace-queries.md).
-- Open when looking up Save and manage find and replace queries in InDesign. [Save and manage find and replace queries references](save-and-manage-find-and-replace-queries/reference-index.md).
-- Open when looking up Stylize math expressions in InDesign. [Stylize math expressions](stylize-math-expressions.md).
-- Open when looking up Stylize math expressions in InDesign. [Stylize math expressions references](stylize-math-expressions/reference-index.md).
+- Open when looking up Save and manage find and replace queries in InDesign: Save, run, and delete searches to speed up repeat find-and-replace work in Adobe InDesign. [Save and manage find and replace queries](save-and-manage-find-and-replace-queries.md).
+- Open when choosing among the Save and manage find and replace queries topics in InDesign: Delete a saved query. [Save and manage find and replace queries references](save-and-manage-find-and-replace-queries/reference-index.md).
+- Open when looking up Stylize math expressions in InDesign: Apply font styles, colors, and sizes to equations from the Math Expressions panel in Adobe InDesign. [Stylize math expressions](stylize-math-expressions.md).
+- Open when choosing among the Stylize math expressions topics in InDesign: Apply formatting to entire expressions, Apply formatting to selected portions and Limitations. [Stylize math expressions references](stylize-math-expressions/reference-index.md).
 - Open when looking up View or show hidden characters in InDesign. [View or show hidden characters](view-or-show-hidden-characters.md).

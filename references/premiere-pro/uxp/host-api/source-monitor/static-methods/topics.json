@@ -5,6 +5,5 @@
   {"topic": "getProjectItem", "file": "uxp/host-api/source-monitor/static-methods/get-project-item.md", "summary": "Open when looking up getProjectItem in Premiere Pro.", "keywords": ["getProjectItem"]},
   {"topic": "openFilePath", "file": "uxp/host-api/source-monitor/static-methods/open-file-path.md", "summary": "Open when looking up openFilePath in Premiere Pro.", "keywords": ["openFilePath"]},
   {"topic": "openProjectItem", "file": "uxp/host-api/source-monitor/static-methods/open-project-item.md", "summary": "Open when looking up openProjectItem in Premiere Pro.", "keywords": ["openProjectItem"]},
-  {"topic": "play", "file": "uxp/host-api/source-monitor/static-methods/play.md", "summary": "Open when looking up play in Premiere Pro.", "keywords": ["play"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "play", "file": "uxp/host-api/source-monitor/static-methods/play.md", "summary": "Open when looking up play in Premiere Pro.", "keywords": ["play"]}
 ]}

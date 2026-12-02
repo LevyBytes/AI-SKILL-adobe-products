@@ -1,7 +1,6 @@
 {"schema_version": 1, "owner": "references/acrobat", "topics": [
-  {"topic": "Edit text, images, and objects", "file": "web/edit-pdfs/edit-text-images-and-objects.md", "summary": "Open when looking up Edit text, images, and objects in Acrobat.", "keywords": ["Edit text, images, and objects"]},
-  {"topic": "Edit text, images, and objects references", "file": "web/edit-pdfs/edit-text-images-and-objects/reference-index.md", "summary": "Open when looking up Edit text, images, and objects in Acrobat.", "keywords": ["Edit text, images, and objects references"]},
-  {"topic": "Organize documents", "file": "web/edit-pdfs/organize-documents.md", "summary": "Open when looking up Organize documents in Acrobat.", "keywords": ["Organize documents"]},
-  {"topic": "Organize documents references", "file": "web/edit-pdfs/organize-documents/reference-index.md", "summary": "Open when looking up Organize documents in Acrobat.", "keywords": ["Organize documents references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Edit text, images, and objects", "file": "web/edit-pdfs/edit-text-images-and-objects.md", "summary": "Open when looking up Edit text, images, and objects in Acrobat: PDF editing overview.", "keywords": ["Edit text, images, and objects"]},
+  {"topic": "Edit text, images, and objects references", "file": "web/edit-pdfs/edit-text-images-and-objects/reference-index.md", "summary": "Open when choosing among the Edit text, images, and objects topics in Acrobat: Edit images, Edit text and PDF editing overview.", "keywords": ["Edit text, images, and objects references"]},
+  {"topic": "Organize documents", "file": "web/edit-pdfs/organize-documents.md", "summary": "Open when looking up Organize documents in Acrobat: Add pages.", "keywords": ["Organize documents"]},
+  {"topic": "Organize documents references", "file": "web/edit-pdfs/organize-documents/reference-index.md", "summary": "Open when choosing among the 5 Organize documents topics in Acrobat, such as Combine files, Crop pages and Extract pages.", "keywords": ["Organize documents references"]}
 ]}

@@ -11,6 +11,5 @@
   {"topic": "OutputModule.saveAsTemplate()", "file": "scripting/output-module/save-as-template.md", "summary": "Open when looking up OutputModule.saveAsTemplate() in After Effects.", "keywords": ["OutputModule.saveAsTemplate()"]},
   {"topic": "OutputModule.setSetting()", "file": "scripting/output-module/set-setting.md", "summary": "Open when looking up OutputModule.setSetting() in After Effects.", "keywords": ["OutputModule.setSetting()"]},
   {"topic": "OutputModule.setSettings()", "file": "scripting/output-module/set-settings.md", "summary": "Open when looking up OutputModule.setSettings() in After Effects.", "keywords": ["OutputModule.setSettings()"]},
-  {"topic": "OutputModule.templates", "file": "scripting/output-module/templates.md", "summary": "Open when looking up OutputModule.templates in After Effects.", "keywords": ["OutputModule.templates"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "OutputModule.templates", "file": "scripting/output-module/templates.md", "summary": "Open when looking up OutputModule.templates in After Effects.", "keywords": ["OutputModule.templates"]}
 ]}

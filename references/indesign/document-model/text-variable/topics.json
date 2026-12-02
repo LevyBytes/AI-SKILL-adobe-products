@@ -16,6 +16,5 @@
   {"topic": "toSource", "file": "document-model/text-variable/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/text-variable/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "variableOptions", "file": "document-model/text-variable/variable-options.md", "summary": "Open when looking up variableOptions in InDesign.", "keywords": ["variableOptions"]},
-  {"topic": "variableType", "file": "document-model/text-variable/variable-type.md", "summary": "Open when looking up variableType in InDesign.", "keywords": ["variableType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "variableType", "file": "document-model/text-variable/variable-type.md", "summary": "Open when looking up variableType in InDesign.", "keywords": ["variableType"]}
 ]}

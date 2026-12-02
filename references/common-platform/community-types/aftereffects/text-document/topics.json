@@ -68,6 +68,5 @@
   {"topic": "TextDocument.text", "file": "community-types/aftereffects/text-document/text.md", "summary": "Open when looking up TextDocument.text in Shared Adobe platform.", "keywords": ["TextDocument.text"]},
   {"topic": "TextDocument.tracking", "file": "community-types/aftereffects/text-document/tracking.md", "summary": "Open when looking up TextDocument.tracking in Shared Adobe platform.", "keywords": ["TextDocument.tracking"]},
   {"topic": "TextDocument.tsume", "file": "community-types/aftereffects/text-document/tsume.md", "summary": "Open when looking up TextDocument.tsume in Shared Adobe platform.", "keywords": ["TextDocument.tsume"]},
-  {"topic": "TextDocument.verticalScale", "file": "community-types/aftereffects/text-document/vertical-scale.md", "summary": "Open when looking up TextDocument.verticalScale in Shared Adobe platform.", "keywords": ["TextDocument.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDocument.verticalScale", "file": "community-types/aftereffects/text-document/vertical-scale.md", "summary": "Open when looking up TextDocument.verticalScale in Shared Adobe platform.", "keywords": ["TextDocument.verticalScale"]}
 ]}

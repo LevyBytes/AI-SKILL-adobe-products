@@ -11,6 +11,5 @@
   {"topic": "Underline and strike-through", "file": "community-types/indesign/character-style/context-text-decorations.md", "summary": "Open when checking underline and strike-through in Shared Adobe platform - CharacterStyle.", "keywords": ["Underline and strike-through"]},
   {"topic": "Apply and manage styles", "file": "community-types/indesign/character-style/context-style-application.md", "summary": "Open when checking apply and manage styles in Shared Adobe platform - CharacterStyle.", "keywords": ["Apply and manage styles"]},
   {"topic": "Fill, stroke and transparency", "file": "community-types/indesign/character-style/context-fill-and-stroke.md", "summary": "Open when checking fill, stroke and transparency in Shared Adobe platform - CharacterStyle.", "keywords": ["Fill, stroke and transparency"]},
-  {"topic": "Events and listeners", "file": "community-types/indesign/character-style/context-event-delivery.md", "summary": "Open when checking events and listeners in Shared Adobe platform - CharacterStyle.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "community-types/indesign/character-style/context-event-delivery.md", "summary": "Open when checking events and listeners in Shared Adobe platform - CharacterStyle.", "keywords": ["Events and listeners"]}
 ]}

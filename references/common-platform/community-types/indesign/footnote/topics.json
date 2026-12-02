@@ -29,6 +29,5 @@
   {"topic": "Footnote.texts", "file": "community-types/indesign/footnote/texts.md", "summary": "Open when looking up Footnote.texts in Shared Adobe platform.", "keywords": ["Footnote.texts"]},
   {"topic": "Footnote.textStyleRanges", "file": "community-types/indesign/footnote/text-style-ranges.md", "summary": "Open when looking up Footnote.textStyleRanges in Shared Adobe platform.", "keywords": ["Footnote.textStyleRanges"]},
   {"topic": "Footnote.textVariableInstances", "file": "community-types/indesign/footnote/text-variable-instances.md", "summary": "Open when looking up Footnote.textVariableInstances in Shared Adobe platform.", "keywords": ["Footnote.textVariableInstances"]},
-  {"topic": "Footnote.words", "file": "community-types/indesign/footnote/words.md", "summary": "Open when looking up Footnote.words in Shared Adobe platform.", "keywords": ["Footnote.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Footnote.words", "file": "community-types/indesign/footnote/words.md", "summary": "Open when looking up Footnote.words in Shared Adobe platform.", "keywords": ["Footnote.words"]}
 ]}

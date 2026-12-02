@@ -6,6 +6,5 @@
   {"topic": "Document.translate3DSelection", "file": "community-types/animate/document/translate3-d-selection.md", "summary": "Open when looking up Document.translate3DSelection in Shared Adobe platform.", "keywords": ["Document.translate3DSelection"]},
   {"topic": "Document.viewMatrix", "file": "community-types/animate/document/view-matrix.md", "summary": "Open when looking up Document.viewMatrix in Shared Adobe platform.", "keywords": ["Document.viewMatrix"]},
   {"topic": "Document.zoomFactor", "file": "community-types/animate/document/zoom-factor.md", "summary": "Open when looking up Document.zoomFactor in Shared Adobe platform.", "keywords": ["Document.zoomFactor"]},
-  {"topic": "Document.livePreview", "file": "community-types/animate/document/live-preview.md", "summary": "Open when looking up Document.livePreview in Shared Adobe platform.", "keywords": ["Document.livePreview"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.livePreview", "file": "community-types/animate/document/live-preview.md", "summary": "Open when looking up Document.livePreview in Shared Adobe platform.", "keywords": ["Document.livePreview"]}
 ]}

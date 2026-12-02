@@ -7,6 +7,5 @@
   {"topic": "Colors.IndexSignature", "file": "community-types/indesign/colors/index-signature.md", "summary": "Open when looking up Colors.IndexSignature in Shared Adobe platform.", "keywords": ["Colors.IndexSignature"]},
   {"topic": "Colors.itemByRange", "file": "community-types/indesign/colors/item-by-range.md", "summary": "Open when looking up Colors.itemByRange in Shared Adobe platform.", "keywords": ["Colors.itemByRange"]},
   {"topic": "Colors.length", "file": "community-types/indesign/colors/length.md", "summary": "Open when looking up Colors.length in Shared Adobe platform.", "keywords": ["Colors.length"]},
-  {"topic": "Colors.toSource", "file": "community-types/indesign/colors/to-source.md", "summary": "Open when looking up Colors.toSource in Shared Adobe platform.", "keywords": ["Colors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Colors.toSource", "file": "community-types/indesign/colors/to-source.md", "summary": "Open when looking up Colors.toSource in Shared Adobe platform.", "keywords": ["Colors.toSource"]}
 ]}

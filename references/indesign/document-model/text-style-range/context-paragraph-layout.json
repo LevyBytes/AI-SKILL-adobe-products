@@ -28,6 +28,5 @@
   {"topic": "splitColumnInsideGutter", "file": "document-model/text-style-range/split-column-inside-gutter.md", "summary": "Open when looking up splitColumnInsideGutter in InDesign.", "keywords": ["splitColumnInsideGutter"]},
   {"topic": "splitColumnOutsideGutter", "file": "document-model/text-style-range/split-column-outside-gutter.md", "summary": "Open when looking up splitColumnOutsideGutter in InDesign.", "keywords": ["splitColumnOutsideGutter"]},
   {"topic": "tabList", "file": "document-model/text-style-range/tab-list.md", "summary": "Open when looking up tabList in InDesign.", "keywords": ["tabList"]},
-  {"topic": "tabStops", "file": "document-model/text-style-range/tab-stops.md", "summary": "Open when looking up tabStops in InDesign.", "keywords": ["tabStops"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "tabStops", "file": "document-model/text-style-range/tab-stops.md", "summary": "Open when looking up tabStops in InDesign.", "keywords": ["tabStops"]}
 ]}

@@ -46,6 +46,5 @@
   {"topic": "Split pdf by page ranges references", "file": "pdf-services/examples/dotnet/split-pdf-by-page-ranges/reference-index.md", "summary": "Open when looking up Split pdf by page ranges in Acrobat.", "keywords": ["Split pdf by page ranges references"]},
   {"topic": "Split pdf into number of files references", "file": "pdf-services/examples/dotnet/split-pdf-into-number-of-files/reference-index.md", "summary": "Open when looking up Split pdf into number of files in Acrobat.", "keywords": ["Split pdf into number of files references"]},
   {"topic": "Static html to pdf references", "file": "pdf-services/examples/dotnet/static-html-to-pdf/reference-index.md", "summary": "Open when looking up Static html to pdf in Acrobat.", "keywords": ["Static html to pdf references"]},
-  {"topic": "Watermark selected ranges references", "file": "pdf-services/examples/dotnet/watermark-selected-ranges/reference-index.md", "summary": "Open when looking up Watermark selected ranges in Acrobat.", "keywords": ["Watermark selected ranges references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Watermark selected ranges references", "file": "pdf-services/examples/dotnet/watermark-selected-ranges/reference-index.md", "summary": "Open when looking up Watermark selected ranges in Acrobat.", "keywords": ["Watermark selected ranges references"]}
 ]}

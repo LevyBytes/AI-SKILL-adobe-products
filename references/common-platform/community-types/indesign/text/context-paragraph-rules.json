@@ -24,6 +24,5 @@
   {"topic": "Text.ruleBelowRightIndent", "file": "community-types/indesign/text/rule-below-right-indent.md", "summary": "Open when looking up Text.ruleBelowRightIndent in Shared Adobe platform.", "keywords": ["Text.ruleBelowRightIndent"]},
   {"topic": "Text.ruleBelowTint", "file": "community-types/indesign/text/rule-below-tint.md", "summary": "Open when looking up Text.ruleBelowTint in Shared Adobe platform.", "keywords": ["Text.ruleBelowTint"]},
   {"topic": "Text.ruleBelowType", "file": "community-types/indesign/text/rule-below-type.md", "summary": "Open when looking up Text.ruleBelowType in Shared Adobe platform.", "keywords": ["Text.ruleBelowType"]},
-  {"topic": "Text.ruleBelowWidth", "file": "community-types/indesign/text/rule-below-width.md", "summary": "Open when looking up Text.ruleBelowWidth in Shared Adobe platform.", "keywords": ["Text.ruleBelowWidth"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text.ruleBelowWidth", "file": "community-types/indesign/text/rule-below-width.md", "summary": "Open when looking up Text.ruleBelowWidth in Shared Adobe platform.", "keywords": ["Text.ruleBelowWidth"]}
 ]}

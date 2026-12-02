@@ -6,6 +6,5 @@
   {"topic": "DescValueType", "file": "community-types/photoshop/desc-value-type.md", "summary": "Open when looking up DescValueType in Shared Adobe platform.", "keywords": ["DescValueType"]},
   {"topic": "ReferenceFormType", "file": "community-types/photoshop/reference-form-type.md", "summary": "Open when looking up ReferenceFormType in Shared Adobe platform.", "keywords": ["ReferenceFormType"]},
   {"topic": "Notifier", "file": "community-types/photoshop/notifier.md", "summary": "Open when looking up Notifier in Shared Adobe platform.", "keywords": ["Notifier"]},
-  {"topic": "Notifiers", "file": "community-types/photoshop/notifiers.md", "summary": "Open when looking up Notifiers in Shared Adobe platform.", "keywords": ["Notifiers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Notifiers", "file": "community-types/photoshop/notifiers.md", "summary": "Open when looking up Notifiers in Shared Adobe platform.", "keywords": ["Notifiers"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "GotoStateBehaviors.IndexSignature", "file": "community-types/indesign/goto-state-behaviors/index-signature.md", "summary": "Open when looking up GotoStateBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["GotoStateBehaviors.IndexSignature"]},
   {"topic": "GotoStateBehaviors.itemByRange", "file": "community-types/indesign/goto-state-behaviors/item-by-range.md", "summary": "Open when looking up GotoStateBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["GotoStateBehaviors.itemByRange"]},
   {"topic": "GotoStateBehaviors.length", "file": "community-types/indesign/goto-state-behaviors/length.md", "summary": "Open when looking up GotoStateBehaviors.length in Shared Adobe platform.", "keywords": ["GotoStateBehaviors.length"]},
-  {"topic": "GotoStateBehaviors.toSource", "file": "community-types/indesign/goto-state-behaviors/to-source.md", "summary": "Open when looking up GotoStateBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoStateBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GotoStateBehaviors.toSource", "file": "community-types/indesign/goto-state-behaviors/to-source.md", "summary": "Open when looking up GotoStateBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoStateBehaviors.toSource"]}
 ]}

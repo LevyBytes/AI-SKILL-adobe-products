@@ -12,6 +12,5 @@
   {"topic": "Preferences.setBooleanPreference", "file": "community-types/illustrator/preferences/set-boolean-preference.md", "summary": "Open when looking up Preferences.setBooleanPreference in Shared Adobe platform.", "keywords": ["Preferences.setBooleanPreference"]},
   {"topic": "Preferences.setIntegerPreference", "file": "community-types/illustrator/preferences/set-integer-preference.md", "summary": "Open when looking up Preferences.setIntegerPreference in Shared Adobe platform.", "keywords": ["Preferences.setIntegerPreference"]},
   {"topic": "Preferences.setRealPreference", "file": "community-types/illustrator/preferences/set-real-preference.md", "summary": "Open when looking up Preferences.setRealPreference in Shared Adobe platform.", "keywords": ["Preferences.setRealPreference"]},
-  {"topic": "Preferences.setStringPreference", "file": "community-types/illustrator/preferences/set-string-preference.md", "summary": "Open when looking up Preferences.setStringPreference in Shared Adobe platform.", "keywords": ["Preferences.setStringPreference"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Preferences.setStringPreference", "file": "community-types/illustrator/preferences/set-string-preference.md", "summary": "Open when looking up Preferences.setStringPreference in Shared Adobe platform.", "keywords": ["Preferences.setStringPreference"]}
 ]}

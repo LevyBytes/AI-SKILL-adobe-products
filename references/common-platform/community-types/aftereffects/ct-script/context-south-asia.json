@@ -13,6 +13,5 @@
   {"topic": "CTScript.CT_TAMIL_SCRIPT", "file": "community-types/aftereffects/ct-script/cttamilscript.md", "summary": "Open when looking up CTScript.CT_TAMIL_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_TAMIL_SCRIPT"]},
   {"topic": "CTScript.CT_TELUGU_SCRIPT", "file": "community-types/aftereffects/ct-script/ctteluguscript.md", "summary": "Open when looking up CTScript.CT_TELUGU_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_TELUGU_SCRIPT"]},
   {"topic": "CTScript.CT_THAANA_SCRIPT", "file": "community-types/aftereffects/ct-script/ctthaanascript.md", "summary": "Open when looking up CTScript.CT_THAANA_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_THAANA_SCRIPT"]},
-  {"topic": "CTScript.CT_TIBETAN_SCRIPT", "file": "community-types/aftereffects/ct-script/cttibetanscript.md", "summary": "Open when looking up CTScript.CT_TIBETAN_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_TIBETAN_SCRIPT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CTScript.CT_TIBETAN_SCRIPT", "file": "community-types/aftereffects/ct-script/cttibetanscript.md", "summary": "Open when looking up CTScript.CT_TIBETAN_SCRIPT in Shared Adobe platform.", "keywords": ["CTScript.CT_TIBETAN_SCRIPT"]}
 ]}

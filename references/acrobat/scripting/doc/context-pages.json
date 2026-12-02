@@ -22,6 +22,5 @@
   {"topic": "setPageRotations", "file": "scripting/doc/set-page-rotations.md", "summary": "Open when looking up setPageRotations in Acrobat.", "keywords": ["setPageRotations"]},
   {"topic": "setPageTransitions", "file": "scripting/doc/set-page-transitions.md", "summary": "Open when looking up setPageTransitions in Acrobat.", "keywords": ["setPageTransitions"]},
   {"topic": "spawnPageFromTemplate", "file": "scripting/doc/spawn-page-from-template.md", "summary": "Open when looking up spawnPageFromTemplate in Acrobat.", "keywords": ["spawnPageFromTemplate"]},
-  {"topic": "templates", "file": "scripting/doc/templates.md", "summary": "Open when looking up templates in Acrobat.", "keywords": ["templates"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "templates", "file": "scripting/doc/templates.md", "summary": "Open when looking up templates in Acrobat.", "keywords": ["templates"]}
 ]}

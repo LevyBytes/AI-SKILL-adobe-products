@@ -18,6 +18,5 @@
   {"topic": "status", "file": "document-model/background-task/status.md", "summary": "Open when looking up status in InDesign.", "keywords": ["status"]},
   {"topic": "toSource", "file": "document-model/background-task/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/background-task/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "waitForTask", "file": "document-model/background-task/wait-for-task.md", "summary": "Open when looking up waitForTask in InDesign.", "keywords": ["waitForTask"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "waitForTask", "file": "document-model/background-task/wait-for-task.md", "summary": "Open when looking up waitForTask in InDesign.", "keywords": ["waitForTask"]}
 ]}

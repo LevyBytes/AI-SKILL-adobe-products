@@ -15,6 +15,5 @@
   {"topic": "NamedGrid references", "file": "community-types/indesign/named-grid/reference-index.md", "summary": "Open when looking up NamedGrid in Shared Adobe platform.", "keywords": ["NamedGrid references"]},
   {"topic": "NamedGrids references", "file": "community-types/indesign/named-grids/reference-index.md", "summary": "Open when looking up NamedGrids in Shared Adobe platform.", "keywords": ["NamedGrids references"]},
   {"topic": "SmartGuidePreference", "file": "community-types/indesign/smart-guide-preference.md", "summary": "Open when looking up SmartGuidePreference in Shared Adobe platform.", "keywords": ["SmartGuidePreference"]},
-  {"topic": "StoryGridDataInformation", "file": "community-types/indesign/story-grid-data-information.md", "summary": "Open when looking up StoryGridDataInformation in Shared Adobe platform.", "keywords": ["StoryGridDataInformation"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "StoryGridDataInformation", "file": "community-types/indesign/story-grid-data-information.md", "summary": "Open when looking up StoryGridDataInformation in Shared Adobe platform.", "keywords": ["StoryGridDataInformation"]}
 ]}

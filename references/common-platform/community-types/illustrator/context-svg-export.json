@@ -6,6 +6,5 @@
   {"topic": "SVGDTDVersion", "file": "community-types/illustrator/svgdtd-version.md", "summary": "Open when looking up SVGDTDVersion in Shared Adobe platform.", "keywords": ["SVGDTDVersion"]},
   {"topic": "SVGFontSubsetting", "file": "community-types/illustrator/svg-font-subsetting.md", "summary": "Open when looking up SVGFontSubsetting in Shared Adobe platform.", "keywords": ["SVGFontSubsetting"]},
   {"topic": "SVGFontType", "file": "community-types/illustrator/svg-font-type.md", "summary": "Open when looking up SVGFontType in Shared Adobe platform.", "keywords": ["SVGFontType"]},
-  {"topic": "SVGIdType", "file": "community-types/illustrator/svg-id-type.md", "summary": "Open when looking up SVGIdType in Shared Adobe platform.", "keywords": ["SVGIdType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SVGIdType", "file": "community-types/illustrator/svg-id-type.md", "summary": "Open when looking up SVGIdType in Shared Adobe platform.", "keywords": ["SVGIdType"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "Cell.multiStateObjects", "file": "community-types/indesign/cell/multi-state-objects.md", "summary": "Open when looking up Cell.multiStateObjects in Shared Adobe platform.", "keywords": ["Cell.multiStateObjects"]},
   {"topic": "Cell.radioButtons", "file": "community-types/indesign/cell/radio-buttons.md", "summary": "Open when looking up Cell.radioButtons in Shared Adobe platform.", "keywords": ["Cell.radioButtons"]},
   {"topic": "Cell.signatureFields", "file": "community-types/indesign/cell/signature-fields.md", "summary": "Open when looking up Cell.signatureFields in Shared Adobe platform.", "keywords": ["Cell.signatureFields"]},
-  {"topic": "Cell.textBoxes", "file": "community-types/indesign/cell/text-boxes.md", "summary": "Open when looking up Cell.textBoxes in Shared Adobe platform.", "keywords": ["Cell.textBoxes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Cell.textBoxes", "file": "community-types/indesign/cell/text-boxes.md", "summary": "Open when looking up Cell.textBoxes in Shared Adobe platform.", "keywords": ["Cell.textBoxes"]}
 ]}

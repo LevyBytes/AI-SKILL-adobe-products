@@ -7,6 +7,5 @@
   {"topic": "NumberingLists.IndexSignature", "file": "community-types/indesign/numbering-lists/index-signature.md", "summary": "Open when looking up NumberingLists.IndexSignature in Shared Adobe platform.", "keywords": ["NumberingLists.IndexSignature"]},
   {"topic": "NumberingLists.itemByRange", "file": "community-types/indesign/numbering-lists/item-by-range.md", "summary": "Open when looking up NumberingLists.itemByRange in Shared Adobe platform.", "keywords": ["NumberingLists.itemByRange"]},
   {"topic": "NumberingLists.length", "file": "community-types/indesign/numbering-lists/length.md", "summary": "Open when looking up NumberingLists.length in Shared Adobe platform.", "keywords": ["NumberingLists.length"]},
-  {"topic": "NumberingLists.toSource", "file": "community-types/indesign/numbering-lists/to-source.md", "summary": "Open when looking up NumberingLists.toSource in Shared Adobe platform.", "keywords": ["NumberingLists.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NumberingLists.toSource", "file": "community-types/indesign/numbering-lists/to-source.md", "summary": "Open when looking up NumberingLists.toSource in Shared Adobe platform.", "keywords": ["NumberingLists.toSource"]}
 ]}

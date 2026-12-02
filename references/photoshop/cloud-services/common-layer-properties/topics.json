@@ -4,6 +4,5 @@
   {"topic": "Lock / protection", "file": "cloud-services/common-layer-properties/lock-protection.md", "summary": "Open when looking up Lock / protection in Photoshop.", "keywords": ["Lock / protection"]},
   {"topic": "Mask fields", "file": "cloud-services/common-layer-properties/mask-fields.md", "summary": "Open when looking up Mask fields in Photoshop.", "keywords": ["Mask fields"]},
   {"topic": "Pixel layer bounds / transform", "file": "cloud-services/common-layer-properties/pixel-layer-bounds-transform.md", "summary": "Open when looking up Pixel layer bounds / transform in Photoshop.", "keywords": ["Pixel layer bounds / transform"]},
-  {"topic": "Visibility", "file": "cloud-services/common-layer-properties/visibility.md", "summary": "Open when looking up Visibility in Photoshop.", "keywords": ["Visibility"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Visibility", "file": "cloud-services/common-layer-properties/visibility.md", "summary": "Open when looking up Visibility in Photoshop.", "keywords": ["Visibility"]}
 ]}

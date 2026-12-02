@@ -7,6 +7,5 @@
   {"topic": "SignatureFields.IndexSignature", "file": "community-types/indesign/signature-fields/index-signature.md", "summary": "Open when looking up SignatureFields.IndexSignature in Shared Adobe platform.", "keywords": ["SignatureFields.IndexSignature"]},
   {"topic": "SignatureFields.itemByRange", "file": "community-types/indesign/signature-fields/item-by-range.md", "summary": "Open when looking up SignatureFields.itemByRange in Shared Adobe platform.", "keywords": ["SignatureFields.itemByRange"]},
   {"topic": "SignatureFields.length", "file": "community-types/indesign/signature-fields/length.md", "summary": "Open when looking up SignatureFields.length in Shared Adobe platform.", "keywords": ["SignatureFields.length"]},
-  {"topic": "SignatureFields.toSource", "file": "community-types/indesign/signature-fields/to-source.md", "summary": "Open when looking up SignatureFields.toSource in Shared Adobe platform.", "keywords": ["SignatureFields.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SignatureFields.toSource", "file": "community-types/indesign/signature-fields/to-source.md", "summary": "Open when looking up SignatureFields.toSource in Shared Adobe platform.", "keywords": ["SignatureFields.toSource"]}
 ]}

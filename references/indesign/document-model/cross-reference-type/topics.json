@@ -6,6 +6,5 @@
   {"topic": "SEE_ALSO", "file": "document-model/cross-reference-type/seealso.md", "summary": "Open when looking up SEE_ALSO in InDesign.", "keywords": ["SEE_ALSO"]},
   {"topic": "SEE_ALSO_HEREIN", "file": "document-model/cross-reference-type/seealsoherein.md", "summary": "Open when looking up SEE_ALSO_HEREIN in InDesign.", "keywords": ["SEE_ALSO_HEREIN"]},
   {"topic": "SEE_HEREIN", "file": "document-model/cross-reference-type/seeherein.md", "summary": "Open when looking up SEE_HEREIN in InDesign.", "keywords": ["SEE_HEREIN"]},
-  {"topic": "SEE_OR_ALSO_BRACKET", "file": "document-model/cross-reference-type/seeoralsobracket.md", "summary": "Open when looking up SEE_OR_ALSO_BRACKET in InDesign.", "keywords": ["SEE_OR_ALSO_BRACKET"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SEE_OR_ALSO_BRACKET", "file": "document-model/cross-reference-type/seeoralsobracket.md", "summary": "Open when looking up SEE_OR_ALSO_BRACKET in InDesign.", "keywords": ["SEE_OR_ALSO_BRACKET"]}
 ]}

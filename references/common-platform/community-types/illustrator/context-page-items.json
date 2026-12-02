@@ -11,6 +11,5 @@
   {"topic": "NonNativeItems", "file": "community-types/illustrator/non-native-items.md", "summary": "Open when looking up NonNativeItems in Shared Adobe platform.", "keywords": ["NonNativeItems"]},
   {"topic": "PluginItem", "file": "community-types/illustrator/plugin-item.md", "summary": "Open when looking up PluginItem in Shared Adobe platform.", "keywords": ["PluginItem"]},
   {"topic": "PluginItems", "file": "community-types/illustrator/plugin-items.md", "summary": "Open when looking up PluginItems in Shared Adobe platform.", "keywords": ["PluginItems"]},
-  {"topic": "ZOrderMethod", "file": "community-types/illustrator/z-order-method.md", "summary": "Open when looking up ZOrderMethod in Shared Adobe platform.", "keywords": ["ZOrderMethod"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ZOrderMethod", "file": "community-types/illustrator/z-order-method.md", "summary": "Open when looking up ZOrderMethod in Shared Adobe platform.", "keywords": ["ZOrderMethod"]}
 ]}

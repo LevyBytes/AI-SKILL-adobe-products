@@ -32,6 +32,5 @@
   {"topic": "Select Same by text characteristics", "file": "desktop/manage-objects/select-objects/select-same-by-text-characteristics.md", "summary": "Open when looking up Select Same by text characteristics in Illustrator.", "keywords": ["Select Same by text characteristics"]},
   {"topic": "Selection preferences", "file": "desktop/manage-objects/select-objects/selection-preferences.md", "summary": "Open when looking up Selection preferences in Illustrator.", "keywords": ["Selection preferences"]},
   {"topic": "Ungroup objects", "file": "desktop/manage-objects/select-objects/ungroup-objects.md", "summary": "Open when looking up Ungroup objects in Illustrator.", "keywords": ["Ungroup objects"]},
-  {"topic": "Update a saved selection", "file": "desktop/manage-objects/select-objects/update-a-saved-selection.md", "summary": "Open when looking up Update a saved selection in Illustrator.", "keywords": ["Update a saved selection"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Update a saved selection", "file": "desktop/manage-objects/select-objects/update-a-saved-selection.md", "summary": "Open when looking up Update a saved selection in Illustrator.", "keywords": ["Update a saved selection"]}
 ]}

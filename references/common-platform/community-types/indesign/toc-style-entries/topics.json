@@ -7,6 +7,5 @@
   {"topic": "TOCStyleEntries.IndexSignature", "file": "community-types/indesign/toc-style-entries/index-signature.md", "summary": "Open when looking up TOCStyleEntries.IndexSignature in Shared Adobe platform.", "keywords": ["TOCStyleEntries.IndexSignature"]},
   {"topic": "TOCStyleEntries.itemByRange", "file": "community-types/indesign/toc-style-entries/item-by-range.md", "summary": "Open when looking up TOCStyleEntries.itemByRange in Shared Adobe platform.", "keywords": ["TOCStyleEntries.itemByRange"]},
   {"topic": "TOCStyleEntries.length", "file": "community-types/indesign/toc-style-entries/length.md", "summary": "Open when looking up TOCStyleEntries.length in Shared Adobe platform.", "keywords": ["TOCStyleEntries.length"]},
-  {"topic": "TOCStyleEntries.toSource", "file": "community-types/indesign/toc-style-entries/to-source.md", "summary": "Open when looking up TOCStyleEntries.toSource in Shared Adobe platform.", "keywords": ["TOCStyleEntries.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TOCStyleEntries.toSource", "file": "community-types/indesign/toc-style-entries/to-source.md", "summary": "Open when looking up TOCStyleEntries.toSource in Shared Adobe platform.", "keywords": ["TOCStyleEntries.toSource"]}
 ]}

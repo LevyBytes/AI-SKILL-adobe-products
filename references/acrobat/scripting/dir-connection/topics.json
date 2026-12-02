@@ -8,6 +8,5 @@
   {"topic": "name", "file": "scripting/dir-connection/name.md", "summary": "Open when looking up name in Acrobat.", "keywords": ["name"]},
   {"topic": "search", "file": "scripting/dir-connection/search.md", "summary": "Open when looking up search in Acrobat.", "keywords": ["search"]},
   {"topic": "setOutputFields", "file": "scripting/dir-connection/set-output-fields.md", "summary": "Open when looking up setOutputFields in Acrobat.", "keywords": ["setOutputFields"]},
-  {"topic": "uiName", "file": "scripting/dir-connection/ui-name.md", "summary": "Open when looking up uiName in Acrobat.", "keywords": ["uiName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "uiName", "file": "scripting/dir-connection/ui-name.md", "summary": "Open when looking up uiName in Acrobat.", "keywords": ["uiName"]}
 ]}

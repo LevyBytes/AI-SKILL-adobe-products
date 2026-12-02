@@ -30,6 +30,5 @@
   {"topic": "textColorForDeletedText", "file": "document-model/track-changes-preference/text-color-for-deleted-text.md", "summary": "Open when looking up textColorForDeletedText in InDesign.", "keywords": ["textColorForDeletedText"]},
   {"topic": "textColorForMovedText", "file": "document-model/track-changes-preference/text-color-for-moved-text.md", "summary": "Open when looking up textColorForMovedText in InDesign.", "keywords": ["textColorForMovedText"]},
   {"topic": "toSource", "file": "document-model/track-changes-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/track-changes-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/track-changes-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

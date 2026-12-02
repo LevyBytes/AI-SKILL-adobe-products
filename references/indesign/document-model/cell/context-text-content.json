@@ -3,6 +3,5 @@
   {"topic": "contents", "file": "document-model/cell/contents.md", "summary": "Open when looking up contents in InDesign.", "keywords": ["contents"]},
   {"topic": "hiddenTexts", "file": "document-model/cell/hidden-texts.md", "summary": "Open when looking up hiddenTexts in InDesign.", "keywords": ["hiddenTexts"]},
   {"topic": "recompose", "file": "document-model/cell/recompose.md", "summary": "Open when looking up recompose in InDesign.", "keywords": ["recompose"]},
-  {"topic": "textVariableInstances", "file": "document-model/cell/text-variable-instances.md", "summary": "Open when looking up textVariableInstances in InDesign.", "keywords": ["textVariableInstances"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "textVariableInstances", "file": "document-model/cell/text-variable-instances.md", "summary": "Open when looking up textVariableInstances in InDesign.", "keywords": ["textVariableInstances"]}
 ]}

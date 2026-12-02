@@ -8,6 +8,5 @@
   {"topic": "StyleExportTagMap.exportTag", "file": "community-types/indesign/style-export-tag-map/export-tag.md", "summary": "Open when looking up StyleExportTagMap.exportTag in Shared Adobe platform.", "keywords": ["StyleExportTagMap.exportTag"]},
   {"topic": "StyleExportTagMap.exportType", "file": "community-types/indesign/style-export-tag-map/export-type.md", "summary": "Open when looking up StyleExportTagMap.exportType in Shared Adobe platform.", "keywords": ["StyleExportTagMap.exportType"]},
   {"topic": "StyleExportTagMap.properties", "file": "community-types/indesign/style-export-tag-map/properties.md", "summary": "Open when looking up StyleExportTagMap.properties in Shared Adobe platform.", "keywords": ["StyleExportTagMap.properties"]},
-  {"topic": "StyleExportTagMap.remove", "file": "community-types/indesign/style-export-tag-map/remove.md", "summary": "Open when looking up StyleExportTagMap.remove in Shared Adobe platform.", "keywords": ["StyleExportTagMap.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "StyleExportTagMap.remove", "file": "community-types/indesign/style-export-tag-map/remove.md", "summary": "Open when looking up StyleExportTagMap.remove in Shared Adobe platform.", "keywords": ["StyleExportTagMap.remove"]}
 ]}

@@ -14,6 +14,5 @@
   {"topic": "FindGrepPreference.strokeAlignment", "file": "community-types/indesign/find-grep-preference/stroke-alignment.md", "summary": "Open when looking up FindGrepPreference.strokeAlignment in Shared Adobe platform.", "keywords": ["FindGrepPreference.strokeAlignment"]},
   {"topic": "FindGrepPreference.strokeColor", "file": "community-types/indesign/find-grep-preference/stroke-color.md", "summary": "Open when looking up FindGrepPreference.strokeColor in Shared Adobe platform.", "keywords": ["FindGrepPreference.strokeColor"]},
   {"topic": "FindGrepPreference.strokeTint", "file": "community-types/indesign/find-grep-preference/stroke-tint.md", "summary": "Open when looking up FindGrepPreference.strokeTint in Shared Adobe platform.", "keywords": ["FindGrepPreference.strokeTint"]},
-  {"topic": "FindGrepPreference.strokeWeight", "file": "community-types/indesign/find-grep-preference/stroke-weight.md", "summary": "Open when looking up FindGrepPreference.strokeWeight in Shared Adobe platform.", "keywords": ["FindGrepPreference.strokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindGrepPreference.strokeWeight", "file": "community-types/indesign/find-grep-preference/stroke-weight.md", "summary": "Open when looking up FindGrepPreference.strokeWeight in Shared Adobe platform.", "keywords": ["FindGrepPreference.strokeWeight"]}
 ]}

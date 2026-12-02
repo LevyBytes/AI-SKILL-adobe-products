@@ -8,6 +8,5 @@
   {"topic": "TimingTarget.dynamicTarget", "file": "community-types/indesign/timing-target/dynamic-target.md", "summary": "Open when looking up TimingTarget.dynamicTarget in Shared Adobe platform.", "keywords": ["TimingTarget.dynamicTarget"]},
   {"topic": "TimingTarget.properties", "file": "community-types/indesign/timing-target/properties.md", "summary": "Open when looking up TimingTarget.properties in Shared Adobe platform.", "keywords": ["TimingTarget.properties"]},
   {"topic": "TimingTarget.reverseAnimation", "file": "community-types/indesign/timing-target/reverse-animation.md", "summary": "Open when looking up TimingTarget.reverseAnimation in Shared Adobe platform.", "keywords": ["TimingTarget.reverseAnimation"]},
-  {"topic": "TimingTarget.unlink", "file": "community-types/indesign/timing-target/unlink.md", "summary": "Open when looking up TimingTarget.unlink in Shared Adobe platform.", "keywords": ["TimingTarget.unlink"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TimingTarget.unlink", "file": "community-types/indesign/timing-target/unlink.md", "summary": "Open when looking up TimingTarget.unlink in Shared Adobe platform.", "keywords": ["TimingTarget.unlink"]}
 ]}

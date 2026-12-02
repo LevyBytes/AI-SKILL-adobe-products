@@ -21,6 +21,5 @@
   {"topic": "tolerance", "file": "document-model/clipping-path-settings/tolerance.md", "summary": "Open when looking up tolerance in InDesign.", "keywords": ["tolerance"]},
   {"topic": "toSource", "file": "document-model/clipping-path-settings/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/clipping-path-settings/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "useHighResolutionImage", "file": "document-model/clipping-path-settings/use-high-resolution-image.md", "summary": "Open when looking up useHighResolutionImage in InDesign.", "keywords": ["useHighResolutionImage"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "useHighResolutionImage", "file": "document-model/clipping-path-settings/use-high-resolution-image.md", "summary": "Open when looking up useHighResolutionImage in InDesign.", "keywords": ["useHighResolutionImage"]}
 ]}

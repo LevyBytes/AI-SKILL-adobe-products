@@ -11,6 +11,5 @@
   {"topic": "PrintOptions", "file": "community-types/illustrator/print-options.md", "summary": "Open when looking up PrintOptions in Shared Adobe platform.", "keywords": ["PrintOptions"]},
   {"topic": "PrintPostScriptOptions", "file": "community-types/illustrator/print-post-script-options.md", "summary": "Open when looking up PrintPostScriptOptions in Shared Adobe platform.", "keywords": ["PrintPostScriptOptions"]},
   {"topic": "PrintFontDownloadMode", "file": "community-types/illustrator/print-font-download-mode.md", "summary": "Open when looking up PrintFontDownloadMode in Shared Adobe platform.", "keywords": ["PrintFontDownloadMode"]},
-  {"topic": "PrintFontOptions", "file": "community-types/illustrator/print-font-options.md", "summary": "Open when looking up PrintFontOptions in Shared Adobe platform.", "keywords": ["PrintFontOptions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintFontOptions", "file": "community-types/illustrator/print-font-options.md", "summary": "Open when looking up PrintFontOptions in Shared Adobe platform.", "keywords": ["PrintFontOptions"]}
 ]}

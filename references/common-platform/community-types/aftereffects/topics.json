@@ -16,6 +16,5 @@
   {"topic": "Viewers and preview quality", "file": "community-types/aftereffects/context-views.md", "summary": "Open when working with viewers and preview quality in Shared Adobe platform - Aftereffects.", "keywords": ["Viewers and preview quality"]},
   {"topic": "Application command identifiers", "file": "community-types/aftereffects/context-command-ids.md", "summary": "Open when working with application command identifiers in Shared Adobe platform - Aftereffects.", "keywords": ["Application command identifiers"]},
   {"topic": "Channel identifiers", "file": "community-types/aftereffects/context-channels.md", "summary": "Open when working with channel identifiers in Shared Adobe platform - Aftereffects.", "keywords": ["Channel identifiers"]},
-  {"topic": "Runtime utility functions", "file": "community-types/aftereffects/context-runtime-functions.md", "summary": "Open when working with runtime utility functions in Shared Adobe platform - Aftereffects.", "keywords": ["Runtime utility functions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Runtime utility functions", "file": "community-types/aftereffects/context-runtime-functions.md", "summary": "Open when working with runtime utility functions in Shared Adobe platform - Aftereffects.", "keywords": ["Runtime utility functions"]}
 ]}

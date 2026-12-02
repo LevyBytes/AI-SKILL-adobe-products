@@ -1,6 +1,6 @@
 {"schema_version": 1, "owner": "references/photoshop", "topics": [
-  {"topic": "Basic migration example", "file": "cloud-services/status-migration/basic-migration-example.md", "summary": "Open when looking up Basic migration example in Photoshop.", "keywords": ["Basic migration example"]},
-  {"topic": "Basic migration example references", "file": "cloud-services/status-migration/basic-migration-example/reference-index.md", "summary": "Open when looking up Basic migration example in Photoshop.", "keywords": ["Basic migration example references"]},
+  {"topic": "Basic migration example", "file": "cloud-services/status-migration/basic-migration-example.md", "summary": "Open when looking up Basic migration example in Photoshop: Key differences.", "keywords": ["Basic migration example"]},
+  {"topic": "Basic migration example references", "file": "cloud-services/status-migration/basic-migration-example/reference-index.md", "summary": "Open when choosing among the Basic migration example topics in Photoshop: V1 approach and V2 approach.", "keywords": ["Basic migration example references"]},
   {"topic": "Benefits of the unified endpoint", "file": "cloud-services/status-migration/benefits-of-the-unified-endpoint.md", "summary": "Open when looking up Benefits of the unified endpoint in Photoshop.", "keywords": ["Benefits of the unified endpoint"]},
   {"topic": "Common migration issues references", "file": "cloud-services/status-migration/common-migration-issues/reference-index.md", "summary": "Open when looking up Common migration issues in Photoshop.", "keywords": ["Common migration issues references"]},
   {"topic": "Complete polling example", "file": "cloud-services/status-migration/complete-polling-example.md", "summary": "Open when looking up Complete polling example in Photoshop.", "keywords": ["Complete polling example"]},
@@ -12,6 +12,5 @@
   {"topic": "Output handling references", "file": "cloud-services/status-migration/output-handling/reference-index.md", "summary": "Open when looking up Output handling in Photoshop.", "keywords": ["Output handling references"]},
   {"topic": "Polling pattern references", "file": "cloud-services/status-migration/polling-pattern/reference-index.md", "summary": "Open when looking up Polling pattern in Photoshop.", "keywords": ["Polling pattern references"]},
   {"topic": "Response format references", "file": "cloud-services/status-migration/response-format/reference-index.md", "summary": "Open when looking up Response format in Photoshop.", "keywords": ["Response format references"]},
-  {"topic": "Status Migration", "file": "cloud-services/status-migration/status-migration.md", "summary": "Open when looking up Status Migration in Photoshop.", "keywords": ["Status Migration"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Status Migration", "file": "cloud-services/status-migration/status-migration.md", "summary": "Open when looking up Status Migration in Photoshop.", "keywords": ["Status Migration"]}
 ]}

@@ -16,6 +16,5 @@
   {"topic": "WaveDocument.path", "file": "community-types/audition/wave-document/path.md", "summary": "Open when looking up WaveDocument.path in Shared Adobe platform.", "keywords": ["WaveDocument.path"]},
   {"topic": "WaveDocument.playheadPosition", "file": "community-types/audition/wave-document/playhead-position.md", "summary": "Open when looking up WaveDocument.playheadPosition in Shared Adobe platform.", "keywords": ["WaveDocument.playheadPosition"]},
   {"topic": "WaveDocument.sampleRate", "file": "community-types/audition/wave-document/sample-rate.md", "summary": "Open when looking up WaveDocument.sampleRate in Shared Adobe platform.", "keywords": ["WaveDocument.sampleRate"]},
-  {"topic": "WaveDocument.saveAs", "file": "community-types/audition/wave-document/save-as.md", "summary": "Open when looking up WaveDocument.saveAs in Shared Adobe platform.", "keywords": ["WaveDocument.saveAs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WaveDocument.saveAs", "file": "community-types/audition/wave-document/save-as.md", "summary": "Open when looking up WaveDocument.saveAs in Shared Adobe platform.", "keywords": ["WaveDocument.saveAs"]}
 ]}

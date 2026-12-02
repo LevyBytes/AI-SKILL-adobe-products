@@ -1,13 +1,13 @@
 # InCopy - Add references and links
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Cross References in InCopy. [Cross References](cross-references.md).
-- Open when looking up Cross References in InCopy. [Cross References references](cross-references/reference-index.md).
-- Open when looking up Endnotes - Create endnotes in InCopy. [Endnotes - Create endnotes](endnotes-create-endnotes.md).
-- Open when looking up Endnotes - Create endnotes in InCopy. [Endnotes - Create endnotes references](endnotes-create-endnotes/reference-index.md).
-- Open when looking up Footnotes - Create footnotes in InCopy. [Footnotes - Create footnotes](footnotes-create-footnotes.md).
-- Open when looking up Footnotes - Create footnotes in InCopy. [Footnotes - Create footnotes references](footnotes-create-footnotes/reference-index.md).
-- Open when looking up Hyperlinks - Hyperlinks panel overview in InCopy. [Hyperlinks - Hyperlinks panel overview](hyperlinks-hyperlinks-panel-overview.md).
-- Open when looking up Hyperlinks - Hyperlinks panel overview in InCopy. [Hyperlinks - Hyperlinks panel overview references](hyperlinks-hyperlinks-panel-overview/reference-index.md).
-- Open when looking up Including metadata in a story - Work with metadata in InCopy. [Including metadata in a story - Work with metadata](including-metadata-in-a-story-work-with-metadata.md).
-- Open when looking up Including metadata in a story - Work with metadata in InCopy. [Including metadata in a story - Work with metadata references](story-metadata/reference-index.md).
+- Open when looking up Cross References in InCopy: Manuals and reference documents often use cross-references to send readers between locations in the same document. [Cross References](cross-references.md).
+- Open when choosing among the 13 Cross References topics in InCopy, such as Apply character styles within a cross-reference and Create or edit cross-reference formats. [Cross References references](cross-references/reference-index.md).
+- Open when looking up Endnotes - Create endnotes in InCopy: An endnote is made from two connected pieces: an endnote reference number in the text and endnote text placed either after a story or after the full document. [Endnotes - Create endnotes](endnotes-create-endnotes.md).
+- Open when choosing among the 10 Endnotes - Create endnotes topics in InCopy, such as Endnote Formatting, Endnote Header and Endnote Reference Number In Text. [Endnotes - Create endnotes references](endnotes-create-endnotes/reference-index.md).
+- Open when looking up Footnotes - Create footnotes in InCopy: A footnote has two connected elements: the reference number in the text and the footnote text at the bottom of the column. [Footnotes - Create footnotes](footnotes-create-footnotes.md).
+- Open when choosing among the 6 Footnotes - Create footnotes topics in InCopy, such as Change footnote numbering and layout, Delete footnotes and Footnote layout options. [Footnotes - Create footnotes references](footnotes-create-footnotes/reference-index.md).
+- Open when looking up Hyperlinks - Hyperlinks panel overview in InCopy: InDesign can export hyperlinks in Adobe PDF or SWF output so a viewer can click a link and move to another place in the same document, another document, or a website. [Hyperlinks - Hyperlinks panel overview](hyperlinks-hyperlinks-panel-overview.md).
+- Open when choosing among the 21 Hyperlinks - Hyperlinks panel overview topics in InCopy, such as Convert URLs to hyperlinks, Create a hyperlink destination and Create a hyperlink to a file. [Hyperlinks - Hyperlinks panel overview references](hyperlinks-hyperlinks-panel-overview/reference-index.md).
+- Open when looking up Including metadata in a story - Work with metadata in InCopy: Metadata consists of standardized file details, including author name, resolution, color space, copyright, and keywords. [Including metadata in a story - Work with metadata](including-metadata-in-a-story-work-with-metadata.md).
+- Open when choosing among the 4 Including metadata in a story - Work with metadata topics in InCopy, such as Add metadata using the File Info dialog box, Edit metadata in image files and Export metadata as an XMP file. [Including metadata in a story - Work with metadata references](story-metadata/reference-index.md).

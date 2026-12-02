@@ -16,6 +16,5 @@
   {"topic": "storyOffset", "file": "document-model/xml-comment/story-offset.md", "summary": "Open when looking up storyOffset in InDesign.", "keywords": ["storyOffset"]},
   {"topic": "toSource", "file": "document-model/xml-comment/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/xml-comment/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "value", "file": "document-model/xml-comment/value.md", "summary": "Open when looking up value in InDesign.", "keywords": ["value"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "value", "file": "document-model/xml-comment/value.md", "summary": "Open when looking up value in InDesign.", "keywords": ["value"]}
 ]}

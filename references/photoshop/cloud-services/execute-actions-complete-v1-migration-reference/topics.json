@@ -13,6 +13,5 @@
   {"topic": "6. Additional resources (fonts, brushes, patterns)", "file": "cloud-services/execute-actions-complete-v1-migration-reference/additional-resources-fonts-brushes-patterns.md", "summary": "Open when looking up 6. Additional resources (fonts, brushes, patterns) in Photoshop.", "keywords": ["6. Additional resources (fonts, brushes, patterns)"]},
   {"topic": "7. Removed V1 options", "file": "cloud-services/execute-actions-complete-v1-migration-reference/removed-v1-options.md", "summary": "Open when looking up 7. Removed V1 options in Photoshop.", "keywords": ["7. Removed V1 options"]},
   {"topic": "8. Output fields", "file": "cloud-services/execute-actions-complete-v1-migration-reference/output-fields.md", "summary": "Open when looking up 8. Output fields in Photoshop.", "keywords": ["8. Output fields"]},
-  {"topic": "9. JPEG quality mapping", "file": "cloud-services/execute-actions-complete-v1-migration-reference/jpeg-quality-mapping.md", "summary": "Open when looking up 9. JPEG quality mapping in Photoshop.", "keywords": ["9. JPEG quality mapping"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "9. JPEG quality mapping", "file": "cloud-services/execute-actions-complete-v1-migration-reference/jpeg-quality-mapping.md", "summary": "Open when looking up 9. JPEG quality mapping in Photoshop.", "keywords": ["9. JPEG quality mapping"]}
 ]}

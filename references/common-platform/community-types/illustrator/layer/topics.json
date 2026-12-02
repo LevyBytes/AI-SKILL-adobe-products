@@ -31,6 +31,5 @@
   {"topic": "Layer.textFrames", "file": "community-types/illustrator/layer/text-frames.md", "summary": "Open when looking up Layer.textFrames in Shared Adobe platform.", "keywords": ["Layer.textFrames"]},
   {"topic": "Layer.visible", "file": "community-types/illustrator/layer/visible.md", "summary": "Open when looking up Layer.visible in Shared Adobe platform.", "keywords": ["Layer.visible"]},
   {"topic": "Layer.zOrder", "file": "community-types/illustrator/layer/z-order.md", "summary": "Open when looking up Layer.zOrder in Shared Adobe platform.", "keywords": ["Layer.zOrder"]},
-  {"topic": "Layer.zOrderPosition", "file": "community-types/illustrator/layer/z-order-position.md", "summary": "Open when looking up Layer.zOrderPosition in Shared Adobe platform.", "keywords": ["Layer.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Layer.zOrderPosition", "file": "community-types/illustrator/layer/z-order-position.md", "summary": "Open when looking up Layer.zOrderPosition in Shared Adobe platform.", "keywords": ["Layer.zOrderPosition"]}
 ]}

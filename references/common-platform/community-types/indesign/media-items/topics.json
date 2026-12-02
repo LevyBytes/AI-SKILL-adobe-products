@@ -6,6 +6,5 @@
   {"topic": "MediaItems.IndexSignature", "file": "community-types/indesign/media-items/index-signature.md", "summary": "Open when looking up MediaItems.IndexSignature in Shared Adobe platform.", "keywords": ["MediaItems.IndexSignature"]},
   {"topic": "MediaItems.itemByRange", "file": "community-types/indesign/media-items/item-by-range.md", "summary": "Open when looking up MediaItems.itemByRange in Shared Adobe platform.", "keywords": ["MediaItems.itemByRange"]},
   {"topic": "MediaItems.length", "file": "community-types/indesign/media-items/length.md", "summary": "Open when looking up MediaItems.length in Shared Adobe platform.", "keywords": ["MediaItems.length"]},
-  {"topic": "MediaItems.toSource", "file": "community-types/indesign/media-items/to-source.md", "summary": "Open when looking up MediaItems.toSource in Shared Adobe platform.", "keywords": ["MediaItems.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MediaItems.toSource", "file": "community-types/indesign/media-items/to-source.md", "summary": "Open when looking up MediaItems.toSource in Shared Adobe platform.", "keywords": ["MediaItems.toSource"]}
 ]}

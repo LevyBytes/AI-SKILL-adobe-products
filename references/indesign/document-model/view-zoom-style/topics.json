@@ -8,6 +8,5 @@
   {"topic": "SINGLE_PAGE", "file": "document-model/view-zoom-style/singlepage.md", "summary": "Open when looking up SINGLE_PAGE in InDesign.", "keywords": ["SINGLE_PAGE"]},
   {"topic": "TWO_COLUMN", "file": "document-model/view-zoom-style/twocolumn.md", "summary": "Open when looking up TWO_COLUMN in InDesign.", "keywords": ["TWO_COLUMN"]},
   {"topic": "ZOOM_IN", "file": "document-model/view-zoom-style/zoomin.md", "summary": "Open when looking up ZOOM_IN in InDesign.", "keywords": ["ZOOM_IN"]},
-  {"topic": "ZOOM_OUT", "file": "document-model/view-zoom-style/zoomout.md", "summary": "Open when looking up ZOOM_OUT in InDesign.", "keywords": ["ZOOM_OUT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ZOOM_OUT", "file": "document-model/view-zoom-style/zoomout.md", "summary": "Open when looking up ZOOM_OUT in InDesign.", "keywords": ["ZOOM_OUT"]}
 ]}

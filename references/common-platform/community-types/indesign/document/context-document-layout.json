@@ -13,6 +13,5 @@
   {"topic": "Document.sections", "file": "community-types/indesign/document/sections.md", "summary": "Open when looking up Document.sections in Shared Adobe platform.", "keywords": ["Document.sections"]},
   {"topic": "Document.spreads", "file": "community-types/indesign/document/spreads.md", "summary": "Open when looking up Document.spreads in Shared Adobe platform.", "keywords": ["Document.spreads"]},
   {"topic": "Document.watermarkPreferences", "file": "community-types/indesign/document/watermark-preferences.md", "summary": "Open when looking up Document.watermarkPreferences in Shared Adobe platform.", "keywords": ["Document.watermarkPreferences"]},
-  {"topic": "Document.zeroPoint", "file": "community-types/indesign/document/zero-point.md", "summary": "Open when looking up Document.zeroPoint in Shared Adobe platform.", "keywords": ["Document.zeroPoint"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.zeroPoint", "file": "community-types/indesign/document/zero-point.md", "summary": "Open when looking up Document.zeroPoint in Shared Adobe platform.", "keywords": ["Document.zeroPoint"]}
 ]}

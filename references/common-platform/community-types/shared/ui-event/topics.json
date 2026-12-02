@@ -14,6 +14,5 @@
   {"topic": "UIEvent.target", "file": "community-types/shared/ui-event/target.md", "summary": "Open when looking up UIEvent.target in Shared Adobe platform.", "keywords": ["UIEvent.target"]},
   {"topic": "UIEvent.timeStamp", "file": "community-types/shared/ui-event/time-stamp.md", "summary": "Open when looking up UIEvent.timeStamp in Shared Adobe platform.", "keywords": ["UIEvent.timeStamp"]},
   {"topic": "UIEvent.type", "file": "community-types/shared/ui-event/type.md", "summary": "Open when looking up UIEvent.type in Shared Adobe platform.", "keywords": ["UIEvent.type"]},
-  {"topic": "UIEvent.view", "file": "community-types/shared/ui-event/view.md", "summary": "Open when looking up UIEvent.view in Shared Adobe platform.", "keywords": ["UIEvent.view"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UIEvent.view", "file": "community-types/shared/ui-event/view.md", "summary": "Open when looking up UIEvent.view in Shared Adobe platform.", "keywords": ["UIEvent.view"]}
 ]}

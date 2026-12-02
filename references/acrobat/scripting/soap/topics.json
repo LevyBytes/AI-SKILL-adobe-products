@@ -16,6 +16,5 @@
   {"topic": "streamEncode", "file": "scripting/soap/stream-encode.md", "summary": "Open when looking up streamEncode in Acrobat.", "keywords": ["streamEncode"]},
   {"topic": "streamFromString", "file": "scripting/soap/stream-from-string.md", "summary": "Open when looking up streamFromString in Acrobat.", "keywords": ["streamFromString"]},
   {"topic": "stringFromStream", "file": "scripting/soap/string-from-stream.md", "summary": "Open when looking up stringFromStream in Acrobat.", "keywords": ["stringFromStream"]},
-  {"topic": "wireDump", "file": "scripting/soap/wire-dump.md", "summary": "Open when looking up wireDump in Acrobat.", "keywords": ["wireDump"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "wireDump", "file": "scripting/soap/wire-dump.md", "summary": "Open when looking up wireDump in Acrobat.", "keywords": ["wireDump"]}
 ]}

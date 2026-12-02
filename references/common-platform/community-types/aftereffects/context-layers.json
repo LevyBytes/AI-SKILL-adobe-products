@@ -6,6 +6,5 @@
   {"topic": "LightLayer", "file": "community-types/aftereffects/light-layer.md", "summary": "Open when looking up LightLayer in Shared Adobe platform.", "keywords": ["LightLayer"]},
   {"topic": "ShapeLayer", "file": "community-types/aftereffects/shape-layer.md", "summary": "Open when looking up ShapeLayer in Shared Adobe platform.", "keywords": ["ShapeLayer"]},
   {"topic": "TextLayer", "file": "community-types/aftereffects/text-layer.md", "summary": "Open when looking up TextLayer in Shared Adobe platform.", "keywords": ["TextLayer"]},
-  {"topic": "ThreeDModelLayer", "file": "community-types/aftereffects/three-d-model-layer.md", "summary": "Open when looking up ThreeDModelLayer in Shared Adobe platform.", "keywords": ["ThreeDModelLayer"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ThreeDModelLayer", "file": "community-types/aftereffects/three-d-model-layer.md", "summary": "Open when looking up ThreeDModelLayer in Shared Adobe platform.", "keywords": ["ThreeDModelLayer"]}
 ]}

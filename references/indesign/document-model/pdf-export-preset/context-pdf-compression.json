@@ -19,6 +19,5 @@
   {"topic": "subsetFontsBelow", "file": "document-model/pdf-export-preset/subset-fonts-below.md", "summary": "Open when looking up subsetFontsBelow in InDesign.", "keywords": ["subsetFontsBelow"]},
   {"topic": "thresholdToCompressColor", "file": "document-model/pdf-export-preset/threshold-to-compress-color.md", "summary": "Open when looking up thresholdToCompressColor in InDesign.", "keywords": ["thresholdToCompressColor"]},
   {"topic": "thresholdToCompressGray", "file": "document-model/pdf-export-preset/threshold-to-compress-gray.md", "summary": "Open when looking up thresholdToCompressGray in InDesign.", "keywords": ["thresholdToCompressGray"]},
-  {"topic": "thresholdToCompressMonochrome", "file": "document-model/pdf-export-preset/threshold-to-compress-monochrome.md", "summary": "Open when looking up thresholdToCompressMonochrome in InDesign.", "keywords": ["thresholdToCompressMonochrome"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "thresholdToCompressMonochrome", "file": "document-model/pdf-export-preset/threshold-to-compress-monochrome.md", "summary": "Open when looking up thresholdToCompressMonochrome in InDesign.", "keywords": ["thresholdToCompressMonochrome"]}
 ]}

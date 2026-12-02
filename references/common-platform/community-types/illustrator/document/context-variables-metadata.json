@@ -6,6 +6,5 @@
   {"topic": "Document.tags", "file": "community-types/illustrator/document/tags.md", "summary": "Open when looking up Document.tags in Shared Adobe platform.", "keywords": ["Document.tags"]},
   {"topic": "Document.variables", "file": "community-types/illustrator/document/variables.md", "summary": "Open when looking up Document.variables in Shared Adobe platform.", "keywords": ["Document.variables"]},
   {"topic": "Document.variablesLocked", "file": "community-types/illustrator/document/variables-locked.md", "summary": "Open when looking up Document.variablesLocked in Shared Adobe platform.", "keywords": ["Document.variablesLocked"]},
-  {"topic": "Document.XMPString", "file": "community-types/illustrator/document/xmp-string.md", "summary": "Open when looking up Document.XMPString in Shared Adobe platform.", "keywords": ["Document.XMPString"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.XMPString", "file": "community-types/illustrator/document/xmp-string.md", "summary": "Open when looking up Document.XMPString in Shared Adobe platform.", "keywords": ["Document.XMPString"]}
 ]}

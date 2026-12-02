@@ -6,6 +6,5 @@
   {"topic": "ParagraphStyle", "file": "community-types/illustrator/paragraph-style.md", "summary": "Open when looking up ParagraphStyle in Shared Adobe platform.", "keywords": ["ParagraphStyle"]},
   {"topic": "ParagraphStyles", "file": "community-types/illustrator/paragraph-styles.md", "summary": "Open when looking up ParagraphStyles in Shared Adobe platform.", "keywords": ["ParagraphStyles"]},
   {"topic": "TextFont", "file": "community-types/illustrator/text-font.md", "summary": "Open when looking up TextFont in Shared Adobe platform.", "keywords": ["TextFont"]},
-  {"topic": "TextFonts", "file": "community-types/illustrator/text-fonts.md", "summary": "Open when looking up TextFonts in Shared Adobe platform.", "keywords": ["TextFonts"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextFonts", "file": "community-types/illustrator/text-fonts.md", "summary": "Open when looking up TextFonts in Shared Adobe platform.", "keywords": ["TextFonts"]}
 ]}

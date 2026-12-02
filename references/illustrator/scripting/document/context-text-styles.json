@@ -7,6 +7,5 @@
   {"topic": "Document.mojikumiSet", "file": "scripting/document/mojikumi-set.md", "summary": "Open when looking up Document.mojikumiSet in Illustrator.", "keywords": ["Document.mojikumiSet"]},
   {"topic": "Document.paragraphStyles", "file": "scripting/document/paragraph-styles.md", "summary": "Open when looking up Document.paragraphStyles in Illustrator.", "keywords": ["Document.paragraphStyles"]},
   {"topic": "Document.stories", "file": "scripting/document/stories.md", "summary": "Open when looking up Document.stories in Illustrator.", "keywords": ["Document.stories"]},
-  {"topic": "Document.textFrames", "file": "scripting/document/text-frames.md", "summary": "Open when looking up Document.textFrames in Illustrator.", "keywords": ["Document.textFrames"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.textFrames", "file": "scripting/document/text-frames.md", "summary": "Open when looking up Document.textFrames in Illustrator.", "keywords": ["Document.textFrames"]}
 ]}

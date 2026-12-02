@@ -19,6 +19,5 @@
   {"topic": "SWASH_FEATURE", "file": "document-model/open-type-feature/swashfeature.md", "summary": "Open when looking up SWASH_FEATURE in InDesign.", "keywords": ["SWASH_FEATURE"]},
   {"topic": "TABULAR_LINING_FEATURE", "file": "document-model/open-type-feature/tabularliningfeature.md", "summary": "Open when looking up TABULAR_LINING_FEATURE in InDesign.", "keywords": ["TABULAR_LINING_FEATURE"]},
   {"topic": "TABULAR_OLDSTYLE_FEATURE", "file": "document-model/open-type-feature/tabularoldstylefeature.md", "summary": "Open when looking up TABULAR_OLDSTYLE_FEATURE in InDesign.", "keywords": ["TABULAR_OLDSTYLE_FEATURE"]},
-  {"topic": "TITLING_FEATURE", "file": "document-model/open-type-feature/titlingfeature.md", "summary": "Open when looking up TITLING_FEATURE in InDesign.", "keywords": ["TITLING_FEATURE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TITLING_FEATURE", "file": "document-model/open-type-feature/titlingfeature.md", "summary": "Open when looking up TITLING_FEATURE in InDesign.", "keywords": ["TITLING_FEATURE"]}
 ]}

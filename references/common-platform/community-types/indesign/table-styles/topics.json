@@ -7,6 +7,5 @@
   {"topic": "TableStyles.IndexSignature", "file": "community-types/indesign/table-styles/index-signature.md", "summary": "Open when looking up TableStyles.IndexSignature in Shared Adobe platform.", "keywords": ["TableStyles.IndexSignature"]},
   {"topic": "TableStyles.itemByRange", "file": "community-types/indesign/table-styles/item-by-range.md", "summary": "Open when looking up TableStyles.itemByRange in Shared Adobe platform.", "keywords": ["TableStyles.itemByRange"]},
   {"topic": "TableStyles.length", "file": "community-types/indesign/table-styles/length.md", "summary": "Open when looking up TableStyles.length in Shared Adobe platform.", "keywords": ["TableStyles.length"]},
-  {"topic": "TableStyles.toSource", "file": "community-types/indesign/table-styles/to-source.md", "summary": "Open when looking up TableStyles.toSource in Shared Adobe platform.", "keywords": ["TableStyles.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TableStyles.toSource", "file": "community-types/indesign/table-styles/to-source.md", "summary": "Open when looking up TableStyles.toSource in Shared Adobe platform.", "keywords": ["TableStyles.toSource"]}
 ]}

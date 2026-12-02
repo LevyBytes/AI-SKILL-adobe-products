@@ -8,6 +8,5 @@
   {"topic": "FitOptions", "file": "community-types/indesign/fit-options.md", "summary": "Open when looking up FitOptions in Shared Adobe platform.", "keywords": ["FitOptions"]},
   {"topic": "Fitting", "file": "community-types/indesign/fitting.md", "summary": "Open when looking up Fitting in Shared Adobe platform.", "keywords": ["Fitting"]},
   {"topic": "FollowShapeModeOptions", "file": "community-types/indesign/follow-shape-mode-options.md", "summary": "Open when looking up FollowShapeModeOptions in Shared Adobe platform.", "keywords": ["FollowShapeModeOptions"]},
-  {"topic": "FrameFittingOption", "file": "community-types/indesign/frame-fitting-option.md", "summary": "Open when looking up FrameFittingOption in Shared Adobe platform.", "keywords": ["FrameFittingOption"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FrameFittingOption", "file": "community-types/indesign/frame-fitting-option.md", "summary": "Open when looking up FrameFittingOption in Shared Adobe platform.", "keywords": ["FrameFittingOption"]}
 ]}

@@ -40,6 +40,5 @@
   {"topic": "transformReferencePoint", "file": "document-model/layout-window/transform-reference-point.md", "summary": "Open when looking up transformReferencePoint in InDesign.", "keywords": ["transformReferencePoint"]},
   {"topic": "viewDisplaySetting", "file": "document-model/layout-window/view-display-setting.md", "summary": "Open when looking up viewDisplaySetting in InDesign.", "keywords": ["viewDisplaySetting"]},
   {"topic": "zoom", "file": "document-model/layout-window/zoom.md", "summary": "Open when looking up zoom in InDesign.", "keywords": ["zoom"]},
-  {"topic": "zoomPercentage", "file": "document-model/layout-window/zoom-percentage.md", "summary": "Open when looking up zoomPercentage in InDesign.", "keywords": ["zoomPercentage"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "zoomPercentage", "file": "document-model/layout-window/zoom-percentage.md", "summary": "Open when looking up zoomPercentage in InDesign.", "keywords": ["zoomPercentage"]}
 ]}

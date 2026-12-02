@@ -15,6 +15,5 @@
   {"topic": "NumberingStyle.SINGLE_LEADING_ZEROS", "file": "community-types/indesign/numbering-style/singleleadingzeros.md", "summary": "Open when looking up NumberingStyle.SINGLE_LEADING_ZEROS in Shared Adobe platform.", "keywords": ["NumberingStyle.SINGLE_LEADING_ZEROS"]},
   {"topic": "NumberingStyle.TRIPLE_LEADING_ZEROS", "file": "community-types/indesign/numbering-style/tripleleadingzeros.md", "summary": "Open when looking up NumberingStyle.TRIPLE_LEADING_ZEROS in Shared Adobe platform.", "keywords": ["NumberingStyle.TRIPLE_LEADING_ZEROS"]},
   {"topic": "NumberingStyle.UPPER_LETTERS", "file": "community-types/indesign/numbering-style/upperletters.md", "summary": "Open when looking up NumberingStyle.UPPER_LETTERS in Shared Adobe platform.", "keywords": ["NumberingStyle.UPPER_LETTERS"]},
-  {"topic": "NumberingStyle.UPPER_ROMAN", "file": "community-types/indesign/numbering-style/upperroman.md", "summary": "Open when looking up NumberingStyle.UPPER_ROMAN in Shared Adobe platform.", "keywords": ["NumberingStyle.UPPER_ROMAN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NumberingStyle.UPPER_ROMAN", "file": "community-types/indesign/numbering-style/upperroman.md", "summary": "Open when looking up NumberingStyle.UPPER_ROMAN in Shared Adobe platform.", "keywords": ["NumberingStyle.UPPER_ROMAN"]}
 ]}

@@ -25,6 +25,5 @@
   {"topic": "Group.splineItems", "file": "community-types/indesign/group/spline-items.md", "summary": "Open when looking up Group.splineItems in Shared Adobe platform.", "keywords": ["Group.splineItems"]},
   {"topic": "Group.textBoxes", "file": "community-types/indesign/group/text-boxes.md", "summary": "Open when looking up Group.textBoxes in Shared Adobe platform.", "keywords": ["Group.textBoxes"]},
   {"topic": "Group.textFrames", "file": "community-types/indesign/group/text-frames.md", "summary": "Open when looking up Group.textFrames in Shared Adobe platform.", "keywords": ["Group.textFrames"]},
-  {"topic": "Group.ungroup", "file": "community-types/indesign/group/ungroup.md", "summary": "Open when looking up Group.ungroup in Shared Adobe platform.", "keywords": ["Group.ungroup"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Group.ungroup", "file": "community-types/indesign/group/ungroup.md", "summary": "Open when looking up Group.ungroup in Shared Adobe platform.", "keywords": ["Group.ungroup"]}
 ]}

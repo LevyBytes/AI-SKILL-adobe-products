@@ -7,6 +7,5 @@
   {"topic": "AnimationBehaviors.IndexSignature", "file": "community-types/indesign/animation-behaviors/index-signature.md", "summary": "Open when looking up AnimationBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["AnimationBehaviors.IndexSignature"]},
   {"topic": "AnimationBehaviors.itemByRange", "file": "community-types/indesign/animation-behaviors/item-by-range.md", "summary": "Open when looking up AnimationBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["AnimationBehaviors.itemByRange"]},
   {"topic": "AnimationBehaviors.length", "file": "community-types/indesign/animation-behaviors/length.md", "summary": "Open when looking up AnimationBehaviors.length in Shared Adobe platform.", "keywords": ["AnimationBehaviors.length"]},
-  {"topic": "AnimationBehaviors.toSource", "file": "community-types/indesign/animation-behaviors/to-source.md", "summary": "Open when looking up AnimationBehaviors.toSource in Shared Adobe platform.", "keywords": ["AnimationBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AnimationBehaviors.toSource", "file": "community-types/indesign/animation-behaviors/to-source.md", "summary": "Open when looking up AnimationBehaviors.toSource in Shared Adobe platform.", "keywords": ["AnimationBehaviors.toSource"]}
 ]}

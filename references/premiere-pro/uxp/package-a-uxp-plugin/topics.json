@@ -5,6 +5,5 @@
   {"topic": "Multi-channel distribution", "file": "uxp/package-a-uxp-plugin/multi-channel-distribution.md", "summary": "Open when looking up Multi-channel distribution in Premiere Pro.", "keywords": ["Multi-channel distribution"]},
   {"topic": "Package with the UXP Developer Tool", "file": "uxp/package-a-uxp-plugin/package-with-the-uxp-developer-tool.md", "summary": "Open when looking up Package with the UXP Developer Tool in Premiere Pro.", "keywords": ["Package with the UXP Developer Tool"]},
   {"topic": "Packaging Hybrid Plugins", "file": "uxp/package-a-uxp-plugin/packaging-hybrid-plugins.md", "summary": "Open when looking up Packaging Hybrid Plugins in Premiere Pro.", "keywords": ["Packaging Hybrid Plugins"]},
-  {"topic": "The CCX file format", "file": "uxp/package-a-uxp-plugin/the-ccx-file-format.md", "summary": "Open when looking up The CCX file format in Premiere Pro.", "keywords": ["The CCX file format"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "The CCX file format", "file": "uxp/package-a-uxp-plugin/the-ccx-file-format.md", "summary": "Open when looking up The CCX file format in Premiere Pro.", "keywords": ["The CCX file format"]}
 ]}

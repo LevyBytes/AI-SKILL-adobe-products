@@ -23,6 +23,5 @@
   {"topic": "ScriptUIGraphics.newPen", "file": "community-types/shared/script-ui-graphics/new-pen.md", "summary": "Open when looking up ScriptUIGraphics.newPen in Shared Adobe platform.", "keywords": ["ScriptUIGraphics.newPen"]},
   {"topic": "ScriptUIGraphics.PenType", "file": "community-types/shared/script-ui-graphics/pen-type.md", "summary": "Open when looking up ScriptUIGraphics.PenType in Shared Adobe platform.", "keywords": ["ScriptUIGraphics.PenType"]},
   {"topic": "ScriptUIGraphics.rectPath", "file": "community-types/shared/script-ui-graphics/rect-path.md", "summary": "Open when looking up ScriptUIGraphics.rectPath in Shared Adobe platform.", "keywords": ["ScriptUIGraphics.rectPath"]},
-  {"topic": "ScriptUIGraphics.strokePath", "file": "community-types/shared/script-ui-graphics/stroke-path.md", "summary": "Open when looking up ScriptUIGraphics.strokePath in Shared Adobe platform.", "keywords": ["ScriptUIGraphics.strokePath"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ScriptUIGraphics.strokePath", "file": "community-types/shared/script-ui-graphics/stroke-path.md", "summary": "Open when looking up ScriptUIGraphics.strokePath in Shared Adobe platform.", "keywords": ["ScriptUIGraphics.strokePath"]}
 ]}

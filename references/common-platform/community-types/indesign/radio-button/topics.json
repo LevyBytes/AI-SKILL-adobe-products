@@ -41,6 +41,5 @@
   {"topic": "RadioButton.submitFormBehaviors", "file": "community-types/indesign/radio-button/submit-form-behaviors.md", "summary": "Open when looking up RadioButton.submitFormBehaviors in Shared Adobe platform.", "keywords": ["RadioButton.submitFormBehaviors"]},
   {"topic": "RadioButton.textFrames", "file": "community-types/indesign/radio-button/text-frames.md", "summary": "Open when looking up RadioButton.textFrames in Shared Adobe platform.", "keywords": ["RadioButton.textFrames"]},
   {"topic": "RadioButton.viewZoomBehaviors", "file": "community-types/indesign/radio-button/view-zoom-behaviors.md", "summary": "Open when looking up RadioButton.viewZoomBehaviors in Shared Adobe platform.", "keywords": ["RadioButton.viewZoomBehaviors"]},
-  {"topic": "RadioButton.wmfs", "file": "community-types/indesign/radio-button/wmfs.md", "summary": "Open when looking up RadioButton.wmfs in Shared Adobe platform.", "keywords": ["RadioButton.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RadioButton.wmfs", "file": "community-types/indesign/radio-button/wmfs.md", "summary": "Open when looking up RadioButton.wmfs in Shared Adobe platform.", "keywords": ["RadioButton.wmfs"]}
 ]}

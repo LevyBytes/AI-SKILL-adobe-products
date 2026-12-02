@@ -14,6 +14,5 @@
   {"topic": "Use text templates in videos references", "file": "web/use-text-templates-in-videos/reference-index.md", "summary": "Open when looking up Use text templates in videos in Firefly.", "keywords": ["Use text templates in videos references"]},
   {"topic": "Export projects references", "file": "web/export-projects/reference-index.md", "summary": "Open when looking up Export projects in Firefly.", "keywords": ["Export projects references"]},
   {"topic": "View the keyboard shortcuts references", "file": "web/view-the-keyboard-shortcuts/reference-index.md", "summary": "Open when looking up View the keyboard shortcuts in Firefly.", "keywords": ["View the keyboard shortcuts references"]},
-  {"topic": "Known limitations in firefly video editor references", "file": "web/known-limitations-in-firefly-video-editor/reference-index.md", "summary": "Open when looking up Known limitations in firefly video editor in Firefly.", "keywords": ["Known limitations in firefly video editor references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Known limitations in firefly video editor references", "file": "web/known-limitations-in-firefly-video-editor/reference-index.md", "summary": "Open when looking up Known limitations in firefly video editor in Firefly.", "keywords": ["Known limitations in firefly video editor references"]}
 ]}

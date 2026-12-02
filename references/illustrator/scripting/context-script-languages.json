@@ -9,6 +9,5 @@
   {"topic": "Installing scripts in the scripts menu references", "file": "scripting/installing-scripts-in-the-scripts-menu/reference-index.md", "summary": "Open when looking up Installing scripts in the scripts menu in Illustrator.", "keywords": ["Installing scripts in the scripts menu references"]},
   {"topic": "Script file extensions references", "file": "scripting/script-file-extensions/reference-index.md", "summary": "Open when looking up Script file extensions in Illustrator.", "keywords": ["Script file extensions references"]},
   {"topic": "Startup scripts jsx scripts only references", "file": "scripting/startup-scripts-jsx-scripts-only/reference-index.md", "summary": "Open when looking up Startup scripts jsx scripts only in Illustrator.", "keywords": ["Startup scripts jsx scripts only references"]},
-  {"topic": "What about actions references", "file": "scripting/what-about-actions/reference-index.md", "summary": "Open when looking up What about actions in Illustrator.", "keywords": ["What about actions references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What about actions references", "file": "scripting/what-about-actions/reference-index.md", "summary": "Open when looking up What about actions in Illustrator.", "keywords": ["What about actions references"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "Media Browser shortcuts", "file": "desktop/encoding-quick-start-and-basics/default-keyboard-shortcuts/media-browser-shortcuts.md", "summary": "Open when looking up Media Browser shortcuts in Media Encoder.", "keywords": ["Media Browser shortcuts"]},
   {"topic": "Preset Browser shortcuts", "file": "desktop/encoding-quick-start-and-basics/default-keyboard-shortcuts/preset-browser-shortcuts.md", "summary": "Open when looking up Preset Browser shortcuts in Media Encoder.", "keywords": ["Preset Browser shortcuts"]},
   {"topic": "Preset shortcuts", "file": "desktop/encoding-quick-start-and-basics/default-keyboard-shortcuts/preset-shortcuts.md", "summary": "Open when looking up Preset shortcuts in Media Encoder.", "keywords": ["Preset shortcuts"]},
-  {"topic": "Workspace shortcuts", "file": "desktop/encoding-quick-start-and-basics/default-keyboard-shortcuts/workspace-shortcuts.md", "summary": "Open when looking up Workspace shortcuts in Media Encoder.", "keywords": ["Workspace shortcuts"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Workspace shortcuts", "file": "desktop/encoding-quick-start-and-basics/default-keyboard-shortcuts/workspace-shortcuts.md", "summary": "Open when looking up Workspace shortcuts in Media Encoder.", "keywords": ["Workspace shortcuts"]}
 ]}

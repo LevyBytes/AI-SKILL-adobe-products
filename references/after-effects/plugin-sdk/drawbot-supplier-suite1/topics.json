@@ -11,6 +11,5 @@
   {"topic": "RetainObject", "file": "plugin-sdk/drawbot-supplier-suite1/retain-object.md", "summary": "Open when looking up RetainObject in After Effects.", "keywords": ["RetainObject"]},
   {"topic": "SupportsPixelLayoutARGB", "file": "plugin-sdk/drawbot-supplier-suite1/supports-pixel-layout-argb.md", "summary": "Open when looking up SupportsPixelLayoutARGB in After Effects.", "keywords": ["SupportsPixelLayoutARGB"]},
   {"topic": "SupportsPixelLayoutBGRA", "file": "plugin-sdk/drawbot-supplier-suite1/supports-pixel-layout-bgra.md", "summary": "Open when looking up SupportsPixelLayoutBGRA in After Effects.", "keywords": ["SupportsPixelLayoutBGRA"]},
-  {"topic": "SupportsText", "file": "plugin-sdk/drawbot-supplier-suite1/supports-text.md", "summary": "Open when looking up SupportsText in After Effects.", "keywords": ["SupportsText"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SupportsText", "file": "plugin-sdk/drawbot-supplier-suite1/supports-text.md", "summary": "Open when looking up SupportsText in After Effects.", "keywords": ["SupportsText"]}
 ]}

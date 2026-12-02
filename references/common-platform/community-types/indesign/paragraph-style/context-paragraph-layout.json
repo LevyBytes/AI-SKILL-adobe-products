@@ -28,6 +28,5 @@
   {"topic": "ParagraphStyle.splitColumnInsideGutter", "file": "community-types/indesign/paragraph-style/split-column-inside-gutter.md", "summary": "Open when looking up ParagraphStyle.splitColumnInsideGutter in Shared Adobe platform.", "keywords": ["ParagraphStyle.splitColumnInsideGutter"]},
   {"topic": "ParagraphStyle.splitColumnOutsideGutter", "file": "community-types/indesign/paragraph-style/split-column-outside-gutter.md", "summary": "Open when looking up ParagraphStyle.splitColumnOutsideGutter in Shared Adobe platform.", "keywords": ["ParagraphStyle.splitColumnOutsideGutter"]},
   {"topic": "ParagraphStyle.tabList", "file": "community-types/indesign/paragraph-style/tab-list.md", "summary": "Open when looking up ParagraphStyle.tabList in Shared Adobe platform.", "keywords": ["ParagraphStyle.tabList"]},
-  {"topic": "ParagraphStyle.tabStops", "file": "community-types/indesign/paragraph-style/tab-stops.md", "summary": "Open when looking up ParagraphStyle.tabStops in Shared Adobe platform.", "keywords": ["ParagraphStyle.tabStops"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.tabStops", "file": "community-types/indesign/paragraph-style/tab-stops.md", "summary": "Open when looking up ParagraphStyle.tabStops in Shared Adobe platform.", "keywords": ["ParagraphStyle.tabStops"]}
 ]}

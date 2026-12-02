@@ -7,6 +7,5 @@
   {"topic": "Application.name", "file": "community-types/audition/application/name.md", "summary": "Open when looking up Application.name in Shared Adobe platform.", "keywords": ["Application.name"]},
   {"topic": "Application.platform", "file": "community-types/audition/application/platform.md", "summary": "Open when looking up Application.platform in Shared Adobe platform.", "keywords": ["Application.platform"]},
   {"topic": "Application.quit", "file": "community-types/audition/application/quit.md", "summary": "Open when looking up Application.quit in Shared Adobe platform.", "keywords": ["Application.quit"]},
-  {"topic": "Application.version", "file": "community-types/audition/application/version.md", "summary": "Open when looking up Application.version in Shared Adobe platform.", "keywords": ["Application.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.version", "file": "community-types/audition/application/version.md", "summary": "Open when looking up Application.version in Shared Adobe platform.", "keywords": ["Application.version"]}
 ]}

@@ -46,6 +46,5 @@
   {"topic": "Link.unembed", "file": "community-types/indesign/link/unembed.md", "summary": "Open when looking up Link.unembed in Shared Adobe platform.", "keywords": ["Link.unembed"]},
   {"topic": "Link.unlink", "file": "community-types/indesign/link/unlink.md", "summary": "Open when looking up Link.unlink in Shared Adobe platform.", "keywords": ["Link.unlink"]},
   {"topic": "Link.update", "file": "community-types/indesign/link/update.md", "summary": "Open when looking up Link.update in Shared Adobe platform.", "keywords": ["Link.update"]},
-  {"topic": "Link.versionState", "file": "community-types/indesign/link/version-state.md", "summary": "Open when looking up Link.versionState in Shared Adobe platform.", "keywords": ["Link.versionState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Link.versionState", "file": "community-types/indesign/link/version-state.md", "summary": "Open when looking up Link.versionState in Shared Adobe platform.", "keywords": ["Link.versionState"]}
 ]}

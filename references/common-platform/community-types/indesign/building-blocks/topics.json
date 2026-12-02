@@ -7,6 +7,5 @@
   {"topic": "BuildingBlocks.item", "file": "community-types/indesign/building-blocks/item.md", "summary": "Open when looking up BuildingBlocks.item in Shared Adobe platform.", "keywords": ["BuildingBlocks.item"]},
   {"topic": "BuildingBlocks.itemByRange", "file": "community-types/indesign/building-blocks/item-by-range.md", "summary": "Open when looking up BuildingBlocks.itemByRange in Shared Adobe platform.", "keywords": ["BuildingBlocks.itemByRange"]},
   {"topic": "BuildingBlocks.length", "file": "community-types/indesign/building-blocks/length.md", "summary": "Open when looking up BuildingBlocks.length in Shared Adobe platform.", "keywords": ["BuildingBlocks.length"]},
-  {"topic": "BuildingBlocks.toSource", "file": "community-types/indesign/building-blocks/to-source.md", "summary": "Open when looking up BuildingBlocks.toSource in Shared Adobe platform.", "keywords": ["BuildingBlocks.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BuildingBlocks.toSource", "file": "community-types/indesign/building-blocks/to-source.md", "summary": "Open when looking up BuildingBlocks.toSource in Shared Adobe platform.", "keywords": ["BuildingBlocks.toSource"]}
 ]}

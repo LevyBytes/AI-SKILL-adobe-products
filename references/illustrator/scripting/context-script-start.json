@@ -5,6 +5,5 @@
   {"topic": "Your first Illustrator script", "file": "scripting/your-first-illustrator-script.md", "summary": "Open when looking up Your first Illustrator script in Illustrator.", "keywords": ["Your first Illustrator script"]},
   {"topic": "Adding features to hello world references", "file": "scripting/adding-features-to-hello-world/reference-index.md", "summary": "Open when looking up Adding features to hello world in Illustrator.", "keywords": ["Adding features to hello world references"]},
   {"topic": "For more information", "file": "scripting/for-more-information.md", "summary": "Open when looking up For more information in Illustrator.", "keywords": ["For more information"]},
-  {"topic": "Version-specific scripting changes", "file": "scripting/context-guide-versions.md", "summary": "Open when checking which scripting capabilities changed in a named release.", "keywords": ["Changelog", "version-specific scripting changes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Version-specific scripting changes", "file": "scripting/context-guide-versions.md", "summary": "Open when checking which scripting capabilities changed in a named release.", "keywords": ["Changelog", "version-specific scripting changes"]}
 ]}

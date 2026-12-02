@@ -5,6 +5,5 @@
   {"topic": "UnitValue.baseUnit", "file": "scripting/unit-value/base-unit.md", "summary": "Open when looking up UnitValue.baseUnit in Shared Adobe platform.", "keywords": ["UnitValue.baseUnit"]},
   {"topic": "UnitValue.convert()", "file": "scripting/unit-value/convert.md", "summary": "Open when looking up UnitValue.convert() in Shared Adobe platform.", "keywords": ["UnitValue.convert()"]},
   {"topic": "UnitValue.type", "file": "scripting/unit-value/type.md", "summary": "Open when looking up UnitValue.type in Shared Adobe platform.", "keywords": ["UnitValue.type"]},
-  {"topic": "UnitValue.value", "file": "scripting/unit-value/value.md", "summary": "Open when looking up UnitValue.value in Shared Adobe platform.", "keywords": ["UnitValue.value"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UnitValue.value", "file": "scripting/unit-value/value.md", "summary": "Open when looking up UnitValue.value in Shared Adobe platform.", "keywords": ["UnitValue.value"]}
 ]}

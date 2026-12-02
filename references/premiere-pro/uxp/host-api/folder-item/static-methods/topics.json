@@ -9,6 +9,5 @@
   {"topic": "createSmartBinAction", "file": "uxp/host-api/folder-item/static-methods/create-smart-bin-action.md", "summary": "Open when looking up createSmartBinAction in Premiere Pro.", "keywords": ["createSmartBinAction"]},
   {"topic": "getColorLabelIndex", "file": "uxp/host-api/folder-item/static-methods/get-color-label-index.md", "summary": "Open when looking up getColorLabelIndex in Premiere Pro.", "keywords": ["getColorLabelIndex"]},
   {"topic": "getItems", "file": "uxp/host-api/folder-item/static-methods/get-items.md", "summary": "Open when looking up getItems in Premiere Pro.", "keywords": ["getItems"]},
-  {"topic": "getProject", "file": "uxp/host-api/folder-item/static-methods/get-project.md", "summary": "Open when looking up getProject in Premiere Pro.", "keywords": ["getProject"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "getProject", "file": "uxp/host-api/folder-item/static-methods/get-project.md", "summary": "Open when looking up getProject in Premiere Pro.", "keywords": ["getProject"]}
 ]}

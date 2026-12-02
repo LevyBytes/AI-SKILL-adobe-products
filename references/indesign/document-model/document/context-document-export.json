@@ -7,6 +7,5 @@
   {"topic": "exportPageItemsToSnippet", "file": "document-model/document/export-page-items-to-snippet.md", "summary": "Open when looking up exportPageItemsToSnippet in InDesign.", "keywords": ["exportPageItemsToSnippet"]},
   {"topic": "htmlExportPreferences", "file": "document-model/document/html-export-preferences.md", "summary": "Open when looking up htmlExportPreferences in InDesign.", "keywords": ["htmlExportPreferences"]},
   {"topic": "htmlFXLExportPreferences", "file": "document-model/document/html-fxl-export-preferences.md", "summary": "Open when looking up htmlFXLExportPreferences in InDesign.", "keywords": ["htmlFXLExportPreferences"]},
-  {"topic": "publishExportPreferences", "file": "document-model/document/publish-export-preferences.md", "summary": "Open when looking up publishExportPreferences in InDesign.", "keywords": ["publishExportPreferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "publishExportPreferences", "file": "document-model/document/publish-export-preferences.md", "summary": "Open when looking up publishExportPreferences in InDesign.", "keywords": ["publishExportPreferences"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "EPSTexts.IndexSignature", "file": "community-types/indesign/eps-texts/index-signature.md", "summary": "Open when looking up EPSTexts.IndexSignature in Shared Adobe platform.", "keywords": ["EPSTexts.IndexSignature"]},
   {"topic": "EPSTexts.itemByRange", "file": "community-types/indesign/eps-texts/item-by-range.md", "summary": "Open when looking up EPSTexts.itemByRange in Shared Adobe platform.", "keywords": ["EPSTexts.itemByRange"]},
   {"topic": "EPSTexts.length", "file": "community-types/indesign/eps-texts/length.md", "summary": "Open when looking up EPSTexts.length in Shared Adobe platform.", "keywords": ["EPSTexts.length"]},
-  {"topic": "EPSTexts.toSource", "file": "community-types/indesign/eps-texts/to-source.md", "summary": "Open when looking up EPSTexts.toSource in Shared Adobe platform.", "keywords": ["EPSTexts.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EPSTexts.toSource", "file": "community-types/indesign/eps-texts/to-source.md", "summary": "Open when looking up EPSTexts.toSource in Shared Adobe platform.", "keywords": ["EPSTexts.toSource"]}
 ]}

@@ -14,6 +14,5 @@
   {"topic": "SetAntiAliasPolicy", "file": "plugin-sdk/drawbot-surface-suite1/set-anti-alias-policy.md", "summary": "Open when looking up SetAntiAliasPolicy in After Effects.", "keywords": ["SetAntiAliasPolicy"]},
   {"topic": "SetInterpolationPolicy", "file": "plugin-sdk/drawbot-surface-suite1/set-interpolation-policy.md", "summary": "Open when looking up SetInterpolationPolicy in After Effects.", "keywords": ["SetInterpolationPolicy"]},
   {"topic": "StrokePath", "file": "plugin-sdk/drawbot-surface-suite1/stroke-path.md", "summary": "Open when looking up StrokePath in After Effects.", "keywords": ["StrokePath"]},
-  {"topic": "Transform", "file": "plugin-sdk/drawbot-surface-suite1/transform.md", "summary": "Open when looking up Transform in After Effects.", "keywords": ["Transform"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Transform", "file": "plugin-sdk/drawbot-surface-suite1/transform.md", "summary": "Open when looking up Transform in After Effects.", "keywords": ["Transform"]}
 ]}

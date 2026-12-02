@@ -16,6 +16,5 @@
   {"topic": "Language.PORTUGUESE", "file": "community-types/photoshop/language/portuguese.md", "summary": "Open when looking up Language.PORTUGUESE in Shared Adobe platform.", "keywords": ["Language.PORTUGUESE"]},
   {"topic": "Language.SPANISH", "file": "community-types/photoshop/language/spanish.md", "summary": "Open when looking up Language.SPANISH in Shared Adobe platform.", "keywords": ["Language.SPANISH"]},
   {"topic": "Language.SWEDISH", "file": "community-types/photoshop/language/swedish.md", "summary": "Open when looking up Language.SWEDISH in Shared Adobe platform.", "keywords": ["Language.SWEDISH"]},
-  {"topic": "Language.SWISSGERMAN", "file": "community-types/photoshop/language/swissgerman.md", "summary": "Open when looking up Language.SWISSGERMAN in Shared Adobe platform.", "keywords": ["Language.SWISSGERMAN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Language.SWISSGERMAN", "file": "community-types/photoshop/language/swissgerman.md", "summary": "Open when looking up Language.SWISSGERMAN in Shared Adobe platform.", "keywords": ["Language.SWISSGERMAN"]}
 ]}

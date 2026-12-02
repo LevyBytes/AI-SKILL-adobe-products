@@ -1,20 +1,20 @@
 # Audition - Mixing multitrack sessions
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Arrange and edit multitrack clips with Audition in Audition. [Arrange and edit multitrack clips with Audition](arrange-and-edit-multitrack-clips-with-audition.md).
-- Open when looking up Arrange and edit multitrack clips with Audition in Audition. [Arrange and edit multitrack clips with Audition references](multitrack-clip-editing/reference-index.md).
-- Open when looking up Automating mixes with envelopes in Audition. [Automating mixes with envelopes](automating-mixes-with-envelopes.md).
-- Open when looking up Automating mixes with envelopes in Audition. [Automating mixes with envelopes references](automating-mixes-with-envelopes/reference-index.md).
-- Open when looking up Basic multitrack controls in Audition. [Basic multitrack controls](basic-multitrack-controls.md).
-- Open when looking up Basic multitrack controls in Audition. [Basic multitrack controls references](basic-multitrack-controls/reference-index.md).
-- Open when looking up Creating remix in Audition. [Creating remix](creating-remix.md).
-- Open when looking up Creating remix in Audition. [Creating remix references](creating-remix/reference-index.md).
-- Open when looking up How to match, fade, and mix clip volume with Audition in Audition. [How to match, fade, and mix clip volume with Audition](how-to-match-fade-and-mix-clip-volume-with-audition.md).
-- Open when looking up How to match, fade, and mix clip volume with Audition in Audition. [How to match, fade, and mix clip volume with Audition references](how-to-match-fade-and-mix-clip-volume-with-audition/reference-index.md).
-- Open when looking up Looping clips in Audition. [Looping clips](looping-clips.md).
-- Open when looking up Looping clips in Audition. [Looping clips references](looping-clips/reference-index.md).
+- Open when looking up Arrange and edit multitrack clips with Audition in Audition: Arrange and edit clips in the Multitrack Editor to organize timelines and refine Audition audio projects efficiently. [Arrange and edit multitrack clips with Audition](arrange-and-edit-multitrack-clips-with-audition.md).
+- Open when choosing among the 12 Arrange and edit multitrack clips with Audition topics in Audition, such as Collapse a gap between clips on a track, Copy a clip and Overlapping Clips. [Arrange and edit multitrack clips with Audition references](multitrack-clip-editing/reference-index.md).
+- Open when looking up Automating mixes with envelopes in Audition: Mix automation changes mix settings across time. [Automating mixes with envelopes](automating-mixes-with-envelopes.md).
+- Open when choosing among the 12 Automating mixes with envelopes topics in Audition, such as Adjust automation with keyframes, Automating clip settings and Automating track settings. [Automating mixes with envelopes references](automating-mixes-with-envelopes/reference-index.md).
+- Open when looking up Basic multitrack controls in Audition: Manage, organize, and adjust tracks with the Multitrack Editor in Adobe Audition. [Basic multitrack controls](basic-multitrack-controls.md).
+- Open when choosing among the 16 Basic multitrack controls topics in Audition, such as Add multiple tracks, Add or delete tracks and Add track. [Basic multitrack controls references](basic-multitrack-controls/reference-index.md).
+- Open when looking up Creating remix in Audition: Create remixes in Adobe Audition by automatically rearranging music to fit a chosen duration. [Creating remix](creating-remix.md).
+- Open when choosing among the Creating remix topics in Audition: Creating a remix. [Creating remix references](creating-remix/reference-index.md).
+- Open when looking up How to match, fade, and mix clip volume with Audition in Audition: For fades on individual audio files, see Visually fading and changing amplitude. [How to match, fade, and mix clip volume with Audition](how-to-match-fade-and-mix-clip-volume-with-audition.md).
+- Open when choosing among the 7 How to match, fade, and mix clip volume with Audition topics in Audition, such as Create a single audio clip from multiple clips and Create an audio clip from a bus or mix track. [How to match, fade, and mix clip volume with Audition references](how-to-match-fade-and-mix-clip-volume-with-audition/reference-index.md).
+- Open when looking up Looping clips in Audition: Use looping in Adobe Audition to repeat audio segments and lengthen sections smoothly inside a project. [Looping clips](looping-clips.md).
+- Open when choosing among the Looping clips topics in Audition: Enable a looped clip and change its length and Snap to loop beats. [Looping clips references](looping-clips/reference-index.md).
 - Open when looking up Multitrack clip stretching in Audition. [Multitrack clip stretching](multitrack-clip-stretching.md).
-- Open when looking up Multitrack Editor overview in Audition. [Multitrack Editor overview](multitrack-editor-overview.md).
-- Open when looking up Multitrack Editor overview in Audition. [Multitrack Editor overview references](multitrack-editor-overview/reference-index.md).
-- Open when looking up Multitrack routing and EQ controls in Audition. [Multitrack routing and EQ controls](multitrack-routing-and-eq-controls.md).
-- Open when looking up Multitrack routing and EQ controls in Audition. [Multitrack routing and EQ controls references](multitrack-routing-and-eq-controls/reference-index.md).
+- Open when looking up Multitrack Editor overview in Audition: Review the Multitrack Editor basics in Adobe Audition, including the interface, track structure, and tools used to build and mix complex audio projects. [Multitrack Editor overview](multitrack-editor-overview.md).
+- Open when choosing among the 3 Multitrack Editor overview topics in Audition, such as Customize start offset and time display for multitrack sessions. [Multitrack Editor overview references](multitrack-editor-overview/reference-index.md).
+- Open when looking up Multitrack routing and EQ controls in Audition: Route tracks and apply EQ controls in the Multitrack Editor so complex Audition mixes can be shaped and managed effectively. [Multitrack routing and EQ controls](multitrack-routing-and-eq-controls.md).
+- Open when choosing among the 5 Multitrack routing and EQ controls topics in Audition, such as Assign audio inputs and outputs to tracks, Equalize tracks and Invert the polarity of an input. [Multitrack routing and EQ controls references](multitrack-routing-and-eq-controls/reference-index.md).

@@ -25,6 +25,5 @@
   {"topic": "TextDefault.tatechuyokoYOffset", "file": "community-types/indesign/text-default/tatechuyoko-y-offset.md", "summary": "Open when looking up TextDefault.tatechuyokoYOffset in Shared Adobe platform.", "keywords": ["TextDefault.tatechuyokoYOffset"]},
   {"topic": "TextDefault.trailingAki", "file": "community-types/indesign/text-default/trailing-aki.md", "summary": "Open when looking up TextDefault.trailingAki in Shared Adobe platform.", "keywords": ["TextDefault.trailingAki"]},
   {"topic": "TextDefault.treatIdeographicSpaceAsSpace", "file": "community-types/indesign/text-default/treat-ideographic-space-as-space.md", "summary": "Open when looking up TextDefault.treatIdeographicSpaceAsSpace in Shared Adobe platform.", "keywords": ["TextDefault.treatIdeographicSpaceAsSpace"]},
-  {"topic": "TextDefault.tsume", "file": "community-types/indesign/text-default/tsume.md", "summary": "Open when looking up TextDefault.tsume in Shared Adobe platform.", "keywords": ["TextDefault.tsume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.tsume", "file": "community-types/indesign/text-default/tsume.md", "summary": "Open when looking up TextDefault.tsume in Shared Adobe platform.", "keywords": ["TextDefault.tsume"]}
 ]}

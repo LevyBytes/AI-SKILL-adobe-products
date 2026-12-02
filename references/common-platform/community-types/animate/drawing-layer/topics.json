@@ -12,6 +12,5 @@
   {"topic": "DrawingLayer.newPath", "file": "community-types/animate/drawing-layer/new-path.md", "summary": "Open when looking up DrawingLayer.newPath in Shared Adobe platform.", "keywords": ["DrawingLayer.newPath"]},
   {"topic": "DrawingLayer.setColor", "file": "community-types/animate/drawing-layer/set-color.md", "summary": "Open when looking up DrawingLayer.setColor in Shared Adobe platform.", "keywords": ["DrawingLayer.setColor"]},
   {"topic": "DrawingLayer.setFill", "file": "community-types/animate/drawing-layer/set-fill.md", "summary": "Open when looking up DrawingLayer.setFill in Shared Adobe platform.", "keywords": ["DrawingLayer.setFill"]},
-  {"topic": "DrawingLayer.setStroke", "file": "community-types/animate/drawing-layer/set-stroke.md", "summary": "Open when looking up DrawingLayer.setStroke in Shared Adobe platform.", "keywords": ["DrawingLayer.setStroke"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DrawingLayer.setStroke", "file": "community-types/animate/drawing-layer/set-stroke.md", "summary": "Open when looking up DrawingLayer.setStroke in Shared Adobe platform.", "keywords": ["DrawingLayer.setStroke"]}
 ]}

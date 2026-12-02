@@ -9,6 +9,5 @@
   {"topic": "Reference Material", "file": "uxp/css-styling/reference-material.md", "summary": "Open when looking up Reference Material in Premiere Pro.", "keywords": ["Reference Material"]},
   {"topic": "styles.css", "file": "uxp/css-styling/styles-css.md", "summary": "Open when looking up styles.css in Premiere Pro.", "keywords": ["styles.css"]},
   {"topic": "Theme Awareness", "file": "uxp/css-styling/theme-awareness.md", "summary": "Open when looking up Theme Awareness in Premiere Pro.", "keywords": ["Theme Awareness"]},
-  {"topic": "UXP CSS Variables", "file": "uxp/css-styling/uxp-css-variables.md", "summary": "Open when looking up UXP CSS Variables in Premiere Pro.", "keywords": ["UXP CSS Variables"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UXP CSS Variables", "file": "uxp/css-styling/uxp-css-variables.md", "summary": "Open when looking up UXP CSS Variables in Premiere Pro.", "keywords": ["UXP CSS Variables"]}
 ]}

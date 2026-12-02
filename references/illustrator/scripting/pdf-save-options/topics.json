@@ -54,6 +54,5 @@
   {"topic": "PDFSaveOptions.trimMarks", "file": "scripting/pdf-save-options/trim-marks.md", "summary": "Open when looking up PDFSaveOptions.trimMarks in Illustrator.", "keywords": ["PDFSaveOptions.trimMarks"]},
   {"topic": "PDFSaveOptions.trimMarkWeight", "file": "scripting/pdf-save-options/trim-mark-weight.md", "summary": "Open when looking up PDFSaveOptions.trimMarkWeight in Illustrator.", "keywords": ["PDFSaveOptions.trimMarkWeight"]},
   {"topic": "PDFSaveOptions.typename", "file": "scripting/pdf-save-options/typename.md", "summary": "Open when looking up PDFSaveOptions.typename in Illustrator.", "keywords": ["PDFSaveOptions.typename"]},
-  {"topic": "PDFSaveOptions.viewAfterSaving", "file": "scripting/pdf-save-options/view-after-saving.md", "summary": "Open when looking up PDFSaveOptions.viewAfterSaving in Illustrator.", "keywords": ["PDFSaveOptions.viewAfterSaving"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PDFSaveOptions.viewAfterSaving", "file": "scripting/pdf-save-options/view-after-saving.md", "summary": "Open when looking up PDFSaveOptions.viewAfterSaving in Illustrator.", "keywords": ["PDFSaveOptions.viewAfterSaving"]}
 ]}

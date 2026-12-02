@@ -8,7 +8,7 @@
 - Open when looking up Insert a stop in Photoshop. [Insert a stop](insert-a-stop.md).
 - Open when looking up Overwrite a single command in Photoshop. [Overwrite a single command](overwrite-a-single-command.md).
 - Open when looking up Rearrange commands within an action in Photoshop. [Rearrange commands within an action](rearrange-commands-within-an-action.md).
-- Open when looking up Record a path in Photoshop. [Record a path](record-a-path.md).
-- Open when looking up Record a path in Photoshop. [Record a path references](record-a-path/reference-index.md).
+- Open when looking up Record a path in Photoshop: Use Insert Path in Adobe Photoshop when an action needs to contain a detailed path. [Record a path](record-a-path.md).
+- Open when choosing among the Record a path topics in Photoshop: Record a path in an action. [Record a path references](record-a-path/reference-index.md).
 - Open when looking up Record an action in Photoshop. [Record an action](record-an-action.md).
 - Open when looking up Record an action again in Photoshop. [Record an action again](record-an-action-again.md).

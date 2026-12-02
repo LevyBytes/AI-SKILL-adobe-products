@@ -1,25 +1,25 @@
 # Illustrator - Apply transparency and blending
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adjust transparency using opacity masks in Illustrator. [Adjust transparency using opacity masks](adjust-transparency-using-opacity-masks.md).
-- Open when looking up Adjust transparency using opacity masks in Illustrator. [Adjust transparency using opacity masks references](opacity-masks/reference-index.md).
+- Open when looking up Adjust transparency using opacity masks in Illustrator: Create opacity masks and adjust the relative positions of masked and masking objects to control transparency in your artwork. [Adjust transparency using opacity masks](adjust-transparency-using-opacity-masks.md).
+- Open when choosing among the 3 Adjust transparency using opacity masks topics in Illustrator, such as Adjust the relative position of masked and masking objects. [Adjust transparency using opacity masks references](opacity-masks/reference-index.md).
 - Open when looking up Blend Options overview in Illustrator. [Blend Options overview](blend-options-overview.md).
-- Open when looking up Blended objects overview in Illustrator. [Blended objects overview](blended-objects-overview.md).
-- Open when looking up Blended objects overview in Illustrator. [Blended objects overview references](blended-objects-overview/reference-index.md).
+- Open when looking up Blended objects overview in Illustrator: Understand blended objects and use them to create visual transitions between colors and shapes. [Blended objects overview](blended-objects-overview.md).
+- Open when choosing among the Blended objects overview topics in Illustrator: Blend between objects and Rules to blend between different objects. [Blended objects overview references](blended-objects-overview/reference-index.md).
 - Open when looking up Blending mode types in Illustrator. [Blending mode types](blending-mode-types.md).
 - Open when looking up Change and manage blending modes in Illustrator. [Change and manage blending modes](change-and-manage-blending-modes.md).
 - Open when looking up Clip and invert opacity masks in Illustrator. [Clip and invert opacity masks](clip-and-invert-opacity-masks.md).
-- Open when looking up Create blends in Illustrator. [Create blends](create-blends.md).
-- Open when looking up Create blends in Illustrator. [Create blends references](create-blends/reference-index.md).
+- Open when looking up Create blends in Illustrator: Create object blends that improve designs through smooth transitions across colors and shapes. [Create blends](create-blends.md).
+- Open when choosing among the Create blends topics in Illustrator: Create a blend with the Blend tool and Create a blend with the Make command. [Create blends references](create-blends/reference-index.md).
 - Open when looking up Create knockout shapes in Illustrator. [Create knockout shapes](create-knockout-shapes.md).
 - Open when looking up Create transparency knockout groups in Illustrator. [Create transparency knockout groups](create-transparency-knockout-groups.md).
-- Open when looking up Deactivate, reactivate, or remove opacity masks in Illustrator. [Deactivate, reactivate, or remove opacity masks](deactivate-reactivate-or-remove-opacity-masks.md).
-- Open when looking up Deactivate, reactivate, or remove opacity masks in Illustrator. [Deactivate, reactivate, or remove opacity masks references](deactivate-reactivate-or-remove-opacity-masks/reference-index.md).
-- Open when looking up Modify the spine of blended objects in Illustrator. [Modify the spine of blended objects](modify-the-spine-of-blended-objects.md).
-- Open when looking up Modify the spine of blended objects in Illustrator. [Modify the spine of blended objects references](modify-the-spine-of-blended-objects/reference-index.md).
-- Open when looking up Release or expand blended objects in Illustrator. [Release or expand blended objects](release-or-expand-blended-objects.md).
-- Open when looking up Release or expand blended objects in Illustrator. [Release or expand blended objects references](release-or-expand-blended-objects/reference-index.md).
+- Open when looking up Deactivate, reactivate, or remove opacity masks in Illustrator: Deactivate, reactivate, or remove opacity masks from your artwork. [Deactivate, reactivate, or remove opacity masks](deactivate-reactivate-or-remove-opacity-masks.md).
+- Open when choosing among the Deactivate, reactivate, or remove opacity masks topics in Illustrator: Remove opacity masks. [Deactivate, reactivate, or remove opacity masks references](deactivate-reactivate-or-remove-opacity-masks/reference-index.md).
+- Open when looking up Modify the spine of blended objects in Illustrator: Change, replace, or reverse the spine to control how steps align and flow in a blended object. [Modify the spine of blended objects](modify-the-spine-of-blended-objects.md).
+- Open when choosing among the Modify the spine of blended objects topics in Illustrator: Adjust the shape of spine, Replace the spine with a different path and Reverse the order of a blend on its spine. [Modify the spine of blended objects references](modify-the-spine-of-blended-objects/reference-index.md).
+- Open when looking up Release or expand blended objects in Illustrator: Release or expand blended objects in Illustrator to turn them into separate, editable shapes. [Release or expand blended objects](release-or-expand-blended-objects.md).
+- Open when choosing among the Release or expand blended objects topics in Illustrator: Expand blended objects and Release blended objects. [Release or expand blended objects references](release-or-expand-blended-objects/reference-index.md).
 - Open when looking up Reverse the stacking order in blended objects in Illustrator. [Reverse the stacking order in blended objects](reverse-the-stacking-order-in-blended-objects.md).
-- Open when looking up Transparency panel overview in Illustrator. [Transparency panel overview](transparency-panel-overview.md).
-- Open when looking up Transparency panel overview in Illustrator. [Transparency panel overview references](transparency-panel-overview/reference-index.md).
+- Open when looking up Transparency panel overview in Illustrator: Review the Transparency panel options and what each one controls. [Transparency panel overview](transparency-panel-overview.md).
+- Open when choosing among the Transparency panel overview topics in Illustrator: Transparency panel and Transparency panel menu. [Transparency panel overview references](transparency-panel-overview/reference-index.md).
 - Open when looking up View transparency in the artwork in Illustrator. [View transparency in the artwork](view-transparency-in-the-artwork.md).

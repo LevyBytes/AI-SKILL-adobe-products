@@ -10,13 +10,13 @@
 - Open when looking up Embed Linked Smart Objects in Photoshop. [Embed Linked Smart Objects](embed-linked-smart-objects.md).
 - Open when looking up Export the contents of an embedded Smart Object in Photoshop. [Export the contents of an embedded Smart Object](export-the-contents-of-an-embedded-smart-object.md).
 - Open when looking up Filter the Layers panel by Smart Objects in Photoshop. [Filter the Layers panel by Smart Objects](filter-the-layers-panel-by-smart-objects.md).
-- Open when looking up Package and locate linked Smart Objects in Photoshop. [Package and locate linked Smart Objects](package-and-locate-linked-smart-objects.md).
-- Open when looking up Package and locate linked Smart Objects in Photoshop. [Package and locate linked Smart Objects references](package-and-locate-linked-smart-objects/reference-index.md).
-- Open when looking up Rasterize Smart Objects in Photoshop. [Rasterize Smart Objects](rasterize-smart-objects.md).
-- Open when looking up Rasterize Smart Objects in Photoshop. [Rasterize Smart Objects references](rasterize-smart-objects/reference-index.md).
+- Open when looking up Package and locate linked Smart Objects in Photoshop: Keep an Adobe Photoshop document and its linked files together in one folder so external links stay organized and are less likely to be lost. [Package and locate linked Smart Objects](package-and-locate-linked-smart-objects.md).
+- Open when choosing among the Package and locate linked Smart Objects topics in Photoshop: Package linked Smart Objects and Relink Smart Objects. [Package and locate linked Smart Objects references](package-and-locate-linked-smart-objects/reference-index.md).
+- Open when looking up Rasterize Smart Objects in Photoshop: Understand what changes when a Smart Object becomes a regular layer in Adobe Photoshop and why that makes edits permanent. [Rasterize Smart Objects](rasterize-smart-objects.md).
+- Open when choosing among the Rasterize Smart Objects topics in Photoshop: Effects of rasterization. [Rasterize Smart Objects references](rasterize-smart-objects/reference-index.md).
 - Open when looking up Replace the contents of a Smart Object in Photoshop. [Replace the contents of a Smart Object](replace-the-contents-of-a-smart-object.md).
 - Open when looking up Reset Smart Object transforms in Photoshop. [Reset Smart Object transforms](reset-smart-object-transforms.md).
-- Open when looking up Smart Objects - overview and benefits in Photoshop. [Smart Objects - overview and benefits](smart-objects-overview-and-benefits.md).
-- Open when looking up Smart Objects - overview and benefits in Photoshop. [Smart Objects - overview and benefits references](smart-objects-overview-and-benefits/reference-index.md).
+- Open when looking up Smart Objects - overview and benefits in Photoshop: Use Adobe Photoshop Smart Objects to edit layers without degrading image quality while keeping linked or embedded files easy to refresh. [Smart Objects - overview and benefits](smart-objects-overview-and-benefits.md).
+- Open when choosing among the Smart Objects - overview and benefits topics in Photoshop: Advantages of Smart Objects and Limitations of Smart Objects. [Smart Objects - overview and benefits references](smart-objects-overview-and-benefits/reference-index.md).
 - Open when looking up Update Linked Smart Objects in Photoshop. [Update Linked Smart Objects](update-linked-smart-objects.md).
 - Open when looking up View Linked Smart Object properties in Photoshop. [View Linked Smart Object properties](view-linked-smart-object-properties.md).

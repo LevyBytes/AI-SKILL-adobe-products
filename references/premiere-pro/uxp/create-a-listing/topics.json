@@ -6,6 +6,5 @@
   {"topic": "3. Plugin Details", "file": "uxp/create-a-listing/plugin-details.md", "summary": "Open when looking up 3. Plugin Details in Premiere Pro.", "keywords": ["3. Plugin Details"]},
   {"topic": "3. Plugin Package", "file": "uxp/create-a-listing/plugin-package.md", "summary": "Open when looking up 3. Plugin Package in Premiere Pro.", "keywords": ["3. Plugin Package"]},
   {"topic": "4. Add a new Version", "file": "uxp/create-a-listing/add-a-new-version.md", "summary": "Open when looking up 4. Add a new Version in Premiere Pro.", "keywords": ["4. Add a new Version"]},
-  {"topic": "Hybrid plugins support", "file": "uxp/create-a-listing/hybrid-plugins-support.md", "summary": "Open when looking up Hybrid plugins support in Premiere Pro.", "keywords": ["Hybrid plugins support"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Hybrid plugins support", "file": "uxp/create-a-listing/hybrid-plugins-support.md", "summary": "Open when looking up Hybrid plugins support in Premiere Pro.", "keywords": ["Hybrid plugins support"]}
 ]}

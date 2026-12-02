@@ -37,6 +37,5 @@
   {"topic": "UKRAINE_UKRAINIAN", "file": "document-model/language-and-region/ukraineukrainian.md", "summary": "Open when looking up UKRAINE_UKRAINIAN in InDesign.", "keywords": ["UKRAINE_UKRAINIAN"]},
   {"topic": "UNITED_KINGDOM_ENGLISH", "file": "document-model/language-and-region/unitedkingdomenglish.md", "summary": "Open when looking up UNITED_KINGDOM_ENGLISH in InDesign.", "keywords": ["UNITED_KINGDOM_ENGLISH"]},
   {"topic": "UNITED_STATES_ENGLISH", "file": "document-model/language-and-region/unitedstatesenglish.md", "summary": "Open when looking up UNITED_STATES_ENGLISH in InDesign.", "keywords": ["UNITED_STATES_ENGLISH"]},
-  {"topic": "VIETNAM_VIETNAMESE", "file": "document-model/language-and-region/vietnamvietnamese.md", "summary": "Open when looking up VIETNAM_VIETNAMESE in InDesign.", "keywords": ["VIETNAM_VIETNAMESE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VIETNAM_VIETNAMESE", "file": "document-model/language-and-region/vietnamvietnamese.md", "summary": "Open when looking up VIETNAM_VIETNAMESE in InDesign.", "keywords": ["VIETNAM_VIETNAMESE"]}
 ]}

@@ -25,6 +25,5 @@
   {"topic": "textStyleRanges", "file": "document-model/endnote/text-style-ranges.md", "summary": "Open when looking up textStyleRanges in InDesign.", "keywords": ["textStyleRanges"]},
   {"topic": "toSource", "file": "document-model/endnote/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/endnote/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "words", "file": "document-model/endnote/words.md", "summary": "Open when looking up words in InDesign.", "keywords": ["words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "words", "file": "document-model/endnote/words.md", "summary": "Open when looking up words in InDesign.", "keywords": ["words"]}
 ]}

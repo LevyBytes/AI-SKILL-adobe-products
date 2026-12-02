@@ -17,6 +17,5 @@
   {"topic": "GraphicLayer.properties", "file": "community-types/indesign/graphic-layer/properties.md", "summary": "Open when looking up GraphicLayer.properties in Shared Adobe platform.", "keywords": ["GraphicLayer.properties"]},
   {"topic": "GraphicLayer.sectionDividerLayer", "file": "community-types/indesign/graphic-layer/section-divider-layer.md", "summary": "Open when looking up GraphicLayer.sectionDividerLayer in Shared Adobe platform.", "keywords": ["GraphicLayer.sectionDividerLayer"]},
   {"topic": "GraphicLayer.separatorLayer", "file": "community-types/indesign/graphic-layer/separator-layer.md", "summary": "Open when looking up GraphicLayer.separatorLayer in Shared Adobe platform.", "keywords": ["GraphicLayer.separatorLayer"]},
-  {"topic": "GraphicLayer.viewState", "file": "community-types/indesign/graphic-layer/view-state.md", "summary": "Open when looking up GraphicLayer.viewState in Shared Adobe platform.", "keywords": ["GraphicLayer.viewState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GraphicLayer.viewState", "file": "community-types/indesign/graphic-layer/view-state.md", "summary": "Open when looking up GraphicLayer.viewState in Shared Adobe platform.", "keywords": ["GraphicLayer.viewState"]}
 ]}

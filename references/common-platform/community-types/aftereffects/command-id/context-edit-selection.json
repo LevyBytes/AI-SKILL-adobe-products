@@ -8,6 +8,5 @@
   {"topic": "_CommandID.Redo", "file": "community-types/aftereffects/command-id/redo.md", "summary": "Open when looking up _CommandID.Redo in Shared Adobe platform.", "keywords": ["_CommandID.Redo"]},
   {"topic": "_CommandID.Redo2", "file": "community-types/aftereffects/command-id/redo2.md", "summary": "Open when looking up _CommandID.Redo2 in Shared Adobe platform.", "keywords": ["_CommandID.Redo2"]},
   {"topic": "_CommandID.SelectAll", "file": "community-types/aftereffects/command-id/select-all.md", "summary": "Open when looking up _CommandID.SelectAll in Shared Adobe platform.", "keywords": ["_CommandID.SelectAll"]},
-  {"topic": "_CommandID.Undo", "file": "community-types/aftereffects/command-id/undo.md", "summary": "Open when looking up _CommandID.Undo in Shared Adobe platform.", "keywords": ["_CommandID.Undo"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.Undo", "file": "community-types/aftereffects/command-id/undo.md", "summary": "Open when looking up _CommandID.Undo in Shared Adobe platform.", "keywords": ["_CommandID.Undo"]}
 ]}

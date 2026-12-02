@@ -22,6 +22,5 @@
   {"topic": "Swatch references", "file": "community-types/indesign/swatch/reference-index.md", "summary": "Open when looking up Swatch in Shared Adobe platform.", "keywords": ["Swatch references"]},
   {"topic": "Swatches references", "file": "community-types/indesign/swatches/reference-index.md", "summary": "Open when looking up Swatches in Shared Adobe platform.", "keywords": ["Swatches references"]},
   {"topic": "Tint", "file": "community-types/indesign/tint.md", "summary": "Open when looking up Tint in Shared Adobe platform.", "keywords": ["Tint"]},
-  {"topic": "Tints references", "file": "community-types/indesign/tints/reference-index.md", "summary": "Open when looking up Tints in Shared Adobe platform.", "keywords": ["Tints references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tints references", "file": "community-types/indesign/tints/reference-index.md", "summary": "Open when looking up Tints in Shared Adobe platform.", "keywords": ["Tints references"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "ArticleMembers.IndexSignature", "file": "community-types/indesign/article-members/index-signature.md", "summary": "Open when looking up ArticleMembers.IndexSignature in Shared Adobe platform.", "keywords": ["ArticleMembers.IndexSignature"]},
   {"topic": "ArticleMembers.itemByRange", "file": "community-types/indesign/article-members/item-by-range.md", "summary": "Open when looking up ArticleMembers.itemByRange in Shared Adobe platform.", "keywords": ["ArticleMembers.itemByRange"]},
   {"topic": "ArticleMembers.length", "file": "community-types/indesign/article-members/length.md", "summary": "Open when looking up ArticleMembers.length in Shared Adobe platform.", "keywords": ["ArticleMembers.length"]},
-  {"topic": "ArticleMembers.toSource", "file": "community-types/indesign/article-members/to-source.md", "summary": "Open when looking up ArticleMembers.toSource in Shared Adobe platform.", "keywords": ["ArticleMembers.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ArticleMembers.toSource", "file": "community-types/indesign/article-members/to-source.md", "summary": "Open when looking up ArticleMembers.toSource in Shared Adobe platform.", "keywords": ["ArticleMembers.toSource"]}
 ]}

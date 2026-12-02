@@ -9,6 +9,5 @@
   {"topic": "sameParaStyleSpacing", "file": "document-model/find-transliterate-preference/same-para-style-spacing.md", "summary": "Open when looking up sameParaStyleSpacing in InDesign.", "keywords": ["sameParaStyleSpacing"]},
   {"topic": "singleWordJustification", "file": "document-model/find-transliterate-preference/single-word-justification.md", "summary": "Open when looking up singleWordJustification in InDesign.", "keywords": ["singleWordJustification"]},
   {"topic": "spaceAfter", "file": "document-model/find-transliterate-preference/space-after.md", "summary": "Open when looking up spaceAfter in InDesign.", "keywords": ["spaceAfter"]},
-  {"topic": "spaceBefore", "file": "document-model/find-transliterate-preference/space-before.md", "summary": "Open when looking up spaceBefore in InDesign.", "keywords": ["spaceBefore"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "spaceBefore", "file": "document-model/find-transliterate-preference/space-before.md", "summary": "Open when looking up spaceBefore in InDesign.", "keywords": ["spaceBefore"]}
 ]}

@@ -28,6 +28,5 @@
   {"topic": "FindGrepPreference.otfTitling", "file": "community-types/indesign/find-grep-preference/otf-titling.md", "summary": "Open when looking up FindGrepPreference.otfTitling in Shared Adobe platform.", "keywords": ["FindGrepPreference.otfTitling"]},
   {"topic": "FindGrepPreference.pointSize", "file": "community-types/indesign/find-grep-preference/point-size.md", "summary": "Open when looking up FindGrepPreference.pointSize in Shared Adobe platform.", "keywords": ["FindGrepPreference.pointSize"]},
   {"topic": "FindGrepPreference.positionalForm", "file": "community-types/indesign/find-grep-preference/positional-form.md", "summary": "Open when looking up FindGrepPreference.positionalForm in Shared Adobe platform.", "keywords": ["FindGrepPreference.positionalForm"]},
-  {"topic": "FindGrepPreference.setNthDesignAxis", "file": "community-types/indesign/find-grep-preference/set-nth-design-axis.md", "summary": "Open when looking up FindGrepPreference.setNthDesignAxis in Shared Adobe platform.", "keywords": ["FindGrepPreference.setNthDesignAxis"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindGrepPreference.setNthDesignAxis", "file": "community-types/indesign/find-grep-preference/set-nth-design-axis.md", "summary": "Open when looking up FindGrepPreference.setNthDesignAxis in Shared Adobe platform.", "keywords": ["FindGrepPreference.setNthDesignAxis"]}
 ]}

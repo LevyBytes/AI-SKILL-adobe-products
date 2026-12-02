@@ -5,6 +5,5 @@
   {"topic": "E-signature field properties", "file": "desktop/work-with-pdf-forms/customize-pdf-form-fields/field-specific-properties/e-signature-field-properties.md", "summary": "Open when looking up E-signature field properties in Acrobat.", "keywords": ["E-signature field properties"]},
   {"topic": "List box properties", "file": "desktop/work-with-pdf-forms/customize-pdf-form-fields/field-specific-properties/list-box-properties.md", "summary": "Open when looking up List box properties in Acrobat.", "keywords": ["List box properties"]},
   {"topic": "Radio button properties", "file": "desktop/work-with-pdf-forms/customize-pdf-form-fields/field-specific-properties/radio-button-properties.md", "summary": "Open when looking up Radio button properties in Acrobat.", "keywords": ["Radio button properties"]},
-  {"topic": "Text field properties", "file": "desktop/work-with-pdf-forms/customize-pdf-form-fields/field-specific-properties/text-field-properties.md", "summary": "Open when looking up Text field properties in Acrobat.", "keywords": ["Text field properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text field properties", "file": "desktop/work-with-pdf-forms/customize-pdf-form-fields/field-specific-properties/text-field-properties.md", "summary": "Open when looking up Text field properties in Acrobat.", "keywords": ["Text field properties"]}
 ]}

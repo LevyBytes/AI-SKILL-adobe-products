@@ -10,6 +10,5 @@
   {"topic": "RenderQueue.render()", "file": "scripting/render-queue/render.md", "summary": "Open when looking up RenderQueue.render() in After Effects.", "keywords": ["RenderQueue.render()"]},
   {"topic": "RenderQueue.rendering", "file": "scripting/render-queue/rendering.md", "summary": "Open when looking up RenderQueue.rendering in After Effects.", "keywords": ["RenderQueue.rendering"]},
   {"topic": "RenderQueue.showWindow()", "file": "scripting/render-queue/show-window.md", "summary": "Open when looking up RenderQueue.showWindow() in After Effects.", "keywords": ["RenderQueue.showWindow()"]},
-  {"topic": "RenderQueue.stopRendering()", "file": "scripting/render-queue/stop-rendering.md", "summary": "Open when looking up RenderQueue.stopRendering() in After Effects.", "keywords": ["RenderQueue.stopRendering()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RenderQueue.stopRendering()", "file": "scripting/render-queue/stop-rendering.md", "summary": "Open when looking up RenderQueue.stopRendering() in After Effects.", "keywords": ["RenderQueue.stopRendering()"]}
 ]}

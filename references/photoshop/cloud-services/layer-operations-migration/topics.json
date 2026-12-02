@@ -10,6 +10,5 @@
   {"topic": "Need help?", "file": "cloud-services/layer-operations-migration/need-help.md", "summary": "Open when looking up Need help? in Photoshop.", "keywords": ["Need help?"]},
   {"topic": "Smart Object Operations", "file": "cloud-services/layer-operations-migration/smart-object-operations.md", "summary": "Open when looking up Smart Object Operations in Photoshop.", "keywords": ["Smart Object Operations"]},
   {"topic": "Text Layer Operations", "file": "cloud-services/layer-operations-migration/text-layer-operations.md", "summary": "Open when looking up Text Layer Operations in Photoshop.", "keywords": ["Text Layer Operations"]},
-  {"topic": "What's next?", "file": "cloud-services/layer-operations-migration/what-s-next.md", "summary": "Open when looking up What's next? in Photoshop.", "keywords": ["What's next?"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What's next?", "file": "cloud-services/layer-operations-migration/what-s-next.md", "summary": "Open when looking up What's next? in Photoshop.", "keywords": ["What's next?"]}
 ]}

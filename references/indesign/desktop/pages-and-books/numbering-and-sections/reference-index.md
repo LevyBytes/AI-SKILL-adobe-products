@@ -1,14 +1,14 @@
 # InDesign - Page numbers chapters and sections
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add auto-update page numbers and section markers in InDesign. [Add auto-update page numbers and section markers](add-auto-update-page-numbers-and-section-markers.md).
-- Open when looking up Add auto-update page numbers and section markers in InDesign. [Add auto-update page numbers and section markers references](add-auto-update-page-numbers-and-section-markers/reference-index.md).
-- Open when looking up Change page and chapter number formatting in InDesign. [Change page and chapter number formatting](change-page-and-chapter-number-formatting.md).
-- Open when looking up Change page and chapter number formatting in InDesign. [Change page and chapter number formatting references](change-page-and-chapter-number-formatting/reference-index.md).
-- Open when looking up Create running headers and footers in InDesign. [Create running headers and footers](create-running-headers-and-footers.md).
-- Open when looking up Create running headers and footers in InDesign. [Create running headers and footers references](create-running-headers-and-footers/reference-index.md).
+- Open when looking up Add auto-update page numbers and section markers in InDesign: Use jump line markers in Adobe InDesign so continuation page references stay correct as text reflows. [Add auto-update page numbers and section markers](add-auto-update-page-numbers-and-section-markers.md).
+- Open when choosing among the 10 Add auto-update page numbers and section markers topics in InDesign, such as Add a chapter number, Add auto-update chapter numbers and Add automatically updated section markers. [Add auto-update page numbers and section markers references](add-auto-update-page-numbers-and-section-markers/reference-index.md).
+- Open when looking up Change page and chapter number formatting in InDesign: Adobe InDesign can use customized page and chapter number styles so numbering displays the way a document or book requires. [Change page and chapter number formatting](change-page-and-chapter-number-formatting.md).
+- Open when choosing among the 4 Change page and chapter number formatting topics in InDesign, such as Add page or chapter numbers, Change page numbering style and Configure numbering options for a book. [Change page and chapter number formatting references](change-page-and-chapter-number-formatting/reference-index.md).
+- Open when looking up Create running headers and footers in InDesign: In Adobe InDesign, text variables and parent pages can produce running headers and footers that update page information consistently. [Create running headers and footers](create-running-headers-and-footers.md).
+- Open when choosing among the Create running headers and footers topics in InDesign: Build headers and footers on a parent page and Create variables for running headers and footers. [Create running headers and footers references](create-running-headers-and-footers/reference-index.md).
 - Open when looking up Document numbering options in InDesign. [Document numbering options](document-numbering-options.md).
 - Open when looking up Switch between absolute and section numbering in InDesign. [Switch between absolute and section numbering](switch-between-absolute-and-section-numbering.md).
-- Open when looking up Turn off automatic page numbering for books in InDesign. [Turn off automatic page numbering for books](turn-off-automatic-page-numbering-for-books.md).
-- Open when looking up Turn off automatic page numbering for books in InDesign. [Turn off automatic page numbering for books references](turn-off-automatic-page-numbering-for-books/reference-index.md).
+- Open when looking up Turn off automatic page numbering for books in InDesign: Adobe InDesign books can be numbered manually by disabling automatic updates, giving you direct control over page, section, and chapter numbering. [Turn off automatic page numbering for books](turn-off-automatic-page-numbering-for-books.md).
+- Open when choosing among the Turn off automatic page numbering for books topics in InDesign: Manage page and section numbering in a book and Update numbering manually in a book. [Turn off automatic page numbering for books references](turn-off-automatic-page-numbering-for-books/reference-index.md).
 - Open when looking up Use sequential paragraph numbering in books in InDesign. [Use sequential paragraph numbering in books](use-sequential-paragraph-numbering-in-books.md).

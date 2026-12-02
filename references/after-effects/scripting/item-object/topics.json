@@ -1,4 +1,3 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Localized strings", "file": "scripting/item-object/localized-strings.md", "summary": "Open when looking up Localized strings in After Effects.", "keywords": ["Localized strings"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Localized strings", "file": "scripting/item-object/localized-strings.md", "summary": "Open when looking up Localized strings in After Effects.", "keywords": ["Localized strings"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "makeSelection", "file": "uxp/host-api/path-item/make-selection.md", "summary": "Open when looking up makeSelection in Photoshop.", "keywords": ["makeSelection"]},
   {"topic": "remove", "file": "uxp/host-api/path-item/remove.md", "summary": "Open when looking up remove in Photoshop.", "keywords": ["remove"]},
   {"topic": "select", "file": "uxp/host-api/path-item/select.md", "summary": "Open when looking up select in Photoshop.", "keywords": ["select"]},
-  {"topic": "strokePath", "file": "uxp/host-api/path-item/stroke-path.md", "summary": "Open when looking up strokePath in Photoshop.", "keywords": ["strokePath"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "strokePath", "file": "uxp/host-api/path-item/stroke-path.md", "summary": "Open when looking up strokePath in Photoshop.", "keywords": ["strokePath"]}
 ]}

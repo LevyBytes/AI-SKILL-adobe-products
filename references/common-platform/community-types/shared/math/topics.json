@@ -25,6 +25,5 @@
   {"topic": "Math.sqrt", "file": "community-types/shared/math/sqrt.md", "summary": "Open when looking up Math.sqrt in Shared Adobe platform.", "keywords": ["Math.sqrt"]},
   {"topic": "Math.SQRT1_2", "file": "community-types/shared/math/sqrt12.md", "summary": "Open when looking up Math.SQRT1_2 in Shared Adobe platform.", "keywords": ["Math.SQRT1_2"]},
   {"topic": "Math.SQRT2", "file": "community-types/shared/math/sqrt2.md", "summary": "Open when looking up Math.SQRT2 in Shared Adobe platform.", "keywords": ["Math.SQRT2"]},
-  {"topic": "Math.tan", "file": "community-types/shared/math/tan.md", "summary": "Open when looking up Math.tan in Shared Adobe platform.", "keywords": ["Math.tan"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Math.tan", "file": "community-types/shared/math/tan.md", "summary": "Open when looking up Math.tan in Shared Adobe platform.", "keywords": ["Math.tan"]}
 ]}

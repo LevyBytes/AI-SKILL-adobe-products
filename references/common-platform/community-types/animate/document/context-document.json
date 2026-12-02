@@ -10,6 +10,5 @@
   {"topic": "Document.height", "file": "community-types/animate/document/height.md", "summary": "Open when looking up Document.height in Shared Adobe platform.", "keywords": ["Document.height"]},
   {"topic": "Document.width", "file": "community-types/animate/document/width.md", "summary": "Open when looking up Document.width in Shared Adobe platform.", "keywords": ["Document.width"]},
   {"topic": "Document.frameRate", "file": "community-types/animate/document/frame-rate.md", "summary": "Open when looking up Document.frameRate in Shared Adobe platform.", "keywords": ["Document.frameRate"]},
-  {"topic": "Document.allowScreens", "file": "community-types/animate/document/allow-screens.md", "summary": "Open when looking up Document.allowScreens in Shared Adobe platform.", "keywords": ["Document.allowScreens"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.allowScreens", "file": "community-types/animate/document/allow-screens.md", "summary": "Open when looking up Document.allowScreens in Shared Adobe platform.", "keywords": ["Document.allowScreens"]}
 ]}

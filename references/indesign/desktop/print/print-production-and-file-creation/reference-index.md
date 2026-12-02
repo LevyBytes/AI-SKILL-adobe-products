@@ -1,23 +1,23 @@
 # InDesign - Print production and file creation
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About PostScript and EPS files in InDesign. [About PostScript and EPS files](about-post-script-and-eps-files.md).
-- Open when looking up About PostScript and EPS files in InDesign. [About PostScript and EPS files references](about-post-script-and-eps-files/reference-index.md).
-- Open when looking up Create and manage print presets in InDesign. [Create and manage print presets](create-and-manage-print-presets.md).
-- Open when looking up Create and manage print presets in InDesign. [Create and manage print presets references](create-and-manage-print-presets/reference-index.md).
-- Open when looking up Create PostScript files in InDesign. [Create PostScript files](create-post-script-files.md).
-- Open when looking up Create PostScript files in InDesign. [Create PostScript files references](create-post-script-files/reference-index.md).
-- Open when looking up Print as bitmap in InDesign. [Print as bitmap](print-as-bitmap.md).
-- Open when looking up Print as bitmap in InDesign. [Print as bitmap references](print-as-bitmap/reference-index.md).
-- Open when looking up Print documents and books in InDesign. [Print documents and books](print-documents-and-books.md).
-- Open when looking up Print documents and books in InDesign. [Print documents and books references](print-documents-and-books/reference-index.md).
-- Open when looking up Print or export book files in InDesign. [Print or export book files](print-or-export-book-files.md).
-- Open when looking up Print or export book files in InDesign. [Print or export book files references](print-or-export-book-files/reference-index.md).
-- Open when looking up Print oversized documents in InDesign. [Print oversized documents](print-oversized-documents.md).
-- Open when looking up Print oversized documents in InDesign. [Print oversized documents references](print-oversized-documents/reference-index.md).
-- Open when looking up Produce print-ready PDF files in InDesign. [Produce print-ready PDF files](produce-print-ready-pdf-files.md).
-- Open when looking up Produce print-ready PDF files in InDesign. [Produce print-ready PDF files references](produce-print-ready-pdf-files/reference-index.md).
-- Open when looking up Scale documents for printing in InDesign. [Scale documents for printing](scale-documents-for-printing.md).
-- Open when looking up Scale documents for printing in InDesign. [Scale documents for printing references](scale-documents-for-printing/reference-index.md).
-- Open when looking up Set up a printer in InDesign. [Set up a printer](set-up-a-printer.md).
-- Open when looking up Set up a printer in InDesign. [Set up a printer references](set-up-a-printer/reference-index.md).
+- Open when looking up About PostScript and EPS files in InDesign: Use Adobe InDesign with PostScript and EPS formats for print workflows and compatibility across applications. [About PostScript and EPS files](about-post-script-and-eps-files.md).
+- Open when choosing among the 5 About PostScript and EPS files topics in InDesign, such as Choose the right method for creating a PostScript file, Types of PostScript files and Understanding EPS files. [About PostScript and EPS files references](about-post-script-and-eps-files/reference-index.md).
+- Open when looking up Create and manage print presets in InDesign: Save Adobe InDesign print settings as reusable presets to make repeated printing workflows more consistent. [Create and manage print presets](create-and-manage-print-presets.md).
+- Open when choosing among the 4 Create and manage print presets topics in InDesign, such as Apply a print preset, Create a print preset and Delete print presets. [Create and manage print presets references](create-and-manage-print-presets/reference-index.md).
+- Open when looking up Create PostScript files in InDesign: Use PostScript files and PPD settings in Adobe InDesign to create device-independent or device-dependent output for prepress workflows. [Create PostScript files](create-post-script-files.md).
+- Open when choosing among the Create PostScript files topics in InDesign: Create device-dependent PostScript files and Create device-independent PostScript files. [Create PostScript files references](create-post-script-files/reference-index.md).
+- Open when looking up Print as bitmap in InDesign: Rasterize Adobe InDesign layouts during printing when complex design elements are causing output errors. [Print as bitmap](print-as-bitmap.md).
+- Open when choosing among the Print as bitmap topics in InDesign: Configure bitmap printing settings. [Print as bitmap references](print-as-bitmap/reference-index.md).
+- Open when looking up Print documents and books in InDesign: Use print presets and settings in Adobe InDesign when sending layouts to printers or presses. [Print documents and books](print-documents-and-books.md).
+- Open when choosing among the Print documents and books topics in InDesign: Print a book and Print a single document. [Print documents and books references](print-documents-and-books/reference-index.md).
+- Open when looking up Print or export book files in InDesign: Use Adobe InDesign synchronized settings to print or export every document in a book. [Print or export book files](print-or-export-book-files.md).
+- Open when choosing among the Print or export book files topics in InDesign: Export a book to PDF and Print a book. [Print or export book files references](print-or-export-book-files/reference-index.md).
+- Open when looking up Print oversized documents in InDesign: In Adobe InDesign, tiling is the way to output a layout whose page size is larger than the paper your printer can handle. [Print oversized documents](print-oversized-documents.md).
+- Open when choosing among the Print oversized documents topics in InDesign: Tile a document automatically and Tile a document manually. [Print oversized documents references](print-oversized-documents/reference-index.md).
+- Open when looking up Produce print-ready PDF files in InDesign: Use Adobe InDesign presets and settings to export documents as PDFs prepared for commercial print output. [Produce print-ready PDF files](produce-print-ready-pdf-files.md).
+- Open when choosing among the 4 Produce print-ready PDF files topics in InDesign, such as Configure PDF export settings, Export document as print PDF and Run preflight check. [Produce print-ready PDF files references](produce-print-ready-pdf-files/reference-index.md).
+- Open when looking up Scale documents for printing in InDesign: In Adobe InDesign, print scaling lets you resize pages proportionally or with independent width and height values so they fit your printer's paper. [Scale documents for printing](scale-documents-for-printing.md).
+- Open when choosing among the Scale documents for printing topics in InDesign: Scale document dimensions manually and Scale document to fit paper automatically. [Scale documents for printing references](scale-documents-for-printing/reference-index.md).
+- Open when looking up Set up a printer in InDesign: Set up printer drivers and PPD files so Adobe InDesign can print through PostScript and non-PostScript devices. [Set up a printer](set-up-a-printer.md).
+- Open when choosing among the 3 Set up a printer topics in InDesign, such as Configure the PPD file for PostScript printers and Install the printer driver. [Set up a printer references](set-up-a-printer/reference-index.md).

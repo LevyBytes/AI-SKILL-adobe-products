@@ -33,6 +33,5 @@
   {"topic": "Section references", "file": "community-types/indesign/section/reference-index.md", "summary": "Open when looking up Section in Shared Adobe platform.", "keywords": ["Section references"]},
   {"topic": "Sections references", "file": "community-types/indesign/sections/reference-index.md", "summary": "Open when looking up Sections in Shared Adobe platform.", "keywords": ["Sections references"]},
   {"topic": "Spread references", "file": "community-types/indesign/spread/reference-index.md", "summary": "Open when looking up Spread in Shared Adobe platform.", "keywords": ["Spread references"]},
-  {"topic": "Spreads references", "file": "community-types/indesign/spreads/reference-index.md", "summary": "Open when looking up Spreads in Shared Adobe platform.", "keywords": ["Spreads references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Spreads references", "file": "community-types/indesign/spreads/reference-index.md", "summary": "Open when looking up Spreads in Shared Adobe platform.", "keywords": ["Spreads references"]}
 ]}

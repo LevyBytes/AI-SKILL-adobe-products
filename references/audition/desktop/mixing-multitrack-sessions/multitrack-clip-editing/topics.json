@@ -10,6 +10,5 @@
   {"topic": "Snap to clip endpoints", "file": "desktop/mixing-multitrack-sessions/multitrack-clip-editing/snap-to-clip-endpoints.md", "summary": "Open when looking up Snap to clip endpoints in Audition.", "keywords": ["Snap to clip endpoints"]},
   {"topic": "Split clips", "file": "desktop/mixing-multitrack-sessions/multitrack-clip-editing/split-clips.md", "summary": "Open when looking up Split clips in Audition.", "keywords": ["Split clips"]},
   {"topic": "Trim or extend clips", "file": "desktop/mixing-multitrack-sessions/multitrack-clip-editing/trim-or-extend-clips.md", "summary": "Open when looking up Trim or extend clips in Audition.", "keywords": ["Trim or extend clips"]},
-  {"topic": "Trimming and extending clips", "file": "desktop/mixing-multitrack-sessions/multitrack-clip-editing/trimming-and-extending-clips.md", "summary": "Open when looking up Trimming and extending clips in Audition.", "keywords": ["Trimming and extending clips"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Trimming and extending clips", "file": "desktop/mixing-multitrack-sessions/multitrack-clip-editing/trimming-and-extending-clips.md", "summary": "Open when looking up Trimming and extending clips in Audition.", "keywords": ["Trimming and extending clips"]}
 ]}

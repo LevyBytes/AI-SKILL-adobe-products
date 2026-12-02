@@ -18,6 +18,5 @@
   {"topic": "CharacterStyle.underlineOverprint", "file": "community-types/indesign/character-style/underline-overprint.md", "summary": "Open when looking up CharacterStyle.underlineOverprint in Shared Adobe platform.", "keywords": ["CharacterStyle.underlineOverprint"]},
   {"topic": "CharacterStyle.underlineTint", "file": "community-types/indesign/character-style/underline-tint.md", "summary": "Open when looking up CharacterStyle.underlineTint in Shared Adobe platform.", "keywords": ["CharacterStyle.underlineTint"]},
   {"topic": "CharacterStyle.underlineType", "file": "community-types/indesign/character-style/underline-type.md", "summary": "Open when looking up CharacterStyle.underlineType in Shared Adobe platform.", "keywords": ["CharacterStyle.underlineType"]},
-  {"topic": "CharacterStyle.underlineWeight", "file": "community-types/indesign/character-style/underline-weight.md", "summary": "Open when looking up CharacterStyle.underlineWeight in Shared Adobe platform.", "keywords": ["CharacterStyle.underlineWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.underlineWeight", "file": "community-types/indesign/character-style/underline-weight.md", "summary": "Open when looking up CharacterStyle.underlineWeight in Shared Adobe platform.", "keywords": ["CharacterStyle.underlineWeight"]}
 ]}

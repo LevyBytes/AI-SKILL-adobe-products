@@ -17,6 +17,5 @@
   {"topic": "printSpreads", "file": "document-model/printer-preset/print-spreads.md", "summary": "Open when looking up printSpreads in InDesign.", "keywords": ["printSpreads"]},
   {"topic": "printYellow", "file": "document-model/printer-preset/print-yellow.md", "summary": "Open when looking up printYellow in InDesign.", "keywords": ["printYellow"]},
   {"topic": "reverseOrder", "file": "document-model/printer-preset/reverse-order.md", "summary": "Open when looking up reverseOrder in InDesign.", "keywords": ["reverseOrder"]},
-  {"topic": "sequence", "file": "document-model/printer-preset/sequence.md", "summary": "Open when looking up sequence in InDesign.", "keywords": ["sequence"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "sequence", "file": "document-model/printer-preset/sequence.md", "summary": "Open when looking up sequence in InDesign.", "keywords": ["sequence"]}
 ]}

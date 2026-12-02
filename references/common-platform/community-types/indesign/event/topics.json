@@ -42,6 +42,5 @@
   {"topic": "Event.properties", "file": "community-types/indesign/event/properties.md", "summary": "Open when looking up Event.properties in Shared Adobe platform.", "keywords": ["Event.properties"]},
   {"topic": "Event.stopPropagation", "file": "community-types/indesign/event/stop-propagation.md", "summary": "Open when looking up Event.stopPropagation in Shared Adobe platform.", "keywords": ["Event.stopPropagation"]},
   {"topic": "Event.target", "file": "community-types/indesign/event/target.md", "summary": "Open when looking up Event.target in Shared Adobe platform.", "keywords": ["Event.target"]},
-  {"topic": "Event.timeStamp", "file": "community-types/indesign/event/time-stamp.md", "summary": "Open when looking up Event.timeStamp in Shared Adobe platform.", "keywords": ["Event.timeStamp"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Event.timeStamp", "file": "community-types/indesign/event/time-stamp.md", "summary": "Open when looking up Event.timeStamp in Shared Adobe platform.", "keywords": ["Event.timeStamp"]}
 ]}

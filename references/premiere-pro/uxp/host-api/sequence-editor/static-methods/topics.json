@@ -6,6 +6,5 @@
   {"topic": "getEditor", "file": "uxp/host-api/sequence-editor/static-methods/get-editor.md", "summary": "Open when looking up getEditor in Premiere Pro.", "keywords": ["getEditor"]},
   {"topic": "getInstalledMogrtPath", "file": "uxp/host-api/sequence-editor/static-methods/get-installed-mogrt-path.md", "summary": "Open when looking up getInstalledMogrtPath in Premiere Pro.", "keywords": ["getInstalledMogrtPath"]},
   {"topic": "insertMogrtFromLibrary", "file": "uxp/host-api/sequence-editor/static-methods/insert-mogrt-from-library.md", "summary": "Open when looking up insertMogrtFromLibrary in Premiere Pro.", "keywords": ["insertMogrtFromLibrary"]},
-  {"topic": "insertMogrtFromPath", "file": "uxp/host-api/sequence-editor/static-methods/insert-mogrt-from-path.md", "summary": "Open when looking up insertMogrtFromPath in Premiere Pro.", "keywords": ["insertMogrtFromPath"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "insertMogrtFromPath", "file": "uxp/host-api/sequence-editor/static-methods/insert-mogrt-from-path.md", "summary": "Open when looking up insertMogrtFromPath in Premiere Pro.", "keywords": ["insertMogrtFromPath"]}
 ]}

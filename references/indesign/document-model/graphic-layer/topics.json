@@ -25,6 +25,5 @@
   {"topic": "separatorLayer", "file": "document-model/graphic-layer/separator-layer.md", "summary": "Open when looking up separatorLayer in InDesign.", "keywords": ["separatorLayer"]},
   {"topic": "toSource", "file": "document-model/graphic-layer/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/graphic-layer/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "viewState", "file": "document-model/graphic-layer/view-state.md", "summary": "Open when looking up viewState in InDesign.", "keywords": ["viewState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "viewState", "file": "document-model/graphic-layer/view-state.md", "summary": "Open when looking up viewState in InDesign.", "keywords": ["viewState"]}
 ]}

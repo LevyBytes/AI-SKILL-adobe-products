@@ -7,6 +7,5 @@
   {"topic": "CellStyleMappings.item", "file": "community-types/indesign/cell-style-mappings/item.md", "summary": "Open when looking up CellStyleMappings.item in Shared Adobe platform.", "keywords": ["CellStyleMappings.item"]},
   {"topic": "CellStyleMappings.itemByRange", "file": "community-types/indesign/cell-style-mappings/item-by-range.md", "summary": "Open when looking up CellStyleMappings.itemByRange in Shared Adobe platform.", "keywords": ["CellStyleMappings.itemByRange"]},
   {"topic": "CellStyleMappings.length", "file": "community-types/indesign/cell-style-mappings/length.md", "summary": "Open when looking up CellStyleMappings.length in Shared Adobe platform.", "keywords": ["CellStyleMappings.length"]},
-  {"topic": "CellStyleMappings.toSource", "file": "community-types/indesign/cell-style-mappings/to-source.md", "summary": "Open when looking up CellStyleMappings.toSource in Shared Adobe platform.", "keywords": ["CellStyleMappings.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CellStyleMappings.toSource", "file": "community-types/indesign/cell-style-mappings/to-source.md", "summary": "Open when looking up CellStyleMappings.toSource in Shared Adobe platform.", "keywords": ["CellStyleMappings.toSource"]}
 ]}

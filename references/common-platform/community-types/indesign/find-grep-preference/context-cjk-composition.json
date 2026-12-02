@@ -24,6 +24,5 @@
   {"topic": "FindGrepPreference.tatechuyokoYOffset", "file": "community-types/indesign/find-grep-preference/tatechuyoko-y-offset.md", "summary": "Open when looking up FindGrepPreference.tatechuyokoYOffset in Shared Adobe platform.", "keywords": ["FindGrepPreference.tatechuyokoYOffset"]},
   {"topic": "FindGrepPreference.trailingAki", "file": "community-types/indesign/find-grep-preference/trailing-aki.md", "summary": "Open when looking up FindGrepPreference.trailingAki in Shared Adobe platform.", "keywords": ["FindGrepPreference.trailingAki"]},
   {"topic": "FindGrepPreference.treatIdeographicSpaceAsSpace", "file": "community-types/indesign/find-grep-preference/treat-ideographic-space-as-space.md", "summary": "Open when looking up FindGrepPreference.treatIdeographicSpaceAsSpace in Shared Adobe platform.", "keywords": ["FindGrepPreference.treatIdeographicSpaceAsSpace"]},
-  {"topic": "FindGrepPreference.tsume", "file": "community-types/indesign/find-grep-preference/tsume.md", "summary": "Open when looking up FindGrepPreference.tsume in Shared Adobe platform.", "keywords": ["FindGrepPreference.tsume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindGrepPreference.tsume", "file": "community-types/indesign/find-grep-preference/tsume.md", "summary": "Open when looking up FindGrepPreference.tsume in Shared Adobe platform.", "keywords": ["FindGrepPreference.tsume"]}
 ]}

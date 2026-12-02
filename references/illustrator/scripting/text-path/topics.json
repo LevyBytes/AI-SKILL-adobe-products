@@ -31,6 +31,5 @@
   {"topic": "TextPath.strokeWidth", "file": "scripting/text-path/stroke-width.md", "summary": "Open when looking up TextPath.strokeWidth in Illustrator.", "keywords": ["TextPath.strokeWidth"]},
   {"topic": "TextPath.top", "file": "scripting/text-path/top.md", "summary": "Open when looking up TextPath.top in Illustrator.", "keywords": ["TextPath.top"]},
   {"topic": "TextPath.typename", "file": "scripting/text-path/typename.md", "summary": "Open when looking up TextPath.typename in Illustrator.", "keywords": ["TextPath.typename"]},
-  {"topic": "TextPath.width", "file": "scripting/text-path/width.md", "summary": "Open when looking up TextPath.width in Illustrator.", "keywords": ["TextPath.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextPath.width", "file": "scripting/text-path/width.md", "summary": "Open when looking up TextPath.width in Illustrator.", "keywords": ["TextPath.width"]}
 ]}

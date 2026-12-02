@@ -15,6 +15,5 @@
   {"topic": "getKeyframePtr", "file": "uxp/host-api/component-param/get-keyframe-ptr.md", "summary": "Open when looking up getKeyframePtr in Premiere Pro.", "keywords": ["getKeyframePtr"]},
   {"topic": "getStartValue", "file": "uxp/host-api/component-param/get-start-value.md", "summary": "Open when looking up getStartValue in Premiere Pro.", "keywords": ["getStartValue"]},
   {"topic": "getValueAtTime", "file": "uxp/host-api/component-param/get-value-at-time.md", "summary": "Open when looking up getValueAtTime in Premiere Pro.", "keywords": ["getValueAtTime"]},
-  {"topic": "isTimeVarying", "file": "uxp/host-api/component-param/is-time-varying.md", "summary": "Open when looking up isTimeVarying in Premiere Pro.", "keywords": ["isTimeVarying"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "isTimeVarying", "file": "uxp/host-api/component-param/is-time-varying.md", "summary": "Open when looking up isTimeVarying in Premiere Pro.", "keywords": ["isTimeVarying"]}
 ]}

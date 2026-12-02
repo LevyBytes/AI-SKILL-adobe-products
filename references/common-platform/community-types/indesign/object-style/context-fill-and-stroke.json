@@ -32,6 +32,5 @@
   {"topic": "ObjectStyle.topLeftCornerRadius", "file": "community-types/indesign/object-style/top-left-corner-radius.md", "summary": "Open when looking up ObjectStyle.topLeftCornerRadius in Shared Adobe platform.", "keywords": ["ObjectStyle.topLeftCornerRadius"]},
   {"topic": "ObjectStyle.topRightCornerOption", "file": "community-types/indesign/object-style/top-right-corner-option.md", "summary": "Open when looking up ObjectStyle.topRightCornerOption in Shared Adobe platform.", "keywords": ["ObjectStyle.topRightCornerOption"]},
   {"topic": "ObjectStyle.topRightCornerRadius", "file": "community-types/indesign/object-style/top-right-corner-radius.md", "summary": "Open when looking up ObjectStyle.topRightCornerRadius in Shared Adobe platform.", "keywords": ["ObjectStyle.topRightCornerRadius"]},
-  {"topic": "ObjectStyle.transparencySettings", "file": "community-types/indesign/object-style/transparency-settings.md", "summary": "Open when looking up ObjectStyle.transparencySettings in Shared Adobe platform.", "keywords": ["ObjectStyle.transparencySettings"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ObjectStyle.transparencySettings", "file": "community-types/indesign/object-style/transparency-settings.md", "summary": "Open when looking up ObjectStyle.transparencySettings in Shared Adobe platform.", "keywords": ["ObjectStyle.transparencySettings"]}
 ]}

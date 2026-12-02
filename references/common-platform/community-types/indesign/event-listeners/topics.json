@@ -7,6 +7,5 @@
   {"topic": "EventListeners.IndexSignature", "file": "community-types/indesign/event-listeners/index-signature.md", "summary": "Open when looking up EventListeners.IndexSignature in Shared Adobe platform.", "keywords": ["EventListeners.IndexSignature"]},
   {"topic": "EventListeners.itemByRange", "file": "community-types/indesign/event-listeners/item-by-range.md", "summary": "Open when looking up EventListeners.itemByRange in Shared Adobe platform.", "keywords": ["EventListeners.itemByRange"]},
   {"topic": "EventListeners.length", "file": "community-types/indesign/event-listeners/length.md", "summary": "Open when looking up EventListeners.length in Shared Adobe platform.", "keywords": ["EventListeners.length"]},
-  {"topic": "EventListeners.toSource", "file": "community-types/indesign/event-listeners/to-source.md", "summary": "Open when looking up EventListeners.toSource in Shared Adobe platform.", "keywords": ["EventListeners.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EventListeners.toSource", "file": "community-types/indesign/event-listeners/to-source.md", "summary": "Open when looking up EventListeners.toSource in Shared Adobe platform.", "keywords": ["EventListeners.toSource"]}
 ]}

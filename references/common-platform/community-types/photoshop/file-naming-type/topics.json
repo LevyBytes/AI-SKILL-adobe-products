@@ -17,6 +17,5 @@
   {"topic": "FileNamingType.SERIALNUMBER4", "file": "community-types/photoshop/file-naming-type/serialnumber4.md", "summary": "Open when looking up FileNamingType.SERIALNUMBER4 in Shared Adobe platform.", "keywords": ["FileNamingType.SERIALNUMBER4"]},
   {"topic": "FileNamingType.YYDDMM", "file": "community-types/photoshop/file-naming-type/yyddmm.md", "summary": "Open when looking up FileNamingType.YYDDMM in Shared Adobe platform.", "keywords": ["FileNamingType.YYDDMM"]},
   {"topic": "FileNamingType.YYMMDD", "file": "community-types/photoshop/file-naming-type/yymmdd.md", "summary": "Open when looking up FileNamingType.YYMMDD in Shared Adobe platform.", "keywords": ["FileNamingType.YYMMDD"]},
-  {"topic": "FileNamingType.YYYYMMDD", "file": "community-types/photoshop/file-naming-type/yyyymmdd.md", "summary": "Open when looking up FileNamingType.YYYYMMDD in Shared Adobe platform.", "keywords": ["FileNamingType.YYYYMMDD"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FileNamingType.YYYYMMDD", "file": "community-types/photoshop/file-naming-type/yyyymmdd.md", "summary": "Open when looking up FileNamingType.YYYYMMDD in Shared Adobe platform.", "keywords": ["FileNamingType.YYYYMMDD"]}
 ]}

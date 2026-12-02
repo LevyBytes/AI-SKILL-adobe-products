@@ -7,6 +7,5 @@
   {"topic": "RadiobuttonControls.IndexSignature", "file": "community-types/indesign/radiobutton-controls/index-signature.md", "summary": "Open when looking up RadiobuttonControls.IndexSignature in Shared Adobe platform.", "keywords": ["RadiobuttonControls.IndexSignature"]},
   {"topic": "RadiobuttonControls.itemByRange", "file": "community-types/indesign/radiobutton-controls/item-by-range.md", "summary": "Open when looking up RadiobuttonControls.itemByRange in Shared Adobe platform.", "keywords": ["RadiobuttonControls.itemByRange"]},
   {"topic": "RadiobuttonControls.length", "file": "community-types/indesign/radiobutton-controls/length.md", "summary": "Open when looking up RadiobuttonControls.length in Shared Adobe platform.", "keywords": ["RadiobuttonControls.length"]},
-  {"topic": "RadiobuttonControls.toSource", "file": "community-types/indesign/radiobutton-controls/to-source.md", "summary": "Open when looking up RadiobuttonControls.toSource in Shared Adobe platform.", "keywords": ["RadiobuttonControls.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RadiobuttonControls.toSource", "file": "community-types/indesign/radiobutton-controls/to-source.md", "summary": "Open when looking up RadiobuttonControls.toSource in Shared Adobe platform.", "keywords": ["RadiobuttonControls.toSource"]}
 ]}

@@ -10,6 +10,5 @@
   {"topic": "PF_Arbitrary_PRINT_FUNC", "file": "plugin-sdk/arbitrary-data-selectors/pf-arbitrary-printfunc.md", "summary": "Open when looking up PF_Arbitrary_PRINT_FUNC in After Effects.", "keywords": ["PF_Arbitrary_PRINT_FUNC"]},
   {"topic": "PF_Arbitrary_PRINT_SIZE_FUNC", "file": "plugin-sdk/arbitrary-data-selectors/pf-arbitrary-printsizefunc.md", "summary": "Open when looking up PF_Arbitrary_PRINT_SIZE_FUNC in After Effects.", "keywords": ["PF_Arbitrary_PRINT_SIZE_FUNC"]},
   {"topic": "PF_Arbitrary_SCAN_FUNC", "file": "plugin-sdk/arbitrary-data-selectors/pf-arbitrary-scanfunc.md", "summary": "Open when looking up PF_Arbitrary_SCAN_FUNC in After Effects.", "keywords": ["PF_Arbitrary_SCAN_FUNC"]},
-  {"topic": "PF_Arbitrary_UNFLATTEN_FUNC", "file": "plugin-sdk/arbitrary-data-selectors/pf-arbitrary-unflattenfunc.md", "summary": "Open when looking up PF_Arbitrary_UNFLATTEN_FUNC in After Effects.", "keywords": ["PF_Arbitrary_UNFLATTEN_FUNC"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_Arbitrary_UNFLATTEN_FUNC", "file": "plugin-sdk/arbitrary-data-selectors/pf-arbitrary-unflattenfunc.md", "summary": "Open when looking up PF_Arbitrary_UNFLATTEN_FUNC in After Effects.", "keywords": ["PF_Arbitrary_UNFLATTEN_FUNC"]}
 ]}

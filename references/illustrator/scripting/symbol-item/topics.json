@@ -36,6 +36,5 @@
   {"topic": "SymbolItem.wrapOffset", "file": "scripting/symbol-item/wrap-offset.md", "summary": "Open when looking up SymbolItem.wrapOffset in Illustrator.", "keywords": ["SymbolItem.wrapOffset"]},
   {"topic": "SymbolItem.wrapped", "file": "scripting/symbol-item/wrapped.md", "summary": "Open when looking up SymbolItem.wrapped in Illustrator.", "keywords": ["SymbolItem.wrapped"]},
   {"topic": "SymbolItem.zOrder()", "file": "scripting/symbol-item/z-order.md", "summary": "Open when looking up SymbolItem.zOrder() in Illustrator.", "keywords": ["SymbolItem.zOrder()"]},
-  {"topic": "SymbolItem.zOrderPosition", "file": "scripting/symbol-item/z-order-position.md", "summary": "Open when looking up SymbolItem.zOrderPosition in Illustrator.", "keywords": ["SymbolItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SymbolItem.zOrderPosition", "file": "scripting/symbol-item/z-order-position.md", "summary": "Open when looking up SymbolItem.zOrderPosition in Illustrator.", "keywords": ["SymbolItem.zOrderPosition"]}
 ]}

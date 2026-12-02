@@ -54,5 +54,3 @@ Open the [topic catalog](topics.json) when selecting a reference by its trigger 
 - Open when looking up Apply video transitions in Premiere Pro. [Apply video transitions](apply-video-transitions.md).
 - Open when looking up Modern transitions in Premiere on desktop in Premiere Pro. [Modern transitions in Premiere on desktop](modern-transitions-in-premiere-on-desktop.md).
 - Open when looking up Effect Plug-Ins in Premiere Pro. [Effect Plug-Ins](effect-plug-ins.md).
-
-- Open when you need a language version of references other than English. [Reference Language Selection](../../../languages.md).

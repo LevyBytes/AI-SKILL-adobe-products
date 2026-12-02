@@ -7,6 +7,5 @@
   {"topic": "MotionPresets.IndexSignature", "file": "community-types/indesign/motion-presets/index-signature.md", "summary": "Open when looking up MotionPresets.IndexSignature in Shared Adobe platform.", "keywords": ["MotionPresets.IndexSignature"]},
   {"topic": "MotionPresets.itemByRange", "file": "community-types/indesign/motion-presets/item-by-range.md", "summary": "Open when looking up MotionPresets.itemByRange in Shared Adobe platform.", "keywords": ["MotionPresets.itemByRange"]},
   {"topic": "MotionPresets.length", "file": "community-types/indesign/motion-presets/length.md", "summary": "Open when looking up MotionPresets.length in Shared Adobe platform.", "keywords": ["MotionPresets.length"]},
-  {"topic": "MotionPresets.toSource", "file": "community-types/indesign/motion-presets/to-source.md", "summary": "Open when looking up MotionPresets.toSource in Shared Adobe platform.", "keywords": ["MotionPresets.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MotionPresets.toSource", "file": "community-types/indesign/motion-presets/to-source.md", "summary": "Open when looking up MotionPresets.toSource in Shared Adobe platform.", "keywords": ["MotionPresets.toSource"]}
 ]}

@@ -11,6 +11,5 @@
   {"topic": "tatechuyokoXOffset", "file": "document-model/character-style/tatechuyoko-x-offset.md", "summary": "Open when looking up tatechuyokoXOffset in InDesign.", "keywords": ["tatechuyokoXOffset"]},
   {"topic": "tatechuyokoYOffset", "file": "document-model/character-style/tatechuyoko-y-offset.md", "summary": "Open when looking up tatechuyokoYOffset in InDesign.", "keywords": ["tatechuyokoYOffset"]},
   {"topic": "trailingAki", "file": "document-model/character-style/trailing-aki.md", "summary": "Open when looking up trailingAki in InDesign.", "keywords": ["trailingAki"]},
-  {"topic": "tsume", "file": "document-model/character-style/tsume.md", "summary": "Open when looking up tsume in InDesign.", "keywords": ["tsume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "tsume", "file": "document-model/character-style/tsume.md", "summary": "Open when looking up tsume in InDesign.", "keywords": ["tsume"]}
 ]}

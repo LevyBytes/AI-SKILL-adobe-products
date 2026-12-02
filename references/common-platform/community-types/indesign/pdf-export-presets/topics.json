@@ -7,6 +7,5 @@
   {"topic": "PDFExportPresets.IndexSignature", "file": "community-types/indesign/pdf-export-presets/index-signature.md", "summary": "Open when looking up PDFExportPresets.IndexSignature in Shared Adobe platform.", "keywords": ["PDFExportPresets.IndexSignature"]},
   {"topic": "PDFExportPresets.itemByRange", "file": "community-types/indesign/pdf-export-presets/item-by-range.md", "summary": "Open when looking up PDFExportPresets.itemByRange in Shared Adobe platform.", "keywords": ["PDFExportPresets.itemByRange"]},
   {"topic": "PDFExportPresets.length", "file": "community-types/indesign/pdf-export-presets/length.md", "summary": "Open when looking up PDFExportPresets.length in Shared Adobe platform.", "keywords": ["PDFExportPresets.length"]},
-  {"topic": "PDFExportPresets.toSource", "file": "community-types/indesign/pdf-export-presets/to-source.md", "summary": "Open when looking up PDFExportPresets.toSource in Shared Adobe platform.", "keywords": ["PDFExportPresets.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PDFExportPresets.toSource", "file": "community-types/indesign/pdf-export-presets/to-source.md", "summary": "Open when looking up PDFExportPresets.toSource in Shared Adobe platform.", "keywords": ["PDFExportPresets.toSource"]}
 ]}

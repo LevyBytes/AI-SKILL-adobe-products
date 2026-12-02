@@ -5,6 +5,5 @@
   {"topic": "B. Use module.exports", "file": "uxp/add-a-command-entrypoint/use-module-exports.md", "summary": "Open when looking up B. Use module.exports in Premiere Pro.", "keywords": ["B. Use module.exports"]},
   {"topic": "index.js", "file": "uxp/add-a-command-entrypoint/index-js.md", "summary": "Open when looking up index.js in Premiere Pro.", "keywords": ["index.js"]},
   {"topic": "manifest.json", "file": "uxp/add-a-command-entrypoint/manifest-json.md", "summary": "Open when looking up manifest.json in Premiere Pro.", "keywords": ["manifest.json"]},
-  {"topic": "Summary", "file": "uxp/add-a-command-entrypoint/summary.md", "summary": "Open when looking up Summary in Premiere Pro.", "keywords": ["Summary"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Summary", "file": "uxp/add-a-command-entrypoint/summary.md", "summary": "Open when looking up Summary in Premiere Pro.", "keywords": ["Summary"]}
 ]}

@@ -66,6 +66,5 @@
   {"topic": "Update acrobat automatically references", "file": "desktop/update-acrobat-automatically/reference-index.md", "summary": "Open when looking up Update acrobat automatically in Acrobat.", "keywords": ["Update acrobat automatically references"]},
   {"topic": "View document metadata references", "file": "desktop/view-document-metadata/reference-index.md", "summary": "Open when looking up View document metadata in Acrobat.", "keywords": ["View document metadata references"]},
   {"topic": "Whats new references", "file": "desktop/whats-new/reference-index.md", "summary": "Open when looking up Whats new in Acrobat.", "keywords": ["Whats new references"]},
-  {"topic": "Work with pdf forms references", "file": "desktop/work-with-pdf-forms/reference-index.md", "summary": "Open when looking up Work with pdf forms in Acrobat.", "keywords": ["Work with pdf forms references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Work with pdf forms references", "file": "desktop/work-with-pdf-forms/reference-index.md", "summary": "Open when looking up Work with pdf forms in Acrobat.", "keywords": ["Work with pdf forms references"]}
 ]}

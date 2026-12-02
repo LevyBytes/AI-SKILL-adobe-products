@@ -2,10 +2,10 @@
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up About Swatches in Illustrator. [About Swatches](about-swatches.md).
-- Open when looking up Add colors to swatches in Illustrator. [Add colors to swatches](add-colors-to-swatches.md).
-- Open when looking up Add colors to swatches in Illustrator. [Add colors to swatches references](add-colors-to-swatches/reference-index.md).
-- Open when looking up Create and open swatch libraries in Illustrator. [Create and open swatch libraries](create-and-open-swatch-libraries.md).
-- Open when looking up Create and open swatch libraries in Illustrator. [Create and open swatch libraries references](create-and-open-swatch-libraries/reference-index.md).
+- Open when looking up Add colors to swatches in Illustrator: Add colors to swatches in Adobe Illustrator so the same colors are available for later artwork. [Add colors to swatches](add-colors-to-swatches.md).
+- Open when choosing among the Add colors to swatches topics in Illustrator: Add all document colors and Add colors from selected artwork. [Add colors to swatches references](add-colors-to-swatches/reference-index.md).
+- Open when looking up Create and open swatch libraries in Illustrator: Work with swatch libraries by creating them and opening them in Illustrator. [Create and open swatch libraries](create-and-open-swatch-libraries.md).
+- Open when choosing among the Create and open swatch libraries topics in Illustrator: Create a Swatch Library and Open a Swatch Library. [Create and open swatch libraries references](create-and-open-swatch-libraries/reference-index.md).
 - Open when looking up Create gradient swatches in Illustrator. [Create gradient swatches](create-gradient-swatches.md).
 - Open when looking up Create process color swatches in Illustrator. [Create process color swatches](create-process-color-swatches.md).
 - Open when looking up Create spot-color swatches in Illustrator. [Create spot-color swatches](create-spot-color-swatches.md).
@@ -16,9 +16,9 @@
 - Open when looking up Move colors into swatch groups in Illustrator. [Move colors into swatch groups](move-colors-into-swatch-groups.md).
 - Open when looking up Move swatches from swatch libraries to the swatches panel in Illustrator. [Move swatches from swatch libraries to the swatches panel](move-swatches-from-swatch-libraries-to-the-swatches-panel.md).
 - Open when looking up Reorder swatches in Illustrator. [Reorder swatches](reorder-swatches.md).
-- Open when looking up Replace, merge, or delete swatches in Illustrator. [Replace, merge, or delete swatches](replace-merge-or-delete-swatches.md).
-- Open when looking up Replace, merge, or delete swatches in Illustrator. [Replace, merge, or delete swatches references](replace-merge-or-delete-swatches/reference-index.md).
-- Open when looking up Share swatches between applications in Illustrator. [Share swatches between applications](share-swatches-between-applications.md).
-- Open when looking up Share swatches between applications in Illustrator. [Share swatches between applications references](share-swatches-between-applications/reference-index.md).
-- Open when looking up Swatches panel overview in Illustrator. [Swatches panel overview](swatches-panel-overview.md).
-- Open when looking up Swatches panel overview in Illustrator. [Swatches panel overview references](swatches-panel-overview/reference-index.md).
+- Open when looking up Replace, merge, or delete swatches in Illustrator: Replace, merge, or delete swatches in Adobe Illustrator when you need to streamline and manage the color palette. [Replace, merge, or delete swatches](replace-merge-or-delete-swatches.md).
+- Open when choosing among the Replace, merge, or delete swatches topics in Illustrator: Delete swatches, Merge multiple swatches and Replace a swatch. [Replace, merge, or delete swatches references](replace-merge-or-delete-swatches/reference-index.md).
+- Open when looking up Share swatches between applications in Illustrator: Export and import swatch libraries when color assets need to move between Adobe applications. [Share swatches between applications](share-swatches-between-applications.md).
+- Open when choosing among the 3 Share swatches between applications topics in Illustrator, such as Import Swatches from Illustrator to InDesign and Import Swatches from Illustrator to Photoshop. [Share swatches between applications references](share-swatches-between-applications/reference-index.md).
+- Open when looking up Swatches panel overview in Illustrator: Use the Swatches panel in Illustrator to manage colors, gradients, and patterns. [Swatches panel overview](swatches-panel-overview.md).
+- Open when choosing among the Swatches panel overview topics in Illustrator: Swatches panel and Swatches panel menu options. [Swatches panel overview references](swatches-panel-overview/reference-index.md).

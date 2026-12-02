@@ -11,6 +11,5 @@
   {"topic": "Document.selectNone", "file": "community-types/animate/document/select-none.md", "summary": "Open when looking up Document.selectNone in Shared Adobe platform.", "keywords": ["Document.selectNone"]},
   {"topic": "Document.unlockAllElements", "file": "community-types/animate/document/unlock-all-elements.md", "summary": "Open when looking up Document.unlockAllElements in Shared Adobe platform.", "keywords": ["Document.unlockAllElements"]},
   {"topic": "Document.mouseClick", "file": "community-types/animate/document/mouse-click.md", "summary": "Open when looking up Document.mouseClick in Shared Adobe platform.", "keywords": ["Document.mouseClick"]},
-  {"topic": "Document.mouseDblClk", "file": "community-types/animate/document/mouse-dbl-clk.md", "summary": "Open when looking up Document.mouseDblClk in Shared Adobe platform.", "keywords": ["Document.mouseDblClk"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.mouseDblClk", "file": "community-types/animate/document/mouse-dbl-clk.md", "summary": "Open when looking up Document.mouseDblClk in Shared Adobe platform.", "keywords": ["Document.mouseDblClk"]}
 ]}

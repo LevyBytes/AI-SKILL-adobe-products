@@ -10,6 +10,5 @@
   {"topic": "Document.removeAllFilters", "file": "community-types/animate/document/remove-all-filters.md", "summary": "Open when looking up Document.removeAllFilters in Shared Adobe platform.", "keywords": ["Document.removeAllFilters"]},
   {"topic": "Document.removeFilter", "file": "community-types/animate/document/remove-filter.md", "summary": "Open when looking up Document.removeFilter in Shared Adobe platform.", "keywords": ["Document.removeFilter"]},
   {"topic": "Document.setFilterProperty", "file": "community-types/animate/document/set-filter-property.md", "summary": "Open when looking up Document.setFilterProperty in Shared Adobe platform.", "keywords": ["Document.setFilterProperty"]},
-  {"topic": "Document.setFilters", "file": "community-types/animate/document/set-filters.md", "summary": "Open when looking up Document.setFilters in Shared Adobe platform.", "keywords": ["Document.setFilters"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.setFilters", "file": "community-types/animate/document/set-filters.md", "summary": "Open when looking up Document.setFilters in Shared Adobe platform.", "keywords": ["Document.setFilters"]}
 ]}

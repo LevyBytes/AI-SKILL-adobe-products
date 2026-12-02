@@ -9,6 +9,5 @@
   {"topic": "PNG export options", "file": "desktop/save-and-export/export-artwork/png-export-options.md", "summary": "Open when looking up PNG export options in Illustrator.", "keywords": ["PNG export options"]},
   {"topic": "SVG export options", "file": "desktop/save-and-export/export-artwork/svg-export-options.md", "summary": "Open when looking up SVG export options in Illustrator.", "keywords": ["SVG export options"]},
   {"topic": "TIFF export options", "file": "desktop/save-and-export/export-artwork/tiff-export-options.md", "summary": "Open when looking up TIFF export options in Illustrator.", "keywords": ["TIFF export options"]},
-  {"topic": "WebP export options", "file": "desktop/save-and-export/export-artwork/web-p-export-options.md", "summary": "Open when looking up WebP export options in Illustrator.", "keywords": ["WebP export options"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WebP export options", "file": "desktop/save-and-export/export-artwork/web-p-export-options.md", "summary": "Open when looking up WebP export options in Illustrator.", "keywords": ["WebP export options"]}
 ]}

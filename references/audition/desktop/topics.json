@@ -17,6 +17,5 @@
   {"topic": "Saving and exporting references", "file": "desktop/saving-and-exporting/reference-index.md", "summary": "Open when looking up Saving and exporting in Audition.", "keywords": ["Saving and exporting references"]},
   {"topic": "Speech generation references", "file": "desktop/speech-generation/reference-index.md", "summary": "Open when looking up Speech generation in Audition.", "keywords": ["Speech generation references"]},
   {"topic": "Video and surround sound references", "file": "desktop/video-and-surround-sound/reference-index.md", "summary": "Open when looking up Video and surround sound in Audition.", "keywords": ["Video and surround sound references"]},
-  {"topic": "Workspace and setup references", "file": "desktop/workspace-and-setup/reference-index.md", "summary": "Open when looking up Workspace and setup in Audition.", "keywords": ["Workspace and setup references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Workspace and setup references", "file": "desktop/workspace-and-setup/reference-index.md", "summary": "Open when looking up Workspace and setup in Audition.", "keywords": ["Workspace and setup references"]}
 ]}

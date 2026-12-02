@@ -25,6 +25,5 @@
   {"topic": "Story.tatechuyokoYOffset", "file": "community-types/indesign/story/tatechuyoko-y-offset.md", "summary": "Open when looking up Story.tatechuyokoYOffset in Shared Adobe platform.", "keywords": ["Story.tatechuyokoYOffset"]},
   {"topic": "Story.trailingAki", "file": "community-types/indesign/story/trailing-aki.md", "summary": "Open when looking up Story.trailingAki in Shared Adobe platform.", "keywords": ["Story.trailingAki"]},
   {"topic": "Story.treatIdeographicSpaceAsSpace", "file": "community-types/indesign/story/treat-ideographic-space-as-space.md", "summary": "Open when looking up Story.treatIdeographicSpaceAsSpace in Shared Adobe platform.", "keywords": ["Story.treatIdeographicSpaceAsSpace"]},
-  {"topic": "Story.tsume", "file": "community-types/indesign/story/tsume.md", "summary": "Open when looking up Story.tsume in Shared Adobe platform.", "keywords": ["Story.tsume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.tsume", "file": "community-types/indesign/story/tsume.md", "summary": "Open when looking up Story.tsume in Shared Adobe platform.", "keywords": ["Story.tsume"]}
 ]}

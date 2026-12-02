@@ -5,6 +5,5 @@
   {"topic": "Persistence references", "file": "plugin-sdk/persistence/reference-index.md", "summary": "Open when looking up Persistence in After Effects.", "keywords": ["Persistence references"]},
   {"topic": "PF_EffectSequenceDataSuite1 references", "file": "plugin-sdk/pf-effect-sequence-data-suite1/reference-index.md", "summary": "Open when looking up PF_EffectSequenceDataSuite1 in After Effects.", "keywords": ["PF_EffectSequenceDataSuite1 references"]},
   {"topic": "Resizing sequence data references", "file": "plugin-sdk/resizing-sequence-data/reference-index.md", "summary": "Open when looking up Resizing sequence data in After Effects.", "keywords": ["Resizing sequence data references"]},
-  {"topic": "Validating sequence data references", "file": "plugin-sdk/validating-sequence-data/reference-index.md", "summary": "Open when looking up Validating sequence data in After Effects.", "keywords": ["Validating sequence data references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Validating sequence data references", "file": "plugin-sdk/validating-sequence-data/reference-index.md", "summary": "Open when looking up Validating sequence data in After Effects.", "keywords": ["Validating sequence data references"]}
 ]}

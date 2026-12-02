@@ -18,6 +18,5 @@
   {"topic": "BorderPanel.realEditboxes", "file": "community-types/indesign/border-panel/real-editboxes.md", "summary": "Open when looking up BorderPanel.realEditboxes in Shared Adobe platform.", "keywords": ["BorderPanel.realEditboxes"]},
   {"topic": "BorderPanel.staticTexts", "file": "community-types/indesign/border-panel/static-texts.md", "summary": "Open when looking up BorderPanel.staticTexts in Shared Adobe platform.", "keywords": ["BorderPanel.staticTexts"]},
   {"topic": "BorderPanel.textEditboxes", "file": "community-types/indesign/border-panel/text-editboxes.md", "summary": "Open when looking up BorderPanel.textEditboxes in Shared Adobe platform.", "keywords": ["BorderPanel.textEditboxes"]},
-  {"topic": "BorderPanel.widgets", "file": "community-types/indesign/border-panel/widgets.md", "summary": "Open when looking up BorderPanel.widgets in Shared Adobe platform.", "keywords": ["BorderPanel.widgets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BorderPanel.widgets", "file": "community-types/indesign/border-panel/widgets.md", "summary": "Open when looking up BorderPanel.widgets in Shared Adobe platform.", "keywords": ["BorderPanel.widgets"]}
 ]}

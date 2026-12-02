@@ -28,6 +28,5 @@
   {"topic": "AEGP_SetItemParentFolder", "file": "plugin-sdk/aegp-item-suite9/aegp-set-item-parent-folder.md", "summary": "Open when looking up AEGP_SetItemParentFolder in After Effects.", "keywords": ["AEGP_SetItemParentFolder"]},
   {"topic": "AEGP_SetItemUseProxy", "file": "plugin-sdk/aegp-item-suite9/aegp-set-item-use-proxy.md", "summary": "Open when looking up AEGP_SetItemUseProxy in After Effects.", "keywords": ["AEGP_SetItemUseProxy"]},
   {"topic": "AEGP_SetSolidColor", "file": "plugin-sdk/aegp-item-suite9/aegp-set-solid-color.md", "summary": "Open when looking up AEGP_SetSolidColor in After Effects.", "keywords": ["AEGP_SetSolidColor"]},
-  {"topic": "AEGP_SetSolidDimensions", "file": "plugin-sdk/aegp-item-suite9/aegp-set-solid-dimensions.md", "summary": "Open when looking up AEGP_SetSolidDimensions in After Effects.", "keywords": ["AEGP_SetSolidDimensions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetSolidDimensions", "file": "plugin-sdk/aegp-item-suite9/aegp-set-solid-dimensions.md", "summary": "Open when looking up AEGP_SetSolidDimensions in After Effects.", "keywords": ["AEGP_SetSolidDimensions"]}
 ]}

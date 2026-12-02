@@ -8,6 +8,5 @@
   {"topic": "Project considerations", "file": "desktop/render-and-export/automate-rendering/project-considerations.md", "summary": "Open when looking up Project considerations in After Effects.", "keywords": ["Project considerations"]},
   {"topic": "Render a still-image sequence with multiple computers", "file": "desktop/render-and-export/automate-rendering/multi-machine-image-sequences.md", "summary": "Open when looking up Render a still-image sequence with multiple computers in After Effects.", "keywords": ["Render a still-image sequence with multiple computers"]},
   {"topic": "Run aerender in non-royalty bearing mode", "file": "desktop/render-and-export/automate-rendering/aerender-render-only-mode.md", "summary": "Open when looking up Run aerender in non-royalty bearing mode in After Effects.", "keywords": ["Run aerender in non-royalty bearing mode"]},
-  {"topic": "Set up the network", "file": "desktop/render-and-export/automate-rendering/render-network-setup.md", "summary": "Open when looking up Set up the network in After Effects.", "keywords": ["Set up the network"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Set up the network", "file": "desktop/render-and-export/automate-rendering/render-network-setup.md", "summary": "Open when looking up Set up the network in After Effects.", "keywords": ["Set up the network"]}
 ]}

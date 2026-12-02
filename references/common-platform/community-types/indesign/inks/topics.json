@@ -6,6 +6,5 @@
   {"topic": "Inks.IndexSignature", "file": "community-types/indesign/inks/index-signature.md", "summary": "Open when looking up Inks.IndexSignature in Shared Adobe platform.", "keywords": ["Inks.IndexSignature"]},
   {"topic": "Inks.itemByRange", "file": "community-types/indesign/inks/item-by-range.md", "summary": "Open when looking up Inks.itemByRange in Shared Adobe platform.", "keywords": ["Inks.itemByRange"]},
   {"topic": "Inks.length", "file": "community-types/indesign/inks/length.md", "summary": "Open when looking up Inks.length in Shared Adobe platform.", "keywords": ["Inks.length"]},
-  {"topic": "Inks.toSource", "file": "community-types/indesign/inks/to-source.md", "summary": "Open when looking up Inks.toSource in Shared Adobe platform.", "keywords": ["Inks.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Inks.toSource", "file": "community-types/indesign/inks/to-source.md", "summary": "Open when looking up Inks.toSource in Shared Adobe platform.", "keywords": ["Inks.toSource"]}
 ]}

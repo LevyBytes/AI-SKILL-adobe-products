@@ -6,6 +6,5 @@
   {"topic": "_CommandID.NewCamera", "file": "community-types/aftereffects/command-id/new-camera.md", "summary": "Open when looking up _CommandID.NewCamera in Shared Adobe platform.", "keywords": ["_CommandID.NewCamera"]},
   {"topic": "_CommandID.NewLight", "file": "community-types/aftereffects/command-id/new-light.md", "summary": "Open when looking up _CommandID.NewLight in Shared Adobe platform.", "keywords": ["_CommandID.NewLight"]},
   {"topic": "_CommandID.RPFCameraImport", "file": "community-types/aftereffects/command-id/rpf-camera-import.md", "summary": "Open when looking up _CommandID.RPFCameraImport in Shared Adobe platform.", "keywords": ["_CommandID.RPFCameraImport"]},
-  {"topic": "_CommandID.SetFocusDistanceToLayer", "file": "community-types/aftereffects/command-id/set-focus-distance-to-layer.md", "summary": "Open when looking up _CommandID.SetFocusDistanceToLayer in Shared Adobe platform.", "keywords": ["_CommandID.SetFocusDistanceToLayer"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.SetFocusDistanceToLayer", "file": "community-types/aftereffects/command-id/set-focus-distance-to-layer.md", "summary": "Open when looking up _CommandID.SetFocusDistanceToLayer in Shared Adobe platform.", "keywords": ["_CommandID.SetFocusDistanceToLayer"]}
 ]}

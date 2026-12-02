@@ -10,6 +10,5 @@
   {"topic": "ParagraphStyle.scaleAffectsLineHeight", "file": "community-types/indesign/paragraph-style/scale-affects-line-height.md", "summary": "Open when looking up ParagraphStyle.scaleAffectsLineHeight in Shared Adobe platform.", "keywords": ["ParagraphStyle.scaleAffectsLineHeight"]},
   {"topic": "ParagraphStyle.skew", "file": "community-types/indesign/paragraph-style/skew.md", "summary": "Open when looking up ParagraphStyle.skew in Shared Adobe platform.", "keywords": ["ParagraphStyle.skew"]},
   {"topic": "ParagraphStyle.tracking", "file": "community-types/indesign/paragraph-style/tracking.md", "summary": "Open when looking up ParagraphStyle.tracking in Shared Adobe platform.", "keywords": ["ParagraphStyle.tracking"]},
-  {"topic": "ParagraphStyle.verticalScale", "file": "community-types/indesign/paragraph-style/vertical-scale.md", "summary": "Open when looking up ParagraphStyle.verticalScale in Shared Adobe platform.", "keywords": ["ParagraphStyle.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.verticalScale", "file": "community-types/indesign/paragraph-style/vertical-scale.md", "summary": "Open when looking up ParagraphStyle.verticalScale in Shared Adobe platform.", "keywords": ["ParagraphStyle.verticalScale"]}
 ]}

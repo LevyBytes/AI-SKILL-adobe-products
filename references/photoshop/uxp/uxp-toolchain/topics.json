@@ -5,6 +5,5 @@
   {"topic": "HTML Playground", "file": "uxp/uxp-toolchain/html-playground.md", "summary": "Open when looking up HTML Playground in Photoshop.", "keywords": ["HTML Playground"]},
   {"topic": "Installing the Tooling", "file": "uxp/uxp-toolchain/installing-the-tooling.md", "summary": "Open when looking up Installing the Tooling in Photoshop.", "keywords": ["Installing the Tooling"]},
   {"topic": "Intellectual Toolchain", "file": "uxp/uxp-toolchain/intellectual-toolchain.md", "summary": "Open when looking up Intellectual Toolchain in Photoshop.", "keywords": ["Intellectual Toolchain"]},
-  {"topic": "Kitchen Sink Example", "file": "uxp/uxp-toolchain/kitchen-sink-example.md", "summary": "Open when looking up Kitchen Sink Example in Photoshop.", "keywords": ["Kitchen Sink Example"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Kitchen Sink Example", "file": "uxp/uxp-toolchain/kitchen-sink-example.md", "summary": "Open when looking up Kitchen Sink Example in Photoshop.", "keywords": ["Kitchen Sink Example"]}
 ]}

@@ -8,6 +8,5 @@
   {"topic": "CharacterStyle.scaleAffectsLineHeight", "file": "community-types/indesign/character-style/scale-affects-line-height.md", "summary": "Open when looking up CharacterStyle.scaleAffectsLineHeight in Shared Adobe platform.", "keywords": ["CharacterStyle.scaleAffectsLineHeight"]},
   {"topic": "CharacterStyle.skew", "file": "community-types/indesign/character-style/skew.md", "summary": "Open when looking up CharacterStyle.skew in Shared Adobe platform.", "keywords": ["CharacterStyle.skew"]},
   {"topic": "CharacterStyle.tracking", "file": "community-types/indesign/character-style/tracking.md", "summary": "Open when looking up CharacterStyle.tracking in Shared Adobe platform.", "keywords": ["CharacterStyle.tracking"]},
-  {"topic": "CharacterStyle.verticalScale", "file": "community-types/indesign/character-style/vertical-scale.md", "summary": "Open when looking up CharacterStyle.verticalScale in Shared Adobe platform.", "keywords": ["CharacterStyle.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterStyle.verticalScale", "file": "community-types/indesign/character-style/vertical-scale.md", "summary": "Open when looking up CharacterStyle.verticalScale in Shared Adobe platform.", "keywords": ["CharacterStyle.verticalScale"]}
 ]}

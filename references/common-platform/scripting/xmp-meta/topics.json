@@ -33,6 +33,5 @@
   {"topic": "XMPMeta.serializeToArray()", "file": "scripting/xmp-meta/serialize-to-array.md", "summary": "Open when looking up XMPMeta.serializeToArray() in Shared Adobe platform.", "keywords": ["XMPMeta.serializeToArray()"]},
   {"topic": "XMPMeta.dumpObject()", "file": "scripting/xmp-meta/dump-object.md", "summary": "Open when looking up XMPMeta.dumpObject() in Shared Adobe platform.", "keywords": ["XMPMeta.dumpObject()"]},
   {"topic": "XMPMeta.dumpNamespaces()", "file": "scripting/xmp-meta/dump-namespaces.md", "summary": "Open when looking up XMPMeta.dumpNamespaces() in Shared Adobe platform.", "keywords": ["XMPMeta.dumpNamespaces()"]},
-  {"topic": "XMPMeta.dumpAliases()", "file": "scripting/xmp-meta/dump-aliases.md", "summary": "Open when looking up XMPMeta.dumpAliases() in Shared Adobe platform.", "keywords": ["XMPMeta.dumpAliases()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMPMeta.dumpAliases()", "file": "scripting/xmp-meta/dump-aliases.md", "summary": "Open when looking up XMPMeta.dumpAliases() in Shared Adobe platform.", "keywords": ["XMPMeta.dumpAliases()"]}
 ]}

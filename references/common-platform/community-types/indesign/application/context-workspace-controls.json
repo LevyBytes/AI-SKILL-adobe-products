@@ -22,6 +22,5 @@
   {"topic": "Application.toolBoxTools", "file": "community-types/indesign/application/tool-box-tools.md", "summary": "Open when looking up Application.toolBoxTools in Shared Adobe platform.", "keywords": ["Application.toolBoxTools"]},
   {"topic": "Application.typeContextualUiPrefs", "file": "community-types/indesign/application/type-contextual-ui-prefs.md", "summary": "Open when looking up Application.typeContextualUiPrefs in Shared Adobe platform.", "keywords": ["Application.typeContextualUiPrefs"]},
   {"topic": "Application.viewPreferences", "file": "community-types/indesign/application/view-preferences.md", "summary": "Open when looking up Application.viewPreferences in Shared Adobe platform.", "keywords": ["Application.viewPreferences"]},
-  {"topic": "Application.windows", "file": "community-types/indesign/application/windows.md", "summary": "Open when looking up Application.windows in Shared Adobe platform.", "keywords": ["Application.windows"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.windows", "file": "community-types/indesign/application/windows.md", "summary": "Open when looking up Application.windows in Shared Adobe platform.", "keywords": ["Application.windows"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "TextFrames.IndexSignature", "file": "community-types/indesign/text-frames/index-signature.md", "summary": "Open when looking up TextFrames.IndexSignature in Shared Adobe platform.", "keywords": ["TextFrames.IndexSignature"]},
   {"topic": "TextFrames.itemByRange", "file": "community-types/indesign/text-frames/item-by-range.md", "summary": "Open when looking up TextFrames.itemByRange in Shared Adobe platform.", "keywords": ["TextFrames.itemByRange"]},
   {"topic": "TextFrames.length", "file": "community-types/indesign/text-frames/length.md", "summary": "Open when looking up TextFrames.length in Shared Adobe platform.", "keywords": ["TextFrames.length"]},
-  {"topic": "TextFrames.toSource", "file": "community-types/indesign/text-frames/to-source.md", "summary": "Open when looking up TextFrames.toSource in Shared Adobe platform.", "keywords": ["TextFrames.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextFrames.toSource", "file": "community-types/indesign/text-frames/to-source.md", "summary": "Open when looking up TextFrames.toSource in Shared Adobe platform.", "keywords": ["TextFrames.toSource"]}
 ]}

@@ -12,6 +12,5 @@
   {"topic": "PlugPlug Logs", "file": "cep/cep-9-0/plug-plug-logs.md", "summary": "Open when looking up PlugPlug Logs in Shared Adobe platform.", "keywords": ["PlugPlug Logs"]},
   {"topic": "Resister \"com.adobe.csxs.events.panelWindowStatusChanged\" CSXS event", "file": "cep/cep-9-0/panel-window-status-event.md", "summary": "Open when looking up Resister \"com.adobe.csxs.events.panelWindowStatusChanged\" CSXS event in Shared Adobe platform.", "keywords": ["Resister \"com.adobe.csxs.events.panelWindowStatusChanged\" CSXS event"]},
   {"topic": "Sample Code", "file": "cep/cep-9-0/sample-code.md", "summary": "Open when looking up Sample Code in Shared Adobe platform.", "keywords": ["Sample Code"]},
-  {"topic": "Standard Events in Point Products", "file": "cep/cep-9-0/standard-events-in-point-products.md", "summary": "Open when looking up Standard Events in Point Products in Shared Adobe platform.", "keywords": ["Standard Events in Point Products"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Standard Events in Point Products", "file": "cep/cep-9-0/standard-events-in-point-products.md", "summary": "Open when looking up Standard Events in Point Products in Shared Adobe platform.", "keywords": ["Standard Events in Point Products"]}
 ]}

@@ -20,6 +20,5 @@
   {"topic": "tableStyleGroups", "file": "document-model/table-style-group/table-style-groups.md", "summary": "Open when looking up tableStyleGroups in InDesign.", "keywords": ["tableStyleGroups"]},
   {"topic": "tableStyles", "file": "document-model/table-style-group/table-styles.md", "summary": "Open when looking up tableStyles in InDesign.", "keywords": ["tableStyles"]},
   {"topic": "toSource", "file": "document-model/table-style-group/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/table-style-group/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/table-style-group/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

@@ -12,6 +12,5 @@
   {"topic": "stringFromStream", "file": "scripting/util/string-from-stream.md", "summary": "Open when looking up stringFromStream in Acrobat.", "keywords": ["stringFromStream"]},
   {"topic": "util.printd", "file": "scripting/util/printd.md", "summary": "Open when looking up util.printd in Acrobat.", "keywords": ["util.printd"]},
   {"topic": "util.printf", "file": "scripting/util/printf.md", "summary": "Open when looking up util.printf in Acrobat.", "keywords": ["util.printf"]},
-  {"topic": "xmlToSpans", "file": "scripting/util/xml-to-spans.md", "summary": "Open when looking up xmlToSpans in Acrobat.", "keywords": ["xmlToSpans"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "xmlToSpans", "file": "scripting/util/xml-to-spans.md", "summary": "Open when looking up xmlToSpans in Acrobat.", "keywords": ["xmlToSpans"]}
 ]}

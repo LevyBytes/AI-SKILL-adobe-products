@@ -27,6 +27,5 @@
   {"topic": "Smart rendering supported formats", "file": "desktop/render-and-export/render-sequences-for-playback/smart-rendering-supported-formats.md", "summary": "Open when looking up Smart rendering supported formats in Premiere Pro.", "keywords": ["Smart rendering supported formats"]},
   {"topic": "Stream video", "file": "desktop/render-and-export/render-sequences-for-playback/stream-video.md", "summary": "Open when looking up Stream video in Premiere Pro.", "keywords": ["Stream video"]},
   {"topic": "Unsupported media types", "file": "desktop/render-and-export/render-sequences-for-playback/unsupported-media-types.md", "summary": "Open when looking up Unsupported media types in Premiere Pro.", "keywords": ["Unsupported media types"]},
-  {"topic": "Use preview files when rendering", "file": "desktop/render-and-export/render-sequences-for-playback/use-preview-files-when-rendering.md", "summary": "Open when looking up Use preview files when rendering in Premiere Pro.", "keywords": ["Use preview files when rendering"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Use preview files when rendering", "file": "desktop/render-and-export/render-sequences-for-playback/use-preview-files-when-rendering.md", "summary": "Open when looking up Use preview files when rendering in Premiere Pro.", "keywords": ["Use preview files when rendering"]}
 ]}

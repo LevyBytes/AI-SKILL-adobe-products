@@ -1,18 +1,18 @@
 # Acrobat - Set up and print PDFs
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adobe PDF printer settings on Windows in Acrobat. [Adobe PDF printer settings on Windows](adobe-pdf-printer-settings-on-windows.md).
-- Open when looking up Adobe PDF printer settings on Windows in Acrobat. [Adobe PDF printer settings on Windows references](adobe-pdf-printer-settings-on-windows/reference-index.md).
-- Open when looking up Create and use custom page sizes in Acrobat. [Create and use custom page sizes](create-and-use-custom-page-sizes.md).
-- Open when looking up Create and use custom page sizes in Acrobat. [Create and use custom page sizes references](create-and-use-custom-page-sizes/reference-index.md).
-- Open when looking up Make PDFs print-ready with Acrobat Pro in Acrobat. [Make PDFs print-ready with Acrobat Pro](make-pdfs-print-ready-with-acrobat-pro.md).
-- Open when looking up Make PDFs print-ready with Acrobat Pro in Acrobat. [Make PDFs print-ready with Acrobat Pro references](make-pdfs-print-ready-with-acrobat-pro/reference-index.md).
+- Open when looking up Adobe PDF printer settings on Windows in Acrobat: Find out how the Adobe PDF printer settings in Acrobat on Windows control the way PDFs get produced when you print from other applications. [Adobe PDF printer settings on Windows](adobe-pdf-printer-settings-on-windows.md).
+- Open when choosing among the Adobe PDF printer settings on Windows topics in Acrobat: Accessing Adobe PDF Printer settings, Adobe PDF conversion settings and Understanding the Settings tabs. [Adobe PDF printer settings on Windows references](adobe-pdf-printer-settings-on-windows/reference-index.md).
+- Open when looking up Create and use custom page sizes in Acrobat: Build your own custom page sizes and apply them while printing PDFs from Adobe Acrobat. [Create and use custom page sizes](create-and-use-custom-page-sizes.md).
+- Open when choosing among the Create and use custom page sizes topics in Acrobat: Create custom page sizes and Use custom page sizes. [Create and use custom page sizes references](create-and-use-custom-page-sizes/reference-index.md).
+- Open when looking up Make PDFs print-ready with Acrobat Pro in Acrobat: See how to turn out top-grade PDFs in Acrobat Pro that satisfy the demands of professional printing. [Make PDFs print-ready with Acrobat Pro](make-pdfs-print-ready-with-acrobat-pro.md).
+- Open when choosing among the Make PDFs print-ready with Acrobat Pro topics in Acrobat: Convert an existing PDF to a print‑ready format. [Make PDFs print-ready with Acrobat Pro references](make-pdfs-print-ready-with-acrobat-pro/reference-index.md).
 - Open when looking up Print multiple pages per sheet in Acrobat. [Print multiple pages per sheet](print-multiple-pages-per-sheet.md).
-- Open when looking up Print PDFs with mixed page sizes in Acrobat. [Print PDFs with mixed page sizes](print-pdfs-with-mixed-page-sizes.md).
-- Open when looking up Print PDFs with mixed page sizes in Acrobat. [Print PDFs with mixed page sizes references](print-pdfs-with-mixed-page-sizes/reference-index.md).
-- Open when looking up Print settings in Acrobat. [Print settings](print-settings.md).
-- Open when looking up Print settings in Acrobat. [Print settings references](print-settings/reference-index.md).
-- Open when looking up Save documents as PDFs in Acrobat. [Save documents as PDFs](save-documents-as-pdfs.md).
-- Open when looking up Save documents as PDFs in Acrobat. [Save documents as PDFs references](save-documents-as-pdfs/reference-index.md).
-- Open when looking up Set Adobe PDF printer properties on Windows in Acrobat. [Set Adobe PDF printer properties on Windows](set-adobe-pdf-printer-properties-on-windows.md).
-- Open when looking up Set Adobe PDF printer properties on Windows in Acrobat. [Set Adobe PDF printer properties on Windows references](windows-pdf-printer/reference-index.md).
+- Open when looking up Print PDFs with mixed page sizes in Acrobat: Learn how to print PDF documents containing different page sizes, such as a mix of letter and legal sizes, using Adobe Acrobat. [Print PDFs with mixed page sizes](print-pdfs-with-mixed-page-sizes.md).
+- Open when choosing among the Print PDFs with mixed page sizes topics in Acrobat: macOS and Windows. [Print PDFs with mixed page sizes references](print-pdfs-with-mixed-page-sizes/reference-index.md).
+- Open when looking up Print settings in Acrobat: Find out how to tune the print settings in Adobe Acrobat Pro so you govern the way your PDFs come off the printer. [Print settings](print-settings.md).
+- Open when choosing among the 4 Print settings topics in Acrobat, such as Comments and Forms, More Print options and Orientation. [Print settings references](print-settings/reference-index.md).
+- Open when looking up Save documents as PDFs in Acrobat: Learn how to quickly save documents and files as PDFs using Adobe Acrobat. [Save documents as PDFs](save-documents-as-pdfs.md).
+- Open when choosing among the Save documents as PDFs topics in Acrobat: macOS and Windows. [Save documents as PDFs references](save-documents-as-pdfs/reference-index.md).
+- Open when looking up Set Adobe PDF printer properties on Windows in Acrobat: Learn how to configure Adobe PDF printer properties to customize your PDF output in Adobe Acrobat. [Set Adobe PDF printer properties on Windows](set-adobe-pdf-printer-properties-on-windows.md).
+- Open when choosing among the 3 Set Adobe PDF printer properties on Windows topics in Acrobat, such as Delete a folder and reassign the Adobe PDF printer to the default port. [Set Adobe PDF printer properties on Windows references](windows-pdf-printer/reference-index.md).

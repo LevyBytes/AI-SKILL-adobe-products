@@ -9,6 +9,5 @@
   {"topic": "query_func0", "file": "plugin-sdk/pr-artisan-entry-points/queryfunc0.md", "summary": "Open when looking up query_func0 in After Effects.", "keywords": ["query_func0"]},
   {"topic": "render_func", "file": "plugin-sdk/pr-artisan-entry-points/renderfunc.md", "summary": "Open when looking up render_func in After Effects.", "keywords": ["render_func"]},
   {"topic": "setdown_instance_func0", "file": "plugin-sdk/pr-artisan-entry-points/setdowninstancefunc0.md", "summary": "Open when looking up setdown_instance_func0 in After Effects.", "keywords": ["setdown_instance_func0"]},
-  {"topic": "setup_instance_func0", "file": "plugin-sdk/pr-artisan-entry-points/setupinstancefunc0.md", "summary": "Open when looking up setup_instance_func0 in After Effects.", "keywords": ["setup_instance_func0"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setup_instance_func0", "file": "plugin-sdk/pr-artisan-entry-points/setupinstancefunc0.md", "summary": "Open when looking up setup_instance_func0 in After Effects.", "keywords": ["setup_instance_func0"]}
 ]}

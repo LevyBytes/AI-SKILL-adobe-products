@@ -21,6 +21,5 @@
   {"topic": "Stroke", "file": "desktop/expressions/expressions-text-properties/stroke.md", "summary": "Open when looking up Stroke in After Effects.", "keywords": ["Stroke"]},
   {"topic": "Stroke RGB Values", "file": "desktop/expressions/expressions-text-properties/stroke-rgb-values.md", "summary": "Open when looking up Stroke RGB Values in After Effects.", "keywords": ["Stroke RGB Values"]},
   {"topic": "Style attributes of individual characters in a Text layer", "file": "desktop/expressions/expressions-text-properties/style-attributes-of-individual-characters-in-a-text-layer.md", "summary": "Open when looking up Style attributes of individual characters in a Text layer in After Effects.", "keywords": ["Style attributes of individual characters in a Text layer"]},
-  {"topic": "Style object", "file": "desktop/expressions/expressions-text-properties/style-object.md", "summary": "Open when looking up Style object in After Effects.", "keywords": ["Style object"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Style object", "file": "desktop/expressions/expressions-text-properties/style-object.md", "summary": "Open when looking up Style object in After Effects.", "keywords": ["Style object"]}
 ]}

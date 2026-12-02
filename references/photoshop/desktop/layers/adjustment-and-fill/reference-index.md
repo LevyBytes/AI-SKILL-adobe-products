@@ -3,19 +3,19 @@
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Adjust contrast with Clarity and Dehaze in Photoshop. [Adjust contrast with Clarity and Dehaze](adjust-contrast-with-clarity-and-dehaze.md).
 - Open when looking up Adjust texture with Grain in Photoshop. [Adjust texture with Grain](adjust-texture-with-grain.md).
-- Open when looking up Adjustment and fill layers overview in Photoshop. [Adjustment and fill layers overview](adjustment-and-fill-layers-overview.md).
-- Open when looking up Adjustment and fill layers overview in Photoshop. [Adjustment and fill layers overview references](adjustment-and-fill-layers-overview/reference-index.md).
+- Open when looking up Adjustment and fill layers overview in Photoshop: Adjustment and fill layers in Adobe Photoshop let color and tonal edits remain separate from the original image pixels. [Adjustment and fill layers overview](adjustment-and-fill-layers-overview.md).
+- Open when choosing among the 5 Adjustment and fill layers overview topics in Photoshop, such as Adjustment layers, Fill layers and Types of adjustment layers. [Adjustment and fill layers overview references](adjustment-and-fill-layers-overview/reference-index.md).
 - Open when looking up Adjustment layer options in Photoshop. [Adjustment layer options](adjustment-layer-options.md).
 - Open when looking up Adjustment presets overview in Photoshop. [Adjustment presets overview](adjustment-presets-overview.md).
-- Open when looking up Change adjustment and fill layer options in Photoshop. [Change adjustment and fill layer options](change-adjustment-and-fill-layer-options.md).
-- Open when looking up Change adjustment and fill layer options in Photoshop. [Change adjustment and fill layer options references](change-adjustment-and-fill-layer-options/reference-index.md).
+- Open when looking up Change adjustment and fill layer options in Photoshop: Photoshop includes improved Preset management for editing adjustments and fill layers. [Change adjustment and fill layer options](change-adjustment-and-fill-layer-options.md).
+- Open when choosing among the Change adjustment and fill layer options topics in Photoshop: Edit adjustment and fill layers and Updated Adjustment Presets layout. [Change adjustment and fill layer options references](change-adjustment-and-fill-layer-options/reference-index.md).
 - Open when looking up Correct color balance with Color and vibrance in Photoshop. [Correct color balance with Color and vibrance](correct-color-balance-with-color-and-vibrance.md).
 - Open when looking up Create adjustment layers in Photoshop. [Create adjustment layers](create-adjustment-layers.md).
-- Open when looking up Create custom presets in Photoshop. [Create custom presets](create-custom-presets.md).
-- Open when looking up Create custom presets in Photoshop. [Create custom presets references](create-custom-presets/reference-index.md).
+- Open when looking up Create custom presets in Photoshop: Create custom presets. [Create custom presets](create-custom-presets.md).
+- Open when choosing among the Create custom presets topics in Photoshop: Create a custom preset, Export or import presets and Manage presets. [Create custom presets references](create-custom-presets/reference-index.md).
 - Open when looking up Create fill layers in Photoshop. [Create fill layers](create-fill-layers.md).
 - Open when looking up Merging adjustment or fill layers in Photoshop. [Merging adjustment or fill layers](merging-adjustment-or-fill-layers.md).
-- Open when looking up Use layer masks to target adjustment or fill layers in Photoshop. [Use layer masks to target adjustment or fill layers](use-layer-masks-to-target-adjustment-or-fill-layers.md).
-- Open when looking up Use layer masks to target adjustment or fill layers in Photoshop. [Use layer masks to target adjustment or fill layers references](use-layer-masks-to-target-adjustment-or-fill-layers/reference-index.md).
-- Open when looking up Work with adjustment layers in Photoshop. [Work with adjustment layers](work-with-adjustment-layers.md).
-- Open when looking up Work with adjustment layers in Photoshop. [Work with adjustment layers references](work-with-adjustment-layers/reference-index.md).
+- Open when looking up Use layer masks to target adjustment or fill layers in Photoshop: In Adobe Photoshop, target color and tonal adjustments to chosen image areas by painting on an adjustment layer mask for precise, non-destructive editing. [Use layer masks to target adjustment or fill layers](use-layer-masks-to-target-adjustment-or-fill-layers.md).
+- Open when choosing among the Use layer masks to target adjustment or fill layers topics in Photoshop: Create a mask from a selection and Use Color Range to create a precise mask. [Use layer masks to target adjustment or fill layers references](use-layer-masks-to-target-adjustment-or-fill-layers/reference-index.md).
+- Open when looking up Work with adjustment layers in Photoshop: Use adjustment and fill layers to make non-destructive edits, refine color precisely, and build creative effects. [Work with adjustment layers](work-with-adjustment-layers.md).
+- Open when choosing among the Work with adjustment layers topics in Photoshop: Create an adjustment layer. [Work with adjustment layers references](work-with-adjustment-layers/reference-index.md).

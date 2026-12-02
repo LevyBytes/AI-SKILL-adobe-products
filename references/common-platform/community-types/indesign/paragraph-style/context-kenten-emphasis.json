@@ -16,6 +16,5 @@
   {"topic": "ParagraphStyle.kentenTint", "file": "community-types/indesign/paragraph-style/kenten-tint.md", "summary": "Open when looking up ParagraphStyle.kentenTint in Shared Adobe platform.", "keywords": ["ParagraphStyle.kentenTint"]},
   {"topic": "ParagraphStyle.kentenWeight", "file": "community-types/indesign/paragraph-style/kenten-weight.md", "summary": "Open when looking up ParagraphStyle.kentenWeight in Shared Adobe platform.", "keywords": ["ParagraphStyle.kentenWeight"]},
   {"topic": "ParagraphStyle.kentenXScale", "file": "community-types/indesign/paragraph-style/kenten-x-scale.md", "summary": "Open when looking up ParagraphStyle.kentenXScale in Shared Adobe platform.", "keywords": ["ParagraphStyle.kentenXScale"]},
-  {"topic": "ParagraphStyle.kentenYScale", "file": "community-types/indesign/paragraph-style/kenten-y-scale.md", "summary": "Open when looking up ParagraphStyle.kentenYScale in Shared Adobe platform.", "keywords": ["ParagraphStyle.kentenYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyle.kentenYScale", "file": "community-types/indesign/paragraph-style/kenten-y-scale.md", "summary": "Open when looking up ParagraphStyle.kentenYScale in Shared Adobe platform.", "keywords": ["ParagraphStyle.kentenYScale"]}
 ]}

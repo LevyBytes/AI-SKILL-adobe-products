@@ -5,6 +5,5 @@
   {"topic": "CROP_CONTENT_VISIBLE_LAYERS", "file": "document-model/pdf-crop/cropcontentvisiblelayers.md", "summary": "Open when looking up CROP_CONTENT_VISIBLE_LAYERS in InDesign.", "keywords": ["CROP_CONTENT_VISIBLE_LAYERS"]},
   {"topic": "CROP_MEDIA", "file": "document-model/pdf-crop/cropmedia.md", "summary": "Open when looking up CROP_MEDIA in InDesign.", "keywords": ["CROP_MEDIA"]},
   {"topic": "CROP_PDF", "file": "document-model/pdf-crop/croppdf.md", "summary": "Open when looking up CROP_PDF in InDesign.", "keywords": ["CROP_PDF"]},
-  {"topic": "CROP_TRIM", "file": "document-model/pdf-crop/croptrim.md", "summary": "Open when looking up CROP_TRIM in InDesign.", "keywords": ["CROP_TRIM"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CROP_TRIM", "file": "document-model/pdf-crop/croptrim.md", "summary": "Open when looking up CROP_TRIM in InDesign.", "keywords": ["CROP_TRIM"]}
 ]}

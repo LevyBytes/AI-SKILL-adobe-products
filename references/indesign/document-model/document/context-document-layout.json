@@ -13,6 +13,5 @@
   {"topic": "sections", "file": "document-model/document/sections.md", "summary": "Open when looking up sections in InDesign.", "keywords": ["sections"]},
   {"topic": "spreads", "file": "document-model/document/spreads.md", "summary": "Open when looking up spreads in InDesign.", "keywords": ["spreads"]},
   {"topic": "watermarkPreferences", "file": "document-model/document/watermark-preferences.md", "summary": "Open when looking up watermarkPreferences in InDesign.", "keywords": ["watermarkPreferences"]},
-  {"topic": "zeroPoint", "file": "document-model/document/zero-point.md", "summary": "Open when looking up zeroPoint in InDesign.", "keywords": ["zeroPoint"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "zeroPoint", "file": "document-model/document/zero-point.md", "summary": "Open when looking up zeroPoint in InDesign.", "keywords": ["zeroPoint"]}
 ]}

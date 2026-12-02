@@ -10,6 +10,5 @@
   {"topic": "Document.printTiles", "file": "scripting/document/print-tiles.md", "summary": "Open when looking up Document.printTiles in Illustrator.", "keywords": ["Document.printTiles"]},
   {"topic": "Document.splitLongPaths", "file": "scripting/document/split-long-paths.md", "summary": "Open when looking up Document.splitLongPaths in Illustrator.", "keywords": ["Document.splitLongPaths"]},
   {"topic": "Document.tileFullPages", "file": "scripting/document/tile-full-pages.md", "summary": "Open when looking up Document.tileFullPages in Illustrator.", "keywords": ["Document.tileFullPages"]},
-  {"topic": "Document.useDefaultScreen", "file": "scripting/document/use-default-screen.md", "summary": "Open when looking up Document.useDefaultScreen in Illustrator.", "keywords": ["Document.useDefaultScreen"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.useDefaultScreen", "file": "scripting/document/use-default-screen.md", "summary": "Open when looking up Document.useDefaultScreen in Illustrator.", "keywords": ["Document.useDefaultScreen"]}
 ]}

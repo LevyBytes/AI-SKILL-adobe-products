@@ -13,6 +13,5 @@
   {"topic": "PresetPanel.moveToFolder", "file": "community-types/animate/preset-panel/move-to-folder.md", "summary": "Open when looking up PresetPanel.moveToFolder in Shared Adobe platform.", "keywords": ["PresetPanel.moveToFolder"]},
   {"topic": "PresetPanel.newFolder", "file": "community-types/animate/preset-panel/new-folder.md", "summary": "Open when looking up PresetPanel.newFolder in Shared Adobe platform.", "keywords": ["PresetPanel.newFolder"]},
   {"topic": "PresetPanel.renameItem", "file": "community-types/animate/preset-panel/rename-item.md", "summary": "Open when looking up PresetPanel.renameItem in Shared Adobe platform.", "keywords": ["PresetPanel.renameItem"]},
-  {"topic": "PresetPanel.selectItem", "file": "community-types/animate/preset-panel/select-item.md", "summary": "Open when looking up PresetPanel.selectItem in Shared Adobe platform.", "keywords": ["PresetPanel.selectItem"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PresetPanel.selectItem", "file": "community-types/animate/preset-panel/select-item.md", "summary": "Open when looking up PresetPanel.selectItem in Shared Adobe platform.", "keywords": ["PresetPanel.selectItem"]}
 ]}

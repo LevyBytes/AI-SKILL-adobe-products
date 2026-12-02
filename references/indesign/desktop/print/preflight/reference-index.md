@@ -1,14 +1,14 @@
 # InDesign - Preflight
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Configure and use the preflight panel in InDesign. [Configure and use the preflight panel](configure-and-use-the-preflight-panel.md).
-- Open when looking up Configure and use the preflight panel in InDesign. [Configure and use the preflight panel references](configure-and-use-the-preflight-panel/reference-index.md).
-- Open when looking up Create and manage preflight profiles in InDesign. [Create and manage preflight profiles](create-and-manage-preflight-profiles.md).
-- Open when looking up Create and manage preflight profiles in InDesign. [Create and manage preflight profiles references](create-and-manage-preflight-profiles/reference-index.md).
-- Open when looking up Package InDesign files for output in InDesign. [Package InDesign files for output](package-in-design-files-for-output.md).
-- Open when looking up Package InDesign files for output in InDesign. [Package InDesign files for output references](package-in-design-files-for-output/reference-index.md).
+- Open when looking up Configure and use the preflight panel in InDesign: In Adobe InDesign, use this workflow to open the Preflight panel, inspect reported errors, and adjust preflight behavior. [Configure and use the preflight panel](configure-and-use-the-preflight-panel.md).
+- Open when choosing among the Configure and use the preflight panel topics in InDesign: Configure preflight options, Open a preflight panel and Specify a page range for preflight checking. [Configure and use the preflight panel references](configure-and-use-the-preflight-panel/reference-index.md).
+- Open when looking up Create and manage preflight profiles in InDesign: Use embedding, exporting, and loading of profile files to share Adobe InDesign profiles between documents or keep backup copies. [Create and manage preflight profiles](create-and-manage-preflight-profiles.md).
+- Open when choosing among the 8 Create and manage preflight profiles topics in InDesign, such as Create a new preflight profile, Create or customize preflight profiles and Customize a preflight profile. [Create and manage preflight profiles references](create-and-manage-preflight-profiles/reference-index.md).
+- Open when looking up Package InDesign files for output in InDesign: Gather an Adobe InDesign project's assets into one folder for handoff. [Package InDesign files for output](package-in-design-files-for-output.md).
+- Open when choosing among the Package InDesign files for output topics in InDesign: Configure printing instructions and Create and save a package. [Package InDesign files for output references](package-in-design-files-for-output/reference-index.md).
 - Open when looking up Preflight book files in InDesign. [Preflight book files](preflight-book-files.md).
-- Open when looking up Turn on or off live preflight in InDesign. [Turn on or off live preflight](turn-on-or-off-live-preflight.md).
-- Open when looking up Turn on or off live preflight in InDesign. [Turn on or off live preflight references](turn-on-or-off-live-preflight/reference-index.md).
-- Open when looking up View and resolve preflight errors in InDesign. [View and resolve preflight errors](view-and-resolve-preflight-errors.md).
-- Open when looking up View and resolve preflight errors in InDesign. [View and resolve preflight errors references](view-and-resolve-preflight-errors/reference-index.md).
+- Open when looking up Turn on or off live preflight in InDesign: Toggle live error checking for Adobe InDesign documents from the Preflight panel or the document-window menu. [Turn on or off live preflight](turn-on-or-off-live-preflight.md).
+- Open when choosing among the Turn on or off live preflight topics in InDesign: Control preflight for the active document and Set the default for all documents. [Turn on or off live preflight references](turn-on-or-off-live-preflight/reference-index.md).
+- Open when looking up View and resolve preflight errors in InDesign: Use the Preflight panel and its Info area to review error lists, then fix Adobe InDesign document problems before print output. [View and resolve preflight errors](view-and-resolve-preflight-errors.md).
+- Open when choosing among the 4 View and resolve preflight errors topics in InDesign, such as Fix errors and verify resolution, Locate and view problem items and Navigate and identify errors. [View and resolve preflight errors references](view-and-resolve-preflight-errors/reference-index.md).

@@ -31,6 +31,5 @@
   {"topic": "PF_OutFlag_SQUARE_PIX_ONLY", "file": "plugin-sdk/pf-out-flags/pf-out-flag-squarepixonly.md", "summary": "Open when looking up PF_OutFlag_SQUARE_PIX_ONLY in After Effects.", "keywords": ["PF_OutFlag_SQUARE_PIX_ONLY"]},
   {"topic": "PF_OutFlag_USE_OUTPUT_EXTENT", "file": "plugin-sdk/pf-out-flags/pf-out-flag-useoutputextent.md", "summary": "Open when looking up PF_OutFlag_USE_OUTPUT_EXTENT in After Effects.", "keywords": ["PF_OutFlag_USE_OUTPUT_EXTENT"]},
   {"topic": "PF_OutFlag_WIDE_TIME_INPUT", "file": "plugin-sdk/pf-out-flags/pf-out-flag-widetimeinput.md", "summary": "Open when looking up PF_OutFlag_WIDE_TIME_INPUT in After Effects.", "keywords": ["PF_OutFlag_WIDE_TIME_INPUT"]},
-  {"topic": "PF_OutFlag_WORKS_IN_PLACE", "file": "plugin-sdk/pf-out-flags/pf-out-flag-worksinplace.md", "summary": "Open when looking up PF_OutFlag_WORKS_IN_PLACE in After Effects.", "keywords": ["PF_OutFlag_WORKS_IN_PLACE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_OutFlag_WORKS_IN_PLACE", "file": "plugin-sdk/pf-out-flags/pf-out-flag-worksinplace.md", "summary": "Open when looking up PF_OutFlag_WORKS_IN_PLACE in After Effects.", "keywords": ["PF_OutFlag_WORKS_IN_PLACE"]}
 ]}

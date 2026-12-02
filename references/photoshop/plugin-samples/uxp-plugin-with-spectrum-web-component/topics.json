@@ -7,6 +7,5 @@
   {"topic": "src/index.html", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component/src-index-html.md", "summary": "Open when looking up src/index.html in Photoshop.", "keywords": ["src/index.html"]},
   {"topic": "src/index.js", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component/src-index-js.md", "summary": "Open when looking up src/index.js in Photoshop.", "keywords": ["src/index.js"]},
   {"topic": "Troubleshooting", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component/troubleshooting.md", "summary": "Open when looking up Troubleshooting in Photoshop.", "keywords": ["Troubleshooting"]},
-  {"topic": "webpack.config.js", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component/webpack-config-js.md", "summary": "Open when looking up webpack.config.js in Photoshop.", "keywords": ["webpack.config.js"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "webpack.config.js", "file": "plugin-samples/uxp-plugin-with-spectrum-web-component/webpack-config-js.md", "summary": "Open when looking up webpack.config.js in Photoshop.", "keywords": ["webpack.config.js"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "Document.cellStyles", "file": "community-types/indesign/document/cell-styles.md", "summary": "Open when looking up Document.cellStyles in Shared Adobe platform.", "keywords": ["Document.cellStyles"]},
   {"topic": "Document.tableStyleGroups", "file": "community-types/indesign/document/table-style-groups.md", "summary": "Open when looking up Document.tableStyleGroups in Shared Adobe platform.", "keywords": ["Document.tableStyleGroups"]},
   {"topic": "Document.tableStyleMappings", "file": "community-types/indesign/document/table-style-mappings.md", "summary": "Open when looking up Document.tableStyleMappings in Shared Adobe platform.", "keywords": ["Document.tableStyleMappings"]},
-  {"topic": "Document.tableStyles", "file": "community-types/indesign/document/table-styles.md", "summary": "Open when looking up Document.tableStyles in Shared Adobe platform.", "keywords": ["Document.tableStyles"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.tableStyles", "file": "community-types/indesign/document/table-styles.md", "summary": "Open when looking up Document.tableStyles in Shared Adobe platform.", "keywords": ["Document.tableStyles"]}
 ]}

@@ -4,6 +4,5 @@
   {"topic": "imageTypeName", "file": "document-model/imported-page/image-type-name.md", "summary": "Open when looking up imageTypeName in InDesign.", "keywords": ["imageTypeName"]},
   {"topic": "importedPageCrop", "file": "document-model/imported-page/imported-page-crop.md", "summary": "Open when looking up importedPageCrop in InDesign.", "keywords": ["importedPageCrop"]},
   {"topic": "pageNumber", "file": "document-model/imported-page/page-number.md", "summary": "Open when looking up pageNumber in InDesign.", "keywords": ["pageNumber"]},
-  {"topic": "pdfAttributes", "file": "document-model/imported-page/pdf-attributes.md", "summary": "Open when looking up pdfAttributes in InDesign.", "keywords": ["pdfAttributes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "pdfAttributes", "file": "document-model/imported-page/pdf-attributes.md", "summary": "Open when looking up pdfAttributes in InDesign.", "keywords": ["pdfAttributes"]}
 ]}

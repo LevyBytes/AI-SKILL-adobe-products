@@ -31,6 +31,5 @@
   {"topic": "PDFSaveOptions.transparency", "file": "community-types/photoshop/pdf-save-options/transparency.md", "summary": "Open when looking up PDFSaveOptions.transparency in Shared Adobe platform.", "keywords": ["PDFSaveOptions.transparency"]},
   {"topic": "PDFSaveOptions.useOutlines", "file": "community-types/photoshop/pdf-save-options/use-outlines.md", "summary": "Open when looking up PDFSaveOptions.useOutlines in Shared Adobe platform.", "keywords": ["PDFSaveOptions.useOutlines"]},
   {"topic": "PDFSaveOptions.vectorData", "file": "community-types/photoshop/pdf-save-options/vector-data.md", "summary": "Open when looking up PDFSaveOptions.vectorData in Shared Adobe platform.", "keywords": ["PDFSaveOptions.vectorData"]},
-  {"topic": "PDFSaveOptions.view", "file": "community-types/photoshop/pdf-save-options/view.md", "summary": "Open when looking up PDFSaveOptions.view in Shared Adobe platform.", "keywords": ["PDFSaveOptions.view"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PDFSaveOptions.view", "file": "community-types/photoshop/pdf-save-options/view.md", "summary": "Open when looking up PDFSaveOptions.view in Shared Adobe platform.", "keywords": ["PDFSaveOptions.view"]}
 ]}

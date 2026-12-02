@@ -17,6 +17,5 @@
   {"topic": "AEGP_SetOutputFilePath", "file": "plugin-sdk/aegp-output-module-suite4/aegp-set-output-file-path.md", "summary": "Open when looking up AEGP_SetOutputFilePath in After Effects.", "keywords": ["AEGP_SetOutputFilePath"]},
   {"topic": "AEGP_SetPostRenderAction", "file": "plugin-sdk/aegp-output-module-suite4/aegp-set-post-render-action.md", "summary": "Open when looking up AEGP_SetPostRenderAction in After Effects.", "keywords": ["AEGP_SetPostRenderAction"]},
   {"topic": "AEGP_SetSoundFormatInfo", "file": "plugin-sdk/aegp-output-module-suite4/aegp-set-sound-format-info.md", "summary": "Open when looking up AEGP_SetSoundFormatInfo in After Effects.", "keywords": ["AEGP_SetSoundFormatInfo"]},
-  {"topic": "AEGP_SetStretchInfo", "file": "plugin-sdk/aegp-output-module-suite4/aegp-set-stretch-info.md", "summary": "Open when looking up AEGP_SetStretchInfo in After Effects.", "keywords": ["AEGP_SetStretchInfo"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetStretchInfo", "file": "plugin-sdk/aegp-output-module-suite4/aegp-set-stretch-info.md", "summary": "Open when looking up AEGP_SetStretchInfo in After Effects.", "keywords": ["AEGP_SetStretchInfo"]}
 ]}

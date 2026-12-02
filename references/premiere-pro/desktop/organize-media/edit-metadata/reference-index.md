@@ -1,27 +1,27 @@
 # Premiere Pro - Edit metadata
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Create metadata schemas and properties in Premiere Pro. [Create metadata schemas and properties](create-metadata-schemas-and-properties.md).
-- Open when looking up Create metadata schemas and properties in Premiere Pro. [Create metadata schemas and properties references](create-metadata-schemas-and-properties/reference-index.md).
-- Open when looking up Create overlay settings in Premiere Pro. [Create overlay settings](create-overlay-settings.md).
-- Open when looking up Create overlay settings in Premiere Pro. [Create overlay settings references](create-overlay-settings/reference-index.md).
-- Open when looking up Display overlays in Multi-Camera View in Premiere Pro. [Display overlays in Multi-Camera View](display-overlays-in-multi-camera-view.md).
-- Open when looking up Display overlays in Multi-Camera View in Premiere Pro. [Display overlays in Multi-Camera View references](display-overlays-in-multi-camera-view/reference-index.md).
-- Open when looking up Edit XMP metadata in Premiere Pro. [Edit XMP metadata](edit-xmp-metadata.md).
-- Open when looking up Edit XMP metadata in Premiere Pro. [Edit XMP metadata references](edit-xmp-metadata/reference-index.md).
-- Open when looking up Import, export, or delete overlay settings in Premiere Pro. [Import, export, or delete overlay settings](import-export-or-delete-overlay-settings.md).
-- Open when looking up Import, export, or delete overlay settings in Premiere Pro. [Import, export, or delete overlay settings references](import-export-or-delete-overlay-settings/reference-index.md).
-- Open when looking up Link clip data to XMP metadata in Premiere Pro. [Link clip data to XMP metadata](link-clip-data-to-xmp-metadata.md).
-- Open when looking up Link clip data to XMP metadata in Premiere Pro. [Link clip data to XMP metadata references](link-clip-data-to-xmp-metadata/reference-index.md).
-- Open when looking up Metadata in Premiere in Premiere Pro. [Metadata in Premiere](metadata-in-premiere.md).
-- Open when looking up Metadata in Premiere in Premiere Pro. [Metadata in Premiere references](metadata-in-premiere/reference-index.md).
-- Open when looking up Overlay settings reference in Premiere Pro. [Overlay settings reference](overlay-settings-reference.md).
-- Open when looking up Overlay settings reference in Premiere Pro. [Overlay settings reference references](overlay-settings-reference/reference-index.md).
-- Open when looking up Save or delete metadata sets in Premiere Pro. [Save or delete metadata sets](save-or-delete-metadata-sets.md).
-- Open when looking up Save or delete metadata sets in Premiere Pro. [Save or delete metadata sets references](save-or-delete-metadata-sets/reference-index.md).
-- Open when looking up Search metadata in the Metadata panel in Premiere Pro. [Search metadata in the Metadata panel](search-metadata-in-the-metadata-panel.md).
-- Open when looking up Search metadata in the Metadata panel in Premiere Pro. [Search metadata in the Metadata panel references](search-metadata-in-the-metadata-panel/reference-index.md).
-- Open when looking up Show or hide metadata in Premiere in Premiere Pro. [Show or hide metadata in Premiere](show-or-hide-metadata-in-premiere.md).
-- Open when looking up Show or hide metadata in Premiere in Premiere Pro. [Show or hide metadata in Premiere references](show-or-hide-metadata-in-premiere/reference-index.md).
-- Open when looking up View clip data in the Metadata panel in Premiere Pro. [View clip data in the Metadata panel](view-clip-data-in-the-metadata-panel.md).
-- Open when looking up View clip data in the Metadata panel in Premiere Pro. [View clip data in the Metadata panel references](view-clip-data-in-the-metadata-panel/reference-index.md).
+- Open when looking up Create metadata schemas and properties in Premiere Pro: Define custom metadata fields in Adobe Premiere for tracking assets that belong to a specific production workflow. [Create metadata schemas and properties](create-metadata-schemas-and-properties.md).
+- Open when choosing among the Create metadata schemas and properties topics in Premiere Pro: Add properties to your schema and Create a custom schema. [Create metadata schemas and properties references](create-metadata-schemas-and-properties/reference-index.md).
+- Open when looking up Create overlay settings in Premiere Pro: Configure monitor metadata displays in Adobe Premiere so timecodes, markers, and edit indicators are visible during playback. [Create overlay settings](create-overlay-settings.md).
+- Open when choosing among the Create overlay settings topics in Premiere Pro: Configure overlay display options and Save overlay settings as presets. [Create overlay settings references](create-overlay-settings/reference-index.md).
+- Open when looking up Display overlays in Multi-Camera View in Premiere Pro: Set up metadata displays in the Overlay Settings dialog box so Adobe Premiere can show camera names and timecodes across multiple angles. [Display overlays in Multi-Camera View](display-overlays-in-multi-camera-view.md).
+- Open when choosing among the Display overlays in Multi-Camera View topics in Premiere Pro: Configure overlay settings for Multi-Camera View. [Display overlays in Multi-Camera View references](display-overlays-in-multi-camera-view/reference-index.md).
+- Open when looking up Edit XMP metadata in Premiere Pro: Edit descriptive properties embedded in media files by using the Metadata panel in Adobe Premiere. [Edit XMP metadata](edit-xmp-metadata.md).
+- Open when choosing among the Edit XMP metadata topics in Premiere Pro: Modify metadata properties. [Edit XMP metadata references](edit-xmp-metadata/reference-index.md).
+- Open when looking up Import, export, or delete overlay settings in Premiere Pro: Use preset files in Adobe Premiere to save, share, and maintain custom overlay configurations across projects. [Import, export, or delete overlay settings](import-export-or-delete-overlay-settings.md).
+- Open when choosing among the Import, export, or delete overlay settings topics in Premiere Pro: Delete an overlay preset, Export an overlay preset and Import an overlay preset. [Import, export, or delete overlay settings references](import-export-or-delete-overlay-settings/reference-index.md).
+- Open when looking up Link clip data to XMP metadata in Premiere Pro: Use Adobe Premiere linking to sync clip information automatically into file metadata. [Link clip data to XMP metadata](link-clip-data-to-xmp-metadata.md).
+- Open when choosing among the Link clip data to XMP metadata topics in Premiere Pro: Enable metadata field linking. [Link clip data to XMP metadata references](link-clip-data-to-xmp-metadata/reference-index.md).
+- Open when looking up Metadata in Premiere in Premiere Pro: Understand metadata as a way to organize media efficiently and track files across Adobe applications and production workflows. [Metadata in Premiere](metadata-in-premiere.md).
+- Open when choosing among the 6 Metadata in Premiere topics in Premiere Pro, such as File metadata versus clip metadata, Metadata in production workflows and Metadata schemas. [Metadata in Premiere references](metadata-in-premiere/reference-index.md).
+- Open when looking up Overlay settings reference in Premiere Pro: Review every overlay setting available for showing metadata in the Source Monitor and Program Monitor in Adobe Premiere. [Overlay settings reference](overlay-settings-reference.md).
+- Open when choosing among the 4 Overlay settings reference topics in Premiere Pro, such as Available overlay metadata types, Multi-Camera View limitations and Preset file format. [Overlay settings reference references](overlay-settings-reference/reference-index.md).
+- Open when looking up Save or delete metadata sets in Premiere Pro: Build and maintain custom metadata display setups for Adobe Premiere workflows. [Save or delete metadata sets](save-or-delete-metadata-sets.md).
+- Open when choosing among the Save or delete metadata sets topics in Premiere Pro: Delete a metadata set and Save a custom metadata set. [Save or delete metadata sets references](save-or-delete-metadata-sets/reference-index.md).
+- Open when looking up Search metadata in the Metadata panel in Premiere Pro: Filter metadata properties in Adobe Premiere clips by searching with specific terms. [Search metadata in the Metadata panel](search-metadata-in-the-metadata-panel.md).
+- Open when choosing among the Search metadata in the Metadata panel topics in Premiere Pro: Search for metadata properties. [Search metadata in the Metadata panel references](search-metadata-in-the-metadata-panel/reference-index.md).
+- Open when looking up Show or hide metadata in Premiere in Premiere Pro: Choose which schemas and properties appear in the Metadata panel for an Adobe Premiere workflow. [Show or hide metadata in Premiere](show-or-hide-metadata-in-premiere.md).
+- Open when choosing among the Show or hide metadata in Premiere topics in Premiere Pro: Configure metadata visibility. [Show or hide metadata in Premiere references](show-or-hide-metadata-in-premiere/reference-index.md).
+- Open when looking up View clip data in the Metadata panel in Premiere Pro: Configure the Project Metadata schema in Adobe Premiere to show clip information that is specific to the project. [View clip data in the Metadata panel](view-clip-data-in-the-metadata-panel.md).
+- Open when choosing among the View clip data in the Metadata panel topics in Premiere Pro: Configure clip data display. [View clip data in the Metadata panel references](view-clip-data-in-the-metadata-panel/reference-index.md).

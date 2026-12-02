@@ -22,6 +22,5 @@
   {"topic": "Query transform functions references", "file": "plugin-sdk/query-transform-functions/reference-index.md", "summary": "Open when looking up Query transform functions in After Effects.", "keywords": ["Query transform functions references"]},
   {"topic": "Registering an artisan references", "file": "plugin-sdk/registering-an-artisan/reference-index.md", "summary": "Open when looking up Registering an artisan in After Effects.", "keywords": ["Registering an artisan references"]},
   {"topic": "Smile cameras references", "file": "plugin-sdk/smile-cameras/reference-index.md", "summary": "Open when looking up Smile cameras in After Effects.", "keywords": ["Smile cameras references"]},
-  {"topic": "The world is your canvas references", "file": "plugin-sdk/the-world-is-your-canvas/reference-index.md", "summary": "Open when looking up The world is your canvas in After Effects.", "keywords": ["The world is your canvas references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "The world is your canvas references", "file": "plugin-sdk/the-world-is-your-canvas/reference-index.md", "summary": "Open when looking up The world is your canvas in After Effects.", "keywords": ["The world is your canvas references"]}
 ]}

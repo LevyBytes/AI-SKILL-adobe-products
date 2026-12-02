@@ -8,6 +8,5 @@
   {"topic": "TableStyle.textBottomInset", "file": "community-types/indesign/table-style/text-bottom-inset.md", "summary": "Open when looking up TableStyle.textBottomInset in Shared Adobe platform.", "keywords": ["TableStyle.textBottomInset"]},
   {"topic": "TableStyle.textLeftInset", "file": "community-types/indesign/table-style/text-left-inset.md", "summary": "Open when looking up TableStyle.textLeftInset in Shared Adobe platform.", "keywords": ["TableStyle.textLeftInset"]},
   {"topic": "TableStyle.textRightInset", "file": "community-types/indesign/table-style/text-right-inset.md", "summary": "Open when looking up TableStyle.textRightInset in Shared Adobe platform.", "keywords": ["TableStyle.textRightInset"]},
-  {"topic": "TableStyle.textTopInset", "file": "community-types/indesign/table-style/text-top-inset.md", "summary": "Open when looking up TableStyle.textTopInset in Shared Adobe platform.", "keywords": ["TableStyle.textTopInset"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TableStyle.textTopInset", "file": "community-types/indesign/table-style/text-top-inset.md", "summary": "Open when looking up TableStyle.textTopInset in Shared Adobe platform.", "keywords": ["TableStyle.textTopInset"]}
 ]}

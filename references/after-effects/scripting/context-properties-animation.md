@@ -12,12 +12,12 @@ Open when selecting an exact reference: [Topic catalog](context-properties-anima
 - Open when looking up Property base in After Effects [Property base references](property-base/reference-index.md).
 - Open when looking up Property color and keyframe examples in After Effects [Property color and keyframe examples](property-color-and-keyframe-examples.md).
 - Open when looking up Property group in After Effects [Property group references](property-group/reference-index.md).
-- Open when looking up Property objects and static values in After Effects [Property objects and static values](property-object.md).
-- Open when looking up Property objects and static values in After Effects [Property objects and static values references](property-object/reference-index.md).
+- Open when looking up Property objects and static values in After Effects: Value, keyframe, and expression data for one specific AE property of a layer is held by the Property object [Property objects and static values](property-object.md).
+- Open when choosing among the Property objects and static values topics in After Effects: Methods [Property objects and static values references](property-object/reference-index.md).
 - Open when looking up Property in After Effects [Property references](property/reference-index.md).
-- Open when looking up PropertyBase object in After Effects [PropertyBase object](property-base-object.md).
-- Open when looking up PropertyBase object in After Effects [PropertyBase object references](property-base-object/reference-index.md).
-- Open when looking up PropertyGroup object in After Effects [PropertyGroup object](property-group-object.md).
-- Open when looking up PropertyGroup object in After Effects [PropertyGroup object references](property-group-object/reference-index.md).
+- Open when looking up PropertyBase object in After Effects: Through a layer, you reach properties by their names, and the expression syntax you use depends on what the application preferences are set to [PropertyBase object](property-base-object.md).
+- Open when choosing among the PropertyBase object topics in After Effects: Reference invalidation [PropertyBase object references](property-base-object/reference-index.md).
+- Open when looking up PropertyGroup object in After Effects: A PropertyGroup object stands for a collection of properties [PropertyGroup object](property-group-object.md).
+- Open when choosing among the PropertyGroup object topics in After Effects: Properties accessible by name and Variable Font Spacing [PropertyGroup object references](property-group-object/reference-index.md).
 
 [Context index](reference-index.md)

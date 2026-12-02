@@ -47,6 +47,5 @@
   {"topic": "textFrames", "file": "document-model/layer/text-frames.md", "summary": "Open when looking up textFrames in InDesign.", "keywords": ["textFrames"]},
   {"topic": "toSource", "file": "document-model/layer/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/layer/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "visible", "file": "document-model/layer/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "visible", "file": "document-model/layer/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]}
 ]}

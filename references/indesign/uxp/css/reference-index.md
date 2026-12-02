@@ -3,20 +3,20 @@
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up ::after in InDesign. [::after](after.md).
 - Open when looking up ::before in InDesign. [::before](before.md).
-- Open when looking up :active in InDesign. [:active](active.md).
-- Open when looking up :active in InDesign. [:active references](active/reference-index.md).
-- Open when looking up :checked in InDesign. [:checked](checked.md).
-- Open when looking up :checked in InDesign. [:checked references](checked/reference-index.md).
-- Open when looking up :defined in InDesign. [:defined](defined.md).
-- Open when looking up :defined in InDesign. [:defined references](defined/reference-index.md).
-- Open when looking up :disabled in InDesign. [:disabled](disabled.md).
-- Open when looking up :disabled in InDesign. [:disabled references](disabled/reference-index.md).
+- Open when looking up :active in InDesign: Selects the element while it is in the active state. [:active](active.md).
+- Open when choosing among the :active topics in InDesign: Quirks and Exceptions. [:active references](active/reference-index.md).
+- Open when looking up :checked in InDesign: Selects the element when it is in the checked state. [:checked](checked.md).
+- Open when choosing among the :checked topics in InDesign: Quirks and Exceptions. [:checked references](checked/reference-index.md).
+- Open when looking up :defined in InDesign: Targets elements whose definitions already exist. [:defined](defined.md).
+- Open when choosing among the :defined members in InDesign: CSS and HTML. [:defined references](defined/reference-index.md).
+- Open when looking up :disabled in InDesign: Selects a disabled element. [:disabled](disabled.md).
+- Open when choosing among the :disabled topics in InDesign: Quirks and Exceptions. [:disabled references](disabled/reference-index.md).
 - Open when looking up :empty in InDesign. [:empty](empty.md).
-- Open when looking up :enabled in InDesign. [:enabled](enabled.md).
-- Open when looking up :enabled in InDesign. [:enabled references](enabled/reference-index.md).
+- Open when looking up :enabled in InDesign: Selects an enabled element. [:enabled](enabled.md).
+- Open when choosing among the :enabled topics in InDesign: Quirks and Exceptions. [:enabled references](enabled/reference-index.md).
 - Open when looking up :first-child in InDesign. [:first-child](first-child.md).
-- Open when looking up :focus in InDesign. [:focus](focus.md).
-- Open when looking up :focus in InDesign. [:focus references](focus/reference-index.md).
+- Open when looking up :focus in InDesign: Selects the element that currently has focus. [:focus](focus.md).
+- Open when choosing among the :focus topics in InDesign: Quirks and Exceptions. [:focus references](focus/reference-index.md).
 - Open when looking up :hover in InDesign. [:hover](hover.md).
 - Open when looking up :last-child in InDesign. [:last-child](last-child.md).
 - Open when looking up :nth-child in InDesign. [:nth-child](nth-child.md).
@@ -26,20 +26,20 @@
 - Open when looking up :root in InDesign. [:root](root.md).
 - Open when looking up Adjacent Sibling combinator in InDesign. [Adjacent Sibling combinator](adjacent-sibling-combinator.md).
 - Open when looking up Attribute selector in InDesign. [Attribute selector](attribute-selector.md).
-- Open when looking up calc in InDesign. [calc](calc.md).
-- Open when looking up calc in InDesign. [calc references](calc/reference-index.md).
+- Open when looking up calc in InDesign: Within a CSS style rule, calc can evaluate arbitrary expressions. [calc](calc.md).
+- Open when choosing among the calc topics in InDesign: Quirks and Exceptions. [calc references](calc/reference-index.md).
 - Open when looking up Child combinator in InDesign. [Child combinator](child-combinator.md).
 - Open when looking up Class selector in InDesign. [Class selector](class-selector.md).
-- Open when looking up CSS Reference in InDesign. [CSS Reference](css-reference.md).
-- Open when looking up CSS Reference in InDesign. [CSS Reference references](css-reference/reference-index.md).
+- Open when looking up CSS Reference in InDesign: Reference coverage for the CSS style categories and feature set that UXP exposes. [CSS Reference](css-reference.md).
+- Open when choosing among the CSS Reference topics in InDesign: Pages in this section. [CSS Reference references](css-reference/reference-index.md).
 - Open when looking up CSS Units in InDesign. [CSS Units](css-units.md).
 - Open when looking up CSS Variables in InDesign. [CSS Variables](css-variables.md).
 - Open when looking up Descendant combinator in InDesign. [Descendant combinator](descendant-combinator.md).
 - Open when looking up General in InDesign. [General](css-feature-overview.md).
 - Open when looking up General Sibling combinator in InDesign. [General Sibling combinator](general-sibling-combinator.md).
 - Open when looking up Identifier selector in InDesign. [Identifier selector](identifier-selector.md).
-- Open when looking up Media Queries in InDesign. [Media Queries](media-queries.md).
-- Open when looking up Media Queries in InDesign. [Media Queries references](media-queries/reference-index.md).
+- Open when looking up Media Queries in InDesign: links to height, prefers-color-scheme and width. [Media Queries](media-queries.md).
+- Open when choosing among the Media Queries topics in InDesign: height, prefers-color-scheme and width. [Media Queries references](media-queries/reference-index.md).
 - Open when looking up Properties in InDesign. [Properties references](properties/reference-index.md).
 - Open when looking up Pseudo-classes in InDesign. [Pseudo-classes](pseudo-classes.md).
 - Open when looking up Pseudo-elements in InDesign. [Pseudo-elements](pseudo-elements.md).

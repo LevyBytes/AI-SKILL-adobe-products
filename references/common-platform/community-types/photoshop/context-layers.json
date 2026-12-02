@@ -9,6 +9,5 @@
   {"topic": "LayerSets", "file": "community-types/photoshop/layer-sets.md", "summary": "Open when looking up LayerSets in Shared Adobe platform.", "keywords": ["LayerSets"]},
   {"topic": "LayerKind references", "file": "community-types/photoshop/layer-kind/reference-index.md", "summary": "Open when looking up LayerKind in Shared Adobe platform.", "keywords": ["LayerKind references"]},
   {"topic": "ElementPlacement", "file": "community-types/photoshop/element-placement.md", "summary": "Open when looking up ElementPlacement in Shared Adobe platform.", "keywords": ["ElementPlacement"]},
-  {"topic": "BlendMode references", "file": "community-types/photoshop/blend-mode/reference-index.md", "summary": "Open when looking up BlendMode in Shared Adobe platform.", "keywords": ["BlendMode references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "BlendMode references", "file": "community-types/photoshop/blend-mode/reference-index.md", "summary": "Open when looking up BlendMode in Shared Adobe platform.", "keywords": ["BlendMode references"]}
 ]}

@@ -61,6 +61,5 @@
   {"topic": "startRowStrokeTint", "file": "document-model/table/start-row-stroke-tint.md", "summary": "Open when looking up startRowStrokeTint in InDesign.", "keywords": ["startRowStrokeTint"]},
   {"topic": "startRowStrokeType", "file": "document-model/table/start-row-stroke-type.md", "summary": "Open when looking up startRowStrokeType in InDesign.", "keywords": ["startRowStrokeType"]},
   {"topic": "startRowStrokeWeight", "file": "document-model/table/start-row-stroke-weight.md", "summary": "Open when looking up startRowStrokeWeight in InDesign.", "keywords": ["startRowStrokeWeight"]},
-  {"topic": "strokeOrder", "file": "document-model/table/stroke-order.md", "summary": "Open when looking up strokeOrder in InDesign.", "keywords": ["strokeOrder"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "strokeOrder", "file": "document-model/table/stroke-order.md", "summary": "Open when looking up strokeOrder in InDesign.", "keywords": ["strokeOrder"]}
 ]}

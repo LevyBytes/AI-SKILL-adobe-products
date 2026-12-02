@@ -6,6 +6,5 @@
   {"topic": "jpegExportPreferences", "file": "document-model/application/jpeg-export-preferences.md", "summary": "Open when looking up jpegExportPreferences in InDesign.", "keywords": ["jpegExportPreferences"]},
   {"topic": "pdfExportPreferences", "file": "document-model/application/pdf-export-preferences.md", "summary": "Open when looking up pdfExportPreferences in InDesign.", "keywords": ["pdfExportPreferences"]},
   {"topic": "pdfExportPresets", "file": "document-model/application/pdf-export-presets.md", "summary": "Open when looking up pdfExportPresets in InDesign.", "keywords": ["pdfExportPresets"]},
-  {"topic": "pngExportPreferences", "file": "document-model/application/png-export-preferences.md", "summary": "Open when looking up pngExportPreferences in InDesign.", "keywords": ["pngExportPreferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "pngExportPreferences", "file": "document-model/application/png-export-preferences.md", "summary": "Open when looking up pngExportPreferences in InDesign.", "keywords": ["pngExportPreferences"]}
 ]}

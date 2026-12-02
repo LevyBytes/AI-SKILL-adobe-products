@@ -5,6 +5,5 @@
   {"topic": "Discard row if condition evaluates to true", "file": "document-generation/complex-table-constructs/discard-row-if-condition-evaluates-to-true.md", "summary": "Open when looking up Discard row if condition evaluates to true in Acrobat.", "keywords": ["Discard row if condition evaluates to true"]},
   {"topic": "Dynamic table columns", "file": "document-generation/complex-table-constructs/dynamic-table-columns.md", "summary": "Open when looking up Dynamic table columns in Acrobat.", "keywords": ["Dynamic table columns"]},
   {"topic": "Dynamic table rows", "file": "document-generation/complex-table-constructs/dynamic-table-rows.md", "summary": "Open when looking up Dynamic table rows in Acrobat.", "keywords": ["Dynamic table rows"]},
-  {"topic": "Dynamically expand table rows or columns", "file": "document-generation/complex-table-constructs/dynamically-expand-table-rows-or-columns.md", "summary": "Open when looking up Dynamically expand table rows or columns in Acrobat.", "keywords": ["Dynamically expand table rows or columns"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Dynamically expand table rows or columns", "file": "document-generation/complex-table-constructs/dynamically-expand-table-rows-or-columns.md", "summary": "Open when looking up Dynamically expand table rows or columns in Acrobat.", "keywords": ["Dynamically expand table rows or columns"]}
 ]}

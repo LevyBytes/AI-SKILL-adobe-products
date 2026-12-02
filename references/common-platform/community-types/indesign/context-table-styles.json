@@ -10,6 +10,5 @@
   {"topic": "TableStyleGroups references", "file": "community-types/indesign/table-style-groups/reference-index.md", "summary": "Open when looking up TableStyleGroups in Shared Adobe platform.", "keywords": ["TableStyleGroups references"]},
   {"topic": "TableStyleMapping references", "file": "community-types/indesign/table-style-mapping/reference-index.md", "summary": "Open when looking up TableStyleMapping in Shared Adobe platform.", "keywords": ["TableStyleMapping references"]},
   {"topic": "TableStyleMappings references", "file": "community-types/indesign/table-style-mappings/reference-index.md", "summary": "Open when looking up TableStyleMappings in Shared Adobe platform.", "keywords": ["TableStyleMappings references"]},
-  {"topic": "TableStyles references", "file": "community-types/indesign/table-styles/reference-index.md", "summary": "Open when looking up TableStyles in Shared Adobe platform.", "keywords": ["TableStyles references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TableStyles references", "file": "community-types/indesign/table-styles/reference-index.md", "summary": "Open when looking up TableStyles in Shared Adobe platform.", "keywords": ["TableStyles references"]}
 ]}

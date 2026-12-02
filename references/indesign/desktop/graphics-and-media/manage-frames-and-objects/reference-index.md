@@ -3,18 +3,18 @@
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Add a border or background to a graphic frame in InDesign. [Add a border or background to a graphic frame](add-a-border-or-background-to-a-graphic-frame.md).
 - Open when looking up Apply object export options in InDesign. [Apply object export options](apply-object-export-options.md).
-- Open when looking up Arrange objects in a stack in InDesign. [Arrange objects in a stack](arrange-objects-in-a-stack.md).
-- Open when looking up Arrange objects in a stack in InDesign. [Arrange objects in a stack references](arrange-objects-in-a-stack/reference-index.md).
-- Open when looking up Convert frames and paths in InDesign. [Convert frames and paths](convert-frames-and-paths.md).
-- Open when looking up Convert frames and paths in InDesign. [Convert frames and paths references](convert-frames-and-paths/reference-index.md).
-- Open when looking up Crop objects in InDesign. [Crop objects](crop-objects.md).
-- Open when looking up Crop objects in InDesign. [Crop objects references](crop-objects/reference-index.md).
+- Open when looking up Arrange objects in a stack in InDesign: In Adobe InDesign, arranging a stack changes which overlapping objects appear in front of or behind others. [Arrange objects in a stack](arrange-objects-in-a-stack.md).
+- Open when choosing among the Arrange objects in a stack topics in InDesign: Change an object's position in the stack and Reorder objects within a layer using the Layers panel. [Arrange objects in a stack references](arrange-objects-in-a-stack/reference-index.md).
+- Open when looking up Convert frames and paths in InDesign: Use Adobe InDesign conversion tools to turn paths, text frames, and graphics frames into the object type your layout needs. [Convert frames and paths](convert-frames-and-paths.md).
+- Open when choosing among the Convert frames and paths topics in InDesign: Convert between paths, text frames, and graphics frames and Identify frame and path types. [Convert frames and paths references](convert-frames-and-paths/reference-index.md).
+- Open when looking up Crop objects in InDesign: In Adobe InDesign, frames can change an image's visible area and composition while leaving the placed graphic unchanged. [Crop objects](crop-objects.md).
+- Open when choosing among the 4 Crop objects topics in InDesign, such as Create shaped crops with custom frames, Crop by resizing the frame and Reposition content within the frame. [Crop objects references](crop-objects/reference-index.md).
 - Open when looking up Find and replace objects in InDesign. [Find and replace objects](find-and-replace-objects.md).
-- Open when looking up Fit an object to its frame in InDesign. [Fit an object to its frame](fit-an-object-to-its-frame.md).
-- Open when looking up Fit an object to its frame in InDesign. [Fit an object to its frame references](fit-an-object-to-its-frame/reference-index.md).
-- Open when looking up Move a frame or its content in InDesign. [Move a frame or its content](move-a-frame-or-its-content.md).
-- Open when looking up Move a frame or its content in InDesign. [Move a frame or its content references](move-a-frame-or-its-content/reference-index.md).
-- Open when looking up Select nested or overlapping objects in InDesign. [Select nested or overlapping objects](select-nested-or-overlapping-objects.md).
-- Open when looking up Select nested or overlapping objects in InDesign. [Select nested or overlapping objects references](nested-object-selection/reference-index.md).
-- Open when looking up Select objects in InDesign. [Select objects](select-objects.md).
-- Open when looking up Select objects in InDesign. [Select objects references](select-objects/reference-index.md).
+- Open when looking up Fit an object to its frame in InDesign: Use Object Fitting commands in Adobe InDesign to control how placed content sits inside frames. [Fit an object to its frame](fit-an-object-to-its-frame.md).
+- Open when choosing among the Fit an object to its frame topics in InDesign: Apply fitting commands to frames, Independent frame and content adjustment and Set automatic frame fitting. [Fit an object to its frame references](fit-an-object-to-its-frame/reference-index.md).
+- Open when looking up Move a frame or its content in InDesign: Use selection tools and modifier keys in Adobe InDesign to move a frame, reposition the graphic inside it, or move both at once. [Move a frame or its content](move-a-frame-or-its-content.md).
+- Open when choosing among the Move a frame or its content topics in InDesign: Move content only, Move frame only and Move the frame and the content together. [Move a frame or its content references](move-a-frame-or-its-content/reference-index.md).
+- Open when looking up Select nested or overlapping objects in InDesign: In Adobe InDesign, Selection tools and menu commands let you reach items that sit inside groups or layered stacks. [Select nested or overlapping objects](select-nested-or-overlapping-objects.md).
+- Open when choosing among the 5 Select nested or overlapping objects topics in InDesign, such as Select all objects in a group, Select multiple nested objects and Select nested objects using context menus. [Select nested or overlapping objects references](nested-object-selection/reference-index.md).
+- Open when looking up Select objects in InDesign: Use Selection tools in Adobe InDesign when you need to select objects, frames, and paths. [Select objects](select-objects.md).
+- Open when choosing among the 6 Select objects topics in InDesign, such as Select a single object, Select anchor points or path segments and Select and deselect all objects on the spread. [Select objects references](select-objects/reference-index.md).

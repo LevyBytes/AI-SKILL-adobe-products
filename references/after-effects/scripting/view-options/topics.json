@@ -8,6 +8,5 @@
   {"topic": "ViewOptions.guidesSnap", "file": "scripting/view-options/guides-snap.md", "summary": "Open when looking up ViewOptions.guidesSnap in After Effects.", "keywords": ["ViewOptions.guidesSnap"]},
   {"topic": "ViewOptions.guidesVisibility", "file": "scripting/view-options/guides-visibility.md", "summary": "Open when looking up ViewOptions.guidesVisibility in After Effects.", "keywords": ["ViewOptions.guidesVisibility"]},
   {"topic": "ViewOptions.rulers", "file": "scripting/view-options/rulers.md", "summary": "Open when looking up ViewOptions.rulers in After Effects.", "keywords": ["ViewOptions.rulers"]},
-  {"topic": "ViewOptions.zoom", "file": "scripting/view-options/zoom.md", "summary": "Open when looking up ViewOptions.zoom in After Effects.", "keywords": ["ViewOptions.zoom"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ViewOptions.zoom", "file": "scripting/view-options/zoom.md", "summary": "Open when looking up ViewOptions.zoom in After Effects.", "keywords": ["ViewOptions.zoom"]}
 ]}

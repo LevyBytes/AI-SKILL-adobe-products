@@ -17,6 +17,5 @@
   {"topic": "indexingSortOptions", "file": "document-model/document/indexing-sort-options.md", "summary": "Open when looking up indexingSortOptions in InDesign.", "keywords": ["indexingSortOptions"]},
   {"topic": "paragraphDestinations", "file": "document-model/document/paragraph-destinations.md", "summary": "Open when looking up paragraphDestinations in InDesign.", "keywords": ["paragraphDestinations"]},
   {"topic": "tocStyles", "file": "document-model/document/toc-styles.md", "summary": "Open when looking up tocStyles in InDesign.", "keywords": ["tocStyles"]},
-  {"topic": "updateCrossReferences", "file": "document-model/document/update-cross-references.md", "summary": "Open when looking up updateCrossReferences in InDesign.", "keywords": ["updateCrossReferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "updateCrossReferences", "file": "document-model/document/update-cross-references.md", "summary": "Open when looking up updateCrossReferences in InDesign.", "keywords": ["updateCrossReferences"]}
 ]}

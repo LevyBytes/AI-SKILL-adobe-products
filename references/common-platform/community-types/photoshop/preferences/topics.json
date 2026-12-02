@@ -54,6 +54,5 @@
   {"topic": "Preferences.useLowerCaseExtension", "file": "community-types/photoshop/preferences/use-lower-case-extension.md", "summary": "Open when looking up Preferences.useLowerCaseExtension in Shared Adobe platform.", "keywords": ["Preferences.useLowerCaseExtension"]},
   {"topic": "Preferences.useShiftKeyForToolSwitch", "file": "community-types/photoshop/preferences/use-shift-key-for-tool-switch.md", "summary": "Open when looking up Preferences.useShiftKeyForToolSwitch in Shared Adobe platform.", "keywords": ["Preferences.useShiftKeyForToolSwitch"]},
   {"topic": "Preferences.useVideoAlpha", "file": "community-types/photoshop/preferences/use-video-alpha.md", "summary": "Open when looking up Preferences.useVideoAlpha in Shared Adobe platform.", "keywords": ["Preferences.useVideoAlpha"]},
-  {"topic": "Preferences.windowsThumbnail", "file": "community-types/photoshop/preferences/windows-thumbnail.md", "summary": "Open when looking up Preferences.windowsThumbnail in Shared Adobe platform.", "keywords": ["Preferences.windowsThumbnail"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Preferences.windowsThumbnail", "file": "community-types/photoshop/preferences/windows-thumbnail.md", "summary": "Open when looking up Preferences.windowsThumbnail in Shared Adobe platform.", "keywords": ["Preferences.windowsThumbnail"]}
 ]}

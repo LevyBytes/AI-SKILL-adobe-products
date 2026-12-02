@@ -1,6 +1,6 @@
 # FAQ
 
-- **Use the migration Guidelines for [CEP 11 to CEP 12](../cep-12/migration-from-cep-11-to-cep-12.md)**
+- **Use the migration Guidelines for [CEP 11 to CEP 12](../cep-12/cep-11-to-cep-12-migration.md)**
 
 - **When a similar error appears in the debug console, confirm\verfiy these items**
 

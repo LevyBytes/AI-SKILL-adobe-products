@@ -24,6 +24,5 @@
   {"topic": "Too many images", "file": "cloud-services/artboard-migration/too-many-images.md", "summary": "Open when looking up Too many images in Photoshop.", "keywords": ["Too many images"]},
   {"topic": "Too many outputs", "file": "cloud-services/artboard-migration/too-many-outputs.md", "summary": "Open when looking up Too many outputs in Photoshop.", "keywords": ["Too many outputs"]},
   {"topic": "V1 request example", "file": "cloud-services/artboard-migration/v1-request-example.md", "summary": "Open when looking up V1 request example in Photoshop.", "keywords": ["V1 request example"]},
-  {"topic": "V2 request example", "file": "cloud-services/artboard-migration/v2-request-example.md", "summary": "Open when looking up V2 request example in Photoshop.", "keywords": ["V2 request example"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "V2 request example", "file": "cloud-services/artboard-migration/v2-request-example.md", "summary": "Open when looking up V2 request example in Photoshop.", "keywords": ["V2 request example"]}
 ]}

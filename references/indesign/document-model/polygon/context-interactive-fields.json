@@ -7,6 +7,5 @@
   {"topic": "multiStateObjects", "file": "document-model/polygon/multi-state-objects.md", "summary": "Open when looking up multiStateObjects in InDesign.", "keywords": ["multiStateObjects"]},
   {"topic": "radioButtons", "file": "document-model/polygon/radio-buttons.md", "summary": "Open when looking up radioButtons in InDesign.", "keywords": ["radioButtons"]},
   {"topic": "signatureFields", "file": "document-model/polygon/signature-fields.md", "summary": "Open when looking up signatureFields in InDesign.", "keywords": ["signatureFields"]},
-  {"topic": "textBoxes", "file": "document-model/polygon/text-boxes.md", "summary": "Open when looking up textBoxes in InDesign.", "keywords": ["textBoxes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "textBoxes", "file": "document-model/polygon/text-boxes.md", "summary": "Open when looking up textBoxes in InDesign.", "keywords": ["textBoxes"]}
 ]}

@@ -13,6 +13,5 @@
   {"topic": "HiddenText.textColumns", "file": "community-types/indesign/hidden-text/text-columns.md", "summary": "Open when looking up HiddenText.textColumns in Shared Adobe platform.", "keywords": ["HiddenText.textColumns"]},
   {"topic": "HiddenText.texts", "file": "community-types/indesign/hidden-text/texts.md", "summary": "Open when looking up HiddenText.texts in Shared Adobe platform.", "keywords": ["HiddenText.texts"]},
   {"topic": "HiddenText.textStyleRanges", "file": "community-types/indesign/hidden-text/text-style-ranges.md", "summary": "Open when looking up HiddenText.textStyleRanges in Shared Adobe platform.", "keywords": ["HiddenText.textStyleRanges"]},
-  {"topic": "HiddenText.words", "file": "community-types/indesign/hidden-text/words.md", "summary": "Open when looking up HiddenText.words in Shared Adobe platform.", "keywords": ["HiddenText.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "HiddenText.words", "file": "community-types/indesign/hidden-text/words.md", "summary": "Open when looking up HiddenText.words in Shared Adobe platform.", "keywords": ["HiddenText.words"]}
 ]}

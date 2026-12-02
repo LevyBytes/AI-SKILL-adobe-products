@@ -25,6 +25,5 @@
   {"topic": "toSpecifier", "file": "document-model/transformation-matrix/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "translateMatrix", "file": "document-model/transformation-matrix/translate-matrix.md", "summary": "Open when looking up translateMatrix in InDesign.", "keywords": ["translateMatrix"]},
   {"topic": "verticalScaleFactor", "file": "document-model/transformation-matrix/vertical-scale-factor.md", "summary": "Open when looking up verticalScaleFactor in InDesign.", "keywords": ["verticalScaleFactor"]},
-  {"topic": "verticalTranslation", "file": "document-model/transformation-matrix/vertical-translation.md", "summary": "Open when looking up verticalTranslation in InDesign.", "keywords": ["verticalTranslation"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "verticalTranslation", "file": "document-model/transformation-matrix/vertical-translation.md", "summary": "Open when looking up verticalTranslation in InDesign.", "keywords": ["verticalTranslation"]}
 ]}

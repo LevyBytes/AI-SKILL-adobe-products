@@ -20,6 +20,5 @@
   {"topic": "sounds", "file": "document-model/polygon/sounds.md", "summary": "Open when looking up sounds in InDesign.", "keywords": ["sounds"]},
   {"topic": "splineItems", "file": "document-model/polygon/spline-items.md", "summary": "Open when looking up splineItems in InDesign.", "keywords": ["splineItems"]},
   {"topic": "svgs", "file": "document-model/polygon/svgs.md", "summary": "Open when looking up svgs in InDesign.", "keywords": ["svgs"]},
-  {"topic": "wmfs", "file": "document-model/polygon/wmfs.md", "summary": "Open when looking up wmfs in InDesign.", "keywords": ["wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "wmfs", "file": "document-model/polygon/wmfs.md", "summary": "Open when looking up wmfs in InDesign.", "keywords": ["wmfs"]}
 ]}

@@ -30,6 +30,5 @@
   {"topic": "toSource", "file": "document-model/trap-preset/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/trap-preset/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "trapEnd", "file": "document-model/trap-preset/trap-end.md", "summary": "Open when looking up trapEnd in InDesign.", "keywords": ["trapEnd"]},
-  {"topic": "trapJoin", "file": "document-model/trap-preset/trap-join.md", "summary": "Open when looking up trapJoin in InDesign.", "keywords": ["trapJoin"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "trapJoin", "file": "document-model/trap-preset/trap-join.md", "summary": "Open when looking up trapJoin in InDesign.", "keywords": ["trapJoin"]}
 ]}

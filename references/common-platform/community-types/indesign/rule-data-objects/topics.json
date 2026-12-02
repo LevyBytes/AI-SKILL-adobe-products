@@ -7,6 +7,5 @@
   {"topic": "RuleDataObjects.IndexSignature", "file": "community-types/indesign/rule-data-objects/index-signature.md", "summary": "Open when looking up RuleDataObjects.IndexSignature in Shared Adobe platform.", "keywords": ["RuleDataObjects.IndexSignature"]},
   {"topic": "RuleDataObjects.itemByRange", "file": "community-types/indesign/rule-data-objects/item-by-range.md", "summary": "Open when looking up RuleDataObjects.itemByRange in Shared Adobe platform.", "keywords": ["RuleDataObjects.itemByRange"]},
   {"topic": "RuleDataObjects.length", "file": "community-types/indesign/rule-data-objects/length.md", "summary": "Open when looking up RuleDataObjects.length in Shared Adobe platform.", "keywords": ["RuleDataObjects.length"]},
-  {"topic": "RuleDataObjects.toSource", "file": "community-types/indesign/rule-data-objects/to-source.md", "summary": "Open when looking up RuleDataObjects.toSource in Shared Adobe platform.", "keywords": ["RuleDataObjects.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RuleDataObjects.toSource", "file": "community-types/indesign/rule-data-objects/to-source.md", "summary": "Open when looking up RuleDataObjects.toSource in Shared Adobe platform.", "keywords": ["RuleDataObjects.toSource"]}
 ]}

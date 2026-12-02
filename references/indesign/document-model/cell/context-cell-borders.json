@@ -57,6 +57,5 @@
   {"topic": "topEdgeStrokeType", "file": "document-model/cell/top-edge-stroke-type.md", "summary": "Open when looking up topEdgeStrokeType in InDesign.", "keywords": ["topEdgeStrokeType"]},
   {"topic": "topEdgeStrokeWeight", "file": "document-model/cell/top-edge-stroke-weight.md", "summary": "Open when looking up topEdgeStrokeWeight in InDesign.", "keywords": ["topEdgeStrokeWeight"]},
   {"topic": "topLeftDiagonalLine", "file": "document-model/cell/top-left-diagonal-line.md", "summary": "Open when looking up topLeftDiagonalLine in InDesign.", "keywords": ["topLeftDiagonalLine"]},
-  {"topic": "topRightDiagonalLine", "file": "document-model/cell/top-right-diagonal-line.md", "summary": "Open when looking up topRightDiagonalLine in InDesign.", "keywords": ["topRightDiagonalLine"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "topRightDiagonalLine", "file": "document-model/cell/top-right-diagonal-line.md", "summary": "Open when looking up topRightDiagonalLine in InDesign.", "keywords": ["topRightDiagonalLine"]}
 ]}

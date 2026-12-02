@@ -15,6 +15,5 @@
   {"topic": "SecurityPolicy", "file": "scripting/release-history/introduced-in-acrobat-7-0/security-policy.md", "summary": "Open when looking up SecurityPolicy in Acrobat.", "keywords": ["SecurityPolicy"]},
   {"topic": "SOAP", "file": "scripting/release-history/introduced-in-acrobat-7-0/soap.md", "summary": "Open when looking up SOAP in Acrobat.", "keywords": ["SOAP"]},
   {"topic": "util", "file": "scripting/release-history/introduced-in-acrobat-7-0/util.md", "summary": "Open when looking up util in Acrobat.", "keywords": ["util"]},
-  {"topic": "XMLData", "file": "scripting/release-history/introduced-in-acrobat-7-0/xml-data.md", "summary": "Open when looking up XMLData in Acrobat.", "keywords": ["XMLData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLData", "file": "scripting/release-history/introduced-in-acrobat-7-0/xml-data.md", "summary": "Open when looking up XMLData in Acrobat.", "keywords": ["XMLData"]}
 ]}

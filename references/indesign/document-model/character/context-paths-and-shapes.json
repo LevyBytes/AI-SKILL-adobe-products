@@ -1,4 +1,3 @@
 {"schema_version": 1, "owner": "references/indesign", "topics": [
-  {"topic": "createOutlines", "file": "document-model/character/create-outlines.md", "summary": "Open when looking up createOutlines in InDesign.", "keywords": ["createOutlines"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "createOutlines", "file": "document-model/character/create-outlines.md", "summary": "Open when looking up createOutlines in InDesign.", "keywords": ["createOutlines"]}
 ]}

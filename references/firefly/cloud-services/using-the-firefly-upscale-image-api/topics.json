@@ -5,6 +5,5 @@
   {"topic": "How it works", "file": "cloud-services/using-the-firefly-upscale-image-api/how-it-works.md", "summary": "Open when looking up How it works in Firefly.", "keywords": ["How it works"]},
   {"topic": "Limitations and considerations", "file": "cloud-services/using-the-firefly-upscale-image-api/limitations-and-considerations.md", "summary": "Open when looking up Limitations and considerations in Firefly.", "keywords": ["Limitations and considerations"]},
   {"topic": "Ready to get started?", "file": "cloud-services/using-the-firefly-upscale-image-api/ready-to-get-started.md", "summary": "Open when looking up Ready to get started? in Firefly.", "keywords": ["Ready to get started?"]},
-  {"topic": "Scale factor guidance", "file": "cloud-services/using-the-firefly-upscale-image-api/scale-factor-guidance.md", "summary": "Open when looking up Scale factor guidance in Firefly.", "keywords": ["Scale factor guidance"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Scale factor guidance", "file": "cloud-services/using-the-firefly-upscale-image-api/scale-factor-guidance.md", "summary": "Open when looking up Scale factor guidance in Firefly.", "keywords": ["Scale factor guidance"]}
 ]}

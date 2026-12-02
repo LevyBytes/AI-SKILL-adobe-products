@@ -16,6 +16,5 @@
   {"topic": "Xml object attributes references", "file": "scripting/xml-object-attributes/reference-index.md", "summary": "Open when looking up Xml object attributes in Shared Adobe platform.", "keywords": ["Xml object attributes references"]},
   {"topic": "XML Object Reference", "file": "scripting/xml-object-reference.md", "summary": "Open when looking up XML Object Reference in Shared Adobe platform.", "keywords": ["XML Object Reference"]},
   {"topic": "Xml references", "file": "scripting/xml/reference-index.md", "summary": "Open when looking up Xml in Shared Adobe platform.", "keywords": ["Xml references"]},
-  {"topic": "Xml settings references", "file": "scripting/xml-settings/reference-index.md", "summary": "Open when looking up Xml settings in Shared Adobe platform.", "keywords": ["Xml settings references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Xml settings references", "file": "scripting/xml-settings/reference-index.md", "summary": "Open when looking up Xml settings in Shared Adobe platform.", "keywords": ["Xml settings references"]}
 ]}

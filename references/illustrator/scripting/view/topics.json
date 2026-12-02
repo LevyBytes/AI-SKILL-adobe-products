@@ -4,6 +4,5 @@
   {"topic": "View.parent", "file": "scripting/view/parent.md", "summary": "Open when looking up View.parent in Illustrator.", "keywords": ["View.parent"]},
   {"topic": "View.screenMode", "file": "scripting/view/screen-mode.md", "summary": "Open when looking up View.screenMode in Illustrator.", "keywords": ["View.screenMode"]},
   {"topic": "View.typename", "file": "scripting/view/typename.md", "summary": "Open when looking up View.typename in Illustrator.", "keywords": ["View.typename"]},
-  {"topic": "View.zoom", "file": "scripting/view/zoom.md", "summary": "Open when looking up View.zoom in Illustrator.", "keywords": ["View.zoom"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "View.zoom", "file": "scripting/view/zoom.md", "summary": "Open when looking up View.zoom in Illustrator.", "keywords": ["View.zoom"]}
 ]}

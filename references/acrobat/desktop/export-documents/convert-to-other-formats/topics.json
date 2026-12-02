@@ -13,6 +13,5 @@
   {"topic": "Convert PDFs to RTFs", "file": "desktop/export-documents/convert-to-other-formats/convert-pdfs-to-rtfs.md", "summary": "Open when looking up Convert PDFs to RTFs in Acrobat.", "keywords": ["Convert PDFs to RTFs"]},
   {"topic": "Convert PDFs to text formats", "file": "desktop/export-documents/convert-to-other-formats/convert-pdfs-to-text-formats.md", "summary": "Open when looking up Convert PDFs to text formats in Acrobat.", "keywords": ["Convert PDFs to text formats"]},
   {"topic": "Convert PDFs to Word formats", "file": "desktop/export-documents/convert-to-other-formats/convert-pdfs-to-word-formats.md", "summary": "Open when looking up Convert PDFs to Word formats in Acrobat.", "keywords": ["Convert PDFs to Word formats"]},
-  {"topic": "Covert PDF to PS or EPS format", "file": "desktop/export-documents/convert-to-other-formats/covert-pdf-to-ps-or-eps-format.md", "summary": "Open when looking up Covert PDF to PS or EPS format in Acrobat.", "keywords": ["Covert PDF to PS or EPS format"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Covert PDF to PS or EPS format", "file": "desktop/export-documents/convert-to-other-formats/covert-pdf-to-ps-or-eps-format.md", "summary": "Open when looking up Covert PDF to PS or EPS format in Acrobat.", "keywords": ["Covert PDF to PS or EPS format"]}
 ]}

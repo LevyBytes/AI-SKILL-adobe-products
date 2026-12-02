@@ -6,6 +6,5 @@
   {"topic": "PrintCoordinateOptions.position", "file": "scripting/print-coordinate-options/position.md", "summary": "Open when looking up PrintCoordinateOptions.position in Illustrator.", "keywords": ["PrintCoordinateOptions.position"]},
   {"topic": "PrintCoordinateOptions.tiling", "file": "scripting/print-coordinate-options/tiling.md", "summary": "Open when looking up PrintCoordinateOptions.tiling in Illustrator.", "keywords": ["PrintCoordinateOptions.tiling"]},
   {"topic": "PrintCoordinateOptions.typename", "file": "scripting/print-coordinate-options/typename.md", "summary": "Open when looking up PrintCoordinateOptions.typename in Illustrator.", "keywords": ["PrintCoordinateOptions.typename"]},
-  {"topic": "PrintCoordinateOptions.verticalScale", "file": "scripting/print-coordinate-options/vertical-scale.md", "summary": "Open when looking up PrintCoordinateOptions.verticalScale in Illustrator.", "keywords": ["PrintCoordinateOptions.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintCoordinateOptions.verticalScale", "file": "scripting/print-coordinate-options/vertical-scale.md", "summary": "Open when looking up PrintCoordinateOptions.verticalScale in Illustrator.", "keywords": ["PrintCoordinateOptions.verticalScale"]}
 ]}

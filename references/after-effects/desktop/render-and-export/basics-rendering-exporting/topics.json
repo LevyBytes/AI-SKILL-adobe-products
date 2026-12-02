@@ -38,6 +38,5 @@
   {"topic": "Video and animation formats", "file": "desktop/render-and-export/basics-rendering-exporting/video-and-animation-formats.md", "summary": "Open when looking up Video and animation formats in After Effects.", "keywords": ["Video and animation formats"]},
   {"topic": "Video project formats", "file": "desktop/render-and-export/basics-rendering-exporting/video-project-formats.md", "summary": "Open when looking up Video project formats in After Effects.", "keywords": ["Video project formats"]},
   {"topic": "Warning for mismatch in frame rate or dimensions", "file": "desktop/render-and-export/basics-rendering-exporting/warning-for-mismatch-in-frame-rate-or-dimensions.md", "summary": "Open when looking up Warning for mismatch in frame rate or dimensions in After Effects.", "keywords": ["Warning for mismatch in frame rate or dimensions"]},
-  {"topic": "What is rendering?", "file": "desktop/render-and-export/basics-rendering-exporting/what-is-rendering.md", "summary": "Open when looking up What is rendering? in After Effects.", "keywords": ["What is rendering?"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What is rendering?", "file": "desktop/render-and-export/basics-rendering-exporting/what-is-rendering.md", "summary": "Open when looking up What is rendering? in After Effects.", "keywords": ["What is rendering?"]}
 ]}

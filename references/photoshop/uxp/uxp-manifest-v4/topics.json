@@ -9,6 +9,5 @@
   {"topic": "Inheritance and Overrides", "file": "uxp/uxp-manifest-v4/inheritance-and-overrides.md", "summary": "Open when looking up Inheritance and Overrides in Photoshop.", "keywords": ["Inheritance and Overrides"]},
   {"topic": "Keyboard shortcuts", "file": "uxp/uxp-manifest-v4/keyboard-shortcuts.md", "summary": "Open when looking up Keyboard shortcuts in Photoshop.", "keywords": ["Keyboard shortcuts"]},
   {"topic": "Menu Localization", "file": "uxp/uxp-manifest-v4/menu-localization.md", "summary": "Open when looking up Menu Localization in Photoshop.", "keywords": ["Menu Localization"]},
-  {"topic": "Top-level metadata", "file": "uxp/uxp-manifest-v4/top-level-metadata.md", "summary": "Open when looking up Top-level metadata in Photoshop.", "keywords": ["Top-level metadata"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Top-level metadata", "file": "uxp/uxp-manifest-v4/top-level-metadata.md", "summary": "Open when looking up Top-level metadata in Photoshop.", "keywords": ["Top-level metadata"]}
 ]}

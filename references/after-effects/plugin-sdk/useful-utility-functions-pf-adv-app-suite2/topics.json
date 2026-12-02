@@ -9,6 +9,5 @@
   {"topic": "PF_RestoreBackgroundState", "file": "plugin-sdk/useful-utility-functions-pf-adv-app-suite2/pf-restore-background-state.md", "summary": "Open when looking up PF_RestoreBackgroundState in After Effects.", "keywords": ["PF_RestoreBackgroundState"]},
   {"topic": "PF_SaveBackgroundState", "file": "plugin-sdk/useful-utility-functions-pf-adv-app-suite2/pf-save-background-state.md", "summary": "Open when looking up PF_SaveBackgroundState in After Effects.", "keywords": ["PF_SaveBackgroundState"]},
   {"topic": "PF_SaveProject", "file": "plugin-sdk/useful-utility-functions-pf-adv-app-suite2/pf-save-project.md", "summary": "Open when looking up PF_SaveProject in After Effects.", "keywords": ["PF_SaveProject"]},
-  {"topic": "PF_SetProjectDirty", "file": "plugin-sdk/useful-utility-functions-pf-adv-app-suite2/pf-set-project-dirty.md", "summary": "Open when looking up PF_SetProjectDirty in After Effects.", "keywords": ["PF_SetProjectDirty"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_SetProjectDirty", "file": "plugin-sdk/useful-utility-functions-pf-adv-app-suite2/pf-set-project-dirty.md", "summary": "Open when looking up PF_SetProjectDirty in After Effects.", "keywords": ["PF_SetProjectDirty"]}
 ]}

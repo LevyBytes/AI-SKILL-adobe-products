@@ -15,6 +15,5 @@
   {"topic": "Noise Reduction options", "file": "desktop/effects/noise-reduction/noise-reduction-restoration-effects/noise-reduction-options.md", "summary": "Open when looking up Noise Reduction options in Audition.", "keywords": ["Noise Reduction options"]},
   {"topic": "Processing focus", "file": "desktop/effects/noise-reduction/noise-reduction-restoration-effects/processing-focus.md", "summary": "Open when looking up Processing focus in Audition.", "keywords": ["Processing focus"]},
   {"topic": "Sound Remover effect", "file": "desktop/effects/noise-reduction/noise-reduction-restoration-effects/sound-remover-effect.md", "summary": "Open when looking up Sound Remover effect in Audition.", "keywords": ["Sound Remover effect"]},
-  {"topic": "Techniques for restoring audio", "file": "desktop/effects/noise-reduction/noise-reduction-restoration-effects/techniques-for-restoring-audio.md", "summary": "Open when looking up Techniques for restoring audio in Audition.", "keywords": ["Techniques for restoring audio"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Techniques for restoring audio", "file": "desktop/effects/noise-reduction/noise-reduction-restoration-effects/techniques-for-restoring-audio.md", "summary": "Open when looking up Techniques for restoring audio in Audition.", "keywords": ["Techniques for restoring audio"]}
 ]}

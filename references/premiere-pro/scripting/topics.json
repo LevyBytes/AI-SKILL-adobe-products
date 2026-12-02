@@ -39,6 +39,5 @@
   {"topic": "Track collection references", "file": "scripting/track-collection/reference-index.md", "summary": "Open when looking up Track collection in Premiere Pro.", "keywords": ["Track collection references"]},
   {"topic": "Track item collection references", "file": "scripting/track-item-collection/reference-index.md", "summary": "Open when looking up Track item collection in Premiere Pro.", "keywords": ["Track item collection references"]},
   {"topic": "Track item references", "file": "scripting/track-item/reference-index.md", "summary": "Open when looking up Track item in Premiere Pro.", "keywords": ["Track item references"]},
-  {"topic": "Track references", "file": "scripting/track/reference-index.md", "summary": "Open when looking up Track in Premiere Pro.", "keywords": ["Track references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Track references", "file": "scripting/track/reference-index.md", "summary": "Open when looking up Track in Premiere Pro.", "keywords": ["Track references"]}
 ]}

@@ -12,4 +12,3 @@ Match the host application and runtime version to the selected API. Community de
 - Open when looking up Scripting APIs in Shared Adobe platform. [Scripting APIs references](scripting/reference-index.md).
 - Open when checking product guidance against its source. [Official documentation](https://github.com/Adobe-CEP/CEP-Resources).
 - Open when reviewing the product overview. [Product overview](README.md).
-- Open when you need a language version of references other than English. [Reference Language Selection](languages.md).

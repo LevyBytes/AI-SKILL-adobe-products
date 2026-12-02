@@ -22,6 +22,5 @@
   {"topic": "toSource", "file": "document-model/grid-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/grid-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "verticalGridlineDivision", "file": "document-model/grid-preference/vertical-gridline-division.md", "summary": "Open when looking up verticalGridlineDivision in InDesign.", "keywords": ["verticalGridlineDivision"]},
-  {"topic": "verticalGridSubdivision", "file": "document-model/grid-preference/vertical-grid-subdivision.md", "summary": "Open when looking up verticalGridSubdivision in InDesign.", "keywords": ["verticalGridSubdivision"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "verticalGridSubdivision", "file": "document-model/grid-preference/vertical-grid-subdivision.md", "summary": "Open when looking up verticalGridSubdivision in InDesign.", "keywords": ["verticalGridSubdivision"]}
 ]}

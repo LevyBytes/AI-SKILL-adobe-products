@@ -6,6 +6,5 @@
   {"topic": "Core Events", "file": "uxp/event-codes/core-events.md", "summary": "Open when looking up Core Events in Photoshop.", "keywords": ["Core Events"]},
   {"topic": "Document and action-control events", "file": "uxp/event-codes/document-action-control-events.md", "summary": "Open when looking up Document and action-control events in Photoshop.", "keywords": ["Document and action-control events"]},
   {"topic": "Geometry and transformation events", "file": "uxp/event-codes/geometry-transform-events.md", "summary": "Open when looking up Geometry and transformation events in Photoshop.", "keywords": ["Geometry and transformation events"]},
-  {"topic": "Layer, selection and editing events", "file": "uxp/event-codes/layer-selection-editing-events.md", "summary": "Open when looking up Layer, selection and editing events in Photoshop.", "keywords": ["Layer, selection and editing events"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Layer, selection and editing events", "file": "uxp/event-codes/layer-selection-editing-events.md", "summary": "Open when looking up Layer, selection and editing events in Photoshop.", "keywords": ["Layer, selection and editing events"]}
 ]}

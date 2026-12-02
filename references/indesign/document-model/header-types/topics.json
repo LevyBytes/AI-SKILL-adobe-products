@@ -25,6 +25,5 @@
   {"topic": "SLOVENIAN", "file": "document-model/header-types/slovenian.md", "summary": "Open when looking up SLOVENIAN in InDesign.", "keywords": ["SLOVENIAN"]},
   {"topic": "SPANISH", "file": "document-model/header-types/spanish.md", "summary": "Open when looking up SPANISH in InDesign.", "keywords": ["SPANISH"]},
   {"topic": "TURKISH", "file": "document-model/header-types/turkish.md", "summary": "Open when looking up TURKISH in InDesign.", "keywords": ["TURKISH"]},
-  {"topic": "UKRAINIAN", "file": "document-model/header-types/ukrainian.md", "summary": "Open when looking up UKRAINIAN in InDesign.", "keywords": ["UKRAINIAN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UKRAINIAN", "file": "document-model/header-types/ukrainian.md", "summary": "Open when looking up UKRAINIAN in InDesign.", "keywords": ["UKRAINIAN"]}
 ]}

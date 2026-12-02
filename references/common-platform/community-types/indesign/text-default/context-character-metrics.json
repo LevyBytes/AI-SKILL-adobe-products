@@ -10,6 +10,5 @@
   {"topic": "TextDefault.scaleAffectsLineHeight", "file": "community-types/indesign/text-default/scale-affects-line-height.md", "summary": "Open when looking up TextDefault.scaleAffectsLineHeight in Shared Adobe platform.", "keywords": ["TextDefault.scaleAffectsLineHeight"]},
   {"topic": "TextDefault.skew", "file": "community-types/indesign/text-default/skew.md", "summary": "Open when looking up TextDefault.skew in Shared Adobe platform.", "keywords": ["TextDefault.skew"]},
   {"topic": "TextDefault.tracking", "file": "community-types/indesign/text-default/tracking.md", "summary": "Open when looking up TextDefault.tracking in Shared Adobe platform.", "keywords": ["TextDefault.tracking"]},
-  {"topic": "TextDefault.verticalScale", "file": "community-types/indesign/text-default/vertical-scale.md", "summary": "Open when looking up TextDefault.verticalScale in Shared Adobe platform.", "keywords": ["TextDefault.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.verticalScale", "file": "community-types/indesign/text-default/vertical-scale.md", "summary": "Open when looking up TextDefault.verticalScale in Shared Adobe platform.", "keywords": ["TextDefault.verticalScale"]}
 ]}

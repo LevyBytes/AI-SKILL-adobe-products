@@ -4,27 +4,27 @@
 - Open when looking up body in InDesign. [body](body.md).
 - Open when looking up footer in InDesign. [footer](footer.md).
 - Open when looking up General in InDesign. [General](html-feature-overview.md).
-- Open when looking up h1 in InDesign. [h1](h1.md).
-- Open when looking up h1 in InDesign. [h1 references](h1/reference-index.md).
-- Open when looking up h2 in InDesign. [h2](h2.md).
-- Open when looking up h2 in InDesign. [h2 references](h2/reference-index.md).
-- Open when looking up h3 in InDesign. [h3](h3.md).
-- Open when looking up h3 in InDesign. [h3 references](h3/reference-index.md).
+- Open when looking up h1 in InDesign: Defines the first heading level in the document hierarchy. [h1](h1.md).
+- Open when choosing among the h1 topics in InDesign: Spectrum UXP Correlate. [h1 references](h1/reference-index.md).
+- Open when looking up h2 in InDesign: Defines the second heading level in the document hierarchy. [h2](h2.md).
+- Open when choosing among the h2 topics in InDesign: Spectrum UXP Correlate. [h2 references](h2/reference-index.md).
+- Open when looking up h3 in InDesign: Defines the third heading level in the document hierarchy. [h3](h3.md).
+- Open when choosing among the h3 topics in InDesign: Spectrum UXP Correlate. [h3 references](h3/reference-index.md).
 - Open when looking up h4 in InDesign. [h4](h4.md).
-- Open when looking up h5 in InDesign. [h5](h5.md).
-- Open when looking up h5 in InDesign. [h5 references](h5/reference-index.md).
+- Open when looking up h5 in InDesign: Defines the fifth heading level in the document hierarchy. [h5](h5.md).
+- Open when choosing among the h5 topics in InDesign: Spectrum UXP Correlate. [h5 references](h5/reference-index.md).
 - Open when looking up h6 in InDesign. [h6](h6.md).
 - Open when looking up head in InDesign. [head](head.md).
 - Open when looking up Hierarchy in InDesign. [Hierarchy](hierarchy.md).
-- Open when looking up hr in InDesign. [hr](hr.md).
-- Open when looking up hr in InDesign. [hr references](hr/reference-index.md).
+- Open when looking up hr in InDesign: Draws a horizontal rule. [hr](hr.md).
+- Open when choosing among the hr topics in InDesign: Spectrum UXP Correlate. [hr references](hr/reference-index.md).
 - Open when looking up html in InDesign. [html](html.md).
-- Open when looking up HTML Reference in InDesign. [HTML Reference](html-reference.md).
-- Open when looking up HTML Reference in InDesign. [HTML Reference references](html-reference/reference-index.md).
+- Open when looking up HTML Reference in InDesign: Covers supported HTML elements and attributes at a technical reference level. [HTML Reference](html-reference.md).
+- Open when choosing among the HTML Reference topics in InDesign: Pages in this section. [HTML Reference references](html-reference/reference-index.md).
 - Open when looking up link in InDesign. [link](link.md).
-- Open when looking up script in InDesign. [script](script.md).
-- Open when looking up script in InDesign. [script references](script/reference-index.md).
+- Open when looking up script in InDesign: Loads a script and runs it. [script](script.md).
+- Open when choosing among the script topics in InDesign: Quirks. [script references](script/reference-index.md).
 - Open when looking up style in InDesign. [style](style.md).
 - Open when looking up Unsupported Attributes in InDesign. [Unsupported Attributes](unsupported-attributes.md).
-- Open when looking up Unsupported Elements in InDesign. [Unsupported Elements](unsupported-elements.md).
-- Open when looking up Unsupported Elements in InDesign. [Unsupported Elements references](unsupported-elements/reference-index.md).
+- Open when looking up Unsupported Elements in InDesign: Support is limited to the elements covered by the nearby documentation. [Unsupported Elements](unsupported-elements.md).
+- Open when choosing among the 4 Unsupported Elements topics in InDesign, such as Ordered Lists, Title and Typography. [Unsupported Elements references](unsupported-elements/reference-index.md).

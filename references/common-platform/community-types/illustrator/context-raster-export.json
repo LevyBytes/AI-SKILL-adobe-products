@@ -11,6 +11,5 @@
   {"topic": "MonochromeCompression", "file": "community-types/illustrator/monochrome-compression.md", "summary": "Open when looking up MonochromeCompression in Shared Adobe platform.", "keywords": ["MonochromeCompression"]},
   {"topic": "PostScriptImageCompressionType", "file": "community-types/illustrator/post-script-image-compression-type.md", "summary": "Open when looking up PostScriptImageCompressionType in Shared Adobe platform.", "keywords": ["PostScriptImageCompressionType"]},
   {"topic": "TIFFByteOrder", "file": "community-types/illustrator/tiff-byte-order.md", "summary": "Open when looking up TIFFByteOrder in Shared Adobe platform.", "keywords": ["TIFFByteOrder"]},
-  {"topic": "PhotoshopCompatibility", "file": "community-types/illustrator/photoshop-compatibility.md", "summary": "Open when looking up PhotoshopCompatibility in Shared Adobe platform.", "keywords": ["PhotoshopCompatibility"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PhotoshopCompatibility", "file": "community-types/illustrator/photoshop-compatibility.md", "summary": "Open when looking up PhotoshopCompatibility in Shared Adobe platform.", "keywords": ["PhotoshopCompatibility"]}
 ]}

@@ -8,6 +8,5 @@
   {"topic": "PF_ParamFlag_SKIP_REVEAL_WHEN_UNHIDDEN", "file": "plugin-sdk/parameter-flags/pf-param-flag-skiprevealwhenunhidden.md", "summary": "Open when looking up PF_ParamFlag_SKIP_REVEAL_WHEN_UNHIDDEN in After Effects.", "keywords": ["PF_ParamFlag_SKIP_REVEAL_WHEN_UNHIDDEN"]},
   {"topic": "PF_ParamFlag_START_COLLAPSED", "file": "plugin-sdk/parameter-flags/pf-param-flag-startcollapsed.md", "summary": "Open when looking up PF_ParamFlag_START_COLLAPSED in After Effects.", "keywords": ["PF_ParamFlag_START_COLLAPSED"]},
   {"topic": "PF_ParamFlag_SUPERVISE", "file": "plugin-sdk/parameter-flags/pf-param-flag-supervise.md", "summary": "Open when looking up PF_ParamFlag_SUPERVISE in After Effects.", "keywords": ["PF_ParamFlag_SUPERVISE"]},
-  {"topic": "PF_ParamFlag_USE_VALUE_FOR_OLD_PROJECTS", "file": "plugin-sdk/parameter-flags/pf-param-flag-usevalueforoldprojects.md", "summary": "Open when looking up PF_ParamFlag_USE_VALUE_FOR_OLD_PROJECTS in After Effects.", "keywords": ["PF_ParamFlag_USE_VALUE_FOR_OLD_PROJECTS"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_ParamFlag_USE_VALUE_FOR_OLD_PROJECTS", "file": "plugin-sdk/parameter-flags/pf-param-flag-usevalueforoldprojects.md", "summary": "Open when looking up PF_ParamFlag_USE_VALUE_FOR_OLD_PROJECTS in After Effects.", "keywords": ["PF_ParamFlag_USE_VALUE_FOR_OLD_PROJECTS"]}
 ]}

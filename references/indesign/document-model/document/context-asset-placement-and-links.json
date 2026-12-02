@@ -6,6 +6,5 @@
   {"topic": "links", "file": "document-model/document/links.md", "summary": "Open when looking up links in InDesign.", "keywords": ["links"]},
   {"topic": "place", "file": "document-model/document/place.md", "summary": "Open when looking up place in InDesign.", "keywords": ["place"]},
   {"topic": "placeAndLink", "file": "document-model/document/place-and-link.md", "summary": "Open when looking up placeAndLink in InDesign.", "keywords": ["placeAndLink"]},
-  {"topic": "placeGuns", "file": "document-model/document/place-guns.md", "summary": "Open when looking up placeGuns in InDesign.", "keywords": ["placeGuns"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "placeGuns", "file": "document-model/document/place-guns.md", "summary": "Open when looking up placeGuns in InDesign.", "keywords": ["placeGuns"]}
 ]}

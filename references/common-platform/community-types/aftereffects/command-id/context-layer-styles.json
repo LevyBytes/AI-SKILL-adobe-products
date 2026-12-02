@@ -10,6 +10,5 @@
   {"topic": "_CommandID.LayerStylesRemoveAll", "file": "community-types/aftereffects/command-id/layer-styles-remove-all.md", "summary": "Open when looking up _CommandID.LayerStylesRemoveAll in Shared Adobe platform.", "keywords": ["_CommandID.LayerStylesRemoveAll"]},
   {"topic": "_CommandID.LayerStylesSatin", "file": "community-types/aftereffects/command-id/layer-styles-satin.md", "summary": "Open when looking up _CommandID.LayerStylesSatin in Shared Adobe platform.", "keywords": ["_CommandID.LayerStylesSatin"]},
   {"topic": "_CommandID.LayerStylesShowAll", "file": "community-types/aftereffects/command-id/layer-styles-show-all.md", "summary": "Open when looking up _CommandID.LayerStylesShowAll in Shared Adobe platform.", "keywords": ["_CommandID.LayerStylesShowAll"]},
-  {"topic": "_CommandID.LayerStylesStroke", "file": "community-types/aftereffects/command-id/layer-styles-stroke.md", "summary": "Open when looking up _CommandID.LayerStylesStroke in Shared Adobe platform.", "keywords": ["_CommandID.LayerStylesStroke"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.LayerStylesStroke", "file": "community-types/aftereffects/command-id/layer-styles-stroke.md", "summary": "Open when looking up _CommandID.LayerStylesStroke in Shared Adobe platform.", "keywords": ["_CommandID.LayerStylesStroke"]}
 ]}

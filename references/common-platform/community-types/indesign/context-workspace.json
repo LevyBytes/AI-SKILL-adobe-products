@@ -45,6 +45,5 @@
   {"topic": "ViewZoomStyle", "file": "community-types/indesign/view-zoom-style.md", "summary": "Open when looking up ViewZoomStyle in Shared Adobe platform.", "keywords": ["ViewZoomStyle"]},
   {"topic": "Window references", "file": "community-types/indesign/window/reference-index.md", "summary": "Open when looking up Window in Shared Adobe platform.", "keywords": ["Window references"]},
   {"topic": "Windows references", "file": "community-types/indesign/windows/reference-index.md", "summary": "Open when looking up Windows in Shared Adobe platform.", "keywords": ["Windows references"]},
-  {"topic": "ZoomOptions", "file": "community-types/indesign/zoom-options.md", "summary": "Open when looking up ZoomOptions in Shared Adobe platform.", "keywords": ["ZoomOptions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ZoomOptions", "file": "community-types/indesign/zoom-options.md", "summary": "Open when looking up ZoomOptions in Shared Adobe platform.", "keywords": ["ZoomOptions"]}
 ]}

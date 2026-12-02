@@ -7,6 +7,5 @@
   {"topic": "PrintPageMarksOptions.registrationMarks", "file": "scripting/print-page-marks-options/registration-marks.md", "summary": "Open when looking up PrintPageMarksOptions.registrationMarks in Illustrator.", "keywords": ["PrintPageMarksOptions.registrationMarks"]},
   {"topic": "PrintPageMarksOptions.trimMarks", "file": "scripting/print-page-marks-options/trim-marks.md", "summary": "Open when looking up PrintPageMarksOptions.trimMarks in Illustrator.", "keywords": ["PrintPageMarksOptions.trimMarks"]},
   {"topic": "PrintPageMarksOptions.trimMarksWeight", "file": "scripting/print-page-marks-options/trim-marks-weight.md", "summary": "Open when looking up PrintPageMarksOptions.trimMarksWeight in Illustrator.", "keywords": ["PrintPageMarksOptions.trimMarksWeight"]},
-  {"topic": "PrintPageMarksOptions.typename", "file": "scripting/print-page-marks-options/typename.md", "summary": "Open when looking up PrintPageMarksOptions.typename in Illustrator.", "keywords": ["PrintPageMarksOptions.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintPageMarksOptions.typename", "file": "scripting/print-page-marks-options/typename.md", "summary": "Open when looking up PrintPageMarksOptions.typename in Illustrator.", "keywords": ["PrintPageMarksOptions.typename"]}
 ]}

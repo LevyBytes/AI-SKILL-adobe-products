@@ -7,6 +7,5 @@
   {"topic": "XMLElements.IndexSignature", "file": "community-types/indesign/xml-elements/index-signature.md", "summary": "Open when looking up XMLElements.IndexSignature in Shared Adobe platform.", "keywords": ["XMLElements.IndexSignature"]},
   {"topic": "XMLElements.itemByRange", "file": "community-types/indesign/xml-elements/item-by-range.md", "summary": "Open when looking up XMLElements.itemByRange in Shared Adobe platform.", "keywords": ["XMLElements.itemByRange"]},
   {"topic": "XMLElements.length", "file": "community-types/indesign/xml-elements/length.md", "summary": "Open when looking up XMLElements.length in Shared Adobe platform.", "keywords": ["XMLElements.length"]},
-  {"topic": "XMLElements.toSource", "file": "community-types/indesign/xml-elements/to-source.md", "summary": "Open when looking up XMLElements.toSource in Shared Adobe platform.", "keywords": ["XMLElements.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMLElements.toSource", "file": "community-types/indesign/xml-elements/to-source.md", "summary": "Open when looking up XMLElements.toSource in Shared Adobe platform.", "keywords": ["XMLElements.toSource"]}
 ]}

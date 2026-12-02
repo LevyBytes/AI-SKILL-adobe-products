@@ -21,6 +21,5 @@
   {"topic": "ScriptPreference", "file": "community-types/indesign/script-preference.md", "summary": "Open when looking up ScriptPreference in Shared Adobe platform.", "keywords": ["ScriptPreference"]},
   {"topic": "TaskAlertType", "file": "community-types/indesign/task-alert-type.md", "summary": "Open when looking up TaskAlertType in Shared Adobe platform.", "keywords": ["TaskAlertType"]},
   {"topic": "TaskState", "file": "community-types/indesign/task-state.md", "summary": "Open when looking up TaskState in Shared Adobe platform.", "keywords": ["TaskState"]},
-  {"topic": "UndoModes", "file": "community-types/indesign/undo-modes.md", "summary": "Open when looking up UndoModes in Shared Adobe platform.", "keywords": ["UndoModes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UndoModes", "file": "community-types/indesign/undo-modes.md", "summary": "Open when looking up UndoModes in Shared Adobe platform.", "keywords": ["UndoModes"]}
 ]}

@@ -9,12 +9,12 @@
 - Open when looking up Customize generated images in Firefly. [Customize generated images](customize-generated-images.md).
 - Open when looking up Generate images quickly using Fast mode in Firefly. [Generate images quickly using Fast mode](generate-images-quickly-using-fast-mode.md).
 - Open when looking up Generate images using 3D scenes in Firefly. [Generate images using 3D scenes](generate-images-using-3-d-scenes.md).
-- Open when looking up Generate images using FLUX 1.1 in Firefly. [Generate images using FLUX 1.1](generate-images-using-flux-1-1.md).
+- Open when looking up Generate images using FLUX 1.1 in Firefly. [Generate images using FLUX 1.1](flux-1-1-generate-images.md).
 - Open when looking up Generate images using FLUX Kontext Max or FLUX Kontext Pro in Firefly. [Generate images using FLUX Kontext Max or FLUX Kontext Pro](generate-images-using-flux-kontext-max-or-flux-kontext-pro.md).
-- Open when looking up Generate images using FLUX.2 in Firefly. [Generate images using FLUX.2](generate-images-using-flux-2.md).
+- Open when looking up Generate images using FLUX.2 in Firefly. [Generate images using FLUX.2](generate-images-using-flux-two.md).
 - Open when looking up Generate images using Gemini 2.5 (Nano Banana), Gemini 3 (Nano Banana Pro), and Gemini 3.1 (Nano Banana 2) in Firefly. [Generate images using Gemini 2.5 (Nano Banana), Gemini 3 (Nano Banana Pro), and Gemini 3.1 (Nano Banana 2)](gemini-nano-banana-image-models.md).
-- Open when looking up Generate images using Ideogram 3.0 in Firefly. [Generate images using Ideogram 3.0](generate-images-using-ideogram-3-0.md).
-- Open when looking up Generate images using Imagen 3 and Imagen 4 in Firefly. [Generate images using Imagen 3 and Imagen 4](generate-images-using-imagen-3-and-imagen-4.md).
+- Open when looking up Generate images using Ideogram 3.0 in Firefly. [Generate images using Ideogram 3.0](ideogram-3-0-generate-images.md).
+- Open when looking up Generate images using Imagen 3 and Imagen 4 in Firefly. [Generate images using Imagen 3 and Imagen 4](imagen-3-and-imagen-4-generate-images.md).
 - Open when looking up Generate images using partner models in Firefly. [Generate images using partner models](generate-images-using-partner-models.md).
 - Open when looking up Generate images using Runway Gen-4 Image in Firefly. [Generate images using Runway Gen-4 Image](generate-images-using-runway-gen-4-image.md).
 - Open when looking up Image generation using text descriptions in Firefly. [Image generation using text descriptions](image-generation-using-text-descriptions.md).

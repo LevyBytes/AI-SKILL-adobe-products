@@ -6,6 +6,5 @@
   {"topic": "Graphics.IndexSignature", "file": "community-types/indesign/graphics/index-signature.md", "summary": "Open when looking up Graphics.IndexSignature in Shared Adobe platform.", "keywords": ["Graphics.IndexSignature"]},
   {"topic": "Graphics.itemByRange", "file": "community-types/indesign/graphics/item-by-range.md", "summary": "Open when looking up Graphics.itemByRange in Shared Adobe platform.", "keywords": ["Graphics.itemByRange"]},
   {"topic": "Graphics.length", "file": "community-types/indesign/graphics/length.md", "summary": "Open when looking up Graphics.length in Shared Adobe platform.", "keywords": ["Graphics.length"]},
-  {"topic": "Graphics.toSource", "file": "community-types/indesign/graphics/to-source.md", "summary": "Open when looking up Graphics.toSource in Shared Adobe platform.", "keywords": ["Graphics.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Graphics.toSource", "file": "community-types/indesign/graphics/to-source.md", "summary": "Open when looking up Graphics.toSource in Shared Adobe platform.", "keywords": ["Graphics.toSource"]}
 ]}

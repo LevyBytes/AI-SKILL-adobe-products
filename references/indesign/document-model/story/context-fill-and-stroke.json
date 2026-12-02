@@ -14,6 +14,5 @@
   {"topic": "strokeAlignment", "file": "document-model/story/stroke-alignment.md", "summary": "Open when looking up strokeAlignment in InDesign.", "keywords": ["strokeAlignment"]},
   {"topic": "strokeColor", "file": "document-model/story/stroke-color.md", "summary": "Open when looking up strokeColor in InDesign.", "keywords": ["strokeColor"]},
   {"topic": "strokeTint", "file": "document-model/story/stroke-tint.md", "summary": "Open when looking up strokeTint in InDesign.", "keywords": ["strokeTint"]},
-  {"topic": "strokeWeight", "file": "document-model/story/stroke-weight.md", "summary": "Open when looking up strokeWeight in InDesign.", "keywords": ["strokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "strokeWeight", "file": "document-model/story/stroke-weight.md", "summary": "Open when looking up strokeWeight in InDesign.", "keywords": ["strokeWeight"]}
 ]}

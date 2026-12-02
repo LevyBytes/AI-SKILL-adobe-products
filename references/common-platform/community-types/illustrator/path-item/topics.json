@@ -24,6 +24,5 @@
   {"topic": "PathItem.strokeMiterLimit", "file": "community-types/illustrator/path-item/stroke-miter-limit.md", "summary": "Open when looking up PathItem.strokeMiterLimit in Shared Adobe platform.", "keywords": ["PathItem.strokeMiterLimit"]},
   {"topic": "PathItem.strokeOverprint", "file": "community-types/illustrator/path-item/stroke-overprint.md", "summary": "Open when looking up PathItem.strokeOverprint in Shared Adobe platform.", "keywords": ["PathItem.strokeOverprint"]},
   {"topic": "PathItem.strokeWidth", "file": "community-types/illustrator/path-item/stroke-width.md", "summary": "Open when looking up PathItem.strokeWidth in Shared Adobe platform.", "keywords": ["PathItem.strokeWidth"]},
-  {"topic": "PathItem.uuid", "file": "community-types/illustrator/path-item/uuid.md", "summary": "Open when looking up PathItem.uuid in Shared Adobe platform.", "keywords": ["PathItem.uuid"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PathItem.uuid", "file": "community-types/illustrator/path-item/uuid.md", "summary": "Open when looking up PathItem.uuid in Shared Adobe platform.", "keywords": ["PathItem.uuid"]}
 ]}

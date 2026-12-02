@@ -9,6 +9,5 @@
   {"topic": "preflightOptions", "file": "document-model/application/preflight-options.md", "summary": "Open when looking up preflightOptions in InDesign.", "keywords": ["preflightOptions"]},
   {"topic": "preflightProcesses", "file": "document-model/application/preflight-processes.md", "summary": "Open when looking up preflightProcesses in InDesign.", "keywords": ["preflightProcesses"]},
   {"topic": "preflightProfiles", "file": "document-model/application/preflight-profiles.md", "summary": "Open when looking up preflightProfiles in InDesign.", "keywords": ["preflightProfiles"]},
-  {"topic": "preflightRules", "file": "document-model/application/preflight-rules.md", "summary": "Open when looking up preflightRules in InDesign.", "keywords": ["preflightRules"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "preflightRules", "file": "document-model/application/preflight-rules.md", "summary": "Open when looking up preflightRules in InDesign.", "keywords": ["preflightRules"]}
 ]}

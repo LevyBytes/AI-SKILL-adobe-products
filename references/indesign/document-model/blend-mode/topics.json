@@ -14,6 +14,5 @@
   {"topic": "OVERLAY", "file": "document-model/blend-mode/overlay.md", "summary": "Open when looking up OVERLAY in InDesign.", "keywords": ["OVERLAY"]},
   {"topic": "SATURATION", "file": "document-model/blend-mode/saturation.md", "summary": "Open when looking up SATURATION in InDesign.", "keywords": ["SATURATION"]},
   {"topic": "SCREEN", "file": "document-model/blend-mode/screen.md", "summary": "Open when looking up SCREEN in InDesign.", "keywords": ["SCREEN"]},
-  {"topic": "SOFT_LIGHT", "file": "document-model/blend-mode/softlight.md", "summary": "Open when looking up SOFT_LIGHT in InDesign.", "keywords": ["SOFT_LIGHT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SOFT_LIGHT", "file": "document-model/blend-mode/softlight.md", "summary": "Open when looking up SOFT_LIGHT in InDesign.", "keywords": ["SOFT_LIGHT"]}
 ]}

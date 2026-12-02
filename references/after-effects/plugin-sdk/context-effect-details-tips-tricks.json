@@ -10,6 +10,5 @@
   {"topic": "Some thoughts on time from a long time developer references", "file": "plugin-sdk/some-thoughts-on-time-from-a-long-time-developer/reference-index.md", "summary": "Open when looking up Some thoughts on time from a long time developer in After Effects.", "keywords": ["Some thoughts on time from a long time developer references"]},
   {"topic": "Testing references", "file": "plugin-sdk/testing/reference-index.md", "summary": "Open when looking up Testing in After Effects.", "keywords": ["Testing references"]},
   {"topic": "Text layer origin references", "file": "plugin-sdk/text-layer-origin/reference-index.md", "summary": "Open when looking up Text layer origin in After Effects.", "keywords": ["Text layer origin references"]},
-  {"topic": "Where s the center of a pixel references", "file": "plugin-sdk/where-s-the-center-of-a-pixel/reference-index.md", "summary": "Open when looking up Where s the center of a pixel in After Effects.", "keywords": ["Where s the center of a pixel references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Where s the center of a pixel references", "file": "plugin-sdk/where-s-the-center-of-a-pixel/reference-index.md", "summary": "Open when looking up Where s the center of a pixel in After Effects.", "keywords": ["Where s the center of a pixel references"]}
 ]}

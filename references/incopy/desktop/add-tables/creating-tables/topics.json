@@ -9,6 +9,5 @@
   {"topic": "Create tables", "file": "desktop/add-tables/creating-tables/create-tables.md", "summary": "Open when looking up Create tables in InCopy.", "keywords": ["Create tables"]},
   {"topic": "Embed a table within a table", "file": "desktop/add-tables/creating-tables/embed-a-table-within-a-table.md", "summary": "Open when looking up Embed a table within a table in InCopy.", "keywords": ["Embed a table within a table"]},
   {"topic": "Importing tables from other applications", "file": "desktop/add-tables/creating-tables/importing-tables-from-other-applications.md", "summary": "Open when looking up Importing tables from other applications in InCopy.", "keywords": ["Importing tables from other applications"]},
-  {"topic": "Remove header or footer rows", "file": "desktop/add-tables/creating-tables/remove-header-or-footer-rows.md", "summary": "Open when looking up Remove header or footer rows in InCopy.", "keywords": ["Remove header or footer rows"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Remove header or footer rows", "file": "desktop/add-tables/creating-tables/remove-header-or-footer-rows.md", "summary": "Open when looking up Remove header or footer rows in InCopy.", "keywords": ["Remove header or footer rows"]}
 ]}

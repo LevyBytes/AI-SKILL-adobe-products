@@ -19,6 +19,5 @@
   {"topic": "startAt", "file": "scripting/media-and-marker-apis-media-settings/start-at.md", "summary": "Open when looking up startAt in Acrobat.", "keywords": ["startAt"]},
   {"topic": "visible", "file": "scripting/media-and-marker-apis-media-settings/visible.md", "summary": "Open when looking up visible in Acrobat.", "keywords": ["visible"]},
   {"topic": "volume", "file": "scripting/media-and-marker-apis-media-settings/volume.md", "summary": "Open when looking up volume in Acrobat.", "keywords": ["volume"]},
-  {"topic": "windowType", "file": "scripting/media-and-marker-apis-media-settings/window-type.md", "summary": "Open when looking up windowType in Acrobat.", "keywords": ["windowType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "windowType", "file": "scripting/media-and-marker-apis-media-settings/window-type.md", "summary": "Open when looking up windowType in Acrobat.", "keywords": ["windowType"]}
 ]}

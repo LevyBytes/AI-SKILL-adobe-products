@@ -7,6 +7,5 @@
   {"topic": "GotoPageBehaviors.IndexSignature", "file": "community-types/indesign/goto-page-behaviors/index-signature.md", "summary": "Open when looking up GotoPageBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["GotoPageBehaviors.IndexSignature"]},
   {"topic": "GotoPageBehaviors.itemByRange", "file": "community-types/indesign/goto-page-behaviors/item-by-range.md", "summary": "Open when looking up GotoPageBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["GotoPageBehaviors.itemByRange"]},
   {"topic": "GotoPageBehaviors.length", "file": "community-types/indesign/goto-page-behaviors/length.md", "summary": "Open when looking up GotoPageBehaviors.length in Shared Adobe platform.", "keywords": ["GotoPageBehaviors.length"]},
-  {"topic": "GotoPageBehaviors.toSource", "file": "community-types/indesign/goto-page-behaviors/to-source.md", "summary": "Open when looking up GotoPageBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoPageBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GotoPageBehaviors.toSource", "file": "community-types/indesign/goto-page-behaviors/to-source.md", "summary": "Open when looking up GotoPageBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoPageBehaviors.toSource"]}
 ]}

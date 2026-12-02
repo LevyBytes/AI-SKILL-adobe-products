@@ -9,6 +9,5 @@
   {"topic": "Create proxies references", "file": "desktop/create-proxies/reference-index.md", "summary": "Open when looking up Create proxies in Premiere Pro.", "keywords": ["Create proxies references"]},
   {"topic": "Blackmagic raw support references", "file": "desktop/blackmagic-raw-support/reference-index.md", "summary": "Open when looking up Blackmagic raw support in Premiere Pro.", "keywords": ["Blackmagic raw support references"]},
   {"topic": "Networks and removable media with digital video references", "file": "desktop/networks-and-removable-media-with-digital-video/reference-index.md", "summary": "Open when looking up Networks and removable media with digital video in Premiere Pro.", "keywords": ["Networks and removable media with digital video references"]},
-  {"topic": "Import selected premiere sequences references", "file": "desktop/import-selected-premiere-sequences/reference-index.md", "summary": "Open when looking up Import selected premiere sequences in Premiere Pro.", "keywords": ["Import selected premiere sequences references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Import selected premiere sequences references", "file": "desktop/import-selected-premiere-sequences/reference-index.md", "summary": "Open when looking up Import selected premiere sequences in Premiere Pro.", "keywords": ["Import selected premiere sequences references"]}
 ]}

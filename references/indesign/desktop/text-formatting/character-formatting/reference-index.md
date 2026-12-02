@@ -1,16 +1,16 @@
 # InDesign - Character formatting
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adjust line spacing with leading in InDesign. [Adjust line spacing with leading](adjust-line-spacing-with-leading.md).
-- Open when looking up Adjust line spacing with leading in InDesign. [Adjust line spacing with leading references](adjust-line-spacing-with-leading/reference-index.md).
-- Open when looking up Apply drop caps and text positioning in InDesign. [Apply drop caps and text positioning](apply-drop-caps-and-text-positioning.md).
-- Open when looking up Apply drop caps and text positioning in InDesign. [Apply drop caps and text positioning references](apply-drop-caps-and-text-positioning/reference-index.md).
-- Open when looking up Apply ligatures to letter pairs in InDesign. [Apply ligatures to letter pairs](apply-ligatures-to-letter-pairs.md).
-- Open when looking up Apply ligatures to letter pairs in InDesign. [Apply ligatures to letter pairs references](apply-ligatures-to-letter-pairs/reference-index.md).
+- Open when looking up Adjust line spacing with leading in InDesign: Use leading in Adobe InDesign when the vertical gap between lines needs adjustment for easier reading. [Adjust line spacing with leading](adjust-line-spacing-with-leading.md).
+- Open when choosing among the Adjust line spacing with leading topics in InDesign: Apply leading to whole paragraphs, Change leading of selected text and Change the default leading percentage. [Adjust line spacing with leading references](adjust-line-spacing-with-leading/reference-index.md).
+- Open when looking up Apply drop caps and text positioning in InDesign: Adobe InDesign provides controls for adding drop caps and for positioning superscript or subscript text. [Apply drop caps and text positioning](apply-drop-caps-and-text-positioning.md).
+- Open when choosing among the 5 Apply drop caps and text positioning topics in InDesign, such as Apply superscript or subscript and Apply superscript or subscript in non-OpenType fonts. [Apply drop caps and text positioning references](apply-drop-caps-and-text-positioning/reference-index.md).
+- Open when looking up Apply ligatures to letter pairs in InDesign: Adobe InDesign can replace letter pairs with ligatures automatically to improve professional typography and readability. [Apply ligatures to letter pairs](apply-ligatures-to-letter-pairs.md).
+- Open when choosing among the Apply ligatures to letter pairs topics in InDesign: Activate discretionary ligatures and Activate ligatures. [Apply ligatures to letter pairs references](apply-ligatures-to-letter-pairs/reference-index.md).
 - Open when looking up Apply transparency effects to text in InDesign. [Apply transparency effects to text](apply-transparency-effects-to-text.md).
-- Open when looking up Change text case in InDesign. [Change text case](change-text-case.md).
-- Open when looking up Change text case in InDesign. [Change text case references](change-text-case/reference-index.md).
-- Open when looking up Change text color, gradient or stroke in InDesign. [Change text color, gradient or stroke](change-text-color-gradient-or-stroke.md).
-- Open when looking up Change text color, gradient or stroke in InDesign. [Change text color, gradient or stroke references](change-text-color-gradient-or-stroke/reference-index.md).
-- Open when looking up Scale and skew type in InDesign. [Scale and skew type](scale-and-skew-type.md).
-- Open when looking up Scale and skew type in InDesign. [Scale and skew type references](scale-and-skew-type/reference-index.md).
+- Open when looking up Change text case in InDesign: Adobe InDesign offers menu commands and styles for converting text among uppercase, lowercase, title case, and sentence case. [Change text case](change-text-case.md).
+- Open when choosing among the 5 Change text case topics in InDesign, such as Apply all caps or small caps and Apply lowercase from the Properties or Control panel. [Change text case references](change-text-case/reference-index.md).
+- Open when looking up Change text color, gradient or stroke in InDesign: In Adobe InDesign, swatches and stroke controls let you change how text looks. [Change text color, gradient or stroke](change-text-color-gradient-or-stroke.md).
+- Open when choosing among the Change text color, gradient or stroke topics in InDesign: Change gradient settings, Change stroke settings and Change text fill, stroke, or apply a gradient. [Change text color, gradient or stroke references](change-text-color-gradient-or-stroke/reference-index.md).
+- Open when looking up Scale and skew type in InDesign: In Adobe InDesign, type can be reshaped by changing its horizontal or vertical proportions, or by applying a slant angle. [Scale and skew type](scale-and-skew-type.md).
+- Open when choosing among the 4 Scale and skew type topics in InDesign, such as Adjust horizontal or vertical scaling, Control how scaled values appear and Scale type by resizing a text frame. [Scale and skew type references](scale-and-skew-type/reference-index.md).

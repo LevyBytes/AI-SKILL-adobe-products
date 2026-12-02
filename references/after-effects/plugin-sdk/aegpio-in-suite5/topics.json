@@ -33,6 +33,5 @@
   {"topic": "AEGP_SetInSpecSoundChannels", "file": "plugin-sdk/aegpio-in-suite5/aegp-set-in-spec-sound-channels.md", "summary": "Open when looking up AEGP_SetInSpecSoundChannels in After Effects.", "keywords": ["AEGP_SetInSpecSoundChannels"]},
   {"topic": "AEGP_SetInSpecSoundEncoding", "file": "plugin-sdk/aegpio-in-suite5/aegp-set-in-spec-sound-encoding.md", "summary": "Open when looking up AEGP_SetInSpecSoundEncoding in After Effects.", "keywords": ["AEGP_SetInSpecSoundEncoding"]},
   {"topic": "AEGP_SetInSpecSoundRate", "file": "plugin-sdk/aegpio-in-suite5/aegp-set-in-spec-sound-rate.md", "summary": "Open when looking up AEGP_SetInSpecSoundRate in After Effects.", "keywords": ["AEGP_SetInSpecSoundRate"]},
-  {"topic": "AEGP_SetInSpecSoundSampleSize", "file": "plugin-sdk/aegpio-in-suite5/aegp-set-in-spec-sound-sample-size.md", "summary": "Open when looking up AEGP_SetInSpecSoundSampleSize in After Effects.", "keywords": ["AEGP_SetInSpecSoundSampleSize"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetInSpecSoundSampleSize", "file": "plugin-sdk/aegpio-in-suite5/aegp-set-in-spec-sound-sample-size.md", "summary": "Open when looking up AEGP_SetInSpecSoundSampleSize in After Effects.", "keywords": ["AEGP_SetInSpecSoundSampleSize"]}
 ]}

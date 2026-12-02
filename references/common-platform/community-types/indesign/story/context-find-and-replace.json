@@ -6,6 +6,5 @@
   {"topic": "Story.findGlyph", "file": "community-types/indesign/story/find-glyph.md", "summary": "Open when looking up Story.findGlyph in Shared Adobe platform.", "keywords": ["Story.findGlyph"]},
   {"topic": "Story.findGrep", "file": "community-types/indesign/story/find-grep.md", "summary": "Open when looking up Story.findGrep in Shared Adobe platform.", "keywords": ["Story.findGrep"]},
   {"topic": "Story.findText", "file": "community-types/indesign/story/find-text.md", "summary": "Open when looking up Story.findText in Shared Adobe platform.", "keywords": ["Story.findText"]},
-  {"topic": "Story.findTransliterate", "file": "community-types/indesign/story/find-transliterate.md", "summary": "Open when looking up Story.findTransliterate in Shared Adobe platform.", "keywords": ["Story.findTransliterate"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.findTransliterate", "file": "community-types/indesign/story/find-transliterate.md", "summary": "Open when looking up Story.findTransliterate in Shared Adobe platform.", "keywords": ["Story.findTransliterate"]}
 ]}

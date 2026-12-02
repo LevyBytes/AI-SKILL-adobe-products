@@ -12,6 +12,5 @@
   {"topic": "pixelAspect", "file": "desktop/footage/pixel-aspect.md", "summary": "Open when looking up pixelAspect in After Effects.", "keywords": ["pixelAspect"]},
   {"topic": "sourceData", "file": "desktop/footage/source-data.md", "summary": "Open when looking up sourceData in After Effects.", "keywords": ["sourceData"]},
   {"topic": "sourceText", "file": "desktop/footage/source-text.md", "summary": "Open when looking up sourceText in After Effects.", "keywords": ["sourceText"]},
-  {"topic": "width", "file": "desktop/footage/width.md", "summary": "Open when looking up width in After Effects.", "keywords": ["width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "width", "file": "desktop/footage/width.md", "summary": "Open when looking up width in After Effects.", "keywords": ["width"]}
 ]}

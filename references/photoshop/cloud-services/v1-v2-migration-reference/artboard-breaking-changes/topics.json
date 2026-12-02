@@ -6,6 +6,5 @@
   {"topic": "Output field changes", "file": "cloud-services/v1-v2-migration-reference/artboard-breaking-changes/output-field-changes.md", "summary": "Open when looking up Output field changes in Photoshop.", "keywords": ["Output field changes"]},
   {"topic": "PNG compression mapping", "file": "cloud-services/v1-v2-migration-reference/artboard-breaking-changes/png-compression-mapping.md", "summary": "Open when looking up PNG compression mapping in Photoshop.", "keywords": ["PNG compression mapping"]},
   {"topic": "Request envelope (breaking change)", "file": "cloud-services/v1-v2-migration-reference/artboard-breaking-changes/request-envelope-breaking-change.md", "summary": "Open when looking up Request envelope (breaking change) in Photoshop.", "keywords": ["Request envelope (breaking change)"]},
-  {"topic": "Status response changes", "file": "cloud-services/v1-v2-migration-reference/artboard-breaking-changes/status-response-changes.md", "summary": "Open when looking up Status response changes in Photoshop.", "keywords": ["Status response changes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Status response changes", "file": "cloud-services/v1-v2-migration-reference/artboard-breaking-changes/status-response-changes.md", "summary": "Open when looking up Status response changes in Photoshop.", "keywords": ["Status response changes"]}
 ]}

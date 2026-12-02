@@ -2,15 +2,15 @@
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Add or delete anchor points in InDesign. [Add or delete anchor points](add-or-delete-anchor-points.md).
-- Open when looking up Add start and end shapes to lines in InDesign. [Add start and end shapes to lines](add-start-and-end-shapes-to-lines.md).
-- Open when looking up Add start and end shapes to lines in InDesign. [Add start and end shapes to lines references](add-start-and-end-shapes-to-lines/reference-index.md).
-- Open when looking up Apply and save line stroke styles in InDesign. [Apply and save line stroke styles](apply-and-save-line-stroke-styles.md).
-- Open when looking up Apply and save line stroke styles in InDesign. [Apply and save line stroke styles references](apply-and-save-line-stroke-styles/reference-index.md).
-- Open when looking up Apply corner effects to frames in InDesign. [Apply corner effects to frames](apply-corner-effects-to-frames.md).
-- Open when looking up Apply corner effects to frames in InDesign. [Apply corner effects to frames references](apply-corner-effects-to-frames/reference-index.md).
-- Open when looking up Convert anchor points in InDesign. [Convert anchor points](convert-anchor-points.md).
-- Open when looking up Convert anchor points in InDesign. [Convert anchor points references](convert-anchor-points/reference-index.md).
-- Open when looking up Edit and reshape paths in InDesign. [Edit and reshape paths](edit-and-reshape-paths.md).
-- Open when looking up Edit and reshape paths in InDesign. [Edit and reshape paths references](edit-and-reshape-paths/reference-index.md).
-- Open when looking up Extend, join, and convert paths in InDesign. [Extend, join, and convert paths](extend-join-and-convert-paths.md).
-- Open when looking up Extend, join, and convert paths in InDesign. [Extend, join, and convert paths references](extend-join-and-convert-paths/reference-index.md).
+- Open when looking up Add start and end shapes to lines in InDesign: Use the Stroke panel in Adobe InDesign to place arrowheads or other decorative endpoint shapes on lines. [Add start and end shapes to lines](add-start-and-end-shapes-to-lines.md).
+- Open when choosing among the Add start and end shapes to lines topics in InDesign: Add start and end shapes, Guidelines for start and end shapes and Switch a path’s start and end shapes. [Add start and end shapes to lines references](add-start-and-end-shapes-to-lines/reference-index.md).
+- Open when looking up Apply and save line stroke styles in InDesign: Define reusable dash, dot, and stripe patterns for strokes in Adobe InDesign. [Apply and save line stroke styles](apply-and-save-line-stroke-styles.md).
+- Open when choosing among the Apply and save line stroke styles topics in InDesign: Apply strokes to paths and frames, Create custom stroke styles and Save and load custom stroke styles. [Apply and save line stroke styles references](apply-and-save-line-stroke-styles/reference-index.md).
+- Open when looking up Apply corner effects to frames in InDesign: In Adobe InDesign, rectangular frames and paths can receive rounded or ornamental corner effects. [Apply corner effects to frames](apply-corner-effects-to-frames.md).
+- Open when choosing among the Apply corner effects to frames topics in InDesign: Apply corner effects using Corner Options and Apply corner effects using Live Corners. [Apply corner effects to frames references](apply-corner-effects-to-frames/reference-index.md).
+- Open when looking up Convert anchor points in InDesign: Convert path anchor points in Adobe InDesign while keeping the broader shape intact. [Convert anchor points](convert-anchor-points.md).
+- Open when choosing among the Convert anchor points topics in InDesign: Convert using the Pathfinder option and Use the Convert Direction Point tool. [Convert anchor points references](convert-anchor-points/reference-index.md).
+- Open when looking up Edit and reshape paths in InDesign: Use Adobe InDesign selection tools and path-editing commands to change anchor points, segments, and curves. [Edit and reshape paths](edit-and-reshape-paths.md).
+- Open when choosing among the 11 Edit and reshape paths topics in InDesign, such as Adjust the length or angle of straight segments and Adjust the position or shape of curved segments. [Edit and reshape paths references](edit-and-reshape-paths/reference-index.md).
+- Open when looking up Extend, join, and convert paths in InDesign: Use Adobe InDesign controls to extend, join, close, and convert paths for precise shape control. [Extend, join, and convert paths](extend-join-and-convert-paths.md).
+- Open when choosing among the 6 Extend, join, and convert paths topics in InDesign, such as Close or join paths, Connect two open paths and Convert a path from the Object menu. [Extend, join, and convert paths references](extend-join-and-convert-paths/reference-index.md).

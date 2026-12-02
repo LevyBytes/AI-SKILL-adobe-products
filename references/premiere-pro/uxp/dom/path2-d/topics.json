@@ -9,6 +9,5 @@
   {"topic": "Path2D(path)", "file": "uxp/dom/path2-d/path2-d.md", "summary": "Open when looking up Path2D(path) in Premiere Pro.", "keywords": ["Path2D(path)"]},
   {"topic": "quadraticCurveTo(cpx, cpy, x, y)", "file": "uxp/dom/path2-d/quadratic-curve-to.md", "summary": "Open when looking up quadraticCurveTo(cpx, cpy, x, y) in Premiere Pro.", "keywords": ["quadraticCurveTo(cpx, cpy, x, y)"]},
   {"topic": "rect(x, y, width, height)", "file": "uxp/dom/path2-d/rect.md", "summary": "Open when looking up rect(x, y, width, height) in Premiere Pro.", "keywords": ["rect(x, y, width, height)"]},
-  {"topic": "window.Path2D", "file": "uxp/dom/path2-d/overview.md", "summary": "Open when looking up window.Path2D in Premiere Pro.", "keywords": ["window.Path2D"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Path2D", "file": "uxp/dom/path2-d/overview.md", "summary": "Open when looking up window.Path2D in Premiere Pro.", "keywords": ["window.Path2D"]}
 ]}

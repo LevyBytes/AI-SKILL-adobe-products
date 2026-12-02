@@ -13,6 +13,5 @@
   {"topic": "Language references", "file": "community-types/photoshop/language/reference-index.md", "summary": "Open when looking up Language in Shared Adobe platform.", "keywords": ["Language references"]},
   {"topic": "StrikeThruType", "file": "community-types/photoshop/strike-thru-type.md", "summary": "Open when looking up StrikeThruType in Shared Adobe platform.", "keywords": ["StrikeThruType"]},
   {"topic": "UnderlineType", "file": "community-types/photoshop/underline-type.md", "summary": "Open when looking up UnderlineType in Shared Adobe platform.", "keywords": ["UnderlineType"]},
-  {"topic": "TypeUnits", "file": "community-types/photoshop/type-units.md", "summary": "Open when looking up TypeUnits in Shared Adobe platform.", "keywords": ["TypeUnits"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TypeUnits", "file": "community-types/photoshop/type-units.md", "summary": "Open when looking up TypeUnits in Shared Adobe platform.", "keywords": ["TypeUnits"]}
 ]}

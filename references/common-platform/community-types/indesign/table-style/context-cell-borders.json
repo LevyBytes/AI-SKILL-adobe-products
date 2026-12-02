@@ -30,6 +30,5 @@
   {"topic": "TableStyle.topBorderStrokeOverprint", "file": "community-types/indesign/table-style/top-border-stroke-overprint.md", "summary": "Open when looking up TableStyle.topBorderStrokeOverprint in Shared Adobe platform.", "keywords": ["TableStyle.topBorderStrokeOverprint"]},
   {"topic": "TableStyle.topBorderStrokeTint", "file": "community-types/indesign/table-style/top-border-stroke-tint.md", "summary": "Open when looking up TableStyle.topBorderStrokeTint in Shared Adobe platform.", "keywords": ["TableStyle.topBorderStrokeTint"]},
   {"topic": "TableStyle.topBorderStrokeType", "file": "community-types/indesign/table-style/top-border-stroke-type.md", "summary": "Open when looking up TableStyle.topBorderStrokeType in Shared Adobe platform.", "keywords": ["TableStyle.topBorderStrokeType"]},
-  {"topic": "TableStyle.topBorderStrokeWeight", "file": "community-types/indesign/table-style/top-border-stroke-weight.md", "summary": "Open when looking up TableStyle.topBorderStrokeWeight in Shared Adobe platform.", "keywords": ["TableStyle.topBorderStrokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TableStyle.topBorderStrokeWeight", "file": "community-types/indesign/table-style/top-border-stroke-weight.md", "summary": "Open when looking up TableStyle.topBorderStrokeWeight in Shared Adobe platform.", "keywords": ["TableStyle.topBorderStrokeWeight"]}
 ]}

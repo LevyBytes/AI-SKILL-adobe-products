@@ -16,6 +16,5 @@
   {"topic": "NestedStyleDelimiters.REPEAT", "file": "community-types/indesign/nested-style-delimiters/repeat.md", "summary": "Open when looking up NestedStyleDelimiters.REPEAT in Shared Adobe platform.", "keywords": ["NestedStyleDelimiters.REPEAT"]},
   {"topic": "NestedStyleDelimiters.SECTION_MARKER", "file": "community-types/indesign/nested-style-delimiters/sectionmarker.md", "summary": "Open when looking up NestedStyleDelimiters.SECTION_MARKER in Shared Adobe platform.", "keywords": ["NestedStyleDelimiters.SECTION_MARKER"]},
   {"topic": "NestedStyleDelimiters.SENTENCE", "file": "community-types/indesign/nested-style-delimiters/sentence.md", "summary": "Open when looking up NestedStyleDelimiters.SENTENCE in Shared Adobe platform.", "keywords": ["NestedStyleDelimiters.SENTENCE"]},
-  {"topic": "NestedStyleDelimiters.TABS", "file": "community-types/indesign/nested-style-delimiters/tabs.md", "summary": "Open when looking up NestedStyleDelimiters.TABS in Shared Adobe platform.", "keywords": ["NestedStyleDelimiters.TABS"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NestedStyleDelimiters.TABS", "file": "community-types/indesign/nested-style-delimiters/tabs.md", "summary": "Open when looking up NestedStyleDelimiters.TABS in Shared Adobe platform.", "keywords": ["NestedStyleDelimiters.TABS"]}
 ]}

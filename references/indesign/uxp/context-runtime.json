@@ -6,6 +6,5 @@
   {"topic": "Reference Js", "file": "uxp/reference-js.md", "summary": "Open when looking up Reference Js in InDesign.", "keywords": ["Reference Js"]},
   {"topic": "Require os platform references", "file": "uxp/require-os-platform/reference-index.md", "summary": "Open when looking up Require os platform in InDesign.", "keywords": ["Require os platform references"]},
   {"topic": "Runtime references", "file": "uxp/runtime/reference-index.md", "summary": "Open when looking up Runtime in InDesign.", "keywords": ["Runtime references"]},
-  {"topic": "UXP API Reference", "file": "uxp/uxp-api-reference.md", "summary": "Open when looking up UXP API Reference in InDesign.", "keywords": ["UXP API Reference"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UXP API Reference", "file": "uxp/uxp-api-reference.md", "summary": "Open when looking up UXP API Reference in InDesign.", "keywords": ["UXP API Reference"]}
 ]}

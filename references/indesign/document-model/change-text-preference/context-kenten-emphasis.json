@@ -16,6 +16,5 @@
   {"topic": "kentenTint", "file": "document-model/change-text-preference/kenten-tint.md", "summary": "Open when looking up kentenTint in InDesign.", "keywords": ["kentenTint"]},
   {"topic": "kentenWeight", "file": "document-model/change-text-preference/kenten-weight.md", "summary": "Open when looking up kentenWeight in InDesign.", "keywords": ["kentenWeight"]},
   {"topic": "kentenXScale", "file": "document-model/change-text-preference/kenten-x-scale.md", "summary": "Open when looking up kentenXScale in InDesign.", "keywords": ["kentenXScale"]},
-  {"topic": "kentenYScale", "file": "document-model/change-text-preference/kenten-y-scale.md", "summary": "Open when looking up kentenYScale in InDesign.", "keywords": ["kentenYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "kentenYScale", "file": "document-model/change-text-preference/kenten-y-scale.md", "summary": "Open when looking up kentenYScale in InDesign.", "keywords": ["kentenYScale"]}
 ]}

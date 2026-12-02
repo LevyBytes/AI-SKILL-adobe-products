@@ -16,6 +16,5 @@
   {"topic": "PrinterPreset.thumbnailsPerPage", "file": "community-types/indesign/printer-preset/thumbnails-per-page.md", "summary": "Open when looking up PrinterPreset.thumbnailsPerPage in Shared Adobe platform.", "keywords": ["PrinterPreset.thumbnailsPerPage"]},
   {"topic": "PrinterPreset.tile", "file": "community-types/indesign/printer-preset/tile.md", "summary": "Open when looking up PrinterPreset.tile in Shared Adobe platform.", "keywords": ["PrinterPreset.tile"]},
   {"topic": "PrinterPreset.tilingOverlap", "file": "community-types/indesign/printer-preset/tiling-overlap.md", "summary": "Open when looking up PrinterPreset.tilingOverlap in Shared Adobe platform.", "keywords": ["PrinterPreset.tilingOverlap"]},
-  {"topic": "PrinterPreset.tilingType", "file": "community-types/indesign/printer-preset/tiling-type.md", "summary": "Open when looking up PrinterPreset.tilingType in Shared Adobe platform.", "keywords": ["PrinterPreset.tilingType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrinterPreset.tilingType", "file": "community-types/indesign/printer-preset/tiling-type.md", "summary": "Open when looking up PrinterPreset.tilingType in Shared Adobe platform.", "keywords": ["PrinterPreset.tilingType"]}
 ]}

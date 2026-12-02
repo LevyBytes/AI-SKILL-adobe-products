@@ -7,6 +7,5 @@
   {"topic": "Dropdowns.IndexSignature", "file": "community-types/indesign/dropdowns/index-signature.md", "summary": "Open when looking up Dropdowns.IndexSignature in Shared Adobe platform.", "keywords": ["Dropdowns.IndexSignature"]},
   {"topic": "Dropdowns.itemByRange", "file": "community-types/indesign/dropdowns/item-by-range.md", "summary": "Open when looking up Dropdowns.itemByRange in Shared Adobe platform.", "keywords": ["Dropdowns.itemByRange"]},
   {"topic": "Dropdowns.length", "file": "community-types/indesign/dropdowns/length.md", "summary": "Open when looking up Dropdowns.length in Shared Adobe platform.", "keywords": ["Dropdowns.length"]},
-  {"topic": "Dropdowns.toSource", "file": "community-types/indesign/dropdowns/to-source.md", "summary": "Open when looking up Dropdowns.toSource in Shared Adobe platform.", "keywords": ["Dropdowns.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Dropdowns.toSource", "file": "community-types/indesign/dropdowns/to-source.md", "summary": "Open when looking up Dropdowns.toSource in Shared Adobe platform.", "keywords": ["Dropdowns.toSource"]}
 ]}

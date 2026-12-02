@@ -20,6 +20,5 @@
   {"topic": "Folder references", "file": "scripting/folder/reference-index.md", "summary": "Open when looking up Folder in Shared Adobe platform.", "keywords": ["Folder references"]},
   {"topic": "Specifying paths references", "file": "scripting/specifying-paths/reference-index.md", "summary": "Open when looking up Specifying paths in Shared Adobe platform.", "keywords": ["Specifying paths references"]},
   {"topic": "Unicode i o references", "file": "scripting/unicode-i-o/reference-index.md", "summary": "Open when looking up Unicode i o in Shared Adobe platform.", "keywords": ["Unicode i o references"]},
-  {"topic": "Using File and Folder objects", "file": "scripting/using-file-and-folder-objects.md", "summary": "Open when looking up Using File and Folder objects in Shared Adobe platform.", "keywords": ["Using File and Folder objects"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Using File and Folder objects", "file": "scripting/using-file-and-folder-objects.md", "summary": "Open when looking up Using File and Folder objects in Shared Adobe platform.", "keywords": ["Using File and Folder objects"]}
 ]}

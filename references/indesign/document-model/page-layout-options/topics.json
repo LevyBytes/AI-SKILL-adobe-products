@@ -5,6 +5,5 @@
   {"topic": "TWO_UP_COVER_PAGE", "file": "document-model/page-layout-options/twoupcoverpage.md", "summary": "Open when looking up TWO_UP_COVER_PAGE in InDesign.", "keywords": ["TWO_UP_COVER_PAGE"]},
   {"topic": "TWO_UP_COVER_PAGE_CONTINUOUS", "file": "document-model/page-layout-options/twoupcoverpagecontinuous.md", "summary": "Open when looking up TWO_UP_COVER_PAGE_CONTINUOUS in InDesign.", "keywords": ["TWO_UP_COVER_PAGE_CONTINUOUS"]},
   {"topic": "TWO_UP_FACING", "file": "document-model/page-layout-options/twoupfacing.md", "summary": "Open when looking up TWO_UP_FACING in InDesign.", "keywords": ["TWO_UP_FACING"]},
-  {"topic": "TWO_UP_FACING_CONTINUOUS", "file": "document-model/page-layout-options/twoupfacingcontinuous.md", "summary": "Open when looking up TWO_UP_FACING_CONTINUOUS in InDesign.", "keywords": ["TWO_UP_FACING_CONTINUOUS"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TWO_UP_FACING_CONTINUOUS", "file": "document-model/page-layout-options/twoupfacingcontinuous.md", "summary": "Open when looking up TWO_UP_FACING_CONTINUOUS in InDesign.", "keywords": ["TWO_UP_FACING_CONTINUOUS"]}
 ]}

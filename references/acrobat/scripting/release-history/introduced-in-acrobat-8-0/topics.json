@@ -9,6 +9,5 @@
   {"topic": "RDN", "file": "scripting/release-history/introduced-in-acrobat-8-0/rdn.md", "summary": "Open when looking up RDN in Acrobat.", "keywords": ["RDN"]},
   {"topic": "SecurityHandler", "file": "scripting/release-history/introduced-in-acrobat-8-0/security-handler.md", "summary": "Open when looking up SecurityHandler in Acrobat.", "keywords": ["SecurityHandler"]},
   {"topic": "SeedValue", "file": "scripting/release-history/introduced-in-acrobat-8-0/seed-value.md", "summary": "Open when looking up SeedValue in Acrobat.", "keywords": ["SeedValue"]},
-  {"topic": "SignatureInfo", "file": "scripting/release-history/introduced-in-acrobat-8-0/signature-info.md", "summary": "Open when looking up SignatureInfo in Acrobat.", "keywords": ["SignatureInfo"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SignatureInfo", "file": "scripting/release-history/introduced-in-acrobat-8-0/signature-info.md", "summary": "Open when looking up SignatureInfo in Acrobat.", "keywords": ["SignatureInfo"]}
 ]}

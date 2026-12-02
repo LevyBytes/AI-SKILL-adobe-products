@@ -21,6 +21,5 @@
   {"topic": "FontObject.technology", "file": "scripting/font-object/technology.md", "summary": "Open when looking up FontObject.technology in After Effects.", "keywords": ["FontObject.technology"]},
   {"topic": "FontObject.type", "file": "scripting/font-object/type.md", "summary": "Open when looking up FontObject.type in After Effects.", "keywords": ["FontObject.type"]},
   {"topic": "FontObject.version", "file": "scripting/font-object/version.md", "summary": "Open when looking up FontObject.version in After Effects.", "keywords": ["FontObject.version"]},
-  {"topic": "FontObject.writingScripts", "file": "scripting/font-object/writing-scripts.md", "summary": "Open when looking up FontObject.writingScripts in After Effects.", "keywords": ["FontObject.writingScripts"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FontObject.writingScripts", "file": "scripting/font-object/writing-scripts.md", "summary": "Open when looking up FontObject.writingScripts in After Effects.", "keywords": ["FontObject.writingScripts"]}
 ]}

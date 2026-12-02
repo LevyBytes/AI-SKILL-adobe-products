@@ -13,6 +13,5 @@
   {"topic": "Text.textFrames", "file": "community-types/indesign/text/text-frames.md", "summary": "Open when looking up Text.textFrames in Shared Adobe platform.", "keywords": ["Text.textFrames"]},
   {"topic": "Text.texts", "file": "community-types/indesign/text/texts.md", "summary": "Open when looking up Text.texts in Shared Adobe platform.", "keywords": ["Text.texts"]},
   {"topic": "Text.textStyleRanges", "file": "community-types/indesign/text/text-style-ranges.md", "summary": "Open when looking up Text.textStyleRanges in Shared Adobe platform.", "keywords": ["Text.textStyleRanges"]},
-  {"topic": "Text.words", "file": "community-types/indesign/text/words.md", "summary": "Open when looking up Text.words in Shared Adobe platform.", "keywords": ["Text.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text.words", "file": "community-types/indesign/text/words.md", "summary": "Open when looking up Text.words in Shared Adobe platform.", "keywords": ["Text.words"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "DashedStrokeStyles.IndexSignature", "file": "community-types/indesign/dashed-stroke-styles/index-signature.md", "summary": "Open when looking up DashedStrokeStyles.IndexSignature in Shared Adobe platform.", "keywords": ["DashedStrokeStyles.IndexSignature"]},
   {"topic": "DashedStrokeStyles.itemByRange", "file": "community-types/indesign/dashed-stroke-styles/item-by-range.md", "summary": "Open when looking up DashedStrokeStyles.itemByRange in Shared Adobe platform.", "keywords": ["DashedStrokeStyles.itemByRange"]},
   {"topic": "DashedStrokeStyles.length", "file": "community-types/indesign/dashed-stroke-styles/length.md", "summary": "Open when looking up DashedStrokeStyles.length in Shared Adobe platform.", "keywords": ["DashedStrokeStyles.length"]},
-  {"topic": "DashedStrokeStyles.toSource", "file": "community-types/indesign/dashed-stroke-styles/to-source.md", "summary": "Open when looking up DashedStrokeStyles.toSource in Shared Adobe platform.", "keywords": ["DashedStrokeStyles.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DashedStrokeStyles.toSource", "file": "community-types/indesign/dashed-stroke-styles/to-source.md", "summary": "Open when looking up DashedStrokeStyles.toSource in Shared Adobe platform.", "keywords": ["DashedStrokeStyles.toSource"]}
 ]}

@@ -39,6 +39,5 @@
   {"topic": "TextPath.textFrameIndex", "file": "community-types/indesign/text-path/text-frame-index.md", "summary": "Open when looking up TextPath.textFrameIndex in Shared Adobe platform.", "keywords": ["TextPath.textFrameIndex"]},
   {"topic": "TextPath.texts", "file": "community-types/indesign/text-path/texts.md", "summary": "Open when looking up TextPath.texts in Shared Adobe platform.", "keywords": ["TextPath.texts"]},
   {"topic": "TextPath.textStyleRanges", "file": "community-types/indesign/text-path/text-style-ranges.md", "summary": "Open when looking up TextPath.textStyleRanges in Shared Adobe platform.", "keywords": ["TextPath.textStyleRanges"]},
-  {"topic": "TextPath.words", "file": "community-types/indesign/text-path/words.md", "summary": "Open when looking up TextPath.words in Shared Adobe platform.", "keywords": ["TextPath.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextPath.words", "file": "community-types/indesign/text-path/words.md", "summary": "Open when looking up TextPath.words in Shared Adobe platform.", "keywords": ["TextPath.words"]}
 ]}

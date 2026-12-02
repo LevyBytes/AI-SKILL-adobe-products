@@ -16,6 +16,5 @@
   {"topic": "speechRate", "file": "scripting/tts/speech-rate.md", "summary": "Open when looking up speechRate in Acrobat.", "keywords": ["speechRate"]},
   {"topic": "stop", "file": "scripting/tts/stop.md", "summary": "Open when looking up stop in Acrobat.", "keywords": ["stop"]},
   {"topic": "talk", "file": "scripting/tts/talk.md", "summary": "Open when looking up talk in Acrobat.", "keywords": ["talk"]},
-  {"topic": "volume", "file": "scripting/tts/volume.md", "summary": "Open when looking up volume in Acrobat.", "keywords": ["volume"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "volume", "file": "scripting/tts/volume.md", "summary": "Open when looking up volume in Acrobat.", "keywords": ["volume"]}
 ]}

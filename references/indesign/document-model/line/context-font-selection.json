@@ -29,6 +29,5 @@
   {"topic": "otfTitling", "file": "document-model/line/otf-titling.md", "summary": "Open when looking up otfTitling in InDesign.", "keywords": ["otfTitling"]},
   {"topic": "pointSize", "file": "document-model/line/point-size.md", "summary": "Open when looking up pointSize in InDesign.", "keywords": ["pointSize"]},
   {"topic": "positionalForm", "file": "document-model/line/positional-form.md", "summary": "Open when looking up positionalForm in InDesign.", "keywords": ["positionalForm"]},
-  {"topic": "setNthDesignAxis", "file": "document-model/line/set-nth-design-axis.md", "summary": "Open when looking up setNthDesignAxis in InDesign.", "keywords": ["setNthDesignAxis"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setNthDesignAxis", "file": "document-model/line/set-nth-design-axis.md", "summary": "Open when looking up setNthDesignAxis in InDesign.", "keywords": ["setNthDesignAxis"]}
 ]}

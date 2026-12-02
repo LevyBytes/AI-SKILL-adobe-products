@@ -53,6 +53,5 @@
   {"topic": "sendToBack", "file": "uxp/layer/send-to-back.md", "summary": "Open when looking up sendToBack in Photoshop.", "keywords": ["sendToBack"]},
   {"topic": "skew", "file": "uxp/layer/skew.md", "summary": "Open when looking up skew in Photoshop.", "keywords": ["skew"]},
   {"topic": "translate", "file": "uxp/layer/translate.md", "summary": "Open when looking up translate in Photoshop.", "keywords": ["translate"]},
-  {"topic": "unlink", "file": "uxp/layer/unlink.md", "summary": "Open when looking up unlink in Photoshop.", "keywords": ["unlink"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "unlink", "file": "uxp/layer/unlink.md", "summary": "Open when looking up unlink in Photoshop.", "keywords": ["unlink"]}
 ]}

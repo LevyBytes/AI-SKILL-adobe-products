@@ -12,4 +12,3 @@
 - Open when the task concerns Media Encoder workflows, APIs or integrations. [Media Encoder](media-encoder/INDEX.md).
 - Open when the task concerns Photoshop workflows, APIs or integrations. [Photoshop](photoshop/INDEX.md).
 - Open when the task concerns Premiere Pro workflows, APIs or integrations. [Premiere Pro](premiere-pro/INDEX.md).
-- Open when you need a language version of references other than English. [Reference Language Selection](languages.md).

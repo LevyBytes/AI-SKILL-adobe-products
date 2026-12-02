@@ -45,6 +45,5 @@
   {"topic": "ListBox.submitFormBehaviors", "file": "community-types/indesign/list-box/submit-form-behaviors.md", "summary": "Open when looking up ListBox.submitFormBehaviors in Shared Adobe platform.", "keywords": ["ListBox.submitFormBehaviors"]},
   {"topic": "ListBox.textFrames", "file": "community-types/indesign/list-box/text-frames.md", "summary": "Open when looking up ListBox.textFrames in Shared Adobe platform.", "keywords": ["ListBox.textFrames"]},
   {"topic": "ListBox.viewZoomBehaviors", "file": "community-types/indesign/list-box/view-zoom-behaviors.md", "summary": "Open when looking up ListBox.viewZoomBehaviors in Shared Adobe platform.", "keywords": ["ListBox.viewZoomBehaviors"]},
-  {"topic": "ListBox.wmfs", "file": "community-types/indesign/list-box/wmfs.md", "summary": "Open when looking up ListBox.wmfs in Shared Adobe platform.", "keywords": ["ListBox.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ListBox.wmfs", "file": "community-types/indesign/list-box/wmfs.md", "summary": "Open when looking up ListBox.wmfs in Shared Adobe platform.", "keywords": ["ListBox.wmfs"]}
 ]}

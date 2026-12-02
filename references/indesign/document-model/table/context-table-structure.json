@@ -13,6 +13,5 @@
   {"topic": "skipFirstHeader", "file": "document-model/table/skip-first-header.md", "summary": "Open when looking up skipFirstHeader in InDesign.", "keywords": ["skipFirstHeader"]},
   {"topic": "skipLastFooter", "file": "document-model/table/skip-last-footer.md", "summary": "Open when looking up skipLastFooter in InDesign.", "keywords": ["skipLastFooter"]},
   {"topic": "tableDirection", "file": "document-model/table/table-direction.md", "summary": "Open when looking up tableDirection in InDesign.", "keywords": ["tableDirection"]},
-  {"topic": "unmerge", "file": "document-model/table/unmerge.md", "summary": "Open when looking up unmerge in InDesign.", "keywords": ["unmerge"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "unmerge", "file": "document-model/table/unmerge.md", "summary": "Open when looking up unmerge in InDesign.", "keywords": ["unmerge"]}
 ]}

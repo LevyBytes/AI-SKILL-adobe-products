@@ -16,6 +16,5 @@
   {"topic": "spanColumnType", "file": "document-model/change-grep-preference/span-column-type.md", "summary": "Open when looking up spanColumnType in InDesign.", "keywords": ["spanColumnType"]},
   {"topic": "spanSplitColumnCount", "file": "document-model/change-grep-preference/span-split-column-count.md", "summary": "Open when looking up spanSplitColumnCount in InDesign.", "keywords": ["spanSplitColumnCount"]},
   {"topic": "splitColumnInsideGutter", "file": "document-model/change-grep-preference/split-column-inside-gutter.md", "summary": "Open when looking up splitColumnInsideGutter in InDesign.", "keywords": ["splitColumnInsideGutter"]},
-  {"topic": "splitColumnOutsideGutter", "file": "document-model/change-grep-preference/split-column-outside-gutter.md", "summary": "Open when looking up splitColumnOutsideGutter in InDesign.", "keywords": ["splitColumnOutsideGutter"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "splitColumnOutsideGutter", "file": "document-model/change-grep-preference/split-column-outside-gutter.md", "summary": "Open when looking up splitColumnOutsideGutter in InDesign.", "keywords": ["splitColumnOutsideGutter"]}
 ]}

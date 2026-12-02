@@ -13,6 +13,5 @@
   {"topic": "Document.setStrokeColor", "file": "community-types/animate/document/set-stroke-color.md", "summary": "Open when looking up Document.setStrokeColor in Shared Adobe platform.", "keywords": ["Document.setStrokeColor"]},
   {"topic": "Document.setStrokeSize", "file": "community-types/animate/document/set-stroke-size.md", "summary": "Open when looking up Document.setStrokeSize in Shared Adobe platform.", "keywords": ["Document.setStrokeSize"]},
   {"topic": "Document.setStrokeStyle", "file": "community-types/animate/document/set-stroke-style.md", "summary": "Open when looking up Document.setStrokeStyle in Shared Adobe platform.", "keywords": ["Document.setStrokeStyle"]},
-  {"topic": "Document.swapStrokeAndFill", "file": "community-types/animate/document/swap-stroke-and-fill.md", "summary": "Open when looking up Document.swapStrokeAndFill in Shared Adobe platform.", "keywords": ["Document.swapStrokeAndFill"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.swapStrokeAndFill", "file": "community-types/animate/document/swap-stroke-and-fill.md", "summary": "Open when looking up Document.swapStrokeAndFill in Shared Adobe platform.", "keywords": ["Document.swapStrokeAndFill"]}
 ]}

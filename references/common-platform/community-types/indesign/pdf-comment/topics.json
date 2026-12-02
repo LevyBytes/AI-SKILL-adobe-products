@@ -16,6 +16,5 @@
   {"topic": "PDFComment.commentType", "file": "community-types/indesign/pdf-comment/comment-type.md", "summary": "Open when looking up PDFComment.commentType in Shared Adobe platform.", "keywords": ["PDFComment.commentType"]},
   {"topic": "PDFComment.properties", "file": "community-types/indesign/pdf-comment/properties.md", "summary": "Open when looking up PDFComment.properties in Shared Adobe platform.", "keywords": ["PDFComment.properties"]},
   {"topic": "PDFComment.remove", "file": "community-types/indesign/pdf-comment/remove.md", "summary": "Open when looking up PDFComment.remove in Shared Adobe platform.", "keywords": ["PDFComment.remove"]},
-  {"topic": "PDFComment.replies", "file": "community-types/indesign/pdf-comment/replies.md", "summary": "Open when looking up PDFComment.replies in Shared Adobe platform.", "keywords": ["PDFComment.replies"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PDFComment.replies", "file": "community-types/indesign/pdf-comment/replies.md", "summary": "Open when looking up PDFComment.replies in Shared Adobe platform.", "keywords": ["PDFComment.replies"]}
 ]}

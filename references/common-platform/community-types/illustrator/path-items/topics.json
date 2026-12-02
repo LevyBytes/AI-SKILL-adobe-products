@@ -9,6 +9,5 @@
   {"topic": "PathItems.rectangle", "file": "community-types/illustrator/path-items/rectangle.md", "summary": "Open when looking up PathItems.rectangle in Shared Adobe platform.", "keywords": ["PathItems.rectangle"]},
   {"topic": "PathItems.removeAll", "file": "community-types/illustrator/path-items/remove-all.md", "summary": "Open when looking up PathItems.removeAll in Shared Adobe platform.", "keywords": ["PathItems.removeAll"]},
   {"topic": "PathItems.roundedRectangle", "file": "community-types/illustrator/path-items/rounded-rectangle.md", "summary": "Open when looking up PathItems.roundedRectangle in Shared Adobe platform.", "keywords": ["PathItems.roundedRectangle"]},
-  {"topic": "PathItems.star", "file": "community-types/illustrator/path-items/star.md", "summary": "Open when looking up PathItems.star in Shared Adobe platform.", "keywords": ["PathItems.star"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PathItems.star", "file": "community-types/illustrator/path-items/star.md", "summary": "Open when looking up PathItems.star in Shared Adobe platform.", "keywords": ["PathItems.star"]}
 ]}

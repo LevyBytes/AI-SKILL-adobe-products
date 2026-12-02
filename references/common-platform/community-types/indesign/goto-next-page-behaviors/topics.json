@@ -7,6 +7,5 @@
   {"topic": "GotoNextPageBehaviors.IndexSignature", "file": "community-types/indesign/goto-next-page-behaviors/index-signature.md", "summary": "Open when looking up GotoNextPageBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["GotoNextPageBehaviors.IndexSignature"]},
   {"topic": "GotoNextPageBehaviors.itemByRange", "file": "community-types/indesign/goto-next-page-behaviors/item-by-range.md", "summary": "Open when looking up GotoNextPageBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["GotoNextPageBehaviors.itemByRange"]},
   {"topic": "GotoNextPageBehaviors.length", "file": "community-types/indesign/goto-next-page-behaviors/length.md", "summary": "Open when looking up GotoNextPageBehaviors.length in Shared Adobe platform.", "keywords": ["GotoNextPageBehaviors.length"]},
-  {"topic": "GotoNextPageBehaviors.toSource", "file": "community-types/indesign/goto-next-page-behaviors/to-source.md", "summary": "Open when looking up GotoNextPageBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoNextPageBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GotoNextPageBehaviors.toSource", "file": "community-types/indesign/goto-next-page-behaviors/to-source.md", "summary": "Open when looking up GotoNextPageBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoNextPageBehaviors.toSource"]}
 ]}

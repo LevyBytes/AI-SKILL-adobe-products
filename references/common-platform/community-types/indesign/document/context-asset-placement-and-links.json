@@ -6,6 +6,5 @@
   {"topic": "Document.links", "file": "community-types/indesign/document/links.md", "summary": "Open when looking up Document.links in Shared Adobe platform.", "keywords": ["Document.links"]},
   {"topic": "Document.place", "file": "community-types/indesign/document/place.md", "summary": "Open when looking up Document.place in Shared Adobe platform.", "keywords": ["Document.place"]},
   {"topic": "Document.placeAndLink", "file": "community-types/indesign/document/place-and-link.md", "summary": "Open when looking up Document.placeAndLink in Shared Adobe platform.", "keywords": ["Document.placeAndLink"]},
-  {"topic": "Document.placeGuns", "file": "community-types/indesign/document/place-guns.md", "summary": "Open when looking up Document.placeGuns in Shared Adobe platform.", "keywords": ["Document.placeGuns"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.placeGuns", "file": "community-types/indesign/document/place-guns.md", "summary": "Open when looking up Document.placeGuns in Shared Adobe platform.", "keywords": ["Document.placeGuns"]}
 ]}

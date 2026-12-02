@@ -5,6 +5,5 @@
   {"topic": "Spots.length", "file": "scripting/spots/length.md", "summary": "Open when looking up Spots.length in Illustrator.", "keywords": ["Spots.length"]},
   {"topic": "Spots.parent", "file": "scripting/spots/parent.md", "summary": "Open when looking up Spots.parent in Illustrator.", "keywords": ["Spots.parent"]},
   {"topic": "Spots.removeAll()", "file": "scripting/spots/remove-all.md", "summary": "Open when looking up Spots.removeAll() in Illustrator.", "keywords": ["Spots.removeAll()"]},
-  {"topic": "Spots.typename", "file": "scripting/spots/typename.md", "summary": "Open when looking up Spots.typename in Illustrator.", "keywords": ["Spots.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Spots.typename", "file": "scripting/spots/typename.md", "summary": "Open when looking up Spots.typename in Illustrator.", "keywords": ["Spots.typename"]}
 ]}

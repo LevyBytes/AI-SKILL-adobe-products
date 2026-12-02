@@ -16,6 +16,5 @@
   {"topic": "FindTextPreference.kentenTint", "file": "community-types/indesign/find-text-preference/kenten-tint.md", "summary": "Open when looking up FindTextPreference.kentenTint in Shared Adobe platform.", "keywords": ["FindTextPreference.kentenTint"]},
   {"topic": "FindTextPreference.kentenWeight", "file": "community-types/indesign/find-text-preference/kenten-weight.md", "summary": "Open when looking up FindTextPreference.kentenWeight in Shared Adobe platform.", "keywords": ["FindTextPreference.kentenWeight"]},
   {"topic": "FindTextPreference.kentenXScale", "file": "community-types/indesign/find-text-preference/kenten-x-scale.md", "summary": "Open when looking up FindTextPreference.kentenXScale in Shared Adobe platform.", "keywords": ["FindTextPreference.kentenXScale"]},
-  {"topic": "FindTextPreference.kentenYScale", "file": "community-types/indesign/find-text-preference/kenten-y-scale.md", "summary": "Open when looking up FindTextPreference.kentenYScale in Shared Adobe platform.", "keywords": ["FindTextPreference.kentenYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindTextPreference.kentenYScale", "file": "community-types/indesign/find-text-preference/kenten-y-scale.md", "summary": "Open when looking up FindTextPreference.kentenYScale in Shared Adobe platform.", "keywords": ["FindTextPreference.kentenYScale"]}
 ]}

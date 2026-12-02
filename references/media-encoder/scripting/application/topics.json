@@ -4,6 +4,5 @@
   {"topic": "isBlackVideo example", "file": "scripting/application/is-black-video-example.md", "summary": "Open when looking up isBlackVideo example in Media Encoder.", "keywords": ["isBlackVideo example"]},
   {"topic": "isSilentAudio example", "file": "scripting/application/is-silent-audio-example.md", "summary": "Open when looking up isSilentAudio example in Media Encoder.", "keywords": ["isSilentAudio example"]},
   {"topic": "renderFrameSequence example", "file": "scripting/application/render-frame-sequence-example.md", "summary": "Open when looking up renderFrameSequence example in Media Encoder.", "keywords": ["renderFrameSequence example"]},
-  {"topic": "scheduleTask example", "file": "scripting/application/schedule-task-example.md", "summary": "Open when looking up scheduleTask example in Media Encoder.", "keywords": ["scheduleTask example"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "scheduleTask example", "file": "scripting/application/schedule-task-example.md", "summary": "Open when looking up scheduleTask example in Media Encoder.", "keywords": ["scheduleTask example"]}
 ]}

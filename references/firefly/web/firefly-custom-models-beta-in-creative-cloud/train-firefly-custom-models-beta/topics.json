@@ -6,6 +6,5 @@
   {"topic": "Share", "file": "web/firefly-custom-models-beta-in-creative-cloud/train-firefly-custom-models-beta/share.md", "summary": "Open when looking up Share in Firefly.", "keywords": ["Share"]},
   {"topic": "Store in Projects", "file": "web/firefly-custom-models-beta-in-creative-cloud/train-firefly-custom-models-beta/store-in-projects.md", "summary": "Open when looking up Store in Projects in Firefly.", "keywords": ["Store in Projects"]},
   {"topic": "Train", "file": "web/firefly-custom-models-beta-in-creative-cloud/train-firefly-custom-models-beta/train.md", "summary": "Open when looking up Train in Firefly.", "keywords": ["Train"]},
-  {"topic": "Upload images", "file": "web/firefly-custom-models-beta-in-creative-cloud/train-firefly-custom-models-beta/upload-images.md", "summary": "Open when looking up Upload images in Firefly.", "keywords": ["Upload images"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Upload images", "file": "web/firefly-custom-models-beta-in-creative-cloud/train-firefly-custom-models-beta/upload-images.md", "summary": "Open when looking up Upload images in Firefly.", "keywords": ["Upload images"]}
 ]}

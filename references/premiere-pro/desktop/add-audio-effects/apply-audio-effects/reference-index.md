@@ -3,10 +3,10 @@
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Add effects to audio tracks in Premiere Pro. [Add effects to audio tracks](add-effects-to-audio-tracks.md).
 - Open when looking up Adjust audio track effects in the Timeline in Premiere Pro. [Adjust audio track effects in the Timeline](adjust-audio-track-effects-in-the-timeline.md).
-- Open when looking up Audio Effects Library in Premiere Pro. [Audio Effects Library](audio-effects-library.md).
-- Open when looking up Audio Effects Library in Premiere Pro. [Audio Effects Library references](audio-effects-library/reference-index.md).
-- Open when looking up Audio panning and balancing controls in Audio Track Mixer in Premiere Pro. [Audio panning and balancing controls in Audio Track Mixer](audio-panning-and-balancing-controls-in-audio-track-mixer.md).
-- Open when looking up Audio panning and balancing controls in Audio Track Mixer in Premiere Pro. [Audio panning and balancing controls in Audio Track Mixer references](audio-track-pan-and-balance/reference-index.md).
+- Open when looking up Audio Effects Library in Premiere Pro: Improve Adobe Premiere video projects with audio tools for cleaner sound, creative treatment, and professional-grade results. [Audio Effects Library](audio-effects-library.md).
+- Open when choosing among the 52 Audio Effects Library topics in Premiere Pro, such as Amplitude and Compression, Analog Delay and Automatic Click Remover. [Audio Effects Library references](audio-effects-library/reference-index.md).
+- Open when looking up Audio panning and balancing controls in Audio Track Mixer in Premiere Pro: See how pan and balance controls place audio across output channels for spatial mixing in Adobe Premiere. [Audio panning and balancing controls in Audio Track Mixer](audio-panning-and-balancing-controls-in-audio-track-mixer.md).
+- Open when choosing among the 5 Audio panning and balancing controls in Audio Track Mixer topics in Premiere Pro, such as Automation and keyframes and Channel configurations and control availability. [Audio panning and balancing controls in Audio Track Mixer references](audio-track-pan-and-balance/reference-index.md).
 - Open when looking up Audio Track Mixer automation modes in Premiere Pro. [Audio Track Mixer automation modes](audio-track-mixer-automation-modes.md).
 - Open when looking up Channelize effects in Premiere Pro. [Channelize effects](channelize-effects.md).
 - Open when looking up Copy and move effects in Audio Track Mixer in Premiere Pro. [Copy and move effects in Audio Track Mixer](copy-and-move-effects-in-audio-track-mixer.md).
@@ -14,19 +14,19 @@
 - Open when looking up Designate a track effect as pre-fade or post-fade in Premiere Pro. [Designate a track effect as pre-fade or post-fade](designate-a-track-effect-as-pre-fade-or-post-fade.md).
 - Open when looking up Edit Loudness Meter settings in Premiere Pro. [Edit Loudness Meter settings](edit-loudness-meter-settings.md).
 - Open when looking up Loudness Meter overview in Premiere Pro. [Loudness Meter overview](loudness-meter-overview.md).
-- Open when looking up Pan or balance a stereo track in Premiere Pro. [Pan or balance a stereo track](pan-or-balance-a-stereo-track.md).
-- Open when looking up Pan or balance a stereo track in Premiere Pro. [Pan or balance a stereo track references](pan-or-balance-a-stereo-track/reference-index.md).
+- Open when looking up Pan or balance a stereo track in Premiere Pro: Adjust left-right audio distribution in Adobe Premiere with the Audio Track Mixer controls. [Pan or balance a stereo track](pan-or-balance-a-stereo-track.md).
+- Open when choosing among the Pan or balance a stereo track topics in Premiere Pro: Adjust the pan or balance setting. [Pan or balance a stereo track references](pan-or-balance-a-stereo-track/reference-index.md).
 - Open when looking up Pan or balance a track in the timeline in Premiere Pro. [Pan or balance a track in the timeline](pan-or-balance-a-track-in-the-timeline.md).
 - Open when looking up Pan or balance an adaptive track in Premiere Pro. [Pan or balance an adaptive track](pan-or-balance-an-adaptive-track.md).
 - Open when mapping an adaptive audio track to Master-track output channels. [Adaptive track output channel assignments](pan-or-balance-an-adaptive-track/reference-index.md).
 - Open when looking up Record changes to sound tracks in Premiere Pro. [Record changes to sound tracks](record-changes-to-sound-tracks.md).
-- Open when looking up Remix audio in Premiere in Premiere Pro. [Remix audio in Premiere](remix-audio-in-premiere.md).
-- Open when looking up Remix audio in Premiere in Premiere Pro. [Remix audio in Premiere references](remix-audio-in-premiere/reference-index.md).
-- Open when looking up Remix in Premiere in Premiere Pro. [Remix in Premiere](remix-in-premiere.md).
-- Open when looking up Remix in Premiere in Premiere Pro. [Remix in Premiere references](remix-in-premiere/reference-index.md).
-- Open when looking up Remix tool considerations in Premiere in Premiere Pro. [Remix tool considerations in Premiere](remix-tool-considerations-in-premiere.md).
-- Open when looking up Remix tool considerations in Premiere in Premiere Pro. [Remix tool considerations in Premiere references](remix-tool-considerations-in-premiere/reference-index.md).
+- Open when looking up Remix audio in Premiere in Premiere Pro: Use AI-powered analysis in Adobe Premiere to adjust music duration with cut points and seamless transitions. [Remix audio in Premiere](remix-audio-in-premiere.md).
+- Open when choosing among the Remix audio in Premiere topics in Premiere Pro: Apply Remix to adjust music duration, Customize Remix parameters and Work with specific song sections. [Remix audio in Premiere references](remix-audio-in-premiere/reference-index.md).
+- Open when looking up Remix in Premiere in Premiere Pro: See how AI-powered music retiming in Adobe Premiere can automatically adapt audio tracks to the duration of a video. [Remix in Premiere](remix-in-premiere.md).
+- Open when choosing among the 5 Remix in Premiere topics in Premiere Pro, such as Enhance your workflow with Remix, How Remix works and Key parameters and controls. [Remix in Premiere references](remix-in-premiere/reference-index.md).
+- Open when looking up Remix tool considerations in Premiere in Premiere Pro: Music-remix quality and duration accuracy depend on several Adobe Premiere factors. [Remix tool considerations in Premiere](remix-tool-considerations-in-premiere.md).
+- Open when choosing among the 7 Remix tool considerations in Premiere topics in Premiere Pro, such as Music characteristics that affect remixing, Parameter settings and Preserved sections and split-clip technique. [Remix tool considerations in Premiere references](remix-tool-considerations-in-premiere/reference-index.md).
 - Open when looking up Set Automatch Time for Touch mode and Read mode in Premiere Pro. [Set Automatch Time for Touch mode and Read mode](set-automatch-time-for-touch-mode-and-read-mode.md).
-- Open when looking up Set automation modes for Audio Clip Mixer in Premiere Pro. [Set automation modes for Audio Clip Mixer](set-automation-modes-for-audio-clip-mixer.md).
-- Open when looking up Set automation modes for Audio Clip Mixer in Premiere Pro. [Set automation modes for Audio Clip Mixer references](set-automation-modes-for-audio-clip-mixer/reference-index.md).
+- Open when looking up Set automation modes for Audio Clip Mixer in Premiere Pro: Use Touch or Latch modes in Adobe Premiere to define how volume and pan moves become recorded during playback. [Set automation modes for Audio Clip Mixer](set-automation-modes-for-audio-clip-mixer.md).
+- Open when choosing among the Set automation modes for Audio Clip Mixer topics in Premiere Pro: Select an automation mode. [Set automation modes for Audio Clip Mixer references](set-automation-modes-for-audio-clip-mixer/reference-index.md).
 - Open when looking up Specify automated keyframe creation in Premiere Pro. [Specify automated keyframe creation](specify-automated-keyframe-creation.md).

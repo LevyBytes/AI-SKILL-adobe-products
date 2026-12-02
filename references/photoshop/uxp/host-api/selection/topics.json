@@ -19,6 +19,5 @@
   {"topic": "selectRectangle", "file": "uxp/host-api/selection/select-rectangle.md", "summary": "Open when looking up selectRectangle in Photoshop.", "keywords": ["selectRectangle"]},
   {"topic": "selectRow", "file": "uxp/host-api/selection/select-row.md", "summary": "Open when looking up selectRow in Photoshop.", "keywords": ["selectRow"]},
   {"topic": "smooth", "file": "uxp/host-api/selection/smooth.md", "summary": "Open when looking up smooth in Photoshop.", "keywords": ["smooth"]},
-  {"topic": "translateBoundary", "file": "uxp/host-api/selection/translate-boundary.md", "summary": "Open when looking up translateBoundary in Photoshop.", "keywords": ["translateBoundary"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "translateBoundary", "file": "uxp/host-api/selection/translate-boundary.md", "summary": "Open when looking up translateBoundary in Photoshop.", "keywords": ["translateBoundary"]}
 ]}

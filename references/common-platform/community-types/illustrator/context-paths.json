@@ -7,6 +7,5 @@
   {"topic": "PathPoints", "file": "community-types/illustrator/path-points.md", "summary": "Open when looking up PathPoints in Shared Adobe platform.", "keywords": ["PathPoints"]},
   {"topic": "PathPointSelection", "file": "community-types/illustrator/path-point-selection.md", "summary": "Open when looking up PathPointSelection in Shared Adobe platform.", "keywords": ["PathPointSelection"]},
   {"topic": "PointType", "file": "community-types/illustrator/point-type.md", "summary": "Open when looking up PointType in Shared Adobe platform.", "keywords": ["PointType"]},
-  {"topic": "PolarityValues", "file": "community-types/illustrator/polarity-values.md", "summary": "Open when looking up PolarityValues in Shared Adobe platform.", "keywords": ["PolarityValues"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PolarityValues", "file": "community-types/illustrator/polarity-values.md", "summary": "Open when looking up PolarityValues in Shared Adobe platform.", "keywords": ["PolarityValues"]}
 ]}

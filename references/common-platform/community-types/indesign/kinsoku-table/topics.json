@@ -9,6 +9,5 @@
   {"topic": "KinsokuTable.cantEndLineChars", "file": "community-types/indesign/kinsoku-table/cant-end-line-chars.md", "summary": "Open when looking up KinsokuTable.cantEndLineChars in Shared Adobe platform.", "keywords": ["KinsokuTable.cantEndLineChars"]},
   {"topic": "KinsokuTable.hangingPunctuationChars", "file": "community-types/indesign/kinsoku-table/hanging-punctuation-chars.md", "summary": "Open when looking up KinsokuTable.hangingPunctuationChars in Shared Adobe platform.", "keywords": ["KinsokuTable.hangingPunctuationChars"]},
   {"topic": "KinsokuTable.properties", "file": "community-types/indesign/kinsoku-table/properties.md", "summary": "Open when looking up KinsokuTable.properties in Shared Adobe platform.", "keywords": ["KinsokuTable.properties"]},
-  {"topic": "KinsokuTable.remove", "file": "community-types/indesign/kinsoku-table/remove.md", "summary": "Open when looking up KinsokuTable.remove in Shared Adobe platform.", "keywords": ["KinsokuTable.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "KinsokuTable.remove", "file": "community-types/indesign/kinsoku-table/remove.md", "summary": "Open when looking up KinsokuTable.remove in Shared Adobe platform.", "keywords": ["KinsokuTable.remove"]}
 ]}

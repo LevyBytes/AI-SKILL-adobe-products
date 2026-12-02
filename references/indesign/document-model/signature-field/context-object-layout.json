@@ -18,6 +18,5 @@
   {"topic": "transformSequenceAgainIndividually", "file": "document-model/signature-field/transform-sequence-again-individually.md", "summary": "Open when looking up transformSequenceAgainIndividually in InDesign.", "keywords": ["transformSequenceAgainIndividually"]},
   {"topic": "transformValuesOf", "file": "document-model/signature-field/transform-values-of.md", "summary": "Open when looking up transformValuesOf in InDesign.", "keywords": ["transformValuesOf"]},
   {"topic": "verticalLayoutConstraints", "file": "document-model/signature-field/vertical-layout-constraints.md", "summary": "Open when looking up verticalLayoutConstraints in InDesign.", "keywords": ["verticalLayoutConstraints"]},
-  {"topic": "visibleBounds", "file": "document-model/signature-field/visible-bounds.md", "summary": "Open when looking up visibleBounds in InDesign.", "keywords": ["visibleBounds"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "visibleBounds", "file": "document-model/signature-field/visible-bounds.md", "summary": "Open when looking up visibleBounds in InDesign.", "keywords": ["visibleBounds"]}
 ]}

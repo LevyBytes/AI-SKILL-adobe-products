@@ -30,6 +30,5 @@
   {"topic": "title", "file": "document-model/index-options/title.md", "summary": "Open when looking up title in InDesign.", "keywords": ["title"]},
   {"topic": "titleStyle", "file": "document-model/index-options/title-style.md", "summary": "Open when looking up titleStyle in InDesign.", "keywords": ["titleStyle"]},
   {"topic": "toSource", "file": "document-model/index-options/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/index-options/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/index-options/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

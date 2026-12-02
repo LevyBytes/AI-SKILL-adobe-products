@@ -11,6 +11,5 @@
   {"topic": "FrontEnd.dispatchEvent", "file": "community-types/mediaencoder/front-end/dispatch-event.md", "summary": "Open when looking up FrontEnd.dispatchEvent in Shared Adobe platform.", "keywords": ["FrontEnd.dispatchEvent"]},
   {"topic": "FrontEnd.getDLItemsAtRoot", "file": "community-types/mediaencoder/front-end/get-dl-items-at-root.md", "summary": "Open when looking up FrontEnd.getDLItemsAtRoot in Shared Adobe platform.", "keywords": ["FrontEnd.getDLItemsAtRoot"]},
   {"topic": "FrontEnd.stitchFiles", "file": "community-types/mediaencoder/front-end/stitch-files.md", "summary": "Open when looking up FrontEnd.stitchFiles in Shared Adobe platform.", "keywords": ["FrontEnd.stitchFiles"]},
-  {"topic": "FrontEnd.stopBatch", "file": "community-types/mediaencoder/front-end/stop-batch.md", "summary": "Open when looking up FrontEnd.stopBatch in Shared Adobe platform.", "keywords": ["FrontEnd.stopBatch"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FrontEnd.stopBatch", "file": "community-types/mediaencoder/front-end/stop-batch.md", "summary": "Open when looking up FrontEnd.stopBatch in Shared Adobe platform.", "keywords": ["FrontEnd.stopBatch"]}
 ]}

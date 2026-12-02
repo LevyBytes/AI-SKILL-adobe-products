@@ -15,6 +15,5 @@
   {"topic": "ONE_OR_ONE_HALF_EM_INDENT_LINE_END_UKE_NO_FLOAT_ENUM", "file": "document-model/mojikumi-table-defaults/oneoronehalfemindentlineendukenofloatenum.md", "summary": "Open when looking up ONE_OR_ONE_HALF_EM_INDENT_LINE_END_UKE_NO_FLOAT_ENUM in InDesign.", "keywords": ["ONE_OR_ONE_HALF_EM_INDENT_LINE_END_UKE_NO_FLOAT_ENUM"]},
   {"topic": "ONE_OR_ONE_HALF_EM_INDENT_LINE_END_UKE_ONE_HALF_EM_ENUM", "file": "document-model/mojikumi-table-defaults/oneoronehalfemindentlineendukeonehalfemenum.md", "summary": "Open when looking up ONE_OR_ONE_HALF_EM_INDENT_LINE_END_UKE_ONE_HALF_EM_ENUM in InDesign.", "keywords": ["ONE_OR_ONE_HALF_EM_INDENT_LINE_END_UKE_ONE_HALF_EM_ENUM"]},
   {"topic": "SIMP_CHINESE_DEFAULT", "file": "document-model/mojikumi-table-defaults/simpchinesedefault.md", "summary": "Open when looking up SIMP_CHINESE_DEFAULT in InDesign.", "keywords": ["SIMP_CHINESE_DEFAULT"]},
-  {"topic": "TRAD_CHINESE_DEFAULT", "file": "document-model/mojikumi-table-defaults/tradchinesedefault.md", "summary": "Open when looking up TRAD_CHINESE_DEFAULT in InDesign.", "keywords": ["TRAD_CHINESE_DEFAULT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TRAD_CHINESE_DEFAULT", "file": "document-model/mojikumi-table-defaults/tradchinesedefault.md", "summary": "Open when looking up TRAD_CHINESE_DEFAULT in InDesign.", "keywords": ["TRAD_CHINESE_DEFAULT"]}
 ]}

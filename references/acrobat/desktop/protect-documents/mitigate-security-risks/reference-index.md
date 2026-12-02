@@ -1,20 +1,20 @@
 # Acrobat - Mitigate security risks
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Acrobat and PDF content security overview in Acrobat. [Acrobat and PDF content security overview](acrobat-and-pdf-content-security-overview.md).
-- Open when looking up Acrobat and PDF content security overview in Acrobat. [Acrobat and PDF content security overview references](acrobat-and-pdf-content-security-overview/reference-index.md).
-- Open when looking up Allow attachments to start applications in Acrobat. [Allow attachments to start applications](allow-attachments-to-start-applications.md).
-- Open when looking up Allow attachments to start applications in Acrobat. [Allow attachments to start applications references](allow-attachments-to-start-applications/reference-index.md).
-- Open when looking up Allow or block links to other websites in Acrobat. [Allow or block links to other websites](allow-or-block-links-to-other-websites.md).
-- Open when looking up Allow or block links to other websites in Acrobat. [Allow or block links to other websites references](allow-or-block-links-to-other-websites/reference-index.md).
+- Open when looking up Acrobat and PDF content security overview in Acrobat: A rundown of the security feature categories Adobe Acrobat Pro uses to guard PDF content and govern access. [Acrobat and PDF content security overview](acrobat-and-pdf-content-security-overview.md).
+- Open when choosing among the Acrobat and PDF content security overview topics in Acrobat: Application security and Content security. [Acrobat and PDF content security overview references](acrobat-and-pdf-content-security-overview/reference-index.md).
+- Open when looking up Allow attachments to start applications in Acrobat: Decide, inside Adobe Acrobat, whether attachments that aren't PDFs are allowed to launch in the apps they belong to. [Allow attachments to start applications](allow-attachments-to-start-applications.md).
+- Open when choosing among the Allow attachments to start applications topics in Acrobat: macOS and Windows. [Allow attachments to start applications references](allow-attachments-to-start-applications/reference-index.md).
+- Open when looking up Allow or block links to other websites in Acrobat: Tighten security over outbound links by deciding which external sites a PDF is permitted to reach. [Allow or block links to other websites](allow-or-block-links-to-other-websites.md).
+- Open when choosing among the Allow or block links to other websites topics in Acrobat: macOS and Windows. [Allow or block links to other websites references](allow-or-block-links-to-other-websites/reference-index.md).
 - Open when looking up Block or allow file attachments in Acrobat. [Block or allow file attachments](block-or-allow-file-attachments.md).
-- Open when looking up Reset attachment permissions in Acrobat. [Reset attachment permissions](reset-attachment-permissions.md).
-- Open when looking up Reset attachment permissions in Acrobat. [Reset attachment permissions references](reset-attachment-permissions/reference-index.md).
-- Open when looking up Respond to security warnings in Acrobat. [Respond to security warnings](respond-to-security-warnings.md).
-- Open when looking up Respond to security warnings in Acrobat. [Respond to security warnings references](respond-to-security-warnings/reference-index.md).
-- Open when looking up Restrict access to JavaScript APIs in Acrobat. [Restrict access to JavaScript APIs](restrict-access-to-java-script-apis.md).
-- Open when looking up Restrict access to JavaScript APIs in Acrobat. [Restrict access to JavaScript APIs references](restrict-access-to-java-script-apis/reference-index.md).
-- Open when looking up Security warning triggers in Acrobat. [Security warning triggers](security-warning-triggers.md).
-- Open when looking up Security warning triggers in Acrobat. [Security warning triggers references](security-warning-triggers/reference-index.md).
-- Open when looking up Security warnings in PDFs in Acrobat. [Security warnings in PDFs](security-warnings-in-pdfs.md).
-- Open when looking up Security warnings in PDFs in Acrobat. [Security warnings in PDFs references](security-warnings-in-pdfs/reference-index.md).
+- Open when looking up Reset attachment permissions in Acrobat: Bring back the out-of-the-box set of permitted and forbidden attachment types within Adobe Acrobat. [Reset attachment permissions](reset-attachment-permissions.md).
+- Open when choosing among the Reset attachment permissions topics in Acrobat: macOS and Windows. [Reset attachment permissions references](reset-attachment-permissions/reference-index.md).
+- Open when looking up Respond to security warnings in Acrobat: A guide to dealing with security alerts that pop up when you open PDFs in Adobe Acrobat. [Respond to security warnings](respond-to-security-warnings.md).
+- Open when choosing among the Respond to security warnings topics in Acrobat: For trusted sources and For untrusted sources. [Respond to security warnings references](respond-to-security-warnings/reference-index.md).
+- Open when looking up Restrict access to JavaScript APIs in Acrobat: Dial in the JavaScript security options inside Adobe Acrobat so that particular APIs stay off-limits. [Restrict access to JavaScript APIs](restrict-access-to-java-script-apis.md).
+- Open when choosing among the Restrict access to JavaScript APIs topics in Acrobat: macOS and Windows. [Restrict access to JavaScript APIs references](restrict-access-to-java-script-apis/reference-index.md).
+- Open when looking up Security warning triggers in Acrobat: A look at how Adobe Acrobat spots and flags possible security dangers within your PDFs. [Security warning triggers](security-warning-triggers.md).
+- Open when choosing among the Security warning triggers topics in Acrobat: Common types of security warning triggers and Importance of security warning triggers. [Security warning triggers references](security-warning-triggers/reference-index.md).
+- Open when looking up Security warnings in PDFs in Acrobat: A closer look at the ways Adobe Acrobat guards you against possible dangers lurking in PDF documents. [Security warnings in PDFs](security-warnings-in-pdfs.md).
+- Open when choosing among the Security warnings in PDFs topics in Acrobat: Common causes for security warnings and Types of security warnings. [Security warnings in PDFs references](security-warnings-in-pdfs/reference-index.md).

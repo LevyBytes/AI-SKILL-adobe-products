@@ -21,6 +21,5 @@
   {"topic": "TextRange.story", "file": "community-types/illustrator/text-range/story.md", "summary": "Open when looking up TextRange.story in Shared Adobe platform.", "keywords": ["TextRange.story"]},
   {"topic": "TextRange.textRanges", "file": "community-types/illustrator/text-range/text-ranges.md", "summary": "Open when looking up TextRange.textRanges in Shared Adobe platform.", "keywords": ["TextRange.textRanges"]},
   {"topic": "TextRange.textSelection", "file": "community-types/illustrator/text-range/text-selection.md", "summary": "Open when looking up TextRange.textSelection in Shared Adobe platform.", "keywords": ["TextRange.textSelection"]},
-  {"topic": "TextRange.words", "file": "community-types/illustrator/text-range/words.md", "summary": "Open when looking up TextRange.words in Shared Adobe platform.", "keywords": ["TextRange.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextRange.words", "file": "community-types/illustrator/text-range/words.md", "summary": "Open when looking up TextRange.words in Shared Adobe platform.", "keywords": ["TextRange.words"]}
 ]}

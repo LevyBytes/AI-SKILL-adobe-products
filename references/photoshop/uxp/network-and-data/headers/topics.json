@@ -9,6 +9,5 @@
   {"topic": "keys()", "file": "uxp/network-and-data/headers/keys.md", "summary": "Open when looking up keys() in Photoshop.", "keywords": ["keys()"]},
   {"topic": "set(name, value)", "file": "uxp/network-and-data/headers/set.md", "summary": "Open when looking up set(name, value) in Photoshop.", "keywords": ["set(name, value)"]},
   {"topic": "values()", "file": "uxp/network-and-data/headers/values.md", "summary": "Open when looking up values() in Photoshop.", "keywords": ["values()"]},
-  {"topic": "window.Headers", "file": "uxp/network-and-data/headers/overview.md", "summary": "Open when looking up window.Headers in Photoshop.", "keywords": ["window.Headers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Headers", "file": "uxp/network-and-data/headers/overview.md", "summary": "Open when looking up window.Headers in Photoshop.", "keywords": ["window.Headers"]}
 ]}

@@ -30,8 +30,8 @@
   {"topic": "Important Manifest Change for CEP 5.0 Extensions", "file": "cep/cep-11-1/important-manifest-change-for-cep-5-0-extensions.md", "summary": "Open when looking up Important Manifest Change for CEP 5.0 Extensions in Shared Adobe platform.", "keywords": ["Important Manifest Change for CEP 5.0 Extensions"]},
   {"topic": "JS Lib Break due to node symbols (possible for many other libraries)", "file": "cep/cep-11-1/node-symbol-library-conflicts.md", "summary": "Open when looking up JS Lib Break due to node symbols (possible for many other libraries) in Shared Adobe platform.", "keywords": ["JS Lib Break due to node symbols (possible for many other libraries)"]},
   {"topic": "Listen for and Dispatch CSEvent", "file": "cep/cep-11-1/listen-for-and-dispatch-cs-event.md", "summary": "Open when looking up Listen for and Dispatch CSEvent in Shared Adobe platform.", "keywords": ["Listen for and Dispatch CSEvent"]},
-  {"topic": "Migration from CEP 8 to CEP 9", "file": "cep/cep-11-1/migration-from-cep-8-to-cep-9.md", "summary": "Open when looking up Migration from CEP 8 to CEP 9 in Shared Adobe platform.", "keywords": ["Migration from CEP 8 to CEP 9"]},
-  {"topic": "Migration from CEP 9 to CEP 10", "file": "cep/cep-11-1/migration-from-cep-9-to-cep-10.md", "summary": "Open when looking up Migration from CEP 9 to CEP 10 in Shared Adobe platform.", "keywords": ["Migration from CEP 9 to CEP 10"]},
+  {"topic": "Migration from CEP 8 to CEP 9", "file": "cep/cep-11-1/cep-8-to-cep-9-migration.md", "summary": "Open when looking up Migration from CEP 8 to CEP 9 in Shared Adobe platform.", "keywords": ["Migration from CEP 8 to CEP 9"]},
+  {"topic": "Migration from CEP 9 to CEP 10", "file": "cep/cep-11-1/cep-9-to-cep-10-migration.md", "summary": "Open when looking up Migration from CEP 9 to CEP 10 in Shared Adobe platform.", "keywords": ["Migration from CEP 9 to CEP 10"]},
   {"topic": "New Symbols in the global context", "file": "cep/cep-11-1/new-symbols-in-the-global-context.md", "summary": "Open when looking up New Symbols in the global context in Shared Adobe platform.", "keywords": ["New Symbols in the global context"]},
   {"topic": "NodeJS", "file": "cep/cep-11-1/node-js.md", "summary": "Open when looking up NodeJS in Shared Adobe platform.", "keywords": ["NodeJS"]},
   {"topic": "PlugPlug Logs", "file": "cep/cep-11-1/plug-plug-logs.md", "summary": "Open when looking up PlugPlug Logs in Shared Adobe platform.", "keywords": ["PlugPlug Logs"]},
@@ -39,6 +39,5 @@
   {"topic": "Shortcut Keys for HTML Extensions", "file": "cep/cep-11-1/shortcut-keys-for-html-extensions.md", "summary": "Open when looking up Shortcut Keys for HTML Extensions in Shared Adobe platform.", "keywords": ["Shortcut Keys for HTML Extensions"]},
   {"topic": "Signing extensions", "file": "cep/cep-11-1/signing-extensions.md", "summary": "Open when looking up Signing extensions in Shared Adobe platform.", "keywords": ["Signing extensions"]},
   {"topic": "Special notes for macOS 10.9 and higher", "file": "cep/cep-11-1/special-notes-for-mac-os-10-9-and-higher.md", "summary": "Open when looking up Special notes for macOS 10.9 and higher in Shared Adobe platform.", "keywords": ["Special notes for macOS 10.9 and higher"]},
-  {"topic": "VS Code", "file": "cep/cep-11-1/vs-code.md", "summary": "Open when looking up VS Code in Shared Adobe platform.", "keywords": ["VS Code"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VS Code", "file": "cep/cep-11-1/vs-code.md", "summary": "Open when looking up VS Code in Shared Adobe platform.", "keywords": ["VS Code"]}
 ]}

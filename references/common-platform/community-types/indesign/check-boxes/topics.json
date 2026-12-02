@@ -7,6 +7,5 @@
   {"topic": "CheckBoxes.IndexSignature", "file": "community-types/indesign/check-boxes/index-signature.md", "summary": "Open when looking up CheckBoxes.IndexSignature in Shared Adobe platform.", "keywords": ["CheckBoxes.IndexSignature"]},
   {"topic": "CheckBoxes.itemByRange", "file": "community-types/indesign/check-boxes/item-by-range.md", "summary": "Open when looking up CheckBoxes.itemByRange in Shared Adobe platform.", "keywords": ["CheckBoxes.itemByRange"]},
   {"topic": "CheckBoxes.length", "file": "community-types/indesign/check-boxes/length.md", "summary": "Open when looking up CheckBoxes.length in Shared Adobe platform.", "keywords": ["CheckBoxes.length"]},
-  {"topic": "CheckBoxes.toSource", "file": "community-types/indesign/check-boxes/to-source.md", "summary": "Open when looking up CheckBoxes.toSource in Shared Adobe platform.", "keywords": ["CheckBoxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CheckBoxes.toSource", "file": "community-types/indesign/check-boxes/to-source.md", "summary": "Open when looking up CheckBoxes.toSource in Shared Adobe platform.", "keywords": ["CheckBoxes.toSource"]}
 ]}

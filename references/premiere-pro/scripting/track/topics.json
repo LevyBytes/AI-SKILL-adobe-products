@@ -8,6 +8,5 @@
   {"topic": "Track.name", "file": "scripting/track/name.md", "summary": "Open when looking up Track.name in Premiere Pro.", "keywords": ["Track.name"]},
   {"topic": "Track.overwriteClip()", "file": "scripting/track/overwrite-clip.md", "summary": "Open when looking up Track.overwriteClip() in Premiere Pro.", "keywords": ["Track.overwriteClip()"]},
   {"topic": "Track.setMute()", "file": "scripting/track/set-mute.md", "summary": "Open when looking up Track.setMute() in Premiere Pro.", "keywords": ["Track.setMute()"]},
-  {"topic": "Track.transitions", "file": "scripting/track/transitions.md", "summary": "Open when looking up Track.transitions in Premiere Pro.", "keywords": ["Track.transitions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Track.transitions", "file": "scripting/track/transitions.md", "summary": "Open when looking up Track.transitions in Premiere Pro.", "keywords": ["Track.transitions"]}
 ]}

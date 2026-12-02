@@ -14,6 +14,5 @@
   {"topic": "CompositeFontEntry.relativeSize", "file": "community-types/indesign/composite-font-entry/relative-size.md", "summary": "Open when looking up CompositeFontEntry.relativeSize in Shared Adobe platform.", "keywords": ["CompositeFontEntry.relativeSize"]},
   {"topic": "CompositeFontEntry.remove", "file": "community-types/indesign/composite-font-entry/remove.md", "summary": "Open when looking up CompositeFontEntry.remove in Shared Adobe platform.", "keywords": ["CompositeFontEntry.remove"]},
   {"topic": "CompositeFontEntry.scaleOption", "file": "community-types/indesign/composite-font-entry/scale-option.md", "summary": "Open when looking up CompositeFontEntry.scaleOption in Shared Adobe platform.", "keywords": ["CompositeFontEntry.scaleOption"]},
-  {"topic": "CompositeFontEntry.verticalScale", "file": "community-types/indesign/composite-font-entry/vertical-scale.md", "summary": "Open when looking up CompositeFontEntry.verticalScale in Shared Adobe platform.", "keywords": ["CompositeFontEntry.verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CompositeFontEntry.verticalScale", "file": "community-types/indesign/composite-font-entry/vertical-scale.md", "summary": "Open when looking up CompositeFontEntry.verticalScale in Shared Adobe platform.", "keywords": ["CompositeFontEntry.verticalScale"]}
 ]}

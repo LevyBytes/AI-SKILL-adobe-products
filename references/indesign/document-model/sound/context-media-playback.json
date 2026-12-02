@@ -7,6 +7,5 @@
   {"topic": "soundLoop", "file": "document-model/sound/sound-loop.md", "summary": "Open when looking up soundLoop in InDesign.", "keywords": ["soundLoop"]},
   {"topic": "soundPosterType", "file": "document-model/sound/sound-poster-type.md", "summary": "Open when looking up soundPosterType in InDesign.", "keywords": ["soundPosterType"]},
   {"topic": "stopOnPageTurn", "file": "document-model/sound/stop-on-page-turn.md", "summary": "Open when looking up stopOnPageTurn in InDesign.", "keywords": ["stopOnPageTurn"]},
-  {"topic": "timingSettings", "file": "document-model/sound/timing-settings.md", "summary": "Open when looking up timingSettings in InDesign.", "keywords": ["timingSettings"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "timingSettings", "file": "document-model/sound/timing-settings.md", "summary": "Open when looking up timingSettings in InDesign.", "keywords": ["timingSettings"]}
 ]}

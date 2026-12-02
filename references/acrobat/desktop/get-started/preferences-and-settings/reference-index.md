@@ -1,21 +1,21 @@
 # Acrobat - Preferences and settings
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Acrobat notifications in Acrobat. [Acrobat notifications](acrobat-notifications.md).
-- Open when looking up Acrobat notifications in Acrobat. [Acrobat notifications references](acrobat-notifications/reference-index.md).
-- Open when looking up Change Acrobat language in Acrobat. [Change Acrobat language](change-acrobat-language.md).
-- Open when looking up Change Acrobat language in Acrobat. [Change Acrobat language references](change-acrobat-language/reference-index.md).
-- Open when looking up Change display themes in Acrobat. [Change display themes](change-display-themes.md).
-- Open when looking up Change display themes in Acrobat. [Change display themes references](change-display-themes/reference-index.md).
+- Open when looking up Acrobat notifications in Acrobat: What Acrobat notifications usually carry is news that a document you put up for viewing, reviewing, or signing has shifted in status. [Acrobat notifications](acrobat-notifications.md).
+- Open when choosing among the 8 Acrobat notifications topics in Acrobat, such as Fill, sign, and send workflow, Notification bell icon and Notification panel. [Acrobat notifications references](acrobat-notifications/reference-index.md).
+- Open when looking up Change Acrobat language in Acrobat: This guide explains how to set up the language preferences for Acrobat on the desktop. [Change Acrobat language](change-acrobat-language.md).
+- Open when choosing among the Change Acrobat language topics in Acrobat: macOS and Windows. [Change Acrobat language references](change-acrobat-language/reference-index.md).
+- Open when looking up Change display themes in Acrobat: This guide walks through tailoring how Adobe Acrobat looks by switching its display themes. [Change display themes](change-display-themes.md).
+- Open when choosing among the Change display themes topics in Acrobat: macOS and Windows. [Change display themes references](change-display-themes/reference-index.md).
 - Open when looking up Customize Quick action toolbar in Acrobat. [Customize Quick action toolbar](customize-quick-action-toolbar.md).
 - Open when looking up Customize side panels in Acrobat. [Customize side panels](customize-side-panels.md).
-- Open when looking up Keyboard shortcuts in Acrobat. [Keyboard shortcuts](keyboard-shortcuts.md).
-- Open when looking up Keyboard shortcuts in Acrobat. [Keyboard shortcuts references](keyboard-shortcuts/reference-index.md).
-- Open when looking up Set Acrobat as the default PDF program in Acrobat. [Set Acrobat as the default PDF program](set-acrobat-as-the-default-pdf-program.md).
-- Open when looking up Set Acrobat as the default PDF program in Acrobat. [Set Acrobat as the default PDF program references](set-acrobat-as-the-default-pdf-program/reference-index.md).
-- Open when looking up Set Acrobat update preferences in Acrobat. [Set Acrobat update preferences](set-acrobat-update-preferences.md).
-- Open when looking up Set Acrobat update preferences in Acrobat. [Set Acrobat update preferences references](set-acrobat-update-preferences/reference-index.md).
-- Open when looking up Turn the new Acrobat on or off in Acrobat. [Turn the new Acrobat on or off](turn-the-new-acrobat-on-or-off.md).
-- Open when looking up Turn the new Acrobat on or off in Acrobat. [Turn the new Acrobat on or off references](turn-the-new-acrobat-on-or-off/reference-index.md).
-- Open when looking up Viewing Pdfs Viewing Preferences in Acrobat. [Viewing Pdfs Viewing Preferences](viewing-pdfs-viewing-preferences.md).
-- Open when looking up Viewing Pdfs Viewing Preferences in Acrobat. [Viewing Pdfs Viewing Preferences references](viewing-pdfs-viewing-preferences/reference-index.md).
+- Open when looking up Keyboard shortcuts in Acrobat: Here you'll find the key keyboard shortcuts for moving through tools, task panes, documents, forms, comments, and more in Acrobat on the desktop. [Keyboard shortcuts](keyboard-shortcuts.md).
+- Open when choosing among the Keyboard shortcuts topics in Acrobat: Expand a nested list and Keys for working with forms. [Keyboard shortcuts references](keyboard-shortcuts/reference-index.md).
+- Open when looking up Set Acrobat as the default PDF program in Acrobat: This guide shows you how to make Adobe Acrobat or Acrobat Reader the program that opens PDFs by default on Windows and macOS. [Set Acrobat as the default PDF program](set-acrobat-as-the-default-pdf-program.md).
+- Open when choosing among the Set Acrobat as the default PDF program topics in Acrobat: macOS and Windows. [Set Acrobat as the default PDF program references](set-acrobat-as-the-default-pdf-program/reference-index.md).
+- Open when looking up Set Acrobat update preferences in Acrobat: Walk through configuring automatic-update behavior and adding the optional components you want installed. [Set Acrobat update preferences](set-acrobat-update-preferences.md).
+- Open when choosing among the Set Acrobat update preferences topics in Acrobat: macOS and Windows. [Set Acrobat update preferences references](set-acrobat-update-preferences/reference-index.md).
+- Open when looking up Turn the new Acrobat on or off in Acrobat: This guide explains how to switch the new Acrobat experience on or off. [Turn the new Acrobat on or off](turn-the-new-acrobat-on-or-off.md).
+- Open when choosing among the Turn the new Acrobat on or off topics in Acrobat: Revert to the classic Acrobat experience and Switch to new Acrobat experience. [Turn the new Acrobat on or off references](turn-the-new-acrobat-on-or-off/reference-index.md).
+- Open when looking up Viewing Pdfs Viewing Preferences in Acrobat: How a PDF first appears comes down to the document properties its creator configured. [Viewing Pdfs Viewing Preferences](viewing-pdfs-viewing-preferences.md).
+- Open when choosing among the 16 Viewing Pdfs Viewing Preferences topics in Acrobat, such as Change the PDF/A viewing mode and Change Touch Mode preference. [Viewing Pdfs Viewing Preferences references](viewing-pdfs-viewing-preferences/reference-index.md).

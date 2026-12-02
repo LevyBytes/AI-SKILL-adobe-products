@@ -6,6 +6,5 @@
   {"topic": "Swatches.IndexSignature", "file": "community-types/indesign/swatches/index-signature.md", "summary": "Open when looking up Swatches.IndexSignature in Shared Adobe platform.", "keywords": ["Swatches.IndexSignature"]},
   {"topic": "Swatches.itemByRange", "file": "community-types/indesign/swatches/item-by-range.md", "summary": "Open when looking up Swatches.itemByRange in Shared Adobe platform.", "keywords": ["Swatches.itemByRange"]},
   {"topic": "Swatches.length", "file": "community-types/indesign/swatches/length.md", "summary": "Open when looking up Swatches.length in Shared Adobe platform.", "keywords": ["Swatches.length"]},
-  {"topic": "Swatches.toSource", "file": "community-types/indesign/swatches/to-source.md", "summary": "Open when looking up Swatches.toSource in Shared Adobe platform.", "keywords": ["Swatches.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Swatches.toSource", "file": "community-types/indesign/swatches/to-source.md", "summary": "Open when looking up Swatches.toSource in Shared Adobe platform.", "keywords": ["Swatches.toSource"]}
 ]}

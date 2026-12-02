@@ -13,6 +13,5 @@
   {"topic": "SINGLE_LEADING_ZEROS", "file": "document-model/footnote-numbering-style/singleleadingzeros.md", "summary": "Open when looking up SINGLE_LEADING_ZEROS in InDesign.", "keywords": ["SINGLE_LEADING_ZEROS"]},
   {"topic": "SYMBOLS", "file": "document-model/footnote-numbering-style/symbols.md", "summary": "Open when looking up SYMBOLS in InDesign.", "keywords": ["SYMBOLS"]},
   {"topic": "UPPER_LETTERS", "file": "document-model/footnote-numbering-style/upperletters.md", "summary": "Open when looking up UPPER_LETTERS in InDesign.", "keywords": ["UPPER_LETTERS"]},
-  {"topic": "UPPER_ROMAN", "file": "document-model/footnote-numbering-style/upperroman.md", "summary": "Open when looking up UPPER_ROMAN in InDesign.", "keywords": ["UPPER_ROMAN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UPPER_ROMAN", "file": "document-model/footnote-numbering-style/upperroman.md", "summary": "Open when looking up UPPER_ROMAN in InDesign.", "keywords": ["UPPER_ROMAN"]}
 ]}

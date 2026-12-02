@@ -8,6 +8,5 @@
   {"topic": "More Expression resources", "file": "desktop/expressions/understanding-the-expression-language/more-expression-resources.md", "summary": "Open when looking up More Expression resources in After Effects.", "keywords": ["More Expression resources"]},
   {"topic": "Position property arrays", "file": "desktop/expressions/understanding-the-expression-language/position-property-arrays.md", "summary": "Open when looking up Position property arrays in After Effects.", "keywords": ["Position property arrays"]},
   {"topic": "Representation of colors in Arrays", "file": "desktop/expressions/understanding-the-expression-language/representation-of-colors-in-arrays.md", "summary": "Open when looking up Representation of colors in Arrays in After Effects.", "keywords": ["Representation of colors in Arrays"]},
-  {"topic": "Vectors", "file": "desktop/expressions/understanding-the-expression-language/vectors.md", "summary": "Open when looking up Vectors in After Effects.", "keywords": ["Vectors"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Vectors", "file": "desktop/expressions/understanding-the-expression-language/vectors.md", "summary": "Open when looking up Vectors in After Effects.", "keywords": ["Vectors"]}
 ]}

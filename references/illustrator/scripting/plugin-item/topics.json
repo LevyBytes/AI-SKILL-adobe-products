@@ -37,6 +37,5 @@
   {"topic": "PluginItem.wrapOffset", "file": "scripting/plugin-item/wrap-offset.md", "summary": "Open when looking up PluginItem.wrapOffset in Illustrator.", "keywords": ["PluginItem.wrapOffset"]},
   {"topic": "PluginItem.wrapped", "file": "scripting/plugin-item/wrapped.md", "summary": "Open when looking up PluginItem.wrapped in Illustrator.", "keywords": ["PluginItem.wrapped"]},
   {"topic": "PluginItem.zOrder()", "file": "scripting/plugin-item/z-order.md", "summary": "Open when looking up PluginItem.zOrder() in Illustrator.", "keywords": ["PluginItem.zOrder()"]},
-  {"topic": "PluginItem.zOrderPosition", "file": "scripting/plugin-item/z-order-position.md", "summary": "Open when looking up PluginItem.zOrderPosition in Illustrator.", "keywords": ["PluginItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PluginItem.zOrderPosition", "file": "scripting/plugin-item/z-order-position.md", "summary": "Open when looking up PluginItem.zOrderPosition in Illustrator.", "keywords": ["PluginItem.zOrderPosition"]}
 ]}

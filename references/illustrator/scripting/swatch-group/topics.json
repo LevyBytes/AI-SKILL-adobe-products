@@ -6,6 +6,5 @@
   {"topic": "SwatchGroup.parent", "file": "scripting/swatch-group/parent.md", "summary": "Open when looking up SwatchGroup.parent in Illustrator.", "keywords": ["SwatchGroup.parent"]},
   {"topic": "SwatchGroup.remove()", "file": "scripting/swatch-group/remove.md", "summary": "Open when looking up SwatchGroup.remove() in Illustrator.", "keywords": ["SwatchGroup.remove()"]},
   {"topic": "SwatchGroup.removeAll()", "file": "scripting/swatch-group/remove-all.md", "summary": "Open when looking up SwatchGroup.removeAll() in Illustrator.", "keywords": ["SwatchGroup.removeAll()"]},
-  {"topic": "SwatchGroup.typename", "file": "scripting/swatch-group/typename.md", "summary": "Open when looking up SwatchGroup.typename in Illustrator.", "keywords": ["SwatchGroup.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SwatchGroup.typename", "file": "scripting/swatch-group/typename.md", "summary": "Open when looking up SwatchGroup.typename in Illustrator.", "keywords": ["SwatchGroup.typename"]}
 ]}

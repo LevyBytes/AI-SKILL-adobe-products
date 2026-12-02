@@ -6,8 +6,8 @@ Open when selecting an exact reference: [Topic catalog](context-box-size-spacing
 
 - Open when looking up height in Photoshop [height](height.md).
 - Open when looking up margin in Photoshop [margin](margin.md).
-- Open when looking up margin-bottom in Photoshop [margin-bottom](margin-bottom.md).
-- Open when looking up margin-bottom in Photoshop [margin-bottom references](margin-bottom/reference-index.md).
+- Open when looking up margin-bottom in Photoshop: Sets the element's bottom margin [margin-bottom](margin-bottom.md).
+- Open when choosing among the margin-bottom topics in Photoshop: Quirks and Exceptions [margin-bottom references](margin-bottom/reference-index.md).
 - Open when looking up margin-left in Photoshop [margin-left](margin-left.md).
 - Open when looking up margin-right in Photoshop [margin-right](margin-right.md).
 - Open when looking up margin-top in Photoshop [margin-top](margin-top.md).

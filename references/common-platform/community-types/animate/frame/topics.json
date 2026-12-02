@@ -41,6 +41,5 @@
   {"topic": "Frame.tweenInstanceName", "file": "community-types/animate/frame/tween-instance-name.md", "summary": "Open when looking up Frame.tweenInstanceName in Shared Adobe platform.", "keywords": ["Frame.tweenInstanceName"]},
   {"topic": "Frame.tweenObj", "file": "community-types/animate/frame/tween-obj.md", "summary": "Open when looking up Frame.tweenObj in Shared Adobe platform.", "keywords": ["Frame.tweenObj"]},
   {"topic": "Frame.tweenType", "file": "community-types/animate/frame/tween-type.md", "summary": "Open when looking up Frame.tweenType in Shared Adobe platform.", "keywords": ["Frame.tweenType"]},
-  {"topic": "Frame.useSingleEaseCurve", "file": "community-types/animate/frame/use-single-ease-curve.md", "summary": "Open when looking up Frame.useSingleEaseCurve in Shared Adobe platform.", "keywords": ["Frame.useSingleEaseCurve"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Frame.useSingleEaseCurve", "file": "community-types/animate/frame/use-single-ease-curve.md", "summary": "Open when looking up Frame.useSingleEaseCurve in Shared Adobe platform.", "keywords": ["Frame.useSingleEaseCurve"]}
 ]}

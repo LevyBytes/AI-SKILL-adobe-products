@@ -7,6 +7,5 @@
   {"topic": "ObjectStyleGroups.IndexSignature", "file": "community-types/indesign/object-style-groups/index-signature.md", "summary": "Open when looking up ObjectStyleGroups.IndexSignature in Shared Adobe platform.", "keywords": ["ObjectStyleGroups.IndexSignature"]},
   {"topic": "ObjectStyleGroups.itemByRange", "file": "community-types/indesign/object-style-groups/item-by-range.md", "summary": "Open when looking up ObjectStyleGroups.itemByRange in Shared Adobe platform.", "keywords": ["ObjectStyleGroups.itemByRange"]},
   {"topic": "ObjectStyleGroups.length", "file": "community-types/indesign/object-style-groups/length.md", "summary": "Open when looking up ObjectStyleGroups.length in Shared Adobe platform.", "keywords": ["ObjectStyleGroups.length"]},
-  {"topic": "ObjectStyleGroups.toSource", "file": "community-types/indesign/object-style-groups/to-source.md", "summary": "Open when looking up ObjectStyleGroups.toSource in Shared Adobe platform.", "keywords": ["ObjectStyleGroups.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ObjectStyleGroups.toSource", "file": "community-types/indesign/object-style-groups/to-source.md", "summary": "Open when looking up ObjectStyleGroups.toSource in Shared Adobe platform.", "keywords": ["ObjectStyleGroups.toSource"]}
 ]}

@@ -5,6 +5,5 @@
   {"topic": "Gradients.length", "file": "scripting/gradients/length.md", "summary": "Open when looking up Gradients.length in Illustrator.", "keywords": ["Gradients.length"]},
   {"topic": "Gradients.parent", "file": "scripting/gradients/parent.md", "summary": "Open when looking up Gradients.parent in Illustrator.", "keywords": ["Gradients.parent"]},
   {"topic": "Gradients.removeAll()", "file": "scripting/gradients/remove-all.md", "summary": "Open when looking up Gradients.removeAll() in Illustrator.", "keywords": ["Gradients.removeAll()"]},
-  {"topic": "Gradients.typename", "file": "scripting/gradients/typename.md", "summary": "Open when looking up Gradients.typename in Illustrator.", "keywords": ["Gradients.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Gradients.typename", "file": "scripting/gradients/typename.md", "summary": "Open when looking up Gradients.typename in Illustrator.", "keywords": ["Gradients.typename"]}
 ]}

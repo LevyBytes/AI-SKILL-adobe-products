@@ -10,6 +10,5 @@
   {"topic": "Text stories, styles and CJK composition", "file": "scripting/document/context-text-styles.md", "summary": "Open when working with text stories, styles and cjk composition in Illustrator - Document.", "keywords": ["Text stories, styles and CJK composition"]},
   {"topic": "Data sets, variables and metadata", "file": "scripting/document/context-variables-metadata.md", "summary": "Open when working with data sets, variables and metadata in Illustrator - Document.", "keywords": ["Data sets, variables and metadata"]},
   {"topic": "Printing, color space and export", "file": "scripting/document/context-print-export.md", "summary": "Open when working with printing, color space and export in Illustrator - Document.", "keywords": ["Printing, color space and export"]},
-  {"topic": "Object declaration and identity", "file": "scripting/document/context-contract.md", "summary": "Open when working with object declaration and identity in Illustrator - Document.", "keywords": ["Object declaration and identity"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Object declaration and identity", "file": "scripting/document/context-contract.md", "summary": "Open when working with object declaration and identity in Illustrator - Document.", "keywords": ["Object declaration and identity"]}
 ]}

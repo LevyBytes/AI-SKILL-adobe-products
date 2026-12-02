@@ -12,6 +12,5 @@
   {"topic": "Index.properties", "file": "community-types/indesign/index/properties.md", "summary": "Open when looking up Index.properties in Shared Adobe platform.", "keywords": ["Index.properties"]},
   {"topic": "Index.removeUnusedTopics", "file": "community-types/indesign/index/remove-unused-topics.md", "summary": "Open when looking up Index.removeUnusedTopics in Shared Adobe platform.", "keywords": ["Index.removeUnusedTopics"]},
   {"topic": "Index.topics", "file": "community-types/indesign/index/topics.md", "summary": "Open when looking up Index.topics in Shared Adobe platform.", "keywords": ["Index.topics"]},
-  {"topic": "Index.update", "file": "community-types/indesign/index/update.md", "summary": "Open when looking up Index.update in Shared Adobe platform.", "keywords": ["Index.update"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Index.update", "file": "community-types/indesign/index/update.md", "summary": "Open when looking up Index.update in Shared Adobe platform.", "keywords": ["Index.update"]}
 ]}

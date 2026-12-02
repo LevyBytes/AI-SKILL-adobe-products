@@ -10,6 +10,5 @@
   {"topic": "Document.defaultStrokeJoin", "file": "community-types/illustrator/document/default-stroke-join.md", "summary": "Open when looking up Document.defaultStrokeJoin in Shared Adobe platform.", "keywords": ["Document.defaultStrokeJoin"]},
   {"topic": "Document.defaultStrokeMiterLimit", "file": "community-types/illustrator/document/default-stroke-miter-limit.md", "summary": "Open when looking up Document.defaultStrokeMiterLimit in Shared Adobe platform.", "keywords": ["Document.defaultStrokeMiterLimit"]},
   {"topic": "Document.defaultStrokeOverprint", "file": "community-types/illustrator/document/default-stroke-overprint.md", "summary": "Open when looking up Document.defaultStrokeOverprint in Shared Adobe platform.", "keywords": ["Document.defaultStrokeOverprint"]},
-  {"topic": "Document.defaultStrokeWidth", "file": "community-types/illustrator/document/default-stroke-width.md", "summary": "Open when looking up Document.defaultStrokeWidth in Shared Adobe platform.", "keywords": ["Document.defaultStrokeWidth"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.defaultStrokeWidth", "file": "community-types/illustrator/document/default-stroke-width.md", "summary": "Open when looking up Document.defaultStrokeWidth in Shared Adobe platform.", "keywords": ["Document.defaultStrokeWidth"]}
 ]}

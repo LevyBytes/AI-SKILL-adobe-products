@@ -16,4 +16,3 @@
 - Open when distinguishing Python proxy arguments from JSON keys. [Python proxy fields](python-proxy-server-configuration.md).
 - Open when interpreting extraction JSON, table data and image renditions. [PDF Extract output](how-it-works.md).
 - Open when selecting structured metadata for these tasks. [Topic catalog](topics.json).
-- Open when selecting a reference language. [Reference Language Selection](../../languages.md).

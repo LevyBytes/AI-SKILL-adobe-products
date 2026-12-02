@@ -7,6 +7,5 @@
   {"topic": "paragraphDirection", "file": "document-model/change-text-preference/paragraph-direction.md", "summary": "Open when looking up paragraphDirection in InDesign.", "keywords": ["paragraphDirection"]},
   {"topic": "paragraphKashidaWidth", "file": "document-model/change-text-preference/paragraph-kashida-width.md", "summary": "Open when looking up paragraphKashidaWidth in InDesign.", "keywords": ["paragraphKashidaWidth"]},
   {"topic": "xOffsetDiacritic", "file": "document-model/change-text-preference/x-offset-diacritic.md", "summary": "Open when looking up xOffsetDiacritic in InDesign.", "keywords": ["xOffsetDiacritic"]},
-  {"topic": "yOffsetDiacritic", "file": "document-model/change-text-preference/y-offset-diacritic.md", "summary": "Open when looking up yOffsetDiacritic in InDesign.", "keywords": ["yOffsetDiacritic"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "yOffsetDiacritic", "file": "document-model/change-text-preference/y-offset-diacritic.md", "summary": "Open when looking up yOffsetDiacritic in InDesign.", "keywords": ["yOffsetDiacritic"]}
 ]}

@@ -37,6 +37,5 @@
   {"topic": "WINDOWS_EE", "file": "document-model/text-import-character-set/windowsee.md", "summary": "Open when looking up WINDOWS_EE in InDesign.", "keywords": ["WINDOWS_EE"]},
   {"topic": "WINDOWS_GREEK", "file": "document-model/text-import-character-set/windowsgreek.md", "summary": "Open when looking up WINDOWS_GREEK in InDesign.", "keywords": ["WINDOWS_GREEK"]},
   {"topic": "WINDOWS_HEBREW", "file": "document-model/text-import-character-set/windowshebrew.md", "summary": "Open when looking up WINDOWS_HEBREW in InDesign.", "keywords": ["WINDOWS_HEBREW"]},
-  {"topic": "WINDOWS_TURKISH", "file": "document-model/text-import-character-set/windowsturkish.md", "summary": "Open when looking up WINDOWS_TURKISH in InDesign.", "keywords": ["WINDOWS_TURKISH"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WINDOWS_TURKISH", "file": "document-model/text-import-character-set/windowsturkish.md", "summary": "Open when looking up WINDOWS_TURKISH in InDesign.", "keywords": ["WINDOWS_TURKISH"]}
 ]}

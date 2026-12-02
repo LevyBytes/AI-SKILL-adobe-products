@@ -7,6 +7,5 @@
   {"topic": "MeasurementComboboxes.IndexSignature", "file": "community-types/indesign/measurement-comboboxes/index-signature.md", "summary": "Open when looking up MeasurementComboboxes.IndexSignature in Shared Adobe platform.", "keywords": ["MeasurementComboboxes.IndexSignature"]},
   {"topic": "MeasurementComboboxes.itemByRange", "file": "community-types/indesign/measurement-comboboxes/item-by-range.md", "summary": "Open when looking up MeasurementComboboxes.itemByRange in Shared Adobe platform.", "keywords": ["MeasurementComboboxes.itemByRange"]},
   {"topic": "MeasurementComboboxes.length", "file": "community-types/indesign/measurement-comboboxes/length.md", "summary": "Open when looking up MeasurementComboboxes.length in Shared Adobe platform.", "keywords": ["MeasurementComboboxes.length"]},
-  {"topic": "MeasurementComboboxes.toSource", "file": "community-types/indesign/measurement-comboboxes/to-source.md", "summary": "Open when looking up MeasurementComboboxes.toSource in Shared Adobe platform.", "keywords": ["MeasurementComboboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MeasurementComboboxes.toSource", "file": "community-types/indesign/measurement-comboboxes/to-source.md", "summary": "Open when looking up MeasurementComboboxes.toSource in Shared Adobe platform.", "keywords": ["MeasurementComboboxes.toSource"]}
 ]}

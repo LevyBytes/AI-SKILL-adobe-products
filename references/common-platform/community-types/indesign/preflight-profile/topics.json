@@ -11,6 +11,5 @@
   {"topic": "PreflightProfile.properties", "file": "community-types/indesign/preflight-profile/properties.md", "summary": "Open when looking up PreflightProfile.properties in Shared Adobe platform.", "keywords": ["PreflightProfile.properties"]},
   {"topic": "PreflightProfile.save", "file": "community-types/indesign/preflight-profile/save.md", "summary": "Open when looking up PreflightProfile.save in Shared Adobe platform.", "keywords": ["PreflightProfile.save"]},
   {"topic": "PreflightProfile.unembed", "file": "community-types/indesign/preflight-profile/unembed.md", "summary": "Open when looking up PreflightProfile.unembed in Shared Adobe platform.", "keywords": ["PreflightProfile.unembed"]},
-  {"topic": "PreflightProfile.update", "file": "community-types/indesign/preflight-profile/update.md", "summary": "Open when looking up PreflightProfile.update in Shared Adobe platform.", "keywords": ["PreflightProfile.update"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PreflightProfile.update", "file": "community-types/indesign/preflight-profile/update.md", "summary": "Open when looking up PreflightProfile.update in Shared Adobe platform.", "keywords": ["PreflightProfile.update"]}
 ]}

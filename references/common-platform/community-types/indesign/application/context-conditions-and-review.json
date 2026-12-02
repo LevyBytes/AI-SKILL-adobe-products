@@ -4,6 +4,5 @@
   {"topic": "Application.conditionSets", "file": "community-types/indesign/application/condition-sets.md", "summary": "Open when looking up Application.conditionSets in Shared Adobe platform.", "keywords": ["Application.conditionSets"]},
   {"topic": "Application.loadConditions", "file": "community-types/indesign/application/load-conditions.md", "summary": "Open when looking up Application.loadConditions in Shared Adobe platform.", "keywords": ["Application.loadConditions"]},
   {"topic": "Application.notePreferences", "file": "community-types/indesign/application/note-preferences.md", "summary": "Open when looking up Application.notePreferences in Shared Adobe platform.", "keywords": ["Application.notePreferences"]},
-  {"topic": "Application.trackChangesPreferences", "file": "community-types/indesign/application/track-changes-preferences.md", "summary": "Open when looking up Application.trackChangesPreferences in Shared Adobe platform.", "keywords": ["Application.trackChangesPreferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.trackChangesPreferences", "file": "community-types/indesign/application/track-changes-preferences.md", "summary": "Open when looking up Application.trackChangesPreferences in Shared Adobe platform.", "keywords": ["Application.trackChangesPreferences"]}
 ]}

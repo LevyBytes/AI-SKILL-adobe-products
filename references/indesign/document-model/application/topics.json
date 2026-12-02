@@ -38,6 +38,5 @@
   {"topic": "Footnotes and endnotes", "file": "document-model/application/context-notes-and-endnotes.md", "summary": "Open when checking footnotes and endnotes in InDesign - Application.", "keywords": ["Footnotes and endnotes"]},
   {"topic": "Image conversion and web export", "file": "document-model/application/context-image-web-export.md", "summary": "Open when checking image conversion and web export in InDesign - Application.", "keywords": ["Image conversion and web export"]},
   {"topic": "Print job, printer and page selection", "file": "document-model/application/context-print-job.md", "summary": "Open when checking print job, printer and page selection in InDesign - Application.", "keywords": ["Print job, printer and page selection"]},
-  {"topic": "Events and listeners", "file": "document-model/application/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Application.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/application/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Application.", "keywords": ["Events and listeners"]}
 ]}

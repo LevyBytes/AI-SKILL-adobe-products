@@ -34,6 +34,5 @@
   {"topic": "Paths and shape operations", "file": "document-model/xml-story/context-paths-and-shapes.md", "summary": "Open when checking paths and shape operations in InDesign - XmlStory.", "keywords": ["Paths and shape operations"]},
   {"topic": "Baseline grids and layout guides", "file": "document-model/xml-story/context-grids-and-guides.md", "summary": "Open when checking baseline grids and layout guides in InDesign - XmlStory.", "keywords": ["Baseline grids and layout guides"]},
   {"topic": "Accessibility, tagging and XML", "file": "document-model/xml-story/context-accessibility-and-markup.md", "summary": "Open when checking accessibility, tagging and xml in InDesign - XmlStory.", "keywords": ["Accessibility, tagging and XML"]},
-  {"topic": "Events and listeners", "file": "document-model/xml-story/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - XmlStory.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/xml-story/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - XmlStory.", "keywords": ["Events and listeners"]}
 ]}

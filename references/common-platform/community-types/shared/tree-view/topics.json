@@ -18,6 +18,5 @@
   {"topic": "TreeView.remove", "file": "community-types/shared/tree-view/remove.md", "summary": "Open when looking up TreeView.remove in Shared Adobe platform.", "keywords": ["TreeView.remove"]},
   {"topic": "TreeView.removeAll", "file": "community-types/shared/tree-view/remove-all.md", "summary": "Open when looking up TreeView.removeAll in Shared Adobe platform.", "keywords": ["TreeView.removeAll"]},
   {"topic": "TreeView.selection", "file": "community-types/shared/tree-view/selection.md", "summary": "Open when looking up TreeView.selection in Shared Adobe platform.", "keywords": ["TreeView.selection"]},
-  {"topic": "TreeView.shortcutKey", "file": "community-types/shared/tree-view/shortcut-key.md", "summary": "Open when looking up TreeView.shortcutKey in Shared Adobe platform.", "keywords": ["TreeView.shortcutKey"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TreeView.shortcutKey", "file": "community-types/shared/tree-view/shortcut-key.md", "summary": "Open when looking up TreeView.shortcutKey in Shared Adobe platform.", "keywords": ["TreeView.shortcutKey"]}
 ]}

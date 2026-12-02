@@ -17,6 +17,5 @@
   {"topic": "PrinterInfo.paperSizes", "file": "scripting/printer-info/paper-sizes.md", "summary": "Open when looking up PrinterInfo.paperSizes in Illustrator.", "keywords": ["PrinterInfo.paperSizes"]},
   {"topic": "PrinterInfo.postScriptLevel", "file": "scripting/printer-info/post-script-level.md", "summary": "Open when looking up PrinterInfo.postScriptLevel in Illustrator.", "keywords": ["PrinterInfo.postScriptLevel"]},
   {"topic": "PrinterInfo.printerType", "file": "scripting/printer-info/printer-type.md", "summary": "Open when looking up PrinterInfo.printerType in Illustrator.", "keywords": ["PrinterInfo.printerType"]},
-  {"topic": "PrinterInfo.typename", "file": "scripting/printer-info/typename.md", "summary": "Open when looking up PrinterInfo.typename in Illustrator.", "keywords": ["PrinterInfo.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrinterInfo.typename", "file": "scripting/printer-info/typename.md", "summary": "Open when looking up PrinterInfo.typename in Illustrator.", "keywords": ["PrinterInfo.typename"]}
 ]}

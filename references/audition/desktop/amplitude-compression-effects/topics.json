@@ -16,6 +16,5 @@
   {"topic": "Normalize effect (Waveform Editor only)", "file": "desktop/amplitude-compression-effects/normalize-effect-waveform-editor-only.md", "summary": "Open when looking up Normalize effect (Waveform Editor only) in Audition.", "keywords": ["Normalize effect (Waveform Editor only)"]},
   {"topic": "Single-band Compressor effect", "file": "desktop/amplitude-compression-effects/single-band-compressor-effect.md", "summary": "Open when looking up Single-band Compressor effect in Audition.", "keywords": ["Single-band Compressor effect"]},
   {"topic": "Speech Volume Leveler effect", "file": "desktop/amplitude-compression-effects/speech-volume-leveler-effect.md", "summary": "Open when looking up Speech Volume Leveler effect in Audition.", "keywords": ["Speech Volume Leveler effect"]},
-  {"topic": "Tube-modeled Compressor effect", "file": "desktop/amplitude-compression-effects/tube-modeled-compressor-effect.md", "summary": "Open when looking up Tube-modeled Compressor effect in Audition.", "keywords": ["Tube-modeled Compressor effect"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tube-modeled Compressor effect", "file": "desktop/amplitude-compression-effects/tube-modeled-compressor-effect.md", "summary": "Open when looking up Tube-modeled Compressor effect in Audition.", "keywords": ["Tube-modeled Compressor effect"]}
 ]}

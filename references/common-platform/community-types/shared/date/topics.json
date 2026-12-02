@@ -44,6 +44,5 @@
   {"topic": "Date.toString", "file": "community-types/shared/date/to-string.md", "summary": "Open when looking up Date.toString in Shared Adobe platform.", "keywords": ["Date.toString"]},
   {"topic": "Date.toTimeString", "file": "community-types/shared/date/to-time-string.md", "summary": "Open when looking up Date.toTimeString in Shared Adobe platform.", "keywords": ["Date.toTimeString"]},
   {"topic": "Date.toUTCString", "file": "community-types/shared/date/to-utc-string.md", "summary": "Open when looking up Date.toUTCString in Shared Adobe platform.", "keywords": ["Date.toUTCString"]},
-  {"topic": "Date.valueOf", "file": "community-types/shared/date/value-of.md", "summary": "Open when looking up Date.valueOf in Shared Adobe platform.", "keywords": ["Date.valueOf"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Date.valueOf", "file": "community-types/shared/date/value-of.md", "summary": "Open when looking up Date.valueOf in Shared Adobe platform.", "keywords": ["Date.valueOf"]}
 ]}

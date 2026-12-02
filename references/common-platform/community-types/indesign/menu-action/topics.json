@@ -11,6 +11,5 @@
   {"topic": "MenuAction.enabled", "file": "community-types/indesign/menu-action/enabled.md", "summary": "Open when looking up MenuAction.enabled in Shared Adobe platform.", "keywords": ["MenuAction.enabled"]},
   {"topic": "MenuAction.invoke", "file": "community-types/indesign/menu-action/invoke.md", "summary": "Open when looking up MenuAction.invoke in Shared Adobe platform.", "keywords": ["MenuAction.invoke"]},
   {"topic": "MenuAction.properties", "file": "community-types/indesign/menu-action/properties.md", "summary": "Open when looking up MenuAction.properties in Shared Adobe platform.", "keywords": ["MenuAction.properties"]},
-  {"topic": "MenuAction.title", "file": "community-types/indesign/menu-action/title.md", "summary": "Open when looking up MenuAction.title in Shared Adobe platform.", "keywords": ["MenuAction.title"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MenuAction.title", "file": "community-types/indesign/menu-action/title.md", "summary": "Open when looking up MenuAction.title in Shared Adobe platform.", "keywords": ["MenuAction.title"]}
 ]}

@@ -10,6 +10,5 @@
   {"topic": "Extension Folders", "file": "cep/cep-9-0/extension-folders.md", "summary": "Open when looking up Extension Folders in Shared Adobe platform.", "keywords": ["Extension Folders"]},
   {"topic": "Extension Types", "file": "cep/cep-9-0/extension-types.md", "summary": "Open when looking up Extension Types in Shared Adobe platform.", "keywords": ["Extension Types"]},
   {"topic": "HTML Extension Builder", "file": "cep/cep-9-0/html-extension-builder.md", "summary": "Open when looking up HTML Extension Builder in Shared Adobe platform.", "keywords": ["HTML Extension Builder"]},
-  {"topic": "Multi-process Architecture", "file": "cep/cep-9-0/multi-process-architecture.md", "summary": "Open when looking up Multi-process Architecture in Shared Adobe platform.", "keywords": ["Multi-process Architecture"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Multi-process Architecture", "file": "cep/cep-9-0/multi-process-architecture.md", "summary": "Open when looking up Multi-process Architecture in Shared Adobe platform.", "keywords": ["Multi-process Architecture"]}
 ]}

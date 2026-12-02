@@ -7,6 +7,5 @@
   {"topic": "rootBounds : DOMRectReadOnly", "file": "uxp/dom/intersection-observer-entry/root-bounds-dom-rect-read-only.md", "summary": "Open when looking up rootBounds : DOMRectReadOnly in Premiere Pro.", "keywords": ["rootBounds : DOMRectReadOnly"]},
   {"topic": "target : Element", "file": "uxp/dom/intersection-observer-entry/target-element.md", "summary": "Open when looking up target : Element in Premiere Pro.", "keywords": ["target : Element"]},
   {"topic": "time : number", "file": "uxp/dom/intersection-observer-entry/time-number.md", "summary": "Open when looking up time : number in Premiere Pro.", "keywords": ["time : number"]},
-  {"topic": "window.IntersectionObserverEntry", "file": "uxp/dom/intersection-observer-entry/overview.md", "summary": "Open when looking up window.IntersectionObserverEntry in Premiere Pro.", "keywords": ["window.IntersectionObserverEntry"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.IntersectionObserverEntry", "file": "uxp/dom/intersection-observer-entry/overview.md", "summary": "Open when looking up window.IntersectionObserverEntry in Premiere Pro.", "keywords": ["window.IntersectionObserverEntry"]}
 ]}

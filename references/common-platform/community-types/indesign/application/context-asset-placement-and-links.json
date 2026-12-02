@@ -9,6 +9,5 @@
   {"topic": "Application.pdfPlacePreferences", "file": "community-types/indesign/application/pdf-place-preferences.md", "summary": "Open when looking up Application.pdfPlacePreferences in Shared Adobe platform.", "keywords": ["Application.pdfPlacePreferences"]},
   {"topic": "Application.place", "file": "community-types/indesign/application/place.md", "summary": "Open when looking up Application.place in Shared Adobe platform.", "keywords": ["Application.place"]},
   {"topic": "Application.placeableFileExtensions", "file": "community-types/indesign/application/placeable-file-extensions.md", "summary": "Open when looking up Application.placeableFileExtensions in Shared Adobe platform.", "keywords": ["Application.placeableFileExtensions"]},
-  {"topic": "Application.placeableFileTypes", "file": "community-types/indesign/application/placeable-file-types.md", "summary": "Open when looking up Application.placeableFileTypes in Shared Adobe platform.", "keywords": ["Application.placeableFileTypes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.placeableFileTypes", "file": "community-types/indesign/application/placeable-file-types.md", "summary": "Open when looking up Application.placeableFileTypes in Shared Adobe platform.", "keywords": ["Application.placeableFileTypes"]}
 ]}

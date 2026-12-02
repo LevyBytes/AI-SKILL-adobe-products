@@ -8,6 +8,5 @@
   {"topic": "Document.marginPreferences", "file": "community-types/indesign/document/margin-preferences.md", "summary": "Open when looking up Document.marginPreferences in Shared Adobe platform.", "keywords": ["Document.marginPreferences"]},
   {"topic": "Document.namedGrids", "file": "community-types/indesign/document/named-grids.md", "summary": "Open when looking up Document.namedGrids in Shared Adobe platform.", "keywords": ["Document.namedGrids"]},
   {"topic": "Document.pasteboardPreferences", "file": "community-types/indesign/document/pasteboard-preferences.md", "summary": "Open when looking up Document.pasteboardPreferences in Shared Adobe platform.", "keywords": ["Document.pasteboardPreferences"]},
-  {"topic": "Document.storyGridData", "file": "community-types/indesign/document/story-grid-data.md", "summary": "Open when looking up Document.storyGridData in Shared Adobe platform.", "keywords": ["Document.storyGridData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.storyGridData", "file": "community-types/indesign/document/story-grid-data.md", "summary": "Open when looking up Document.storyGridData in Shared Adobe platform.", "keywords": ["Document.storyGridData"]}
 ]}

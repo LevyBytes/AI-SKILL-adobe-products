@@ -7,6 +7,5 @@
   {"topic": "Tints.IndexSignature", "file": "community-types/indesign/tints/index-signature.md", "summary": "Open when looking up Tints.IndexSignature in Shared Adobe platform.", "keywords": ["Tints.IndexSignature"]},
   {"topic": "Tints.itemByRange", "file": "community-types/indesign/tints/item-by-range.md", "summary": "Open when looking up Tints.itemByRange in Shared Adobe platform.", "keywords": ["Tints.itemByRange"]},
   {"topic": "Tints.length", "file": "community-types/indesign/tints/length.md", "summary": "Open when looking up Tints.length in Shared Adobe platform.", "keywords": ["Tints.length"]},
-  {"topic": "Tints.toSource", "file": "community-types/indesign/tints/to-source.md", "summary": "Open when looking up Tints.toSource in Shared Adobe platform.", "keywords": ["Tints.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tints.toSource", "file": "community-types/indesign/tints/to-source.md", "summary": "Open when looking up Tints.toSource in Shared Adobe platform.", "keywords": ["Tints.toSource"]}
 ]}

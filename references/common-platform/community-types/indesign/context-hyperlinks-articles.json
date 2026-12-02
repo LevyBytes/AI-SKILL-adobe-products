@@ -26,6 +26,5 @@
   {"topic": "HyperlinkURLDestination references", "file": "community-types/indesign/hyperlink-url-destination/reference-index.md", "summary": "Open when looking up HyperlinkURLDestination in Shared Adobe platform.", "keywords": ["HyperlinkURLDestination references"]},
   {"topic": "HyperlinkURLDestinations references", "file": "community-types/indesign/hyperlink-url-destinations/reference-index.md", "summary": "Open when looking up HyperlinkURLDestinations in Shared Adobe platform.", "keywords": ["HyperlinkURLDestinations references"]},
   {"topic": "ParagraphDestination", "file": "community-types/indesign/paragraph-destination.md", "summary": "Open when looking up ParagraphDestination in Shared Adobe platform.", "keywords": ["ParagraphDestination"]},
-  {"topic": "ParagraphDestinations references", "file": "community-types/indesign/paragraph-destinations/reference-index.md", "summary": "Open when looking up ParagraphDestinations in Shared Adobe platform.", "keywords": ["ParagraphDestinations references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphDestinations references", "file": "community-types/indesign/paragraph-destinations/reference-index.md", "summary": "Open when looking up ParagraphDestinations in Shared Adobe platform.", "keywords": ["ParagraphDestinations references"]}
 ]}

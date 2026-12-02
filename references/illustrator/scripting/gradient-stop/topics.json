@@ -5,6 +5,5 @@
   {"topic": "GradientStop.parent", "file": "scripting/gradient-stop/parent.md", "summary": "Open when looking up GradientStop.parent in Illustrator.", "keywords": ["GradientStop.parent"]},
   {"topic": "GradientStop.rampPoint", "file": "scripting/gradient-stop/ramp-point.md", "summary": "Open when looking up GradientStop.rampPoint in Illustrator.", "keywords": ["GradientStop.rampPoint"]},
   {"topic": "GradientStop.remove()", "file": "scripting/gradient-stop/remove.md", "summary": "Open when looking up GradientStop.remove() in Illustrator.", "keywords": ["GradientStop.remove()"]},
-  {"topic": "GradientStop.typename", "file": "scripting/gradient-stop/typename.md", "summary": "Open when looking up GradientStop.typename in Illustrator.", "keywords": ["GradientStop.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GradientStop.typename", "file": "scripting/gradient-stop/typename.md", "summary": "Open when looking up GradientStop.typename in Illustrator.", "keywords": ["GradientStop.typename"]}
 ]}

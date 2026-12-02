@@ -18,6 +18,5 @@
   {"topic": "Document.setRectangleObjectProperty", "file": "community-types/animate/document/set-rectangle-object-property.md", "summary": "Open when looking up Document.setRectangleObjectProperty in Shared Adobe platform.", "keywords": ["Document.setRectangleObjectProperty"]},
   {"topic": "Document.smoothSelection", "file": "community-types/animate/document/smooth-selection.md", "summary": "Open when looking up Document.smoothSelection in Shared Adobe platform.", "keywords": ["Document.smoothSelection"]},
   {"topic": "Document.straightenSelection", "file": "community-types/animate/document/straighten-selection.md", "summary": "Open when looking up Document.straightenSelection in Shared Adobe platform.", "keywords": ["Document.straightenSelection"]},
-  {"topic": "Document.union", "file": "community-types/animate/document/union.md", "summary": "Open when looking up Document.union in Shared Adobe platform.", "keywords": ["Document.union"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.union", "file": "community-types/animate/document/union.md", "summary": "Open when looking up Document.union in Shared Adobe platform.", "keywords": ["Document.union"]}
 ]}

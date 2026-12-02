@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Alpha channels and masks", "file": "desktop/compositing/alpha-and-mask-workflows/alpha-channels-and-masks.md", "summary": "Open when looking up Alpha channels and masks in After Effects.", "keywords": ["Alpha channels and masks"]},
-  {"topic": "Alpha channels and masks references", "file": "desktop/compositing/alpha-and-mask-workflows/alpha-channels-and-masks/reference-index.md", "summary": "Open when looking up Alpha channels and masks in After Effects.", "keywords": ["Alpha channels and masks references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Alpha channels and masks", "file": "desktop/compositing/alpha-and-mask-workflows/alpha-channels-and-masks.md", "summary": "Open when looking up Alpha channels and masks in After Effects: After Effects holds color data across three channels: red (R), green (G), and blue (B).", "keywords": ["Alpha channels and masks"]},
+  {"topic": "Alpha channels and masks references", "file": "desktop/compositing/alpha-and-mask-workflows/alpha-channels-and-masks/reference-index.md", "summary": "Open when choosing among the 24 Alpha channels and masks topics in After Effects, such as About masks and Adjust the tension (smoothness or curvature) of a feather boundary through a feather point.", "keywords": ["Alpha channels and masks references"]}
 ]}

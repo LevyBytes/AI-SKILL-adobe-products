@@ -28,6 +28,5 @@
   {"topic": "Swatches", "file": "community-types/illustrator/swatches.md", "summary": "Open when looking up Swatches in Shared Adobe platform.", "keywords": ["Swatches"]},
   {"topic": "SwatchGroup", "file": "community-types/illustrator/swatch-group.md", "summary": "Open when looking up SwatchGroup in Shared Adobe platform.", "keywords": ["SwatchGroup"]},
   {"topic": "SwatchGroups", "file": "community-types/illustrator/swatch-groups.md", "summary": "Open when looking up SwatchGroups in Shared Adobe platform.", "keywords": ["SwatchGroups"]},
-  {"topic": "LibraryType", "file": "community-types/illustrator/library-type.md", "summary": "Open when looking up LibraryType in Shared Adobe platform.", "keywords": ["LibraryType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "LibraryType", "file": "community-types/illustrator/library-type.md", "summary": "Open when looking up LibraryType in Shared Adobe platform.", "keywords": ["LibraryType"]}
 ]}

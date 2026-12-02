@@ -13,6 +13,5 @@
   {"topic": "Running UXP Scripts", "file": "cloud-services/uxp-scripts/running-uxp-scripts.md", "summary": "Open when looking up Running UXP Scripts in Photoshop.", "keywords": ["Running UXP Scripts"]},
   {"topic": "Using the File Menu", "file": "cloud-services/uxp-scripts/using-the-file-menu.md", "summary": "Open when looking up Using the File Menu in Photoshop.", "keywords": ["Using the File Menu"]},
   {"topic": "UXP Script Structure", "file": "cloud-services/uxp-scripts/uxp-script-structure.md", "summary": "Open when looking up UXP Script Structure in Photoshop.", "keywords": ["UXP Script Structure"]},
-  {"topic": "What are UXP Scripts?", "file": "cloud-services/uxp-scripts/what-are-uxp-scripts.md", "summary": "Open when looking up What are UXP Scripts? in Photoshop.", "keywords": ["What are UXP Scripts?"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What are UXP Scripts?", "file": "cloud-services/uxp-scripts/what-are-uxp-scripts.md", "summary": "Open when looking up What are UXP Scripts? in Photoshop.", "keywords": ["What are UXP Scripts?"]}
 ]}

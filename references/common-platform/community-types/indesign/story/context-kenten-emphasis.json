@@ -16,6 +16,5 @@
   {"topic": "Story.kentenTint", "file": "community-types/indesign/story/kenten-tint.md", "summary": "Open when looking up Story.kentenTint in Shared Adobe platform.", "keywords": ["Story.kentenTint"]},
   {"topic": "Story.kentenWeight", "file": "community-types/indesign/story/kenten-weight.md", "summary": "Open when looking up Story.kentenWeight in Shared Adobe platform.", "keywords": ["Story.kentenWeight"]},
   {"topic": "Story.kentenXScale", "file": "community-types/indesign/story/kenten-x-scale.md", "summary": "Open when looking up Story.kentenXScale in Shared Adobe platform.", "keywords": ["Story.kentenXScale"]},
-  {"topic": "Story.kentenYScale", "file": "community-types/indesign/story/kenten-y-scale.md", "summary": "Open when looking up Story.kentenYScale in Shared Adobe platform.", "keywords": ["Story.kentenYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.kentenYScale", "file": "community-types/indesign/story/kenten-y-scale.md", "summary": "Open when looking up Story.kentenYScale in Shared Adobe platform.", "keywords": ["Story.kentenYScale"]}
 ]}

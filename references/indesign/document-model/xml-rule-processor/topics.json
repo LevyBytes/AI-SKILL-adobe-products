@@ -23,6 +23,5 @@
   {"topic": "startProcessingRuleSet", "file": "document-model/xml-rule-processor/start-processing-rule-set.md", "summary": "Open when looking up startProcessingRuleSet in InDesign.", "keywords": ["startProcessingRuleSet"]},
   {"topic": "startProcessingSubtree", "file": "document-model/xml-rule-processor/start-processing-subtree.md", "summary": "Open when looking up startProcessingSubtree in InDesign.", "keywords": ["startProcessingSubtree"]},
   {"topic": "toSource", "file": "document-model/xml-rule-processor/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/xml-rule-processor/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/xml-rule-processor/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

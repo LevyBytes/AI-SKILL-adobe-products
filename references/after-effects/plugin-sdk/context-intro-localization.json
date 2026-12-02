@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Localization", "file": "plugin-sdk/localization.md", "summary": "Open when looking up Localization in After Effects.", "keywords": ["Localization"]},
-  {"topic": "Localization references", "file": "plugin-sdk/localization/reference-index.md", "summary": "Open when looking up Localization in After Effects.", "keywords": ["Localization references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Localization", "file": "plugin-sdk/localization.md", "summary": "Open when looking up Localization in After Effects: From CC onward, the PF App Suite (Useful Utility Functions) gained PF_AppGetLanguage(), letting a plug-in look up the active language and supply the matching language.", "keywords": ["Localization"]},
+  {"topic": "Localization references", "file": "plugin-sdk/localization/reference-index.md", "summary": "Open when choosing among the Localization members in After Effects: MacOS and Windows.", "keywords": ["Localization references"]}
 ]}

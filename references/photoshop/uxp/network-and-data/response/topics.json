@@ -15,6 +15,5 @@
   {"topic": "statusText : string", "file": "uxp/network-and-data/response/status-text-string.md", "summary": "Open when looking up statusText : string in Photoshop.", "keywords": ["statusText : string"]},
   {"topic": "text()", "file": "uxp/network-and-data/response/text.md", "summary": "Open when looking up text() in Photoshop.", "keywords": ["text()"]},
   {"topic": "url : string", "file": "uxp/network-and-data/response/url-string.md", "summary": "Open when looking up url : string in Photoshop.", "keywords": ["url : string"]},
-  {"topic": "window.Response", "file": "uxp/network-and-data/response/overview.md", "summary": "Open when looking up window.Response in Photoshop.", "keywords": ["window.Response"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Response", "file": "uxp/network-and-data/response/overview.md", "summary": "Open when looking up window.Response in Photoshop.", "keywords": ["window.Response"]}
 ]}

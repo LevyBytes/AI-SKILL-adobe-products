@@ -4,6 +4,5 @@
   {"topic": "For Adobe Acrobat", "file": "desktop/troubleshoot/performance-issues/acro-cef-and-rdr-cef-process-error/for-adobe-acrobat.md", "summary": "Open when looking up For Adobe Acrobat in Acrobat.", "keywords": ["For Adobe Acrobat"]},
   {"topic": "Insufficient folder permissions", "file": "desktop/troubleshoot/performance-issues/acro-cef-and-rdr-cef-process-error/insufficient-folder-permissions.md", "summary": "Open when looking up Insufficient folder permissions in Acrobat.", "keywords": ["Insufficient folder permissions"]},
   {"topic": "macOS", "file": "desktop/troubleshoot/performance-issues/acro-cef-and-rdr-cef-process-error/mac-os.md", "summary": "Open when looking up macOS in Acrobat.", "keywords": ["macOS"]},
-  {"topic": "Windows", "file": "desktop/troubleshoot/performance-issues/acro-cef-and-rdr-cef-process-error/windows.md", "summary": "Open when looking up Windows in Acrobat.", "keywords": ["Windows"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Windows", "file": "desktop/troubleshoot/performance-issues/acro-cef-and-rdr-cef-process-error/windows.md", "summary": "Open when looking up Windows in Acrobat.", "keywords": ["Windows"]}
 ]}

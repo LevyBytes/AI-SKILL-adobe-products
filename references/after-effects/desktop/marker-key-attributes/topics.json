@@ -5,6 +5,5 @@
   {"topic": "duration", "file": "desktop/marker-key-attributes/duration.md", "summary": "Open when looking up duration in After Effects.", "keywords": ["duration"]},
   {"topic": "eventCuePoint", "file": "desktop/marker-key-attributes/event-cue-point.md", "summary": "Open when looking up eventCuePoint in After Effects.", "keywords": ["eventCuePoint"]},
   {"topic": "frameTarget", "file": "desktop/marker-key-attributes/frame-target.md", "summary": "Open when looking up frameTarget in After Effects.", "keywords": ["frameTarget"]},
-  {"topic": "url", "file": "desktop/marker-key-attributes/url.md", "summary": "Open when looking up url in After Effects.", "keywords": ["url"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "url", "file": "desktop/marker-key-attributes/url.md", "summary": "Open when looking up url in After Effects.", "keywords": ["url"]}
 ]}

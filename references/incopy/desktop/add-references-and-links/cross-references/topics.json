@@ -11,6 +11,5 @@
   {"topic": "Manage cross-references", "file": "desktop/add-references-and-links/cross-references/manage-cross-references.md", "summary": "Open when looking up Manage cross-references in InCopy.", "keywords": ["Manage cross-references"]},
   {"topic": "Relink cross-references", "file": "desktop/add-references-and-links/cross-references/relink-cross-references.md", "summary": "Open when looking up Relink cross-references in InCopy.", "keywords": ["Relink cross-references"]},
   {"topic": "Update cross-references", "file": "desktop/add-references-and-links/cross-references/update-cross-references.md", "summary": "Open when looking up Update cross-references in InCopy.", "keywords": ["Update cross-references"]},
-  {"topic": "Using cross-reference formats", "file": "desktop/add-references-and-links/cross-references/using-cross-reference-formats.md", "summary": "Open when looking up Using cross-reference formats in InCopy.", "keywords": ["Using cross-reference formats"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Using cross-reference formats", "file": "desktop/add-references-and-links/cross-references/using-cross-reference-formats.md", "summary": "Open when looking up Using cross-reference formats in InCopy.", "keywords": ["Using cross-reference formats"]}
 ]}

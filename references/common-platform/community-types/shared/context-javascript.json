@@ -46,6 +46,5 @@
   {"topic": "String references", "file": "community-types/shared/string/reference-index.md", "summary": "Open when looking up String in Shared Adobe platform.", "keywords": ["String references"]},
   {"topic": "StringConstructor", "file": "community-types/shared/string-constructor.md", "summary": "Open when looking up StringConstructor in Shared Adobe platform.", "keywords": ["StringConstructor"]},
   {"topic": "unescape", "file": "community-types/shared/unescape.md", "summary": "Open when looking up unescape in Shared Adobe platform.", "keywords": ["unescape"]},
-  {"topic": "uneval", "file": "community-types/shared/uneval.md", "summary": "Open when looking up uneval in Shared Adobe platform.", "keywords": ["uneval"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "uneval", "file": "community-types/shared/uneval.md", "summary": "Open when looking up uneval in Shared Adobe platform.", "keywords": ["uneval"]}
 ]}

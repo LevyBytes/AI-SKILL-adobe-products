@@ -18,6 +18,5 @@
   {"topic": "PlayerInfo", "file": "scripting/release-history/introduced-in-acrobat-6-0-2/player-info.md", "summary": "Open when looking up PlayerInfo in Acrobat.", "keywords": ["PlayerInfo"]},
   {"topic": "PlayerInfoList", "file": "scripting/release-history/introduced-in-acrobat-6-0-2/player-info-list.md", "summary": "Open when looking up PlayerInfoList in Acrobat.", "keywords": ["PlayerInfoList"]},
   {"topic": "Rendition", "file": "scripting/release-history/introduced-in-acrobat-6-0-2/rendition.md", "summary": "Open when looking up Rendition in Acrobat.", "keywords": ["Rendition"]},
-  {"topic": "ScreenAnnot", "file": "scripting/release-history/introduced-in-acrobat-6-0-2/screen-annot.md", "summary": "Open when looking up ScreenAnnot in Acrobat.", "keywords": ["ScreenAnnot"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ScreenAnnot", "file": "scripting/release-history/introduced-in-acrobat-6-0-2/screen-annot.md", "summary": "Open when looking up ScreenAnnot in Acrobat.", "keywords": ["ScreenAnnot"]}
 ]}

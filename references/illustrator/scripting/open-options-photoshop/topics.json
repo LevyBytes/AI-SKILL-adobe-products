@@ -4,6 +4,5 @@
   {"topic": "OpenOptionsPhotoshop.preserveImageMaps", "file": "scripting/open-options-photoshop/preserve-image-maps.md", "summary": "Open when looking up OpenOptionsPhotoshop.preserveImageMaps in Illustrator.", "keywords": ["OpenOptionsPhotoshop.preserveImageMaps"]},
   {"topic": "OpenOptionsPhotoshop.preserveLayers", "file": "scripting/open-options-photoshop/preserve-layers.md", "summary": "Open when looking up OpenOptionsPhotoshop.preserveLayers in Illustrator.", "keywords": ["OpenOptionsPhotoshop.preserveLayers"]},
   {"topic": "OpenOptionsPhotoshop.preserveSlices", "file": "scripting/open-options-photoshop/preserve-slices.md", "summary": "Open when looking up OpenOptionsPhotoshop.preserveSlices in Illustrator.", "keywords": ["OpenOptionsPhotoshop.preserveSlices"]},
-  {"topic": "OpenOptionsPhotoshop.typename", "file": "scripting/open-options-photoshop/typename.md", "summary": "Open when looking up OpenOptionsPhotoshop.typename in Illustrator.", "keywords": ["OpenOptionsPhotoshop.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "OpenOptionsPhotoshop.typename", "file": "scripting/open-options-photoshop/typename.md", "summary": "Open when looking up OpenOptionsPhotoshop.typename in Illustrator.", "keywords": ["OpenOptionsPhotoshop.typename"]}
 ]}

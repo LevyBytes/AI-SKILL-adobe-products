@@ -10,6 +10,5 @@
   {"topic": "ChannelType", "file": "uxp/enumerations/channel-type.md", "summary": "Open when looking up ChannelType in Photoshop.", "keywords": ["ChannelType"]},
   {"topic": "ElementPlacement", "file": "uxp/enumerations/element-placement.md", "summary": "Open when looking up ElementPlacement in Photoshop.", "keywords": ["ElementPlacement"]},
   {"topic": "LayerKind", "file": "uxp/enumerations/layer-kind.md", "summary": "Open when looking up LayerKind in Photoshop.", "keywords": ["LayerKind"]},
-  {"topic": "RasterizeType", "file": "uxp/enumerations/rasterize-type.md", "summary": "Open when looking up RasterizeType in Photoshop.", "keywords": ["RasterizeType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RasterizeType", "file": "uxp/enumerations/rasterize-type.md", "summary": "Open when looking up RasterizeType in Photoshop.", "keywords": ["RasterizeType"]}
 ]}

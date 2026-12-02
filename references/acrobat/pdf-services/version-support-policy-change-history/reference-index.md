@@ -28,7 +28,7 @@
 - Open when looking up May 15, 2024; .NET SDK 3.5.0 minor release in Acrobat. [May 15, 2024; .NET SDK 3.5.0 minor release](may-15-2024-net-sdk-3-5-0-minor-release.md).
 - Open when looking up May 22, 2024; Python SDK 4.0.0 major release in Acrobat. [May 22, 2024; Python SDK 4.0.0 major release](may-22-2024-python-sdk-4-0-0-major-release.md).
 - Open when looking up May 22, 2025; .NET SDK 4.3.0 Release in Acrobat. [May 22, 2025; .NET SDK 4.3.0 Release](may-22-2025-net-sdk-4-3-0-release.md).
-- Open when looking up November 06, 2024; Java SDK 4.2.0 and NodeJS, .NET, Python SDK 4.1.0 minor release in Acrobat. [November 06, 2024; Java SDK 4.2.0 and NodeJS, .NET, Python SDK 4.1.0 minor release](java-4-2-and-sdk-4-1-release-2024-11-06.md).
+- Open when looking up November 06, 2024; Java SDK 4.2.0 and NodeJS, .NET, Python SDK 4.1.0 minor release in Acrobat. [November 06, 2024; Java SDK 4.2.0 and NodeJS, .NET, Python SDK 4.1.0 minor release](java-4-2-and-sdk-4-1-2024-november-sixth.md).
 - Open when looking up October 1, 2024; Java SDK 4.1.1 patch release in Acrobat. [October 1, 2024; Java SDK 4.1.1 patch release](october-1-2024-java-sdk-4-1-1-patch-release.md).
 - Open when looking up October, 2023: Java SDK 3.5.0 minor release in Acrobat. [October, 2023: Java SDK 3.5.0 minor release](october-2023-java-sdk-3-5-0-minor-release.md).
 - Open when looking up September 29, 2025; .NET SDK 4.3.1 patch release in Acrobat. [September 29, 2025; .NET SDK 4.3.1 patch release](september-29-2025-net-sdk-4-3-1-patch-release.md).

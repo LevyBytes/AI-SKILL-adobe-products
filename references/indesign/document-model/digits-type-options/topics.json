@@ -18,6 +18,5 @@
   {"topic": "TAMIL_DIGITS", "file": "document-model/digits-type-options/tamildigits.md", "summary": "Open when looking up TAMIL_DIGITS in InDesign.", "keywords": ["TAMIL_DIGITS"]},
   {"topic": "TELUGU_DIGITS", "file": "document-model/digits-type-options/telugudigits.md", "summary": "Open when looking up TELUGU_DIGITS in InDesign.", "keywords": ["TELUGU_DIGITS"]},
   {"topic": "THAI_DIGITS", "file": "document-model/digits-type-options/thaidigits.md", "summary": "Open when looking up THAI_DIGITS in InDesign.", "keywords": ["THAI_DIGITS"]},
-  {"topic": "TIBETAN_DIGITS", "file": "document-model/digits-type-options/tibetandigits.md", "summary": "Open when looking up TIBETAN_DIGITS in InDesign.", "keywords": ["TIBETAN_DIGITS"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TIBETAN_DIGITS", "file": "document-model/digits-type-options/tibetandigits.md", "summary": "Open when looking up TIBETAN_DIGITS in InDesign.", "keywords": ["TIBETAN_DIGITS"]}
 ]}

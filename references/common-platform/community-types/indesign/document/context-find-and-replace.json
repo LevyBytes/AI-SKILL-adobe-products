@@ -11,6 +11,5 @@
   {"topic": "Document.findGrep", "file": "community-types/indesign/document/find-grep.md", "summary": "Open when looking up Document.findGrep in Shared Adobe platform.", "keywords": ["Document.findGrep"]},
   {"topic": "Document.findObject", "file": "community-types/indesign/document/find-object.md", "summary": "Open when looking up Document.findObject in Shared Adobe platform.", "keywords": ["Document.findObject"]},
   {"topic": "Document.findText", "file": "community-types/indesign/document/find-text.md", "summary": "Open when looking up Document.findText in Shared Adobe platform.", "keywords": ["Document.findText"]},
-  {"topic": "Document.findTransliterate", "file": "community-types/indesign/document/find-transliterate.md", "summary": "Open when looking up Document.findTransliterate in Shared Adobe platform.", "keywords": ["Document.findTransliterate"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.findTransliterate", "file": "community-types/indesign/document/find-transliterate.md", "summary": "Open when looking up Document.findTransliterate in Shared Adobe platform.", "keywords": ["Document.findTransliterate"]}
 ]}

@@ -21,6 +21,5 @@
   {"topic": "AEGP_SetRenderQuality", "file": "plugin-sdk/aegp-render-options-suite4/aegp-set-render-quality.md", "summary": "Open when looking up AEGP_SetRenderQuality in After Effects.", "keywords": ["AEGP_SetRenderQuality"]},
   {"topic": "AEGP_SetTime", "file": "plugin-sdk/aegp-render-options-suite4/aegp-set-time.md", "summary": "Open when looking up AEGP_SetTime in After Effects.", "keywords": ["AEGP_SetTime"]},
   {"topic": "AEGP_SetTimeStep", "file": "plugin-sdk/aegp-render-options-suite4/aegp-set-time-step.md", "summary": "Open when looking up AEGP_SetTimeStep in After Effects.", "keywords": ["AEGP_SetTimeStep"]},
-  {"topic": "AEGP_SetWorldType", "file": "plugin-sdk/aegp-render-options-suite4/aegp-set-world-type.md", "summary": "Open when looking up AEGP_SetWorldType in After Effects.", "keywords": ["AEGP_SetWorldType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_SetWorldType", "file": "plugin-sdk/aegp-render-options-suite4/aegp-set-world-type.md", "summary": "Open when looking up AEGP_SetWorldType in After Effects.", "keywords": ["AEGP_SetWorldType"]}
 ]}

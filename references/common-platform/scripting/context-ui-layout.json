@@ -16,6 +16,5 @@
   {"topic": "Title alignment and orientation references", "file": "scripting/title-alignment-and-orientation/reference-index.md", "summary": "Open when looking up Title alignment and orientation in Shared Adobe platform.", "keywords": ["Title alignment and orientation references"]},
   {"topic": "Title character width and justification references", "file": "scripting/title-character-width-and-justification/reference-index.md", "summary": "Open when looking up Title character width and justification in Shared Adobe platform.", "keywords": ["Title character width and justification references"]},
   {"topic": "Title truncation references", "file": "scripting/title-truncation/reference-index.md", "summary": "Open when looking up Title truncation in Shared Adobe platform.", "keywords": ["Title truncation references"]},
-  {"topic": "Window layout references", "file": "scripting/window-layout/reference-index.md", "summary": "Open when looking up Window layout in Shared Adobe platform.", "keywords": ["Window layout references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Window layout references", "file": "scripting/window-layout/reference-index.md", "summary": "Open when looking up Window layout in Shared Adobe platform.", "keywords": ["Window layout references"]}
 ]}

@@ -22,6 +22,5 @@
   {"topic": "Folder.resolve", "file": "community-types/shared/folder/resolve.md", "summary": "Open when looking up Folder.resolve in Shared Adobe platform.", "keywords": ["Folder.resolve"]},
   {"topic": "Folder.selectDlg", "file": "community-types/shared/folder/select-dlg.md", "summary": "Open when looking up Folder.selectDlg in Shared Adobe platform.", "keywords": ["Folder.selectDlg"]},
   {"topic": "Folder.toSource", "file": "community-types/shared/folder/to-source.md", "summary": "Open when looking up Folder.toSource in Shared Adobe platform.", "keywords": ["Folder.toSource"]},
-  {"topic": "Folder.toString", "file": "community-types/shared/folder/to-string.md", "summary": "Open when looking up Folder.toString in Shared Adobe platform.", "keywords": ["Folder.toString"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Folder.toString", "file": "community-types/shared/folder/to-string.md", "summary": "Open when looking up Folder.toString in Shared Adobe platform.", "keywords": ["Folder.toString"]}
 ]}

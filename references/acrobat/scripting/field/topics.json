@@ -78,6 +78,5 @@
   {"topic": "textFont", "file": "scripting/field/text-font.md", "summary": "Open when looking up textFont in Acrobat.", "keywords": ["textFont"]},
   {"topic": "textSize", "file": "scripting/field/text-size.md", "summary": "Open when looking up textSize in Acrobat.", "keywords": ["textSize"]},
   {"topic": "userName", "file": "scripting/field/user-name.md", "summary": "Open when looking up userName in Acrobat.", "keywords": ["userName"]},
-  {"topic": "valueAsString", "file": "scripting/field/value-as-string.md", "summary": "Open when looking up valueAsString in Acrobat.", "keywords": ["valueAsString"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "valueAsString", "file": "scripting/field/value-as-string.md", "summary": "Open when looking up valueAsString in Acrobat.", "keywords": ["valueAsString"]}
 ]}

@@ -14,6 +14,5 @@
   {"topic": "TextDefault.strokeAlignment", "file": "community-types/indesign/text-default/stroke-alignment.md", "summary": "Open when looking up TextDefault.strokeAlignment in Shared Adobe platform.", "keywords": ["TextDefault.strokeAlignment"]},
   {"topic": "TextDefault.strokeColor", "file": "community-types/indesign/text-default/stroke-color.md", "summary": "Open when looking up TextDefault.strokeColor in Shared Adobe platform.", "keywords": ["TextDefault.strokeColor"]},
   {"topic": "TextDefault.strokeTint", "file": "community-types/indesign/text-default/stroke-tint.md", "summary": "Open when looking up TextDefault.strokeTint in Shared Adobe platform.", "keywords": ["TextDefault.strokeTint"]},
-  {"topic": "TextDefault.strokeWeight", "file": "community-types/indesign/text-default/stroke-weight.md", "summary": "Open when looking up TextDefault.strokeWeight in Shared Adobe platform.", "keywords": ["TextDefault.strokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.strokeWeight", "file": "community-types/indesign/text-default/stroke-weight.md", "summary": "Open when looking up TextDefault.strokeWeight in Shared Adobe platform.", "keywords": ["TextDefault.strokeWeight"]}
 ]}

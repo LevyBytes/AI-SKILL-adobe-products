@@ -1,17 +1,17 @@
 # InDesign - Format tables
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adjust rows, columns, and cells in tables in InDesign. [Adjust rows, columns, and cells in tables](adjust-rows-columns-and-cells-in-tables.md).
-- Open when looking up Adjust rows, columns, and cells in tables in InDesign. [Adjust rows, columns, and cells in tables references](adjust-rows-columns-and-cells-in-tables/reference-index.md).
+- Open when looking up Adjust rows, columns, and cells in tables in InDesign: Learn how Adobe InDesign lets you change table size, set spacing, and merge or split cells through panels, dialog boxes, and direct edits. [Adjust rows, columns, and cells in tables](adjust-rows-columns-and-cells-in-tables.md).
+- Open when choosing among the 7 Adjust rows, columns, and cells in tables topics in InDesign, such as Change spacing before or after a table, Distribute rows and columns evenly and Merge and unmerge cells. [Adjust rows, columns, and cells in tables references](adjust-rows-columns-and-cells-in-tables/reference-index.md).
 - Open when looking up Break tables across frames in InDesign. [Break tables across frames](break-tables-across-frames.md).
 - Open when looking up Change the alignment of a table within a frame in InDesign. [Change the alignment of a table within a frame](change-the-alignment-of-a-table-within-a-frame.md).
 - Open when looking up Combine tables in InDesign. [Combine tables](combine-tables.md).
 - Open when looking up Convert tables to text in InDesign. [Convert tables to text](convert-tables-to-text.md).
-- Open when looking up Cut, copy, and paste table contents in InDesign. [Cut, copy, and paste table contents](cut-copy-and-paste-table-contents.md).
-- Open when looking up Cut, copy, and paste table contents in InDesign. [Cut, copy, and paste table contents references](cut-copy-and-paste-table-contents/reference-index.md).
-- Open when looking up Format text in tables in InDesign. [Format text in tables](format-text-in-tables.md).
-- Open when looking up Format text in tables in InDesign. [Format text in tables references](format-text-in-tables/reference-index.md).
-- Open when looking up Move, copy, and duplicate tables, rows, and columns in InDesign. [Move, copy, and duplicate tables, rows, and columns](move-copy-and-duplicate-tables-rows-and-columns.md).
-- Open when looking up Move, copy, and duplicate tables, rows, and columns in InDesign. [Move, copy, and duplicate tables, rows, and columns references](move-copy-and-duplicate-tables-rows-and-columns/reference-index.md).
-- Open when looking up Select tables, rows, and columns in InDesign. [Select tables, rows, and columns](select-tables-rows-and-columns.md).
-- Open when looking up Select tables, rows, and columns in InDesign. [Select tables, rows, and columns references](select-tables-rows-and-columns/reference-index.md).
+- Open when looking up Cut, copy, and paste table contents in InDesign: Use standard editing commands in Adobe InDesign to relocate or duplicate cells, rows, and complete tables within a document. [Cut, copy, and paste table contents](cut-copy-and-paste-table-contents.md).
+- Open when choosing among the Cut, copy, and paste table contents topics in InDesign: Cut or copy table cells, Cut or copy text within table cells and Move or copy an entire table. [Cut, copy, and paste table contents references](cut-copy-and-paste-table-contents/reference-index.md).
+- Open when looking up Format text in tables in InDesign: Adobe InDesign table cell text can use formatting, alignment, rotation, and spacing controls to improve readability. [Format text in tables](format-text-in-tables.md).
+- Open when choosing among the 5 Format text in tables topics in InDesign, such as Change cell inset spacing for graphic cells and Change cell inset spacing for text cells. [Format text in tables references](format-text-in-tables/reference-index.md).
+- Open when looking up Move, copy, and duplicate tables, rows, and columns in InDesign: Adobe InDesign lets you move, copy, and duplicate table rows and columns so table content can be reorganized or reused quickly. [Move, copy, and duplicate tables, rows, and columns](move-copy-and-duplicate-tables-rows-and-columns.md).
+- Open when choosing among the 4 Move, copy, and duplicate tables, rows, and columns topics in InDesign, such as Copy rows or columns and paste before or after and Drag and drop or duplicate rows and columns. [Move, copy, and duplicate tables, rows, and columns references](move-copy-and-duplicate-tables-rows-and-columns/reference-index.md).
+- Open when looking up Select tables, rows, and columns in InDesign: Learn how table element selection in Adobe InDesign works with the Type tool and pointer methods for editing and formatting. [Select tables, rows, and columns](select-tables-rows-and-columns.md).
+- Open when choosing among the 8 Select tables, rows, and columns topics in InDesign, such as Select a column or row using the menu, Select a single cell and Select header, body, or footer rows. [Select tables, rows, and columns references](select-tables-rows-and-columns/reference-index.md).

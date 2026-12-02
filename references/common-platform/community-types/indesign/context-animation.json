@@ -12,6 +12,5 @@
   {"topic": "TimingLists", "file": "community-types/indesign/timing-lists.md", "summary": "Open when looking up TimingLists in Shared Adobe platform.", "keywords": ["TimingLists"]},
   {"topic": "TimingSetting", "file": "community-types/indesign/timing-setting.md", "summary": "Open when looking up TimingSetting in Shared Adobe platform.", "keywords": ["TimingSetting"]},
   {"topic": "TimingTarget references", "file": "community-types/indesign/timing-target/reference-index.md", "summary": "Open when looking up TimingTarget in Shared Adobe platform.", "keywords": ["TimingTarget references"]},
-  {"topic": "TimingTargets", "file": "community-types/indesign/timing-targets.md", "summary": "Open when looking up TimingTargets in Shared Adobe platform.", "keywords": ["TimingTargets"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TimingTargets", "file": "community-types/indesign/timing-targets.md", "summary": "Open when looking up TimingTargets in Shared Adobe platform.", "keywords": ["TimingTargets"]}
 ]}

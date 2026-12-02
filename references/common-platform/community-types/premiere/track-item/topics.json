@@ -24,6 +24,5 @@
   {"topic": "TrackItem.setTimeout", "file": "community-types/premiere/track-item/set-timeout.md", "summary": "Open when looking up TrackItem.setTimeout in Shared Adobe platform.", "keywords": ["TrackItem.setTimeout"]},
   {"topic": "TrackItem.start", "file": "community-types/premiere/track-item/start.md", "summary": "Open when looking up TrackItem.start in Shared Adobe platform.", "keywords": ["TrackItem.start"]},
   {"topic": "TrackItem.type", "file": "community-types/premiere/track-item/type.md", "summary": "Open when looking up TrackItem.type in Shared Adobe platform.", "keywords": ["TrackItem.type"]},
-  {"topic": "TrackItem.unbind", "file": "community-types/premiere/track-item/unbind.md", "summary": "Open when looking up TrackItem.unbind in Shared Adobe platform.", "keywords": ["TrackItem.unbind"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TrackItem.unbind", "file": "community-types/premiere/track-item/unbind.md", "summary": "Open when looking up TrackItem.unbind in Shared Adobe platform.", "keywords": ["TrackItem.unbind"]}
 ]}

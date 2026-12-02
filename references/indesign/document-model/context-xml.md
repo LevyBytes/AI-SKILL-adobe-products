@@ -4,80 +4,80 @@ Open when working with xml structure, rules and validation in InDesign - InDesig
 
 Open when selecting an exact reference: [Topic catalog](context-xml.json).
 
-- Open when looking up DTD in InDesign [DTD](dtd.md).
-- Open when looking up DTD in InDesign [DTD references](dtd/reference-index.md).
-- Open when looking up DTDs in InDesign [DTDs](dtds.md).
-- Open when looking up DTDs in InDesign [DTDs references](dtds/reference-index.md).
-- Open when looking up RuleDataObject in InDesign [RuleDataObject](rule-data-object.md).
-- Open when looking up RuleDataObject in InDesign [RuleDataObject references](rule-data-object/reference-index.md).
-- Open when looking up RuleDataObjects in InDesign [RuleDataObjects](rule-data-objects.md).
-- Open when looking up RuleDataObjects in InDesign [RuleDataObjects references](rule-data-objects/reference-index.md).
-- Open when looking up RuleDataType in InDesign [RuleDataType](rule-data-type.md).
-- Open when looking up RuleDataType in InDesign [RuleDataType references](rule-data-type/reference-index.md).
-- Open when looking up ValidationError in InDesign [ValidationError](validation-error.md).
-- Open when looking up ValidationError in InDesign [ValidationError references](validation-error/reference-index.md).
-- Open when looking up ValidationErrors in InDesign [ValidationErrors](validation-errors.md).
-- Open when looking up ValidationErrors in InDesign [ValidationErrors references](validation-errors/reference-index.md).
+- Open when looking up DTD in InDesign: Document DTD [DTD](dtd.md).
+- Open when choosing among the 18 DTD members in InDesign, such as contents, publicId and rootTag [DTD references](dtd/reference-index.md).
+- Open when looking up DTDs in InDesign: DTDs collection [DTDs](dtds.md).
+- Open when choosing among the 13 DTDs members in InDesign, such as anyItem, count and everyItem [DTDs references](dtds/reference-index.md).
+- Open when looking up RuleDataObject in InDesign: A data object for a preflight rule [RuleDataObject](rule-data-object.md).
+- Open when choosing among the 16 RuleDataObject members in InDesign, such as dataType and dataValue [RuleDataObject references](rule-data-object/reference-index.md).
+- Open when looking up RuleDataObjects in InDesign: A collection containing prefight rule data objects [RuleDataObjects](rule-data-objects.md).
+- Open when choosing among the 15 RuleDataObjects members in InDesign, such as add, anyItem and count [RuleDataObjects references](rule-data-objects/reference-index.md).
+- Open when looking up RuleDataType in InDesign: Identifies which data category this data object uses [RuleDataType](rule-data-type.md).
+- Open when choosing among the 7 RuleDataType members in InDesign, such as BOOLEAN_DATA_TYPE, INTEGER_DATA_TYPE and LIST_DATA_TYPE [RuleDataType references](rule-data-type/reference-index.md).
+- Open when looking up ValidationError in InDesign: XML validation error record [ValidationError](validation-error.md).
+- Open when choosing among the 14 ValidationError members in InDesign, such as attributeName, element and errorMessage [ValidationError references](validation-error/reference-index.md).
+- Open when looking up ValidationErrors in InDesign: Collection containing XML validation errors [ValidationErrors](validation-errors.md).
+- Open when choosing among the 12 ValidationErrors members in InDesign, such as anyItem, count and everyItem [ValidationErrors references](validation-errors/reference-index.md).
 - Open when looking up Xml preference in InDesign [Xml preference references](xml-preference/reference-index.md).
-- Open when looking up XMLAttribute in InDesign [XMLAttribute](xml-attribute.md).
-- Open when looking up XMLAttribute in InDesign [XMLAttribute references](xml-attribute/reference-index.md).
-- Open when looking up XMLAttributes in InDesign [XMLAttributes](xml-attributes.md).
-- Open when looking up XMLAttributes in InDesign [XMLAttributes references](xml-attributes/reference-index.md).
-- Open when looking up XMLComment in InDesign [XMLComment](xml-comment.md).
-- Open when looking up XMLComment in InDesign [XMLComment references](xml-comment/reference-index.md).
-- Open when looking up XMLComments in InDesign [XMLComments](xml-comments.md).
-- Open when looking up XMLComments in InDesign [XMLComments references](xml-comments/reference-index.md).
-- Open when looking up XMLElement in InDesign [XMLElement](xml-element.md).
-- Open when looking up XMLElement in InDesign [XMLElement references](xml-element/reference-index.md).
-- Open when looking up XMLElementLocation in InDesign [XMLElementLocation](xml-element-location.md).
-- Open when looking up XMLElementLocation in InDesign [XMLElementLocation references](xml-element-location/reference-index.md).
-- Open when looking up XMLElementPosition in InDesign [XMLElementPosition](xml-element-position.md).
-- Open when looking up XMLElementPosition in InDesign [XMLElementPosition references](xml-element-position/reference-index.md).
-- Open when looking up XMLElements in InDesign [XMLElements](xml-elements.md).
-- Open when looking up XMLElements in InDesign [XMLElements references](xml-elements/reference-index.md).
-- Open when looking up XMLExportMap in InDesign [XMLExportMap](xml-export-map.md).
-- Open when looking up XMLExportMap in InDesign [XMLExportMap references](xml-export-map/reference-index.md).
-- Open when looking up XMLExportMaps in InDesign [XMLExportMaps](xml-export-maps.md).
-- Open when looking up XMLExportMaps in InDesign [XMLExportMaps references](xml-export-maps/reference-index.md).
-- Open when looking up XMLExportPreference in InDesign [XMLExportPreference](xml-export-preference.md).
-- Open when looking up XMLExportPreference in InDesign [XMLExportPreference references](xml-export-preference/reference-index.md).
-- Open when looking up XMLExportUntaggedTablesFormat in InDesign [XMLExportUntaggedTablesFormat](xml-export-untagged-tables-format.md).
-- Open when looking up XMLExportUntaggedTablesFormat in InDesign [XMLExportUntaggedTablesFormat references](xml-export-untagged-tables-format/reference-index.md).
-- Open when looking up XMLFileEncoding in InDesign [XMLFileEncoding](xml-file-encoding.md).
-- Open when looking up XMLFileEncoding in InDesign [XMLFileEncoding references](xml-file-encoding/reference-index.md).
-- Open when looking up XMLImportMap in InDesign [XMLImportMap](xml-import-map.md).
-- Open when looking up XMLImportMap in InDesign [XMLImportMap references](xml-import-map/reference-index.md).
-- Open when looking up XMLImportMaps in InDesign [XMLImportMaps](xml-import-maps.md).
-- Open when looking up XMLImportMaps in InDesign [XMLImportMaps references](xml-import-maps/reference-index.md).
-- Open when looking up XMLImportPreference in InDesign [XMLImportPreference](xml-import-preference.md).
-- Open when looking up XMLImportPreference in InDesign [XMLImportPreference references](xml-import-preference/reference-index.md).
-- Open when looking up XMLImportStyles in InDesign [XMLImportStyles](xml-import-styles.md).
-- Open when looking up XMLImportStyles in InDesign [XMLImportStyles references](xml-import-styles/reference-index.md).
-- Open when looking up XMLInstruction in InDesign [XMLInstruction](xml-instruction.md).
-- Open when looking up XMLInstruction in InDesign [XMLInstruction references](xml-instruction/reference-index.md).
-- Open when looking up XMLInstructions in InDesign [XMLInstructions](xml-instructions.md).
-- Open when looking up XMLInstructions in InDesign [XMLInstructions references](xml-instructions/reference-index.md).
-- Open when looking up XMLItem in InDesign [XMLItem](xml-item.md).
-- Open when looking up XMLItem in InDesign [XMLItem references](xml-item/reference-index.md).
-- Open when looking up XMLItems in InDesign [XMLItems](xml-items.md).
-- Open when looking up XMLItems in InDesign [XMLItems references](xml-items/reference-index.md).
-- Open when looking up XMLRuleMatchData in InDesign [XMLRuleMatchData](xml-rule-match-data.md).
-- Open when looking up XMLRuleMatchData in InDesign [XMLRuleMatchData references](xml-rule-match-data/reference-index.md).
-- Open when looking up XMLRuleProcessor in InDesign [XMLRuleProcessor](xml-rule-processor.md).
-- Open when looking up XMLRuleProcessor in InDesign [XMLRuleProcessor references](xml-rule-processor/reference-index.md).
-- Open when looking up XMLRuleProcessors in InDesign [XMLRuleProcessors](xml-rule-processors.md).
-- Open when looking up XMLRuleProcessors in InDesign [XMLRuleProcessors references](xml-rule-processors/reference-index.md).
-- Open when looking up XmlStories in InDesign [XmlStories](xml-stories.md).
-- Open when looking up XmlStories in InDesign [XmlStories references](xml-stories/reference-index.md).
-- Open when looking up XmlStory in InDesign [XmlStory](xml-story.md).
-- Open when looking up XmlStory in InDesign [XmlStory references](xml-story/reference-index.md).
-- Open when looking up XMLTag in InDesign [XMLTag](xml-tag.md).
-- Open when looking up XMLTag in InDesign [XMLTag references](xml-tag/reference-index.md).
-- Open when looking up XMLTags in InDesign [XMLTags](xml-tags.md).
-- Open when looking up XMLTags in InDesign [XMLTags references](xml-tags/reference-index.md).
-- Open when looking up XMLTransformFile in InDesign [XMLTransformFile](xml-transform-file.md).
-- Open when looking up XMLTransformFile in InDesign [XMLTransformFile references](xml-transform-file/reference-index.md).
-- Open when looking up XMLViewPreference in InDesign [XMLViewPreference](xml-view-preference.md).
-- Open when looking up XMLViewPreference in InDesign [XMLViewPreference references](xml-view-preference/reference-index.md).
+- Open when looking up XMLAttribute in InDesign: Represents an XML attribute [XMLAttribute](xml-attribute.md).
+- Open when choosing among the 16 XMLAttribute members in InDesign, such as convertToElement, select and value [XMLAttribute references](xml-attribute/reference-index.md).
+- Open when looking up XMLAttributes in InDesign: Collection object containing XMLAttribute entries [XMLAttributes](xml-attributes.md).
+- Open when choosing among the 14 XMLAttributes members in InDesign, such as add, anyItem and count [XMLAttributes references](xml-attributes/reference-index.md).
+- Open when looking up XMLComment in InDesign: Represents an XML comment [XMLComment](xml-comment.md).
+- Open when choosing among the 18 XMLComment members in InDesign, such as select, storyOffset and value [XMLComment references](xml-comment/reference-index.md).
+- Open when looking up XMLComments in InDesign: Collection object containing XMLComment entries [XMLComments](xml-comments.md).
+- Open when choosing among the 14 XMLComments members in InDesign, such as add, anyItem and count [XMLComments references](xml-comments/reference-index.md).
+- Open when looking up XMLElement in InDesign: Represents an XML element [XMLElement](xml-element.md).
+- Open when choosing among the 72 XMLElement members in InDesign, such as applyCellStyle, applyCharacterStyle and applyObjectStyle [XMLElement references](xml-element/reference-index.md).
+- Open when looking up XMLElementLocation in InDesign: Location choices for XML elements [XMLElementLocation](xml-element-location.md).
+- Open when choosing among the XMLElementLocation members in InDesign: ELEMENT_END and ELEMENT_START [XMLElementLocation references](xml-element-location/reference-index.md).
+- Open when looking up XMLElementPosition in InDesign: Position choices relative to the reference XML element or within the XML element [XMLElementPosition](xml-element-position.md).
+- Open when choosing among the 4 XMLElementPosition members in InDesign, such as AFTER_ELEMENT, BEFORE_ELEMENT and ELEMENT_END [XMLElementPosition references](xml-element-position/reference-index.md).
+- Open when looking up XMLElements in InDesign: XML elements exposed together as a collection [XMLElements](xml-elements.md).
+- Open when choosing among the 14 XMLElements members in InDesign, such as add, anyItem and count [XMLElements references](xml-elements/reference-index.md).
+- Open when looking up XMLExportMap in InDesign: Maps a paragraph, character, table, or cell style to an XML tag [XMLExportMap](xml-export-map.md).
+- Open when choosing among the 17 XMLExportMap members in InDesign, such as includeEmptyStories, includeMasterPageStories and includePasteboardStories [XMLExportMap references](xml-export-map/reference-index.md).
+- Open when looking up XMLExportMaps in InDesign: XML export maps exposed together as a collection [XMLExportMaps](xml-export-maps.md).
+- Open when choosing among the 14 XMLExportMaps topics in InDesign, such as Indexed item access [XMLExportMaps references](xml-export-maps/reference-index.md).
+- Open when looking up XMLExportPreference in InDesign: Settings that control XML export behavior [XMLExportPreference](xml-export-preference.md).
+- Open when choosing among the 28 XMLExportPreference members in InDesign, such as allowTransform, characterReferences and copyFormattedImages [XMLExportPreference references](xml-export-preference/reference-index.md).
+- Open when looking up XMLExportUntaggedTablesFormat in InDesign: Choices for exporting untagged tables from tagged stories [XMLExportUntaggedTablesFormat](xml-export-untagged-tables-format.md).
+- Open when choosing among the XMLExportUntaggedTablesFormat members in InDesign: CALS and NONE [XMLExportUntaggedTablesFormat references](xml-export-untagged-tables-format/reference-index.md).
+- Open when looking up XMLFileEncoding in InDesign: Encoding choices for exported XML content [XMLFileEncoding](xml-file-encoding.md).
+- Open when choosing among the XMLFileEncoding members in InDesign: SHIFT_JIS, UTF16 and UTF8 [XMLFileEncoding references](xml-file-encoding/reference-index.md).
+- Open when looking up XMLImportMap in InDesign: Maps an XML tag to a paragraph, character, table, or cell style [XMLImportMap](xml-import-map.md).
+- Open when choosing among the 14 XMLImportMap members in InDesign, such as mappedStyle and markupTag [XMLImportMap references](xml-import-map/reference-index.md).
+- Open when looking up XMLImportMaps in InDesign: XML import maps exposed together as a collection [XMLImportMaps](xml-import-maps.md).
+- Open when choosing among the 13 XMLImportMaps members in InDesign, such as add, anyItem and count [XMLImportMaps references](xml-import-maps/reference-index.md).
+- Open when looking up XMLImportPreference in InDesign: Preferences that control XML import [XMLImportPreference](xml-import-preference.md).
+- Open when choosing among the 22 XMLImportPreference members in InDesign, such as allowTransform, createLinkToXML and ignoreUnmatchedIncoming [XMLImportPreference references](xml-import-preference/reference-index.md).
+- Open when looking up XMLImportStyles in InDesign: Choices for bringing imported XML content into the document [XMLImportStyles](xml-import-styles.md).
+- Open when choosing among the XMLImportStyles members in InDesign: APPEND_IMPORT and MERGE_IMPORT [XMLImportStyles references](xml-import-styles/reference-index.md).
+- Open when looking up XMLInstruction in InDesign: An instruction for XML processing [XMLInstruction](xml-instruction.md).
+- Open when choosing among the 19 XMLInstruction members in InDesign, such as data, select and storyOffset [XMLInstruction references](xml-instruction/reference-index.md).
+- Open when looking up XMLInstructions in InDesign: A collection containing XML instructions [XMLInstructions](xml-instructions.md).
+- Open when choosing among the 14 XMLInstructions members in InDesign, such as add, anyItem and count [XMLInstructions references](xml-instructions/reference-index.md).
+- Open when looking up XMLItem in InDesign: An item represented in XML [XMLItem](xml-item.md).
+- Open when choosing among the 15 XMLItem members in InDesign, such as select [XMLItem references](xml-item/reference-index.md).
+- Open when looking up XMLItems in InDesign: A collection containing XML items [XMLItems](xml-items.md).
+- Open when choosing among the 13 XMLItems members in InDesign, such as anyItem, count and everyItem [XMLItems references](xml-items/reference-index.md).
+- Open when looking up XMLRuleMatchData in InDesign: XML element matched by one or more rules in the active XML rule set [XMLRuleMatchData](xml-rule-match-data.md).
+- Open when choosing among the 13 XMLRuleMatchData members in InDesign, such as element and matchRules [XMLRuleMatchData references](xml-rule-match-data/reference-index.md).
+- Open when looking up XMLRuleProcessor in InDesign: Processor for XML rules [XMLRuleProcessor](xml-rule-processor.md).
+- Open when choosing among the 25 XMLRuleProcessor members in InDesign, such as endProcessingRuleSet, findNextMatch and halt [XMLRuleProcessor references](xml-rule-processor/reference-index.md).
+- Open when looking up XMLRuleProcessors in InDesign: A collection containing XML rule processors [XMLRuleProcessors](xml-rule-processors.md).
+- Open when choosing among the 15 XMLRuleProcessors members in InDesign, such as add, anyItem and count [XMLRuleProcessors references](xml-rule-processors/reference-index.md).
+- Open when looking up XmlStories in InDesign: A collection containing xml stories [XmlStories](xml-stories.md).
+- Open when choosing among the 14 XmlStories members in InDesign, such as anyItem, count and everyItem [XmlStories references](xml-stories/reference-index.md).
+- Open when looking up XmlStory in InDesign: XmlStory represents XML text content still awaiting placement in the layout [XmlStory](xml-story.md).
+- Open when choosing among the 36 XmlStory topics in InDesign, such as Object identity and lifecycle, Application session and account and Cloud documents, libraries and collaboration [XmlStory references](xml-story/reference-index.md).
+- Open when looking up XMLTag in InDesign: A tag used for XML markup [XMLTag](xml-tag.md).
+- Open when choosing among the 18 XMLTag members in InDesign, such as tagColor [XMLTag references](xml-tag/reference-index.md).
+- Open when looking up XMLTags in InDesign: A collection containing XML tags [XMLTags](xml-tags.md).
+- Open when choosing among the 15 XMLTags members in InDesign, such as add, anyItem and count [XMLTags references](xml-tags/reference-index.md).
+- Open when looking up XMLTransformFile in InDesign: A file used when performing XML transformation [XMLTransformFile](xml-transform-file.md).
+- Open when choosing among the XMLTransformFile members in InDesign: STYLESHEET_IN_XML [XMLTransformFile references](xml-transform-file/reference-index.md).
+- Open when looking up XMLViewPreference in InDesign: Preferences for viewing XML [XMLViewPreference](xml-view-preference.md).
+- Open when choosing among the 16 XMLViewPreference members in InDesign, such as showAttributes, showStructure and showTaggedFrames [XMLViewPreference references](xml-view-preference/reference-index.md).
 
 [Context index](reference-index.md)

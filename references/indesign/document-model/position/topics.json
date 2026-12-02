@@ -5,6 +5,5 @@
   {"topic": "OT_SUBSCRIPT", "file": "document-model/position/otsubscript.md", "summary": "Open when looking up OT_SUBSCRIPT in InDesign.", "keywords": ["OT_SUBSCRIPT"]},
   {"topic": "OT_SUPERSCRIPT", "file": "document-model/position/otsuperscript.md", "summary": "Open when looking up OT_SUPERSCRIPT in InDesign.", "keywords": ["OT_SUPERSCRIPT"]},
   {"topic": "SUBSCRIPT", "file": "document-model/position/subscript.md", "summary": "Open when looking up SUBSCRIPT in InDesign.", "keywords": ["SUBSCRIPT"]},
-  {"topic": "SUPERSCRIPT", "file": "document-model/position/superscript.md", "summary": "Open when looking up SUPERSCRIPT in InDesign.", "keywords": ["SUPERSCRIPT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SUPERSCRIPT", "file": "document-model/position/superscript.md", "summary": "Open when looking up SUPERSCRIPT in InDesign.", "keywords": ["SUPERSCRIPT"]}
 ]}

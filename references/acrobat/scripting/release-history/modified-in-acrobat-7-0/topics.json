@@ -11,6 +11,5 @@
   {"topic": "SecurityHandler", "file": "scripting/release-history/modified-in-acrobat-7-0/security-handler.md", "summary": "Open when looking up SecurityHandler in Acrobat.", "keywords": ["SecurityHandler"]},
   {"topic": "SOAP", "file": "scripting/release-history/modified-in-acrobat-7-0/soap.md", "summary": "Open when looking up SOAP in Acrobat.", "keywords": ["SOAP"]},
   {"topic": "spell", "file": "scripting/release-history/modified-in-acrobat-7-0/spell.md", "summary": "Open when looking up spell in Acrobat.", "keywords": ["spell"]},
-  {"topic": "util", "file": "scripting/release-history/modified-in-acrobat-7-0/util.md", "summary": "Open when looking up util in Acrobat.", "keywords": ["util"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "util", "file": "scripting/release-history/modified-in-acrobat-7-0/util.md", "summary": "Open when looking up util in Acrobat.", "keywords": ["util"]}
 ]}

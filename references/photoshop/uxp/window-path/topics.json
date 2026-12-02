@@ -12,6 +12,5 @@
   {"topic": "relative(from, to)", "file": "uxp/window-path/relative.md", "summary": "Open when looking up relative(from, to) in Photoshop.", "keywords": ["relative(from, to)"]},
   {"topic": "resolve(paths)", "file": "uxp/window-path/resolve.md", "summary": "Open when looking up resolve(paths) in Photoshop.", "keywords": ["resolve(paths)"]},
   {"topic": "sep : string", "file": "uxp/window-path/sep-string.md", "summary": "Open when looking up sep : string in Photoshop.", "keywords": ["sep : string"]},
-  {"topic": "win32 : Object", "file": "uxp/window-path/win32-object.md", "summary": "Open when looking up win32 : Object in Photoshop.", "keywords": ["win32 : Object"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "win32 : Object", "file": "uxp/window-path/win32-object.md", "summary": "Open when looking up win32 : Object in Photoshop.", "keywords": ["win32 : Object"]}
 ]}

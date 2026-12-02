@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/audition", "topics": [
-  {"topic": "Generating text-to-speech", "file": "desktop/speech-generation/generating-text-to-speech.md", "summary": "Open when looking up Generating text-to-speech in Audition.", "keywords": ["Generating text-to-speech"]},
-  {"topic": "Generating text-to-speech references", "file": "desktop/speech-generation/generating-text-to-speech/reference-index.md", "summary": "Open when looking up Generating text-to-speech in Audition.", "keywords": ["Generating text-to-speech references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Generating text-to-speech", "file": "desktop/speech-generation/generating-text-to-speech.md", "summary": "Open when looking up Generating text-to-speech in Audition: With Generate Speech, paste or enter text and turn it into a realistic voice-over or narration track.", "keywords": ["Generating text-to-speech"]},
+  {"topic": "Generating text-to-speech references", "file": "desktop/speech-generation/generating-text-to-speech/reference-index.md", "summary": "Open when choosing among the Generating text-to-speech topics in Audition: Generate speech.", "keywords": ["Generating text-to-speech references"]}
 ]}

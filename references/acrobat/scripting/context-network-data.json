@@ -10,6 +10,5 @@
   {"topic": "Read stream references", "file": "scripting/read-stream/reference-index.md", "summary": "Open when looking up Read stream in Acrobat.", "keywords": ["Read stream references"]},
   {"topic": "Row references", "file": "scripting/row/reference-index.md", "summary": "Open when looking up Row in Acrobat.", "keywords": ["Row references"]},
   {"topic": "Soap references", "file": "scripting/soap/reference-index.md", "summary": "Open when looking up Soap in Acrobat.", "keywords": ["Soap references"]},
-  {"topic": "Table info references", "file": "scripting/table-info/reference-index.md", "summary": "Open when looking up Table info in Acrobat.", "keywords": ["Table info references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Table info references", "file": "scripting/table-info/reference-index.md", "summary": "Open when looking up Table info in Acrobat.", "keywords": ["Table info references"]}
 ]}

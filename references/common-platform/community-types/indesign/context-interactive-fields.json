@@ -30,6 +30,5 @@
   {"topic": "SubmitFormBehavior", "file": "community-types/indesign/submit-form-behavior.md", "summary": "Open when looking up SubmitFormBehavior in Shared Adobe platform.", "keywords": ["SubmitFormBehavior"]},
   {"topic": "SubmitFormBehaviors references", "file": "community-types/indesign/submit-form-behaviors/reference-index.md", "summary": "Open when looking up SubmitFormBehaviors in Shared Adobe platform.", "keywords": ["SubmitFormBehaviors references"]},
   {"topic": "TextBox references", "file": "community-types/indesign/text-box/reference-index.md", "summary": "Open when looking up TextBox in Shared Adobe platform.", "keywords": ["TextBox references"]},
-  {"topic": "TextBoxes references", "file": "community-types/indesign/text-boxes/reference-index.md", "summary": "Open when looking up TextBoxes in Shared Adobe platform.", "keywords": ["TextBoxes references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextBoxes references", "file": "community-types/indesign/text-boxes/reference-index.md", "summary": "Open when looking up TextBoxes in Shared Adobe platform.", "keywords": ["TextBoxes references"]}
 ]}

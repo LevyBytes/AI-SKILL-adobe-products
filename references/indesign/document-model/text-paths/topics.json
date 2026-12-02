@@ -14,6 +14,5 @@
   {"topic": "nextItem", "file": "document-model/text-paths/next-item.md", "summary": "Open when looking up nextItem in InDesign.", "keywords": ["nextItem"]},
   {"topic": "previousItem", "file": "document-model/text-paths/previous-item.md", "summary": "Open when looking up previousItem in InDesign.", "keywords": ["previousItem"]},
   {"topic": "anyItem", "file": "document-model/text-paths/any-item.md", "summary": "Open when looking up anyItem in InDesign.", "keywords": ["anyItem"]},
-  {"topic": "toSource", "file": "document-model/text-paths/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSource", "file": "document-model/text-paths/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]}
 ]}

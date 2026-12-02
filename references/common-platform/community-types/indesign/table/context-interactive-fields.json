@@ -7,6 +7,5 @@
   {"topic": "Table.multiStateObjects", "file": "community-types/indesign/table/multi-state-objects.md", "summary": "Open when looking up Table.multiStateObjects in Shared Adobe platform.", "keywords": ["Table.multiStateObjects"]},
   {"topic": "Table.radioButtons", "file": "community-types/indesign/table/radio-buttons.md", "summary": "Open when looking up Table.radioButtons in Shared Adobe platform.", "keywords": ["Table.radioButtons"]},
   {"topic": "Table.signatureFields", "file": "community-types/indesign/table/signature-fields.md", "summary": "Open when looking up Table.signatureFields in Shared Adobe platform.", "keywords": ["Table.signatureFields"]},
-  {"topic": "Table.textBoxes", "file": "community-types/indesign/table/text-boxes.md", "summary": "Open when looking up Table.textBoxes in Shared Adobe platform.", "keywords": ["Table.textBoxes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Table.textBoxes", "file": "community-types/indesign/table/text-boxes.md", "summary": "Open when looking up Table.textBoxes in Shared Adobe platform.", "keywords": ["Table.textBoxes"]}
 ]}

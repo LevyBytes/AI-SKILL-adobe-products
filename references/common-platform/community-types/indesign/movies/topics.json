@@ -7,6 +7,5 @@
   {"topic": "Movies.IndexSignature", "file": "community-types/indesign/movies/index-signature.md", "summary": "Open when looking up Movies.IndexSignature in Shared Adobe platform.", "keywords": ["Movies.IndexSignature"]},
   {"topic": "Movies.itemByRange", "file": "community-types/indesign/movies/item-by-range.md", "summary": "Open when looking up Movies.itemByRange in Shared Adobe platform.", "keywords": ["Movies.itemByRange"]},
   {"topic": "Movies.length", "file": "community-types/indesign/movies/length.md", "summary": "Open when looking up Movies.length in Shared Adobe platform.", "keywords": ["Movies.length"]},
-  {"topic": "Movies.toSource", "file": "community-types/indesign/movies/to-source.md", "summary": "Open when looking up Movies.toSource in Shared Adobe platform.", "keywords": ["Movies.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Movies.toSource", "file": "community-types/indesign/movies/to-source.md", "summary": "Open when looking up Movies.toSource in Shared Adobe platform.", "keywords": ["Movies.toSource"]}
 ]}

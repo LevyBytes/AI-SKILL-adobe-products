@@ -12,6 +12,5 @@
   {"topic": "timingGroups", "file": "document-model/timing-list/timing-groups.md", "summary": "Open when looking up timingGroups in InDesign.", "keywords": ["timingGroups"]},
   {"topic": "toSource", "file": "document-model/timing-list/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/timing-list/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "triggerEvent", "file": "document-model/timing-list/trigger-event.md", "summary": "Open when looking up triggerEvent in InDesign.", "keywords": ["triggerEvent"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "triggerEvent", "file": "document-model/timing-list/trigger-event.md", "summary": "Open when looking up triggerEvent in InDesign.", "keywords": ["triggerEvent"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "Rectangles.IndexSignature", "file": "community-types/indesign/rectangles/index-signature.md", "summary": "Open when looking up Rectangles.IndexSignature in Shared Adobe platform.", "keywords": ["Rectangles.IndexSignature"]},
   {"topic": "Rectangles.itemByRange", "file": "community-types/indesign/rectangles/item-by-range.md", "summary": "Open when looking up Rectangles.itemByRange in Shared Adobe platform.", "keywords": ["Rectangles.itemByRange"]},
   {"topic": "Rectangles.length", "file": "community-types/indesign/rectangles/length.md", "summary": "Open when looking up Rectangles.length in Shared Adobe platform.", "keywords": ["Rectangles.length"]},
-  {"topic": "Rectangles.toSource", "file": "community-types/indesign/rectangles/to-source.md", "summary": "Open when looking up Rectangles.toSource in Shared Adobe platform.", "keywords": ["Rectangles.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Rectangles.toSource", "file": "community-types/indesign/rectangles/to-source.md", "summary": "Open when looking up Rectangles.toSource in Shared Adobe platform.", "keywords": ["Rectangles.toSource"]}
 ]}

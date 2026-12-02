@@ -4,86 +4,86 @@ Open when working with place graphics and manage links in InDesign - InDesign do
 
 Open when selecting an exact reference: [Topic catalog](context-placed-media.json).
 
-- Open when looking up ContentPlacerObject in InDesign [ContentPlacerObject](content-placer-object.md).
-- Open when looking up ContentPlacerObject in InDesign [ContentPlacerObject references](content-placer-object/reference-index.md).
-- Open when looking up CreateProxy in InDesign [CreateProxy](create-proxy.md).
-- Open when looking up CreateProxy in InDesign [CreateProxy references](create-proxy/reference-index.md).
-- Open when looking up EPS in InDesign [EPS](eps.md).
-- Open when looking up EPS in InDesign [EPS references](eps/reference-index.md).
+- Open when looking up ContentPlacerObject in InDesign: Represents the ContentPlacerObject [ContentPlacerObject](content-placer-object.md).
+- Open when choosing among the 12 ContentPlacerObject members in InDesign, such as load and loaded [ContentPlacerObject references](content-placer-object/reference-index.md).
+- Open when looking up CreateProxy in InDesign: Preview-image creation choices [CreateProxy](create-proxy.md).
+- Open when choosing among the CreateProxy members in InDesign: ALWAYS and AS_NEEDED [CreateProxy references](create-proxy/reference-index.md).
+- Open when looking up EPS in InDesign: An EPS file that has been placed [EPS](eps.md).
+- Open when choosing among the 25 EPS topics in InDesign, such as Object identity and lifecycle, Application session and account and Workspace, windows and menus [EPS references](eps/reference-index.md).
 - Open when looking up Eps text in InDesign [Eps text references](eps-text/reference-index.md).
 - Open when looking up Eps texts in InDesign [Eps texts references](eps-texts/reference-index.md).
-- Open when looking up EPSColorSpace in InDesign [EPSColorSpace](eps-color-space.md).
-- Open when looking up EPSColorSpace in InDesign [EPSColorSpace references](eps-color-space/reference-index.md).
-- Open when looking up EPSExportPreference in InDesign [EPSExportPreference](eps-export-preference.md).
-- Open when looking up EPSExportPreference in InDesign [EPSExportPreference references](eps-export-preference/reference-index.md).
-- Open when looking up EPSImageData in InDesign [EPSImageData](eps-image-data.md).
-- Open when looking up EPSImageData in InDesign [EPSImageData references](eps-image-data/reference-index.md).
-- Open when looking up EPSImportPreference in InDesign [EPSImportPreference](eps-import-preference.md).
-- Open when looking up EPSImportPreference in InDesign [EPSImportPreference references](eps-import-preference/reference-index.md).
-- Open when looking up EPSs in InDesign [EPSs](epss.md).
-- Open when looking up EPSs in InDesign [EPSs references](epss/reference-index.md).
-- Open when looking up Graphic in InDesign [Graphic](graphic.md).
-- Open when looking up Graphic in InDesign [Graphic references](graphic/reference-index.md).
-- Open when looking up GraphicLayer in InDesign [GraphicLayer](graphic-layer.md).
-- Open when looking up GraphicLayer in InDesign [GraphicLayer references](graphic-layer/reference-index.md).
-- Open when looking up GraphicLayerOption in InDesign [GraphicLayerOption](graphic-layer-option.md).
-- Open when looking up GraphicLayerOption in InDesign [GraphicLayerOption references](graphic-layer-option/reference-index.md).
-- Open when looking up GraphicLayers in InDesign [GraphicLayers](graphic-layers.md).
-- Open when looking up GraphicLayers in InDesign [GraphicLayers references](graphic-layers/reference-index.md).
-- Open when looking up GraphicLine in InDesign [GraphicLine](graphic-line.md).
-- Open when looking up GraphicLine in InDesign [GraphicLine references](graphic-line/reference-index.md).
-- Open when looking up GraphicLines in InDesign [GraphicLines](graphic-lines.md).
-- Open when looking up GraphicLines in InDesign [GraphicLines references](graphic-lines/reference-index.md).
-- Open when looking up Graphics in InDesign [Graphics](graphics.md).
-- Open when looking up Graphics in InDesign [Graphics references](graphics/reference-index.md).
-- Open when looking up HttpLinkConnectionManagerObject in InDesign [HttpLinkConnectionManagerObject](http-link-connection-manager-object.md).
-- Open when looking up HttpLinkConnectionManagerObject in InDesign [HttpLinkConnectionManagerObject references](http-link-connection-manager-object/reference-index.md).
-- Open when looking up Image in InDesign [Image](image.md).
-- Open when looking up Image in InDesign [Image references](image/reference-index.md).
-- Open when looking up Images in InDesign [Images](images.md).
-- Open when looking up Images in InDesign [Images references](images/reference-index.md).
-- Open when looking up ImportedPage in InDesign [ImportedPage](imported-page.md).
-- Open when looking up ImportedPage in InDesign [ImportedPage references](imported-page/reference-index.md).
-- Open when looking up ImportedPageAttribute in InDesign [ImportedPageAttribute](imported-page-attribute.md).
-- Open when looking up ImportedPageAttribute in InDesign [ImportedPageAttribute references](imported-page-attribute/reference-index.md).
-- Open when looking up ImportedPageCropOptions in InDesign [ImportedPageCropOptions](imported-page-crop-options.md).
-- Open when looking up ImportedPageCropOptions in InDesign [ImportedPageCropOptions references](imported-page-crop-options/reference-index.md).
-- Open when looking up ImportedPages in InDesign [ImportedPages](imported-pages.md).
-- Open when looking up ImportedPages in InDesign [ImportedPages references](imported-pages/reference-index.md).
-- Open when looking up Link in InDesign [Link](link.md).
-- Open when looking up Link in InDesign [Link references](link/reference-index.md).
-- Open when looking up LinkedPageItemOption in InDesign [LinkedPageItemOption](linked-page-item-option.md).
-- Open when looking up LinkedPageItemOption in InDesign [LinkedPageItemOption references](linked-page-item-option/reference-index.md).
-- Open when looking up LinkedStoryOption in InDesign [LinkedStoryOption](linked-story-option.md).
-- Open when looking up LinkedStoryOption in InDesign [LinkedStoryOption references](linked-story-option/reference-index.md).
+- Open when looking up EPSColorSpace in InDesign: Options that choose the color space used to represent color in the exported EPS [EPSColorSpace](eps-color-space.md).
+- Open when choosing among the 5 EPSColorSpace members in InDesign, such as CMYK, GRAY and POSTSCRIPT_COLOR_MANAGEMENT [EPSColorSpace references](eps-color-space/reference-index.md).
+- Open when looking up EPSExportPreference in InDesign: EPS export preference settings [EPSExportPreference](eps-export-preference.md).
+- Open when choosing among the 28 EPSExportPreference members in InDesign, such as appliedFlattenerPreset, bleedBottom and bleedInside [EPSExportPreference references](eps-export-preference/reference-index.md).
+- Open when looking up EPSImageData in InDesign: Options controlling image-data export to the EPS document [EPSImageData](eps-image-data.md).
+- Open when choosing among the EPSImageData members in InDesign: ALL_IMAGE_DATA and PROXY_IMAGE_DATA [EPSImageData references](eps-image-data/reference-index.md).
+- Open when looking up EPSImportPreference in InDesign: EPS import preference settings [EPSImportPreference](eps-import-preference.md).
+- Open when choosing among the 13 EPSImportPreference members in InDesign, such as epsFrames, epsProxy and opiComments [EPSImportPreference references](eps-import-preference/reference-index.md).
+- Open when looking up EPSs in InDesign: Collection of EPS files [EPSs](epss.md).
+- Open when choosing among the 14 EPSs members in InDesign, such as anyItem, count and everyItem [EPSs references](epss/reference-index.md).
+- Open when looking up Graphic in InDesign: An imported graphic using any graphic file format, including vector, metafile, and bitmap formats [Graphic](graphic.md).
+- Open when choosing among the 24 Graphic topics in InDesign, such as Object identity and lifecycle, Application session and account and Workspace, windows and menus [Graphic references](graphic/reference-index.md).
+- Open when looking up GraphicLayer in InDesign: Layer contained in a PSD image or PDF file [GraphicLayer](graphic-layer.md).
+- Open when choosing among the 27 GraphicLayer members in InDesign, such as adjustmentLayer, currentVisibility and exportState [GraphicLayer references](graphic-layer/reference-index.md).
+- Open when looking up GraphicLayerOption in InDesign: Graphic layer option setting [GraphicLayerOption](graphic-layer-option.md).
+- Open when choosing among the 12 GraphicLayerOption members in InDesign, such as graphicLayers and updateLinkOption [GraphicLayerOption references](graphic-layer-option/reference-index.md).
+- Open when looking up GraphicLayers in InDesign: Graphic layer collection [GraphicLayers](graphic-layers.md).
+- Open when choosing among the 14 GraphicLayers members in InDesign, such as anyItem, count and everyItem [GraphicLayers references](graphic-layers/reference-index.md).
+- Open when looking up GraphicLine in InDesign: Straight line made from two points [GraphicLine](graphic-line.md).
+- Open when choosing among the 27 GraphicLine topics in InDesign, such as Object identity and lifecycle, Application session and account and Workspace, windows and menus [GraphicLine references](graphic-line/reference-index.md).
+- Open when looking up GraphicLines in InDesign: A collection containing graphic lines [GraphicLines](graphic-lines.md).
+- Open when choosing among the 15 GraphicLines members in InDesign, such as add, anyItem and count [GraphicLines references](graphic-lines/reference-index.md).
+- Open when looking up Graphics in InDesign: Collection containing imported graphics in graphic file formats such as vector, metafile, or bitmap [Graphics](graphics.md).
+- Open when choosing among the 14 Graphics members in InDesign, such as anyItem, count and everyItem [Graphics references](graphics/reference-index.md).
+- Open when looking up HttpLinkConnectionManagerObject in InDesign: Experimental http link connection manager [HttpLinkConnectionManagerObject](http-link-connection-manager-object.md).
+- Open when choosing among the 13 HttpLinkConnectionManagerObject members in InDesign, such as isConnected and logout [HttpLinkConnectionManagerObject references](http-link-connection-manager-object/reference-index.md).
+- Open when looking up Image in InDesign: Represents a placed bitmap Image from a bitmap file format, including TIFF, JPEG, or GIF [Image](image.md).
+- Open when choosing among the 25 Image topics in InDesign, such as Object identity and lifecycle, Application session and account and Workspace, windows and menus [Image references](image/reference-index.md).
+- Open when looking up Images in InDesign: Collection of bitmap images from bitmap file formats, including TIFF, JPEG, or GIF [Images](images.md).
+- Open when choosing among the 14 Images members in InDesign, such as anyItem, count and everyItem [Images references](images/reference-index.md).
+- Open when looking up ImportedPage in InDesign: Imported InDesign page object [ImportedPage](imported-page.md).
+- Open when choosing among the 24 ImportedPage topics in InDesign, such as Object identity and lifecycle, Application session and account and Workspace, windows and menus [ImportedPage references](imported-page/reference-index.md).
+- Open when looking up ImportedPageAttribute in InDesign: Attribute data for a placed InDesign page [ImportedPageAttribute](imported-page-attribute.md).
+- Open when choosing among the 12 ImportedPageAttribute members in InDesign, such as importedPageCrop and pageNumber [ImportedPageAttribute references](imported-page-attribute/reference-index.md).
+- Open when looking up ImportedPageCropOptions in InDesign: Cropping option for an imported InDesign page [ImportedPageCropOptions](imported-page-crop-options.md).
+- Open when choosing among the ImportedPageCropOptions members in InDesign: CROP_BLEED, CROP_CONTENT and CROP_SLUG [ImportedPageCropOptions references](imported-page-crop-options/reference-index.md).
+- Open when looking up ImportedPages in InDesign: Imported InDesign pages [ImportedPages](imported-pages.md).
+- Open when choosing among the 15 ImportedPages members in InDesign, such as add, anyItem and count [ImportedPages references](imported-pages/reference-index.md).
+- Open when looking up Link in InDesign: A placed-file link [Link](link.md).
+- Open when choosing among the 58 Link members in InDesign, such as AFTER_ATTRIBUTE_CHANGED, AFTER_DELETE and AFTER_EMBED [Link references](link/reference-index.md).
+- Open when looking up LinkedPageItemOption in InDesign: Link settings for a linked Page Item [LinkedPageItemOption](linked-page-item-option.md).
+- Open when choosing among the 17 LinkedPageItemOption members in InDesign, such as preserveAppearance, preserveFrameContent and preserveInteractivity [LinkedPageItemOption references](linked-page-item-option/reference-index.md).
+- Open when looking up LinkedStoryOption in InDesign: Link settings for a linked story [LinkedStoryOption](linked-story-option.md).
+- Open when choosing among the 14 LinkedStoryOption members in InDesign, such as applyStyleMappings, removeForcedLineBreaks and updateWhileSaving [LinkedStoryOption references](linked-story-option/reference-index.md).
 - Open when looking up Linking preference in InDesign [Linking preference references](linking-preference/reference-index.md).
-- Open when looking up LinkMetadata in InDesign [LinkMetadata](link-metadata.md).
-- Open when looking up LinkMetadata in InDesign [LinkMetadata references](link-metadata/reference-index.md).
-- Open when looking up LinkResourceRenditionType in InDesign [LinkResourceRenditionType](link-resource-rendition-type.md).
-- Open when looking up LinkResourceRenditionType in InDesign [LinkResourceRenditionType references](link-resource-rendition-type/reference-index.md).
-- Open when looking up Links in InDesign [Links](links.md).
-- Open when looking up Links in InDesign [Links references](links/reference-index.md).
-- Open when looking up LinkStatus in InDesign [LinkStatus](link-status.md).
-- Open when looking up LinkStatus in InDesign [LinkStatus references](link-status/reference-index.md).
-- Open when looking up PICT in InDesign [PICT](pict.md).
-- Open when looking up PICT in InDesign [PICT references](pict/reference-index.md).
-- Open when looking up PICTs in InDesign [PICTs](picts.md).
-- Open when looking up PICTs in InDesign [PICTs references](picts/reference-index.md).
-- Open when looking up PlacedVectorProfilePolicy in InDesign [PlacedVectorProfilePolicy](placed-vector-profile-policy.md).
-- Open when looking up PlacedVectorProfilePolicy in InDesign [PlacedVectorProfilePolicy references](placed-vector-profile-policy/reference-index.md).
-- Open when looking up PlaceGun in InDesign [PlaceGun](place-gun.md).
-- Open when looking up PlaceGun in InDesign [PlaceGun references](place-gun/reference-index.md).
-- Open when looking up SVG in InDesign [SVG](svg.md).
-- Open when looking up SVG in InDesign [SVG references](svg/reference-index.md).
-- Open when looking up SVGs in InDesign [SVGs](svgs.md).
-- Open when looking up SVGs in InDesign [SVGs references](svgs/reference-index.md).
-- Open when looking up UpdateLinkOptions in InDesign [UpdateLinkOptions](update-link-options.md).
-- Open when looking up UpdateLinkOptions in InDesign [UpdateLinkOptions references](update-link-options/reference-index.md).
-- Open when looking up UseSVGAsEnum in InDesign [UseSVGAsEnum](use-svg-as-enum.md).
-- Open when looking up UseSVGAsEnum in InDesign [UseSVGAsEnum references](use-svg-as-enum/reference-index.md).
-- Open when looking up WMF in InDesign [WMF](wmf.md).
-- Open when looking up WMF in InDesign [WMF references](wmf/reference-index.md).
-- Open when looking up WMFs in InDesign [WMFs](wmfs.md).
-- Open when looking up WMFs in InDesign [WMFs references](wmfs/reference-index.md).
+- Open when looking up LinkMetadata in InDesign: MetaData values describing the link source file [LinkMetadata](link-metadata.md).
+- Open when choosing among the 25 LinkMetadata members in InDesign, such as author, copyrightInfoURL and copyrightNotice [LinkMetadata references](link-metadata/reference-index.md).
+- Open when looking up LinkResourceRenditionType in InDesign: Rendition type assigned to the link resource [LinkResourceRenditionType](link-resource-rendition-type.md).
+- Open when choosing among the LinkResourceRenditionType members in InDesign: ACTUAL and FPO [LinkResourceRenditionType references](link-resource-rendition-type/reference-index.md).
+- Open when looking up Links in InDesign: Collection object for Link entries [Links](links.md).
+- Open when choosing among the 14 Links members in InDesign, such as anyItem, count and everyItem [Links references](links/reference-index.md).
+- Open when looking up LinkStatus in InDesign: Options describing link status [LinkStatus](link-status.md).
+- Open when choosing among the 5 LinkStatus members in InDesign, such as LINK_EMBEDDED, LINK_INACCESSIBLE and LINK_MISSING [LinkStatus references](link-status/reference-index.md).
+- Open when looking up PICT in InDesign: A PICT graphic that has been placed [PICT](pict.md).
+- Open when choosing among the 24 PICT topics in InDesign, such as Object identity and lifecycle, Application session and account and Workspace, windows and menus [PICT references](pict/reference-index.md).
+- Open when looking up PICTs in InDesign: A collection containing PICT graphics [PICTs](picts.md).
+- Open when choosing among the 14 PICTs members in InDesign, such as anyItem, count and everyItem [PICTs references](picts/reference-index.md).
+- Open when looking up PlacedVectorProfilePolicy in InDesign: Color-profile policy for placed vector files (PDF or EPS) [PlacedVectorProfilePolicy](placed-vector-profile-policy.md).
+- Open when choosing among the PlacedVectorProfilePolicy members in InDesign: HONOR_ALL_PROFILES, IGNORE_ALL and IGNORE_OUTPUT_INTENT [PlacedVectorProfilePolicy references](placed-vector-profile-policy/reference-index.md).
+- Open when looking up PlaceGun in InDesign: Represents PlaceGun [PlaceGun](place-gun.md).
+- Open when choosing among the 41 PlaceGun members in InDesign, such as abortPlaceGun, buttons and checkBoxes [PlaceGun references](place-gun/reference-index.md).
+- Open when looking up SVG in InDesign: A placed SVG file [SVG](svg.md).
+- Open when choosing among the 24 SVG topics in InDesign, such as Object identity and lifecycle, Application session and account and Workspace, windows and menus [SVG references](svg/reference-index.md).
+- Open when looking up SVGs in InDesign: Collection containing SVG files [SVGs](svgs.md).
+- Open when choosing among the 15 SVGs members in InDesign, such as add, anyItem and count [SVGs references](svgs/reference-index.md).
+- Open when looking up UpdateLinkOptions in InDesign: Options for updating links [UpdateLinkOptions](update-link-options.md).
+- Open when choosing among the UpdateLinkOptions members in InDesign: APPLICATION_SETTINGS, KEEP_OVERRIDES and UNKNOWN [UpdateLinkOptions references](update-link-options/reference-index.md).
+- Open when looking up UseSVGAsEnum in InDesign: Use SVG As Enum [UseSVGAsEnum](use-svg-as-enum.md).
+- Open when choosing among the UseSVGAsEnum members in InDesign: EMBED_CODE and OBJECT_TAGS [UseSVGAsEnum references](use-svg-as-enum/reference-index.md).
+- Open when looking up WMF in InDesign: Placed WMF graphic [WMF](wmf.md).
+- Open when choosing among the 24 WMF topics in InDesign, such as Object identity and lifecycle, Application session and account and Workspace, windows and menus [WMF references](wmf/reference-index.md).
+- Open when looking up WMFs in InDesign: Collection containing WMF graphics [WMFs](wmfs.md).
+- Open when choosing among the 14 WMFs members in InDesign, such as anyItem, count and everyItem [WMFs references](wmfs/reference-index.md).
 
 [Context index](reference-index.md)

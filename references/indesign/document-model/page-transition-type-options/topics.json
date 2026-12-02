@@ -11,6 +11,5 @@
   {"topic": "UNCOVER_TRANSITION", "file": "document-model/page-transition-type-options/uncovertransition.md", "summary": "Open when looking up UNCOVER_TRANSITION in InDesign.", "keywords": ["UNCOVER_TRANSITION"]},
   {"topic": "WIPE_TRANSITION", "file": "document-model/page-transition-type-options/wipetransition.md", "summary": "Open when looking up WIPE_TRANSITION in InDesign.", "keywords": ["WIPE_TRANSITION"]},
   {"topic": "ZOOM_IN_TRANSITION", "file": "document-model/page-transition-type-options/zoomintransition.md", "summary": "Open when looking up ZOOM_IN_TRANSITION in InDesign.", "keywords": ["ZOOM_IN_TRANSITION"]},
-  {"topic": "ZOOM_OUT_TRANSITION", "file": "document-model/page-transition-type-options/zoomouttransition.md", "summary": "Open when looking up ZOOM_OUT_TRANSITION in InDesign.", "keywords": ["ZOOM_OUT_TRANSITION"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ZOOM_OUT_TRANSITION", "file": "document-model/page-transition-type-options/zoomouttransition.md", "summary": "Open when looking up ZOOM_OUT_TRANSITION in InDesign.", "keywords": ["ZOOM_OUT_TRANSITION"]}
 ]}

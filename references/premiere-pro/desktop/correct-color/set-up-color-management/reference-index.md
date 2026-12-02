@@ -1,17 +1,17 @@
 # Premiere Pro - Set up color management
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Color Management and Lumetri Color in Premiere Pro. [Color Management and Lumetri Color](color-management-and-lumetri-color.md).
-- Open when looking up Color Management and Lumetri Color in Premiere Pro. [Color Management and Lumetri Color references](color-management-and-lumetri-color/reference-index.md).
-- Open when looking up Color Management options in Premiere Pro. [Color Management options](color-management-options.md).
-- Open when looking up Color Management options in Premiere Pro. [Color Management options references](color-management-options/reference-index.md).
-- Open when looking up Configure clips for Color Management using Clip Modify in Premiere Pro. [Configure clips for Color Management using Clip Modify](configure-clips-for-color-management-using-clip-modify.md).
-- Open when looking up Configure clips for Color Management using Clip Modify in Premiere Pro. [Configure clips for Color Management using Clip Modify references](clip-color-management/reference-index.md).
+- Open when looking up Color Management and Lumetri Color in Premiere Pro: Learn more about color space awareness and improved LUT application for refining color grading in Adobe Premiere. [Color Management and Lumetri Color](color-management-and-lumetri-color.md).
+- Open when choosing among the Color Management and Lumetri Color topics in Premiere Pro: Look LUT behavior across color spaces and Lumetri Color space. [Color Management and Lumetri Color references](color-management-and-lumetri-color/reference-index.md).
+- Open when looking up Color Management options in Premiere Pro: Find Adobe Premiere Color Management options for improving video-editing color workflows. [Color Management options](color-management-options.md).
+- Open when choosing among the 6 Color Management options topics in Premiere Pro, such as Color Management options in the Project Settings, Color space aware effects and Gamut Compression options. [Color Management options references](color-management-options/reference-index.md).
+- Open when looking up Configure clips for Color Management using Clip Modify in Premiere Pro: Configure clips with Clip Modify so each clip is correctly identified and color graded. [Configure clips for Color Management using Clip Modify](configure-clips-for-color-management-using-clip-modify.md).
+- Open when choosing among the Configure clips for Color Management using Clip Modify topics in Premiere Pro: Convert a clip to a known color space and Correctly indentify clips on import. [Configure clips for Color Management using Clip Modify references](clip-color-management/reference-index.md).
 - Open when looking up Configure sequence Color Management in Premiere Pro. [Configure sequence Color Management](configure-sequence-color-management.md).
-- Open when looking up Configure sequence’s output color space in Premiere Pro. [Configure sequence’s output color space](configure-sequence-s-output-color-space.md).
-- Open when looking up Configure sequence’s output color space in Premiere Pro. [Configure sequence’s output color space references](configure-sequence-s-output-color-space/reference-index.md).
+- Open when looking up Configure sequence’s output color space in Premiere Pro: Configure a sequence's output color space for accurate monitoring, rendering, and Adobe Premiere Color Management standards. [Configure sequence’s output color space](configure-sequence-s-output-color-space.md).
+- Open when choosing among the Configure sequence’s output color space topics in Premiere Pro: Customize output color space. [Configure sequence’s output color space references](configure-sequence-s-output-color-space/reference-index.md).
 - Open when looking up Customize color presets for new or existing sequences in Premiere Pro. [Customize color presets for new or existing sequences](customize-color-presets-for-new-or-existing-sequences.md).
 - Open when looking up Disable Color Management in Premiere Pro. [Disable Color Management](disable-color-management.md).
-- Open when looking up How Color Management works in Premiere Pro. [How Color Management works](how-color-management-works.md).
-- Open when looking up How Color Management works in Premiere Pro. [How Color Management works references](how-color-management-works/reference-index.md).
+- Open when looking up How Color Management works in Premiere Pro: See how Color Management keeps color interpretation and display accurate across devices and formats for smoother editing. [How Color Management works](how-color-management-works.md).
+- Open when choosing among the 4 How Color Management works topics in Premiere Pro, such as Color Management and sequences, Color Management and source media and Monitor and export output color space. [How Color Management works references](how-color-management-works/reference-index.md).
 - Open when looking up Manage source media colors in the Program Monitor in Premiere Pro. [Manage source media colors in the Program Monitor](manage-source-media-colors-in-the-program-monitor.md).

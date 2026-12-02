@@ -1,22 +1,22 @@
 # InDesign - Tabs, indents, and spacing
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About kerning and tracking in InDesign. [About kerning and tracking](about-kerning-and-tracking.md).
-- Open when looking up About kerning and tracking in InDesign. [About kerning and tracking references](about-kerning-and-tracking/reference-index.md).
-- Open when looking up Adjust kerning between characters in InDesign. [Adjust kerning between characters](adjust-kerning-between-characters.md).
-- Open when looking up Adjust kerning between characters in InDesign. [Adjust kerning between characters references](adjust-kerning-between-characters/reference-index.md).
-- Open when looking up Adjust text baseline and vertical position in InDesign. [Adjust text baseline and vertical position](adjust-text-baseline-and-vertical-position.md).
-- Open when looking up Adjust text baseline and vertical position in InDesign. [Adjust text baseline and vertical position references](adjust-text-baseline-and-vertical-position/reference-index.md).
-- Open when looking up Adjust text spacing in InDesign. [Adjust text spacing](adjust-text-spacing.md).
-- Open when looking up Adjust text spacing in InDesign. [Adjust text spacing references](adjust-text-spacing/reference-index.md).
+- Open when looking up About kerning and tracking in InDesign: Character-spacing adjustments in Adobe InDesign help shape typography and control the visual rhythm of a layout. [About kerning and tracking](about-kerning-and-tracking.md).
+- Open when choosing among the 6 About kerning and tracking topics in InDesign, such as How kerning and tracking are measured, Kerning vs. word spacing and Manual kerning. [About kerning and tracking references](about-kerning-and-tracking/reference-index.md).
+- Open when looking up Adjust kerning between characters in InDesign: Adobe InDesign lets you control character spacing with metrics, optical, and manual kerning. [Adjust kerning between characters](adjust-kerning-between-characters.md).
+- Open when choosing among the 4 Adjust kerning between characters topics in InDesign, such as Adjust kerning manually, Change the default kerning increment and Use metrics kerning. [Adjust kerning between characters references](adjust-kerning-between-characters/reference-index.md).
+- Open when looking up Adjust text baseline and vertical position in InDesign: Adobe InDesign text can be moved vertically with baseline shift and first baseline offset controls. [Adjust text baseline and vertical position](adjust-text-baseline-and-vertical-position.md).
+- Open when choosing among the Adjust text baseline and vertical position topics in InDesign: Adjust baseline shift for selected text and Set the first baseline offset in a text frame. [Adjust text baseline and vertical position references](adjust-text-baseline-and-vertical-position/reference-index.md).
+- Open when looking up Adjust text spacing in InDesign: Adobe InDesign justification settings provide control over spacing in both justified and unjustified text. [Adjust text spacing](adjust-text-spacing.md).
+- Open when choosing among the Adjust text spacing topics in InDesign: Adjust letter spacing, Adjust word spacing and Flush space for even line distribution. [Adjust text spacing references](adjust-text-spacing/reference-index.md).
 - Open when looking up Adjust text spacing with tracking in InDesign. [Adjust text spacing with tracking](adjust-text-spacing-with-tracking.md).
 - Open when looking up Control glyph scaling in InDesign. [Control glyph scaling](control-glyph-scaling.md).
-- Open when looking up Edit and manage tab settings in InDesign. [Edit and manage tab settings](edit-and-manage-tab-settings.md).
-- Open when looking up Edit and manage tab settings in InDesign. [Edit and manage tab settings references](edit-and-manage-tab-settings/reference-index.md).
-- Open when looking up Highlight spacing issues in InDesign. [Highlight spacing issues](highlight-spacing-issues.md).
-- Open when looking up Highlight spacing issues in InDesign. [Highlight spacing issues references](highlight-spacing-issues/reference-index.md).
-- Open when looking up Set and repeat tabs in InDesign. [Set and repeat tabs](set-and-repeat-tabs.md).
-- Open when looking up Set and repeat tabs in InDesign. [Set and repeat tabs references](set-and-repeat-tabs/reference-index.md).
-- Open when looking up Set indents in InDesign. [Set indents](set-indents.md).
-- Open when looking up Set indents in InDesign. [Set indents references](set-indents/reference-index.md).
+- Open when looking up Edit and manage tab settings in InDesign: Adobe InDesign lets you move, remove, and change tab stops with precise control. [Edit and manage tab settings](edit-and-manage-tab-settings.md).
+- Open when choosing among the Edit and manage tab settings topics in InDesign: Change tab alignment, Delete a tab stop and Move a tab stop. [Edit and manage tab settings references](edit-and-manage-tab-settings/reference-index.md).
+- Open when looking up Highlight spacing issues in InDesign: Adobe InDesign can reveal text-spacing trouble through composition highlighting. [Highlight spacing issues](highlight-spacing-issues.md).
+- Open when choosing among the Highlight spacing issues topics in InDesign: Highlight text containing custom kerning and tracking. [Highlight spacing issues references](highlight-spacing-issues/reference-index.md).
+- Open when looking up Set and repeat tabs in InDesign: Adobe InDesign tabs position text at defined horizontal points and can also create repeated tab patterns. [Set and repeat tabs](set-and-repeat-tabs.md).
+- Open when choosing among the Set and repeat tabs topics in InDesign: Create repeated tabs at equal intervals and Set tabs for text alignment. [Set and repeat tabs references](set-and-repeat-tabs/reference-index.md).
+- Open when looking up Set indents in InDesign: Adobe InDesign paragraph indents control how text is inset and support hanging indents. [Set indents](set-indents.md).
+- Open when choosing among the 4 Set indents topics in InDesign, such as Create a hanging indent, Reset indents to zero and Set an indent using the Tabs dialog box. [Set indents references](set-indents/reference-index.md).
 - Open when looking up Specify characters for decimal tabs in InDesign. [Specify characters for decimal tabs](specify-characters-for-decimal-tabs.md).

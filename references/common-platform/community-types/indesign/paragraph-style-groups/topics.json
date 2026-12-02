@@ -7,6 +7,5 @@
   {"topic": "ParagraphStyleGroups.IndexSignature", "file": "community-types/indesign/paragraph-style-groups/index-signature.md", "summary": "Open when looking up ParagraphStyleGroups.IndexSignature in Shared Adobe platform.", "keywords": ["ParagraphStyleGroups.IndexSignature"]},
   {"topic": "ParagraphStyleGroups.itemByRange", "file": "community-types/indesign/paragraph-style-groups/item-by-range.md", "summary": "Open when looking up ParagraphStyleGroups.itemByRange in Shared Adobe platform.", "keywords": ["ParagraphStyleGroups.itemByRange"]},
   {"topic": "ParagraphStyleGroups.length", "file": "community-types/indesign/paragraph-style-groups/length.md", "summary": "Open when looking up ParagraphStyleGroups.length in Shared Adobe platform.", "keywords": ["ParagraphStyleGroups.length"]},
-  {"topic": "ParagraphStyleGroups.toSource", "file": "community-types/indesign/paragraph-style-groups/to-source.md", "summary": "Open when looking up ParagraphStyleGroups.toSource in Shared Adobe platform.", "keywords": ["ParagraphStyleGroups.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyleGroups.toSource", "file": "community-types/indesign/paragraph-style-groups/to-source.md", "summary": "Open when looking up ParagraphStyleGroups.toSource in Shared Adobe platform.", "keywords": ["ParagraphStyleGroups.toSource"]}
 ]}

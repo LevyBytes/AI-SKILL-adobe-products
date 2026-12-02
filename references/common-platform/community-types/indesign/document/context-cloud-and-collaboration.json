@@ -8,6 +8,5 @@
   {"topic": "Document.revertToProject", "file": "community-types/indesign/document/revert-to-project.md", "summary": "Open when looking up Document.revertToProject in Shared Adobe platform.", "keywords": ["Document.revertToProject"]},
   {"topic": "Document.saveACopyCloud", "file": "community-types/indesign/document/save-a-copy-cloud.md", "summary": "Open when looking up Document.saveACopyCloud in Shared Adobe platform.", "keywords": ["Document.saveACopyCloud"]},
   {"topic": "Document.saveAsCloud", "file": "community-types/indesign/document/save-as-cloud.md", "summary": "Open when looking up Document.saveAsCloud in Shared Adobe platform.", "keywords": ["Document.saveAsCloud"]},
-  {"topic": "Document.synchronizeWithVersionCue", "file": "community-types/indesign/document/synchronize-with-version-cue.md", "summary": "Open when looking up Document.synchronizeWithVersionCue in Shared Adobe platform.", "keywords": ["Document.synchronizeWithVersionCue"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.synchronizeWithVersionCue", "file": "community-types/indesign/document/synchronize-with-version-cue.md", "summary": "Open when looking up Document.synchronizeWithVersionCue in Shared Adobe platform.", "keywords": ["Document.synchronizeWithVersionCue"]}
 ]}

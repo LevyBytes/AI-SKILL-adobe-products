@@ -6,6 +6,5 @@
   {"topic": "Layer", "file": "uxp/photoshop-api-overview/layer.md", "summary": "Open when looking up Layer in Photoshop.", "keywords": ["Layer"]},
   {"topic": "Photoshop API - Synchronous vs Asynchronous", "file": "uxp/photoshop-api-overview/photoshop-api-synchronous-vs-asynchronous.md", "summary": "Open when looking up Photoshop API - Synchronous vs Asynchronous in Photoshop.", "keywords": ["Photoshop API - Synchronous vs Asynchronous"]},
   {"topic": "Photoshop API - UXP Scripting", "file": "uxp/photoshop-api-overview/photoshop-api-uxp-scripting.md", "summary": "Open when looking up Photoshop API - UXP Scripting in Photoshop.", "keywords": ["Photoshop API - UXP Scripting"]},
-  {"topic": "Photoshop Application", "file": "uxp/photoshop-api-overview/photoshop-application.md", "summary": "Open when looking up Photoshop Application in Photoshop.", "keywords": ["Photoshop Application"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Photoshop Application", "file": "uxp/photoshop-api-overview/photoshop-application.md", "summary": "Open when looking up Photoshop Application in Photoshop.", "keywords": ["Photoshop Application"]}
 ]}

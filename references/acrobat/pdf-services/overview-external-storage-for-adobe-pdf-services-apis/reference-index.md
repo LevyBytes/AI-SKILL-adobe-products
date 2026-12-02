@@ -8,4 +8,3 @@
 - Open when choosing temporary input or one-use output links. [Dropbox](dropbox.md).
 - Open when obtaining preauthenticated file or upload-session URLs. [SharePoint](share-point.md).
 - Open when selecting structured metadata for these tasks. [Topic catalog](topics.json).
-- Open when selecting a reference language. [Reference Language Selection](../../languages.md).

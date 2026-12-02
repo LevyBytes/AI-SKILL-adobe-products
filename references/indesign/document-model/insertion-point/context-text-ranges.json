@@ -14,6 +14,5 @@
   {"topic": "textFrames", "file": "document-model/insertion-point/text-frames.md", "summary": "Open when looking up textFrames in InDesign.", "keywords": ["textFrames"]},
   {"topic": "texts", "file": "document-model/insertion-point/texts.md", "summary": "Open when looking up texts in InDesign.", "keywords": ["texts"]},
   {"topic": "textStyleRanges", "file": "document-model/insertion-point/text-style-ranges.md", "summary": "Open when looking up textStyleRanges in InDesign.", "keywords": ["textStyleRanges"]},
-  {"topic": "words", "file": "document-model/insertion-point/words.md", "summary": "Open when looking up words in InDesign.", "keywords": ["words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "words", "file": "document-model/insertion-point/words.md", "summary": "Open when looking up words in InDesign.", "keywords": ["words"]}
 ]}

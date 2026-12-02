@@ -8,6 +8,5 @@
   {"topic": "Document.group", "file": "community-types/animate/document/group.md", "summary": "Open when looking up Document.group in Shared Adobe platform.", "keywords": ["Document.group"]},
   {"topic": "Document.library", "file": "community-types/animate/document/library.md", "summary": "Open when looking up Document.library in Shared Adobe platform.", "keywords": ["Document.library"]},
   {"topic": "Document.swapElement", "file": "community-types/animate/document/swap-element.md", "summary": "Open when looking up Document.swapElement in Shared Adobe platform.", "keywords": ["Document.swapElement"]},
-  {"topic": "Document.unGroup", "file": "community-types/animate/document/un-group.md", "summary": "Open when looking up Document.unGroup in Shared Adobe platform.", "keywords": ["Document.unGroup"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.unGroup", "file": "community-types/animate/document/un-group.md", "summary": "Open when looking up Document.unGroup in Shared Adobe platform.", "keywords": ["Document.unGroup"]}
 ]}

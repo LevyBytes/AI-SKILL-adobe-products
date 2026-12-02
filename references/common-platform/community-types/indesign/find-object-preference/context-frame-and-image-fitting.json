@@ -7,6 +7,5 @@
   {"topic": "FindObjectPreference.inverse", "file": "community-types/indesign/find-object-preference/inverse.md", "summary": "Open when looking up FindObjectPreference.inverse in Shared Adobe platform.", "keywords": ["FindObjectPreference.inverse"]},
   {"topic": "FindObjectPreference.leftCrop", "file": "community-types/indesign/find-object-preference/left-crop.md", "summary": "Open when looking up FindObjectPreference.leftCrop in Shared Adobe platform.", "keywords": ["FindObjectPreference.leftCrop"]},
   {"topic": "FindObjectPreference.rightCrop", "file": "community-types/indesign/find-object-preference/right-crop.md", "summary": "Open when looking up FindObjectPreference.rightCrop in Shared Adobe platform.", "keywords": ["FindObjectPreference.rightCrop"]},
-  {"topic": "FindObjectPreference.topCrop", "file": "community-types/indesign/find-object-preference/top-crop.md", "summary": "Open when looking up FindObjectPreference.topCrop in Shared Adobe platform.", "keywords": ["FindObjectPreference.topCrop"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FindObjectPreference.topCrop", "file": "community-types/indesign/find-object-preference/top-crop.md", "summary": "Open when looking up FindObjectPreference.topCrop in Shared Adobe platform.", "keywords": ["FindObjectPreference.topCrop"]}
 ]}

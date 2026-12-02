@@ -1,8 +1,8 @@
 # Photoshop - Status migration
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Basic migration example in Photoshop. [Basic migration example](basic-migration-example.md).
-- Open when looking up Basic migration example in Photoshop. [Basic migration example references](basic-migration-example/reference-index.md).
+- Open when looking up Basic migration example in Photoshop: Key differences. [Basic migration example](basic-migration-example.md).
+- Open when choosing among the Basic migration example topics in Photoshop: V1 approach and V2 approach. [Basic migration example references](basic-migration-example/reference-index.md).
 - Open when looking up Benefits of the unified endpoint in Photoshop. [Benefits of the unified endpoint](benefits-of-the-unified-endpoint.md).
 - Open when looking up Common migration issues in Photoshop. [Common migration issues references](common-migration-issues/reference-index.md).
 - Open when looking up Complete polling example in Photoshop. [Complete polling example](complete-polling-example.md).

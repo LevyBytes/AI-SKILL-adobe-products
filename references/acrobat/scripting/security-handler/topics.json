@@ -24,6 +24,5 @@
   {"topic": "signVisible", "file": "scripting/security-handler/sign-visible.md", "summary": "Open when looking up signVisible in Acrobat.", "keywords": ["signVisible"]},
   {"topic": "uiName", "file": "scripting/security-handler/ui-name.md", "summary": "Open when looking up uiName in Acrobat.", "keywords": ["uiName"]},
   {"topic": "validateFDF", "file": "scripting/security-handler/validate-fdf.md", "summary": "Open when looking up validateFDF in Acrobat.", "keywords": ["validateFDF"]},
-  {"topic": "Windows signing credentials", "file": "scripting/security-handler/windows-signing-credentials.md", "summary": "Open when looking up Windows signing credentials in Acrobat.", "keywords": ["Windows signing credentials"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Windows signing credentials", "file": "scripting/security-handler/windows-signing-credentials.md", "summary": "Open when looking up Windows signing credentials in Acrobat.", "keywords": ["Windows signing credentials"]}
 ]}

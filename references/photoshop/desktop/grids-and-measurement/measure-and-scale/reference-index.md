@@ -1,16 +1,16 @@
 # Photoshop - Measure and scale
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About the measurement scale and scale markers in Photoshop. [About the measurement scale and scale markers](about-the-measurement-scale-and-scale-markers.md).
-- Open when looking up About the measurement scale and scale markers in Photoshop. [About the measurement scale and scale markers references](about-the-measurement-scale-and-scale-markers/reference-index.md).
-- Open when looking up Create, edit, and delete data point presets in Photoshop. [Create, edit, and delete data point presets](create-edit-and-delete-data-point-presets.md).
-- Open when looking up Create, edit, and delete data point presets in Photoshop. [Create, edit, and delete data point presets references](create-edit-and-delete-data-point-presets/reference-index.md).
-- Open when looking up Manage measurement logs in Photoshop. [Manage measurement logs](manage-measurement-logs.md).
-- Open when looking up Manage measurement logs in Photoshop. [Manage measurement logs references](manage-measurement-logs/reference-index.md).
-- Open when looking up Manage measurement scales in Photoshop. [Manage measurement scales](manage-measurement-scales.md).
-- Open when looking up Manage measurement scales in Photoshop. [Manage measurement scales references](manage-measurement-scales/reference-index.md).
-- Open when looking up Manage scale markers in Photoshop. [Manage scale markers](manage-scale-markers.md).
-- Open when looking up Manage scale markers in Photoshop. [Manage scale markers references](manage-scale-markers/reference-index.md).
+- Open when looking up About the measurement scale and scale markers in Photoshop: In Adobe Photoshop, measurement scales and scale markers help you measure objects, define scales, calculate dimensions accurately, and log those dimensions. [About the measurement scale and scale markers](about-the-measurement-scale-and-scale-markers.md).
+- Open when choosing among the About the measurement scale and scale markers topics in Photoshop: Measurement in Photoshop, Measurement scale and Scale markers. [About the measurement scale and scale markers references](about-the-measurement-scale-and-scale-markers/reference-index.md).
+- Open when looking up Create, edit, and delete data point presets in Photoshop: Create, change, or remove data point presets in Photoshop when you want faster measurement workflows and reusable configurations. [Create, edit, and delete data point presets](create-edit-and-delete-data-point-presets.md).
+- Open when choosing among the Create, edit, and delete data point presets topics in Photoshop: Create a data point preset, Delete a data point preset and Edit a data point preset. [Create, edit, and delete data point presets references](create-edit-and-delete-data-point-presets/reference-index.md).
+- Open when looking up Manage measurement logs in Photoshop: The Photoshop Measurement Log panel lets you display, select, organize, and delete measurement data. [Manage measurement logs](manage-measurement-logs.md).
+- Open when choosing among the 5 Manage measurement logs topics in Photoshop, such as Display the Measurement Log, Export Measurement Log data and Reorder, resize, or sort columns in the log. [Manage measurement logs references](manage-measurement-logs/reference-index.md).
+- Open when looking up Manage measurement scales in Photoshop: Review how Photoshop handles measurement scales, including setting a scale, creating presets for scales used often, and removing presets. [Manage measurement scales](manage-measurement-scales.md).
+- Open when choosing among the Manage measurement scales topics in Photoshop: Create a measurement scale preset, Delete a measurement scale preset and Set measurement scale. [Manage measurement scales references](manage-measurement-scales/reference-index.md).
+- Open when looking up Manage scale markers in Photoshop: Learn how to create a scale marker, add or replace markers, and delete markers in Photoshop when measurement scales need a visible representation. [Manage scale markers](manage-scale-markers.md).
+- Open when choosing among the Manage scale markers topics in Photoshop: Add or replace scale markers, Create a scale marker and Delete a scale marker. [Manage scale markers references](manage-scale-markers/reference-index.md).
 - Open when looking up Measurement data points overview in Photoshop. [Measurement data points overview](measurement-data-points-overview.md).
-- Open when looking up Use the measurement log for performing measurements in Photoshop. [Use the measurement log for performing measurements](use-the-measurement-log-for-performing-measurements.md).
-- Open when looking up Use the measurement log for performing measurements in Photoshop. [Use the measurement log for performing measurements references](use-the-measurement-log-for-performing-measurements/reference-index.md).
+- Open when looking up Use the measurement log for performing measurements in Photoshop: Photoshop measurements can capture selections, distances, angles, and object counts, then save those results in the Measurement Log. [Use the measurement log for performing measurements](use-the-measurement-log-for-performing-measurements.md).
+- Open when choosing among the Use the measurement log for performing measurements topics in Photoshop: Measure and record data and Measurement Log behaviour. [Use the measurement log for performing measurements references](use-the-measurement-log-for-performing-measurements/reference-index.md).

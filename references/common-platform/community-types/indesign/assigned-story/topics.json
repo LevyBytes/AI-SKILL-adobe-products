@@ -7,6 +7,5 @@
   {"topic": "AssignedStory.filePath", "file": "community-types/indesign/assigned-story/file-path.md", "summary": "Open when looking up AssignedStory.filePath in Shared Adobe platform.", "keywords": ["AssignedStory.filePath"]},
   {"topic": "AssignedStory.move", "file": "community-types/indesign/assigned-story/move.md", "summary": "Open when looking up AssignedStory.move in Shared Adobe platform.", "keywords": ["AssignedStory.move"]},
   {"topic": "AssignedStory.properties", "file": "community-types/indesign/assigned-story/properties.md", "summary": "Open when looking up AssignedStory.properties in Shared Adobe platform.", "keywords": ["AssignedStory.properties"]},
-  {"topic": "AssignedStory.storyReference", "file": "community-types/indesign/assigned-story/story-reference.md", "summary": "Open when looking up AssignedStory.storyReference in Shared Adobe platform.", "keywords": ["AssignedStory.storyReference"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AssignedStory.storyReference", "file": "community-types/indesign/assigned-story/story-reference.md", "summary": "Open when looking up AssignedStory.storyReference in Shared Adobe platform.", "keywords": ["AssignedStory.storyReference"]}
 ]}

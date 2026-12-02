@@ -27,6 +27,5 @@
   {"topic": "Set a property value", "file": "desktop/layers/layer-properties/set-a-property-value.md", "summary": "Open when looking up Set a property value in After Effects.", "keywords": ["Set a property value"]},
   {"topic": "Set layer anchor point to center of content", "file": "desktop/layers/layer-properties/set-layer-anchor-point-to-center-of-content.md", "summary": "Open when looking up Set layer anchor point to center of content in After Effects.", "keywords": ["Set layer anchor point to center of content"]},
   {"topic": "Show or hide properties in the Timeline panel", "file": "desktop/layers/layer-properties/show-or-hide-properties-in-the-timeline-panel.md", "summary": "Open when looking up Show or hide properties in the Timeline panel in After Effects.", "keywords": ["Show or hide properties in the Timeline panel"]},
-  {"topic": "timeRemap", "file": "desktop/layers/layer-properties/time-remap.md", "summary": "Open when looking up timeRemap in After Effects.", "keywords": ["timeRemap"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "timeRemap", "file": "desktop/layers/layer-properties/time-remap.md", "summary": "Open when looking up timeRemap in After Effects.", "keywords": ["timeRemap"]}
 ]}

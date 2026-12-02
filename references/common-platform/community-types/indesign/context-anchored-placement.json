@@ -4,6 +4,5 @@
   {"topic": "AnchoredRelativeTo", "file": "community-types/indesign/anchored-relative-to.md", "summary": "Open when looking up AnchoredRelativeTo in Shared Adobe platform.", "keywords": ["AnchoredRelativeTo"]},
   {"topic": "AnchorPosition", "file": "community-types/indesign/anchor-position.md", "summary": "Open when looking up AnchorPosition in Shared Adobe platform.", "keywords": ["AnchorPosition"]},
   {"topic": "HorizontalAlignment", "file": "community-types/indesign/horizontal-alignment.md", "summary": "Open when looking up HorizontalAlignment in Shared Adobe platform.", "keywords": ["HorizontalAlignment"]},
-  {"topic": "VerticalAlignment", "file": "community-types/indesign/vertical-alignment.md", "summary": "Open when looking up VerticalAlignment in Shared Adobe platform.", "keywords": ["VerticalAlignment"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VerticalAlignment", "file": "community-types/indesign/vertical-alignment.md", "summary": "Open when looking up VerticalAlignment in Shared Adobe platform.", "keywords": ["VerticalAlignment"]}
 ]}

@@ -8,6 +8,5 @@
   {"topic": "PreflightProfileRule.flag", "file": "community-types/indesign/preflight-profile-rule/flag.md", "summary": "Open when looking up PreflightProfileRule.flag in Shared Adobe platform.", "keywords": ["PreflightProfileRule.flag"]},
   {"topic": "PreflightProfileRule.properties", "file": "community-types/indesign/preflight-profile-rule/properties.md", "summary": "Open when looking up PreflightProfileRule.properties in Shared Adobe platform.", "keywords": ["PreflightProfileRule.properties"]},
   {"topic": "PreflightProfileRule.remove", "file": "community-types/indesign/preflight-profile-rule/remove.md", "summary": "Open when looking up PreflightProfileRule.remove in Shared Adobe platform.", "keywords": ["PreflightProfileRule.remove"]},
-  {"topic": "PreflightProfileRule.ruleDataObjects", "file": "community-types/indesign/preflight-profile-rule/rule-data-objects.md", "summary": "Open when looking up PreflightProfileRule.ruleDataObjects in Shared Adobe platform.", "keywords": ["PreflightProfileRule.ruleDataObjects"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PreflightProfileRule.ruleDataObjects", "file": "community-types/indesign/preflight-profile-rule/rule-data-objects.md", "summary": "Open when looking up PreflightProfileRule.ruleDataObjects in Shared Adobe platform.", "keywords": ["PreflightProfileRule.ruleDataObjects"]}
 ]}

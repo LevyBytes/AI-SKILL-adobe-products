@@ -7,6 +7,5 @@
   {"topic": "AutoCADRasterFormat", "file": "community-types/illustrator/auto-cad-raster-format.md", "summary": "Open when looking up AutoCADRasterFormat in Shared Adobe platform.", "keywords": ["AutoCADRasterFormat"]},
   {"topic": "AutoCADUnit", "file": "community-types/illustrator/auto-cad-unit.md", "summary": "Open when looking up AutoCADUnit in Shared Adobe platform.", "keywords": ["AutoCADUnit"]},
   {"topic": "ExportOptionsAutoCAD", "file": "community-types/illustrator/export-options-auto-cad.md", "summary": "Open when looking up ExportOptionsAutoCAD in Shared Adobe platform.", "keywords": ["ExportOptionsAutoCAD"]},
-  {"topic": "OpenOptionsAutoCAD", "file": "community-types/illustrator/open-options-auto-cad.md", "summary": "Open when looking up OpenOptionsAutoCAD in Shared Adobe platform.", "keywords": ["OpenOptionsAutoCAD"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "OpenOptionsAutoCAD", "file": "community-types/illustrator/open-options-auto-cad.md", "summary": "Open when looking up OpenOptionsAutoCAD in Shared Adobe platform.", "keywords": ["OpenOptionsAutoCAD"]}
 ]}

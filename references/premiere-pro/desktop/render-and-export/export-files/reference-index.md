@@ -1,10 +1,10 @@
 # Premiere Pro - Export files
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Best practices for exporting video for social media and phones in Premiere Pro. [Best practices for exporting video for social media and phones](social-and-phone-export-practices.md).
-- Open when looking up Best practices for exporting video for social media and phones in Premiere Pro. [Best practices for exporting video for social media and phones references](social-and-phone-export/reference-index.md).
-- Open when looking up Create and export HDR videos for YouTube on Mac in Premiere Pro. [Create and export HDR videos for YouTube on Mac](create-and-export-hdr-videos-for-you-tube-on-mac.md).
-- Open when looking up Create and export HDR videos for YouTube on Mac in Premiere Pro. [Create and export HDR videos for YouTube on Mac references](mac-youtube-hdr/reference-index.md).
+- Open when looking up Best practices for exporting video for social media and phones in Premiere Pro: Settings and techniques for better Premiere exports to social media platforms and mobile devices. [Best practices for exporting video for social media and phones](social-and-phone-export-practices.md).
+- Open when choosing among the Best practices for exporting video for social media and phones topics in Premiere Pro: Tips for creating social videos and Tips for creating videos for mobile devices. [Best practices for exporting video for social media and phones references](social-and-phone-export/reference-index.md).
+- Open when looking up Create and export HDR videos for YouTube on Mac in Premiere Pro: Prepare HDR (High Dynamic Range) videos for YouTube when your computer has an HDR display. [Create and export HDR videos for YouTube on Mac](create-and-export-hdr-videos-for-you-tube-on-mac.md).
+- Open when choosing among the 5 Create and export HDR videos for YouTube on Mac topics in Premiere Pro, such as Configure color management settings in Premiere, Export your project and iPhone HDR media. [Create and export HDR videos for YouTube on Mac references](mac-youtube-hdr/reference-index.md).
 - Open when looking up Create and save custom presets in Premiere Pro. [Create and save custom presets](create-and-save-custom-presets.md).
 - Open when looking up Export a project as a Final Cut Pro XML file in Premiere Pro. [Export a project as a Final Cut Pro XML file](export-a-project-as-a-final-cut-pro-xml-file.md).
 - Open when looking up Export a project as an EDL file in Premiere Pro. [Export a project as an EDL file](export-a-project-as-an-edl-file.md).
@@ -14,19 +14,19 @@
 - Open when looking up Export caption tracks in Premiere Pro. [Export caption tracks](export-caption-tracks.md).
 - Open when looking up Export directly to Adobe Media Encoder in Premiere Pro. [Export directly to Adobe Media Encoder](export-directly-to-adobe-media-encoder.md).
 - Open when looking up Export OMF files for Pro Tools in Premiere Pro. [Export OMF files for Pro Tools](export-omf-files-for-pro-tools.md).
-- Open when looking up Export options in Premiere in Premiere Pro. [Export options in Premiere](export-options-in-premiere.md).
-- Open when looking up Export options in Premiere in Premiere Pro. [Export options in Premiere references](export-options-in-premiere/reference-index.md).
+- Open when looking up Export options in Premiere in Premiere Pro: Additional export options in Adobe Premiere for files, sharing, and cross-application workflows. [Export options in Premiere](export-options-in-premiere.md).
+- Open when choosing among the 3 Export options in Premiere topics in Premiere Pro, such as Export files for further editing and Export formats for different devices and websites. [Export options in Premiere references](export-options-in-premiere/reference-index.md).
 - Open when looking up Export transcripts in Premiere Pro. [Export transcripts](export-transcripts.md).
-- Open when looking up Export video in Premiere Pro. [Export video](export-video.md).
+- Open when looking up Export video in Premiere Pro: Export from Premiere and publish video directly to social platforms such as Facebook, TikTok, and YouTube. [Export video](export-video.md).
 - Open when looking up Export video and audio files in Premiere Pro. [Export video and audio files](export-video-and-audio-files.md).
-- Open when looking up Export video in Premiere Pro. [Export video references](export-video/reference-index.md).
-- Open when looking up Manage presets in Premiere Pro. [Manage presets](manage-presets.md).
-- Open when looking up Manage presets in Premiere Pro. [Manage presets references](manage-presets/reference-index.md).
-- Open when looking up Preset Manager overview in Premiere Pro. [Preset Manager overview](preset-manager-overview.md).
-- Open when looking up Preset Manager overview in Premiere Pro. [Preset Manager overview references](preset-manager-overview/reference-index.md).
+- Open when choosing among the Export video topics in Premiere Pro: Exporting in Premiere (Video Tutorial). [Export video references](export-video/reference-index.md).
+- Open when looking up Manage presets in Premiere Pro: Manage preset sorting, searching, display choices, favorites, and deletion for presets added in Adobe Premiere. [Manage presets](manage-presets.md).
+- Open when choosing among the 4 Manage presets topics in Premiere Pro, such as Delete presets, Mark presets as favorites and Search and display presets. [Manage presets references](manage-presets/reference-index.md).
+- Open when looking up Preset Manager overview in Premiere Pro: How Preset Manager supports choosing pre-defined export settings, importing or exporting presets for sharing, and saving your own. [Preset Manager overview](preset-manager-overview.md).
+- Open when choosing among the Preset Manager overview topics in Premiere Pro: Access the Preset Manager. [Preset Manager overview references](preset-manager-overview/reference-index.md).
 - Open when looking up Quickly export a video file in Premiere Pro. [Quickly export a video file](quickly-export-a-video-file.md).
 - Open when looking up Supported export file formats in Premiere Pro. [Supported export file formats](supported-export-file-formats.md).
-- Open when looking up Supported features for exporting OMF files for Pro Tools in Premiere Pro. [Supported features for exporting OMF files for Pro Tools](supported-features-for-exporting-omf-files-for-pro-tools.md).
-- Open when looking up Supported features for exporting OMF files for Pro Tools in Premiere Pro. [Supported features for exporting OMF files for Pro Tools references](pro-tools-omf-export/reference-index.md).
-- Open when looking up Video encoding settings in Premiere Pro. [Video encoding settings](video-encoding-settings.md).
-- Open when looking up Video encoding settings in Premiere Pro. [Video encoding settings references](video-encoding-settings/reference-index.md).
+- Open when looking up Supported features for exporting OMF files for Pro Tools in Premiere Pro: Supported features and best practices for clean OMF handoffs from Adobe Premiere to Pro Tools. [Supported features for exporting OMF files for Pro Tools](supported-features-for-exporting-omf-files-for-pro-tools.md).
+- Open when choosing among the Supported features for exporting OMF files for Pro Tools topics in Premiere Pro: Best practices for importing OMF files into Pro Tools and Supported features in OMF files. [Supported features for exporting OMF files for Pro Tools references](pro-tools-omf-export/reference-index.md).
+- Open when looking up Video encoding settings in Premiere Pro: Reference for the video encoding settings offered during export in Adobe Premiere. [Video encoding settings](video-encoding-settings.md).
+- Open when choosing among the 11 Video encoding settings topics in Premiere Pro, such as Average (cd/m^2), Color Primaries and Export Color Space. [Video encoding settings references](video-encoding-settings/reference-index.md).

@@ -13,6 +13,5 @@
   {"topic": "Resources", "file": "desktop/get-started/planning-and-setup/resources.md", "summary": "Open when looking up Resources in After Effects.", "keywords": ["Resources"]},
   {"topic": "Storyboards and scripts (screenplays)", "file": "desktop/get-started/planning-and-setup/storyboards-and-scripts-screenplays.md", "summary": "Open when looking up Storyboards and scripts (screenplays) in After Effects.", "keywords": ["Storyboards and scripts (screenplays)"]},
   {"topic": "Supported file types", "file": "desktop/get-started/planning-and-setup/supported-file-types.md", "summary": "Open when looking up Supported file types in After Effects.", "keywords": ["Supported file types"]},
-  {"topic": "Tip of the day", "file": "desktop/get-started/planning-and-setup/tip-of-the-day.md", "summary": "Open when looking up Tip of the day in After Effects.", "keywords": ["Tip of the day"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tip of the day", "file": "desktop/get-started/planning-and-setup/tip-of-the-day.md", "summary": "Open when looking up Tip of the day in After Effects.", "keywords": ["Tip of the day"]}
 ]}

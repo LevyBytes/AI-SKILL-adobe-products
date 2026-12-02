@@ -4,6 +4,5 @@
   {"topic": "NO_RESOURCE", "file": "document-model/version-state/noresource.md", "summary": "Open when looking up NO_RESOURCE in InDesign.", "keywords": ["NO_RESOURCE"]},
   {"topic": "PROJECT_FILE_NEWER", "file": "document-model/version-state/projectfilenewer.md", "summary": "Open when looking up PROJECT_FILE_NEWER in InDesign.", "keywords": ["PROJECT_FILE_NEWER"]},
   {"topic": "VERSION_CONFLICT", "file": "document-model/version-state/versionconflict.md", "summary": "Open when looking up VERSION_CONFLICT in InDesign.", "keywords": ["VERSION_CONFLICT"]},
-  {"topic": "VERSION_UNKNOWN", "file": "document-model/version-state/versionunknown.md", "summary": "Open when looking up VERSION_UNKNOWN in InDesign.", "keywords": ["VERSION_UNKNOWN"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VERSION_UNKNOWN", "file": "document-model/version-state/versionunknown.md", "summary": "Open when looking up VERSION_UNKNOWN in InDesign.", "keywords": ["VERSION_UNKNOWN"]}
 ]}

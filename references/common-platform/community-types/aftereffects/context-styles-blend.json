@@ -13,6 +13,5 @@
   {"topic": "_Satin", "file": "community-types/aftereffects/satin.md", "summary": "Open when looking up _Satin in Shared Adobe platform.", "keywords": ["_Satin"]},
   {"topic": "_Stroke", "file": "community-types/aftereffects/stroke.md", "summary": "Open when looking up _Stroke in Shared Adobe platform.", "keywords": ["_Stroke"]},
   {"topic": "_Swatch", "file": "community-types/aftereffects/swatch.md", "summary": "Open when looking up _Swatch in Shared Adobe platform.", "keywords": ["_Swatch"]},
-  {"topic": "_SwatchValue", "file": "community-types/aftereffects/swatch-value.md", "summary": "Open when looking up _SwatchValue in Shared Adobe platform.", "keywords": ["_SwatchValue"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_SwatchValue", "file": "community-types/aftereffects/swatch-value.md", "summary": "Open when looking up _SwatchValue in Shared Adobe platform.", "keywords": ["_SwatchValue"]}
 ]}

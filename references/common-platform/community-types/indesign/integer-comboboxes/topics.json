@@ -7,6 +7,5 @@
   {"topic": "IntegerComboboxes.IndexSignature", "file": "community-types/indesign/integer-comboboxes/index-signature.md", "summary": "Open when looking up IntegerComboboxes.IndexSignature in Shared Adobe platform.", "keywords": ["IntegerComboboxes.IndexSignature"]},
   {"topic": "IntegerComboboxes.itemByRange", "file": "community-types/indesign/integer-comboboxes/item-by-range.md", "summary": "Open when looking up IntegerComboboxes.itemByRange in Shared Adobe platform.", "keywords": ["IntegerComboboxes.itemByRange"]},
   {"topic": "IntegerComboboxes.length", "file": "community-types/indesign/integer-comboboxes/length.md", "summary": "Open when looking up IntegerComboboxes.length in Shared Adobe platform.", "keywords": ["IntegerComboboxes.length"]},
-  {"topic": "IntegerComboboxes.toSource", "file": "community-types/indesign/integer-comboboxes/to-source.md", "summary": "Open when looking up IntegerComboboxes.toSource in Shared Adobe platform.", "keywords": ["IntegerComboboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "IntegerComboboxes.toSource", "file": "community-types/indesign/integer-comboboxes/to-source.md", "summary": "Open when looking up IntegerComboboxes.toSource in Shared Adobe platform.", "keywords": ["IntegerComboboxes.toSource"]}
 ]}

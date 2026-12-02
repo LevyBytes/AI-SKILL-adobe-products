@@ -6,6 +6,5 @@
   {"topic": "AEGP_NewMemHandle", "file": "plugin-sdk/aegp-memory-suite1/aegp-new-mem-handle.md", "summary": "Open when looking up AEGP_NewMemHandle in After Effects.", "keywords": ["AEGP_NewMemHandle"]},
   {"topic": "AEGP_ResizeMemHandle", "file": "plugin-sdk/aegp-memory-suite1/aegp-resize-mem-handle.md", "summary": "Open when looking up AEGP_ResizeMemHandle in After Effects.", "keywords": ["AEGP_ResizeMemHandle"]},
   {"topic": "AEGP_SetMemReportingOn", "file": "plugin-sdk/aegp-memory-suite1/aegp-set-mem-reporting-on.md", "summary": "Open when looking up AEGP_SetMemReportingOn in After Effects.", "keywords": ["AEGP_SetMemReportingOn"]},
-  {"topic": "AEGP_UnlockMemHandle", "file": "plugin-sdk/aegp-memory-suite1/aegp-unlock-mem-handle.md", "summary": "Open when looking up AEGP_UnlockMemHandle in After Effects.", "keywords": ["AEGP_UnlockMemHandle"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AEGP_UnlockMemHandle", "file": "plugin-sdk/aegp-memory-suite1/aegp-unlock-mem-handle.md", "summary": "Open when looking up AEGP_UnlockMemHandle in After Effects.", "keywords": ["AEGP_UnlockMemHandle"]}
 ]}

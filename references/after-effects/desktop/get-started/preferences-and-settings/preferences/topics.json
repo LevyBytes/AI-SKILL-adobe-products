@@ -75,6 +75,5 @@
   {"topic": "Video preferences", "file": "desktop/get-started/preferences-and-settings/preferences/video-preferences.md", "summary": "Open when looking up Video preferences in After Effects.", "keywords": ["Video preferences"]},
   {"topic": "Viewer Quality", "file": "desktop/get-started/preferences-and-settings/preferences/viewer-quality.md", "summary": "Open when looking up Viewer Quality in After Effects.", "keywords": ["Viewer Quality"]},
   {"topic": "Windows", "file": "desktop/get-started/preferences-and-settings/preferences/windows.md", "summary": "Open when looking up Windows in After Effects.", "keywords": ["Windows"]},
-  {"topic": "XMP Metadata", "file": "desktop/get-started/preferences-and-settings/preferences/xmp-metadata.md", "summary": "Open when looking up XMP Metadata in After Effects.", "keywords": ["XMP Metadata"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XMP Metadata", "file": "desktop/get-started/preferences-and-settings/preferences/xmp-metadata.md", "summary": "Open when looking up XMP Metadata in After Effects.", "keywords": ["XMP Metadata"]}
 ]}

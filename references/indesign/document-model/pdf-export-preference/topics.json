@@ -7,6 +7,5 @@
   {"topic": "PDF permissions and passwords", "file": "document-model/pdf-export-preference/context-pdf-security.md", "summary": "Open when checking pdf permissions and passwords in InDesign - PDFExportPreference.", "keywords": ["PDF permissions and passwords"]},
   {"topic": "PDF image compression and sampling", "file": "document-model/pdf-export-preference/context-pdf-compression.md", "summary": "Open when checking pdf image compression and sampling in InDesign - PDFExportPreference.", "keywords": ["PDF image compression and sampling"]},
   {"topic": "PDF pages, structure and output profiles", "file": "document-model/pdf-export-preference/context-pdf-output.md", "summary": "Open when checking pdf pages, structure and output profiles in InDesign - PDFExportPreference.", "keywords": ["PDF pages, structure and output profiles"]},
-  {"topic": "Events and listeners", "file": "document-model/pdf-export-preference/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - PDFExportPreference.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/pdf-export-preference/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - PDFExportPreference.", "keywords": ["Events and listeners"]}
 ]}

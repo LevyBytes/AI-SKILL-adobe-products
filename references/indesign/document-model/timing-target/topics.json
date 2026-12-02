@@ -15,6 +15,5 @@
   {"topic": "reverseAnimation", "file": "document-model/timing-target/reverse-animation.md", "summary": "Open when looking up reverseAnimation in InDesign.", "keywords": ["reverseAnimation"]},
   {"topic": "toSource", "file": "document-model/timing-target/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/timing-target/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "unlink", "file": "document-model/timing-target/unlink.md", "summary": "Open when looking up unlink in InDesign.", "keywords": ["unlink"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "unlink", "file": "document-model/timing-target/unlink.md", "summary": "Open when looking up unlink in InDesign.", "keywords": ["unlink"]}
 ]}

@@ -8,6 +8,5 @@
   {"topic": "How to Read a File", "file": "uxp/how-do-i/how-to-read-a-file.md", "summary": "Open when looking up How to Read a File in Photoshop.", "keywords": ["How to Read a File"]},
   {"topic": "How to Use Promises and async/await", "file": "uxp/how-do-i/how-to-use-promises-and-async-await.md", "summary": "Open when looking up How to Use Promises and async/await in Photoshop.", "keywords": ["How to Use Promises and async/await"]},
   {"topic": "How to Write a File", "file": "uxp/how-do-i/how-to-write-a-file.md", "summary": "Open when looking up How to Write a File in Photoshop.", "keywords": ["How to Write a File"]},
-  {"topic": "How to write debugging statements", "file": "uxp/how-do-i/how-to-write-debugging-statements.md", "summary": "Open when looking up How to write debugging statements in Photoshop.", "keywords": ["How to write debugging statements"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "How to write debugging statements", "file": "uxp/how-do-i/how-to-write-debugging-statements.md", "summary": "Open when looking up How to write debugging statements in Photoshop.", "keywords": ["How to write debugging statements"]}
 ]}

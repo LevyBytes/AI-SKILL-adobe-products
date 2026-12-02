@@ -7,6 +7,5 @@
   {"topic": "TextVariables.IndexSignature", "file": "community-types/indesign/text-variables/index-signature.md", "summary": "Open when looking up TextVariables.IndexSignature in Shared Adobe platform.", "keywords": ["TextVariables.IndexSignature"]},
   {"topic": "TextVariables.itemByRange", "file": "community-types/indesign/text-variables/item-by-range.md", "summary": "Open when looking up TextVariables.itemByRange in Shared Adobe platform.", "keywords": ["TextVariables.itemByRange"]},
   {"topic": "TextVariables.length", "file": "community-types/indesign/text-variables/length.md", "summary": "Open when looking up TextVariables.length in Shared Adobe platform.", "keywords": ["TextVariables.length"]},
-  {"topic": "TextVariables.toSource", "file": "community-types/indesign/text-variables/to-source.md", "summary": "Open when looking up TextVariables.toSource in Shared Adobe platform.", "keywords": ["TextVariables.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextVariables.toSource", "file": "community-types/indesign/text-variables/to-source.md", "summary": "Open when looking up TextVariables.toSource in Shared Adobe platform.", "keywords": ["TextVariables.toSource"]}
 ]}

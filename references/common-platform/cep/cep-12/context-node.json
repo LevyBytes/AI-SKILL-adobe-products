@@ -8,7 +8,6 @@
   {"topic": "Node.js Support", "file": "cep/cep-12/node-js-support.md", "summary": "Open when looking up Node.js Support in Shared Adobe platform.", "keywords": ["Node.js Support"]},
   {"topic": "NodeJS", "file": "cep/cep-12/node-js.md", "summary": "Open when looking up NodeJS in Shared Adobe platform.", "keywords": ["NodeJS"]},
   {"topic": "require path is absolute instead of relative", "file": "cep/cep-12/require-path-is-absolute-instead-of-relative.md", "summary": "Open when looking up require path is absolute instead of relative in Shared Adobe platform.", "keywords": ["require path is absolute instead of relative"]},
-  {"topic": "Using Node.js APIs (since CEP 10.0)", "file": "cep/cep-12/using-node-js-apis-since-cep-10-0.md", "summary": "Open when looking up Using Node.js APIs (since CEP 10.0) in Shared Adobe platform.", "keywords": ["Using Node.js APIs (since CEP 10.0)"]},
-  {"topic": "Using Node.js APIs (since CEP 7.0)", "file": "cep/cep-12/using-node-js-apis-since-cep-7-0.md", "summary": "Open when looking up Using Node.js APIs (since CEP 7.0) in Shared Adobe platform.", "keywords": ["Using Node.js APIs (since CEP 7.0)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Using Node.js APIs (since CEP 10.0)", "file": "cep/cep-12/cep-10-0-using-node-js-apis.md", "summary": "Open when looking up Using Node.js APIs (since CEP 10.0) in Shared Adobe platform.", "keywords": ["Using Node.js APIs (since CEP 10.0)"]},
+  {"topic": "Using Node.js APIs (since CEP 7.0)", "file": "cep/cep-12/cep-7-0-using-node-js-apis.md", "summary": "Open when looking up Using Node.js APIs (since CEP 7.0) in Shared Adobe platform.", "keywords": ["Using Node.js APIs (since CEP 7.0)"]}
 ]}

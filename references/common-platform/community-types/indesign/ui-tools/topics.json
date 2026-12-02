@@ -35,6 +35,5 @@
   {"topic": "UITools.TABLE_TOOL", "file": "community-types/indesign/ui-tools/tabletool.md", "summary": "Open when looking up UITools.TABLE_TOOL in Shared Adobe platform.", "keywords": ["UITools.TABLE_TOOL"]},
   {"topic": "UITools.TYPE_ON_PATH_TOOL", "file": "community-types/indesign/ui-tools/typeonpathtool.md", "summary": "Open when looking up UITools.TYPE_ON_PATH_TOOL in Shared Adobe platform.", "keywords": ["UITools.TYPE_ON_PATH_TOOL"]},
   {"topic": "UITools.TYPE_TOOL", "file": "community-types/indesign/ui-tools/typetool.md", "summary": "Open when looking up UITools.TYPE_TOOL in Shared Adobe platform.", "keywords": ["UITools.TYPE_TOOL"]},
-  {"topic": "UITools.ZOOM_TOOL", "file": "community-types/indesign/ui-tools/zoomtool.md", "summary": "Open when looking up UITools.ZOOM_TOOL in Shared Adobe platform.", "keywords": ["UITools.ZOOM_TOOL"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UITools.ZOOM_TOOL", "file": "community-types/indesign/ui-tools/zoomtool.md", "summary": "Open when looking up UITools.ZOOM_TOOL in Shared Adobe platform.", "keywords": ["UITools.ZOOM_TOOL"]}
 ]}

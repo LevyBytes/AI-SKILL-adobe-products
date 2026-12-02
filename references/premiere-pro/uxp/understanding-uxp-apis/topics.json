@@ -10,6 +10,5 @@
   {"topic": "Practical Example", "file": "uxp/understanding-uxp-apis/practical-example.md", "summary": "Open when looking up Practical Example in Premiere Pro.", "keywords": ["Practical Example"]},
   {"topic": "Premiere APIs", "file": "uxp/understanding-uxp-apis/premiere-apis.md", "summary": "Open when looking up Premiere APIs in Premiere Pro.", "keywords": ["Premiere APIs"]},
   {"topic": "Unified JavaScript Engine", "file": "uxp/understanding-uxp-apis/unified-java-script-engine.md", "summary": "Open when looking up Unified JavaScript Engine in Premiere Pro.", "keywords": ["Unified JavaScript Engine"]},
-  {"topic": "UXP Core APIs", "file": "uxp/understanding-uxp-apis/uxp-core-apis.md", "summary": "Open when looking up UXP Core APIs in Premiere Pro.", "keywords": ["UXP Core APIs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UXP Core APIs", "file": "uxp/understanding-uxp-apis/uxp-core-apis.md", "summary": "Open when looking up UXP Core APIs in Premiere Pro.", "keywords": ["UXP Core APIs"]}
 ]}

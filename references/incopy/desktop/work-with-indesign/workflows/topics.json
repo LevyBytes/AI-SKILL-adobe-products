@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/incopy", "topics": [
-  {"topic": "Adjusting Workflow", "file": "desktop/work-with-indesign/workflows/adjusting-workflow.md", "summary": "Open when looking up Adjusting Workflow in InCopy.", "keywords": ["Adjusting Workflow"]},
-  {"topic": "Adjusting Workflow references", "file": "desktop/work-with-indesign/workflows/adjusting-workflow/reference-index.md", "summary": "Open when looking up Adjusting Workflow in InCopy.", "keywords": ["Adjusting Workflow references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Adjusting Workflow", "file": "desktop/work-with-indesign/workflows/adjusting-workflow.md", "summary": "Open when looking up Adjusting Workflow in InCopy: InDesign users can move content from one existing assignment to another, or out of the Unassigned InCopy Content section in the Assignments panel.", "keywords": ["Adjusting Workflow"]},
+  {"topic": "Adjusting Workflow references", "file": "desktop/work-with-indesign/workflows/adjusting-workflow/reference-index.md", "summary": "Open when choosing among the 8 Adjusting Workflow topics in InCopy, such as Change the assignment location, Correct mistakes and Delete assignments (InDesign).", "keywords": ["Adjusting Workflow references"]}
 ]}

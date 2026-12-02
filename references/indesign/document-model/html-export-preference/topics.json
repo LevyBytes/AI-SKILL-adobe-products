@@ -35,6 +35,5 @@
   {"topic": "toSource", "file": "document-model/html-export-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/html-export-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "useSVGAs", "file": "document-model/html-export-preference/use-svg-as.md", "summary": "Open when looking up useSVGAs in InDesign.", "keywords": ["useSVGAs"]},
-  {"topic": "viewDocumentAfterExport", "file": "document-model/html-export-preference/view-document-after-export.md", "summary": "Open when looking up viewDocumentAfterExport in InDesign.", "keywords": ["viewDocumentAfterExport"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "viewDocumentAfterExport", "file": "document-model/html-export-preference/view-document-after-export.md", "summary": "Open when looking up viewDocumentAfterExport in InDesign.", "keywords": ["viewDocumentAfterExport"]}
 ]}

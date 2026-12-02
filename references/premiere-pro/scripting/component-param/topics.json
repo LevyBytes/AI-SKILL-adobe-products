@@ -18,6 +18,5 @@
   {"topic": "ComponentParam.setInterpolationTypeAtKey()", "file": "scripting/component-param/set-interpolation-type-at-key.md", "summary": "Open when looking up ComponentParam.setInterpolationTypeAtKey() in Premiere Pro.", "keywords": ["ComponentParam.setInterpolationTypeAtKey()"]},
   {"topic": "ComponentParam.setTimeVarying()", "file": "scripting/component-param/set-time-varying.md", "summary": "Open when looking up ComponentParam.setTimeVarying() in Premiere Pro.", "keywords": ["ComponentParam.setTimeVarying()"]},
   {"topic": "ComponentParam.setValue()", "file": "scripting/component-param/set-value.md", "summary": "Open when looking up ComponentParam.setValue() in Premiere Pro.", "keywords": ["ComponentParam.setValue()"]},
-  {"topic": "ComponentParam.setValueAtKey()", "file": "scripting/component-param/set-value-at-key.md", "summary": "Open when looking up ComponentParam.setValueAtKey() in Premiere Pro.", "keywords": ["ComponentParam.setValueAtKey()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ComponentParam.setValueAtKey()", "file": "scripting/component-param/set-value-at-key.md", "summary": "Open when looking up ComponentParam.setValueAtKey() in Premiere Pro.", "keywords": ["ComponentParam.setValueAtKey()"]}
 ]}

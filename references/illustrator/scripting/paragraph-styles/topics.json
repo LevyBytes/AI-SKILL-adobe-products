@@ -5,6 +5,5 @@
   {"topic": "ParagraphStyles.length", "file": "scripting/paragraph-styles/length.md", "summary": "Open when looking up ParagraphStyles.length in Illustrator.", "keywords": ["ParagraphStyles.length"]},
   {"topic": "ParagraphStyles.parent", "file": "scripting/paragraph-styles/parent.md", "summary": "Open when looking up ParagraphStyles.parent in Illustrator.", "keywords": ["ParagraphStyles.parent"]},
   {"topic": "ParagraphStyles.removeAll()", "file": "scripting/paragraph-styles/remove-all.md", "summary": "Open when looking up ParagraphStyles.removeAll() in Illustrator.", "keywords": ["ParagraphStyles.removeAll()"]},
-  {"topic": "ParagraphStyles.typename", "file": "scripting/paragraph-styles/typename.md", "summary": "Open when looking up ParagraphStyles.typename in Illustrator.", "keywords": ["ParagraphStyles.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphStyles.typename", "file": "scripting/paragraph-styles/typename.md", "summary": "Open when looking up ParagraphStyles.typename in Illustrator.", "keywords": ["ParagraphStyles.typename"]}
 ]}

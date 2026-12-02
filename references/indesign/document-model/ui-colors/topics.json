@@ -35,6 +35,5 @@
   {"topic": "TEAL", "file": "document-model/ui-colors/teal.md", "summary": "Open when looking up TEAL in InDesign.", "keywords": ["TEAL"]},
   {"topic": "VIOLET", "file": "document-model/ui-colors/violet.md", "summary": "Open when looking up VIOLET in InDesign.", "keywords": ["VIOLET"]},
   {"topic": "WHITE", "file": "document-model/ui-colors/white.md", "summary": "Open when looking up WHITE in InDesign.", "keywords": ["WHITE"]},
-  {"topic": "YELLOW", "file": "document-model/ui-colors/yellow.md", "summary": "Open when looking up YELLOW in InDesign.", "keywords": ["YELLOW"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "YELLOW", "file": "document-model/ui-colors/yellow.md", "summary": "Open when looking up YELLOW in InDesign.", "keywords": ["YELLOW"]}
 ]}

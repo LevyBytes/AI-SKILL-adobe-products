@@ -14,6 +14,5 @@
   {"topic": "PreviewTypes", "file": "community-types/indesign/preview-types.md", "summary": "Open when looking up PreviewTypes in Shared Adobe platform.", "keywords": ["PreviewTypes"]},
   {"topic": "TagRaster", "file": "community-types/indesign/tag-raster.md", "summary": "Open when looking up TagRaster in Shared Adobe platform.", "keywords": ["TagRaster"]},
   {"topic": "TagTransparency", "file": "community-types/indesign/tag-transparency.md", "summary": "Open when looking up TagTransparency in Shared Adobe platform.", "keywords": ["TagTransparency"]},
-  {"topic": "TagVector", "file": "community-types/indesign/tag-vector.md", "summary": "Open when looking up TagVector in Shared Adobe platform.", "keywords": ["TagVector"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TagVector", "file": "community-types/indesign/tag-vector.md", "summary": "Open when looking up TagVector in Shared Adobe platform.", "keywords": ["TagVector"]}
 ]}

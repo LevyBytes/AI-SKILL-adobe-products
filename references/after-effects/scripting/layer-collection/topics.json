@@ -12,6 +12,5 @@
   {"topic": "LayerCollection.addVerticalBoxText()", "file": "scripting/layer-collection/add-vertical-box-text.md", "summary": "Open when looking up LayerCollection.addVerticalBoxText() in After Effects.", "keywords": ["LayerCollection.addVerticalBoxText()"]},
   {"topic": "LayerCollection.addVerticalText()", "file": "scripting/layer-collection/add-vertical-text.md", "summary": "Open when looking up LayerCollection.addVerticalText() in After Effects.", "keywords": ["LayerCollection.addVerticalText()"]},
   {"topic": "LayerCollection.byName()", "file": "scripting/layer-collection/by-name.md", "summary": "Open when looking up LayerCollection.byName() in After Effects.", "keywords": ["LayerCollection.byName()"]},
-  {"topic": "LayerCollection.precompose()", "file": "scripting/layer-collection/precompose.md", "summary": "Open when looking up LayerCollection.precompose() in After Effects.", "keywords": ["LayerCollection.precompose()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "LayerCollection.precompose()", "file": "scripting/layer-collection/precompose.md", "summary": "Open when looking up LayerCollection.precompose() in After Effects.", "keywords": ["LayerCollection.precompose()"]}
 ]}

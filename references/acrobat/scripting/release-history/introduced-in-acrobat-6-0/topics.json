@@ -28,6 +28,5 @@
   {"topic": "Span", "file": "scripting/release-history/introduced-in-acrobat-6-0/span.md", "summary": "Open when looking up Span in Acrobat.", "keywords": ["Span"]},
   {"topic": "spell", "file": "scripting/release-history/introduced-in-acrobat-6-0/spell.md", "summary": "Open when looking up spell in Acrobat.", "keywords": ["spell"]},
   {"topic": "Thermometer", "file": "scripting/release-history/introduced-in-acrobat-6-0/thermometer.md", "summary": "Open when looking up Thermometer in Acrobat.", "keywords": ["Thermometer"]},
-  {"topic": "util", "file": "scripting/release-history/introduced-in-acrobat-6-0/util.md", "summary": "Open when looking up util in Acrobat.", "keywords": ["util"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "util", "file": "scripting/release-history/introduced-in-acrobat-6-0/util.md", "summary": "Open when looking up util in Acrobat.", "keywords": ["util"]}
 ]}

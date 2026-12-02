@@ -13,6 +13,5 @@
   {"topic": "_CommandID.RemoveMask", "file": "community-types/aftereffects/command-id/remove-mask.md", "summary": "Open when looking up _CommandID.RemoveMask in Shared Adobe platform.", "keywords": ["_CommandID.RemoveMask"]},
   {"topic": "_CommandID.ResetMask", "file": "community-types/aftereffects/command-id/reset-mask.md", "summary": "Open when looking up _CommandID.ResetMask in Shared Adobe platform.", "keywords": ["_CommandID.ResetMask"]},
   {"topic": "_CommandID.UngroupShapes", "file": "community-types/aftereffects/command-id/ungroup-shapes.md", "summary": "Open when looking up _CommandID.UngroupShapes in Shared Adobe platform.", "keywords": ["_CommandID.UngroupShapes"]},
-  {"topic": "_CommandID.UnlockAllMasks", "file": "community-types/aftereffects/command-id/unlock-all-masks.md", "summary": "Open when looking up _CommandID.UnlockAllMasks in Shared Adobe platform.", "keywords": ["_CommandID.UnlockAllMasks"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.UnlockAllMasks", "file": "community-types/aftereffects/command-id/unlock-all-masks.md", "summary": "Open when looking up _CommandID.UnlockAllMasks in Shared Adobe platform.", "keywords": ["_CommandID.UnlockAllMasks"]}
 ]}

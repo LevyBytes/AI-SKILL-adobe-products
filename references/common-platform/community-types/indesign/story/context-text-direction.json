@@ -7,6 +7,5 @@
   {"topic": "Story.paragraphDirection", "file": "community-types/indesign/story/paragraph-direction.md", "summary": "Open when looking up Story.paragraphDirection in Shared Adobe platform.", "keywords": ["Story.paragraphDirection"]},
   {"topic": "Story.paragraphKashidaWidth", "file": "community-types/indesign/story/paragraph-kashida-width.md", "summary": "Open when looking up Story.paragraphKashidaWidth in Shared Adobe platform.", "keywords": ["Story.paragraphKashidaWidth"]},
   {"topic": "Story.xOffsetDiacritic", "file": "community-types/indesign/story/x-offset-diacritic.md", "summary": "Open when looking up Story.xOffsetDiacritic in Shared Adobe platform.", "keywords": ["Story.xOffsetDiacritic"]},
-  {"topic": "Story.yOffsetDiacritic", "file": "community-types/indesign/story/y-offset-diacritic.md", "summary": "Open when looking up Story.yOffsetDiacritic in Shared Adobe platform.", "keywords": ["Story.yOffsetDiacritic"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Story.yOffsetDiacritic", "file": "community-types/indesign/story/y-offset-diacritic.md", "summary": "Open when looking up Story.yOffsetDiacritic in Shared Adobe platform.", "keywords": ["Story.yOffsetDiacritic"]}
 ]}

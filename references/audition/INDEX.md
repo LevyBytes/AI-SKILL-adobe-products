@@ -10,4 +10,3 @@ Select the editing mode and audio workflow before following a procedure. Preserv
 - Open when looking up Desktop workflows in Audition. [Desktop workflows references](desktop/reference-index.md).
 - Open when checking product guidance against its source. [Official documentation](https://helpx.adobe.com/audition.html).
 - Open when reviewing the product overview. [Product overview](README.md).
-- Open when you need a language version of references other than English. [Reference Language Selection](languages.md).

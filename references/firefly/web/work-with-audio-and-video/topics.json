@@ -1,7 +1,6 @@
 {"schema_version": 1, "owner": "references/firefly", "topics": [
-  {"topic": "Work with audio", "file": "web/work-with-audio-and-video/work-with-audio.md", "summary": "Open when looking up Work with audio in Firefly.", "keywords": ["Work with audio"]},
-  {"topic": "Work with audio references", "file": "web/work-with-audio-and-video/work-with-audio/reference-index.md", "summary": "Open when looking up Work with audio in Firefly.", "keywords": ["Work with audio references"]},
-  {"topic": "Work with video", "file": "web/work-with-audio-and-video/work-with-video.md", "summary": "Open when looking up Work with video in Firefly.", "keywords": ["Work with video"]},
-  {"topic": "Work with video references", "file": "web/work-with-audio-and-video/work-with-video/reference-index.md", "summary": "Open when looking up Work with video in Firefly.", "keywords": ["Work with video references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Work with audio", "file": "web/work-with-audio-and-video/work-with-audio.md", "summary": "Open when looking up Work with audio in Firefly: Translate audio.", "keywords": ["Work with audio"]},
+  {"topic": "Work with audio references", "file": "web/work-with-audio-and-video/work-with-audio/reference-index.md", "summary": "Open when choosing among the 10 Work with audio topics in Firefly, such as Add pauses to the speech text, Add tone to the speech text and Fix pronunciation in the speech text.", "keywords": ["Work with audio references"]},
+  {"topic": "Work with video", "file": "web/work-with-audio-and-video/work-with-video.md", "summary": "Open when looking up Work with video in Firefly: Generate videos using text prompts.", "keywords": ["Work with video"]},
+  {"topic": "Work with video references", "file": "web/work-with-audio-and-video/work-with-video/reference-index.md", "summary": "Open when choosing among the 11 Work with video topics in Firefly, such as Best practices for writing content for Text to avatar.", "keywords": ["Work with video references"]}
 ]}

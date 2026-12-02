@@ -19,6 +19,5 @@
   {"topic": "TabStopInfo", "file": "community-types/illustrator/tab-stop-info.md", "summary": "Open when looking up TabStopInfo in Shared Adobe platform.", "keywords": ["TabStopInfo"]},
   {"topic": "TextAntialias", "file": "community-types/illustrator/text-antialias.md", "summary": "Open when looking up TextAntialias in Shared Adobe platform.", "keywords": ["TextAntialias"]},
   {"topic": "TextOrientation", "file": "community-types/illustrator/text-orientation.md", "summary": "Open when looking up TextOrientation in Shared Adobe platform.", "keywords": ["TextOrientation"]},
-  {"topic": "WariChuJustificationType", "file": "community-types/illustrator/wari-chu-justification-type.md", "summary": "Open when looking up WariChuJustificationType in Shared Adobe platform.", "keywords": ["WariChuJustificationType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WariChuJustificationType", "file": "community-types/illustrator/wari-chu-justification-type.md", "summary": "Open when looking up WariChuJustificationType in Shared Adobe platform.", "keywords": ["WariChuJustificationType"]}
 ]}

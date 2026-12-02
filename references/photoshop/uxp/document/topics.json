@@ -31,6 +31,5 @@
   {"topic": "suspendHistory", "file": "uxp/document/suspend-history.md", "summary": "Open when looking up suspendHistory in Photoshop.", "keywords": ["suspendHistory"]},
   {"topic": "trap", "file": "uxp/document/trap.md", "summary": "Open when looking up trap in Photoshop.", "keywords": ["trap"]},
   {"topic": "trim", "file": "uxp/document/trim.md", "summary": "Open when looking up trim in Photoshop.", "keywords": ["trim"]},
-  {"topic": "Type declaration", "file": "uxp/document/type-declaration.md", "summary": "Open when looking up Type declaration in Photoshop.", "keywords": ["Type declaration"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Type declaration", "file": "uxp/document/type-declaration.md", "summary": "Open when looking up Type declaration in Photoshop.", "keywords": ["Type declaration"]}
 ]}

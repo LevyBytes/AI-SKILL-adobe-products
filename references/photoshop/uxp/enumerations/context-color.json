@@ -8,6 +8,5 @@
   {"topic": "Dither", "file": "uxp/enumerations/dither.md", "summary": "Open when looking up Dither in Photoshop.", "keywords": ["Dither"]},
   {"topic": "ForcedColors", "file": "uxp/enumerations/forced-colors.md", "summary": "Open when looking up ForcedColors in Photoshop.", "keywords": ["ForcedColors"]},
   {"topic": "Intent", "file": "uxp/enumerations/intent.md", "summary": "Open when looking up Intent in Photoshop.", "keywords": ["Intent"]},
-  {"topic": "Palette", "file": "uxp/enumerations/palette.md", "summary": "Open when looking up Palette in Photoshop.", "keywords": ["Palette"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Palette", "file": "uxp/enumerations/palette.md", "summary": "Open when looking up Palette in Photoshop.", "keywords": ["Palette"]}
 ]}

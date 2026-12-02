@@ -7,8 +7,8 @@ Open when selecting an exact reference: [Topic catalog](context-aegp-rendering.j
 - Open when looking up AEGP_ColorSettingsSuite5 in After Effects [AEGP_ColorSettingsSuite5 references](aegp-color-settings-suite5/reference-index.md).
 - Open when looking up AEGP_CompositeSuite2 in After Effects [AEGP_CompositeSuite2 references](aegp-composite-suite2/reference-index.md).
 - Open when looking up AEGP_IterateSuite1 in After Effects [AEGP_IterateSuite1 references](aegp-iterate-suite1/reference-index.md).
-- Open when looking up AEGP_LayerRenderOptionsSuite1 in After Effects [AEGP_LayerRenderOptionsSuite1](aegp-layer-render-options-suite1.md).
-- Open when looking up AEGP_LayerRenderOptionsSuite1 in After Effects [AEGP_LayerRenderOptionsSuite1 references](aegp-layer-render-options-suite1/reference-index.md).
+- Open when looking up AEGP_LayerRenderOptionsSuite1 in After Effects: New in 13.0 [AEGP_LayerRenderOptionsSuite1](aegp-layer-render-options-suite1.md).
+- Open when choosing among the 14 AEGP_LayerRenderOptionsSuite1 members in After Effects, such as AEGP_Dispose, AEGP_Duplicate and AEGP_GetDownsampleFactor [AEGP_LayerRenderOptionsSuite1 references](aegp-layer-render-options-suite1/reference-index.md).
 - Open when looking up AEGP_OutputModuleSuite4 in After Effects [AEGP_OutputModuleSuite4 references](aegp-output-module-suite4/reference-index.md).
 - Open when looking up AEGP_RenderOptionsSuite4 in After Effects [AEGP_RenderOptionsSuite4 references](aegp-render-options-suite4/reference-index.md).
 - Open when looking up AEGP_RenderQueueMonitorSuite1 in After Effects [AEGP_RenderQueueMonitorSuite1 references](aegp-render-queue-monitor-suite1/reference-index.md).

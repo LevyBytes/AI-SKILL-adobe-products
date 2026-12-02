@@ -16,6 +16,5 @@
   {"topic": "unlink(path, callback)", "file": "uxp/require-fs/unlink.md", "summary": "Open when looking up unlink(path, callback) in Premiere Pro.", "keywords": ["unlink(path, callback)"]},
   {"topic": "write(fd, buffer, offset, length, position, callback)", "file": "uxp/require-fs/write.md", "summary": "Open when looking up write(fd, buffer, offset, length, position, callback) in Premiere Pro.", "keywords": ["write(fd, buffer, offset, length, position, callback)"]},
   {"topic": "writeFile(path, data, options, callback)", "file": "uxp/require-fs/write-file.md", "summary": "Open when looking up writeFile(path, data, options, callback) in Premiere Pro.", "keywords": ["writeFile(path, data, options, callback)"]},
-  {"topic": "writeFileSync(path, data, options)", "file": "uxp/require-fs/write-file-sync.md", "summary": "Open when looking up writeFileSync(path, data, options) in Premiere Pro.", "keywords": ["writeFileSync(path, data, options)"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "writeFileSync(path, data, options)", "file": "uxp/require-fs/write-file-sync.md", "summary": "Open when looking up writeFileSync(path, data, options) in Premiere Pro.", "keywords": ["writeFileSync(path, data, options)"]}
 ]}

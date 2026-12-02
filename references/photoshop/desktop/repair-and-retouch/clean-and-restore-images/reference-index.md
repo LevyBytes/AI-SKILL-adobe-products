@@ -5,16 +5,16 @@
 - Open when looking up Change pixels to transparent with the Background Eraser tool in Photoshop. [Change pixels to transparent with the Background Eraser tool](change-pixels-to-transparent-with-the-background-eraser-tool.md).
 - Open when looking up Create 360-degree panoramas in Photoshop. [Create 360-degree panoramas](create-360-degree-panoramas.md).
 - Open when looking up Create panoramic images with Photomerge in Photoshop. [Create panoramic images with Photomerge](create-panoramic-images-with-photomerge.md).
-- Open when looking up Create smoother brush strokes using stroke smoothing in Photoshop. [Create smoother brush strokes using stroke smoothing](create-smoother-brush-strokes-using-stroke-smoothing.md).
-- Open when looking up Create smoother brush strokes using stroke smoothing in Photoshop. [Create smoother brush strokes using stroke smoothing references](create-smoother-brush-strokes-using-stroke-smoothing/reference-index.md).
+- Open when looking up Create smoother brush strokes using stroke smoothing in Photoshop: Use stroke smoothing in Adobe Photoshop to control line quality and reduce shaky strokes. [Create smoother brush strokes using stroke smoothing](create-smoother-brush-strokes-using-stroke-smoothing.md).
+- Open when choosing among the Create smoother brush strokes using stroke smoothing topics in Photoshop: Stroke smoothing settings. [Create smoother brush strokes using stroke smoothing references](create-smoother-brush-strokes-using-stroke-smoothing/reference-index.md).
 - Open when looking up Define an image as a preset pattern in Photoshop. [Define an image as a preset pattern](define-an-image-as-a-preset-pattern.md).
 - Open when looking up Define planes to adjust perspective in Photoshop. [Define planes to adjust perspective](define-planes-to-adjust-perspective.md).
-- Open when looking up Edit different perspectives in the same image in Photoshop. [Edit different perspectives in the same image](edit-different-perspectives-in-the-same-image.md).
-- Open when looking up Edit different perspectives in the same image in Photoshop. [Edit different perspectives in the same image references](multiple-perspectives/reference-index.md).
+- Open when looking up Edit different perspectives in the same image in Photoshop: Use Perspective Warp in Adobe Photoshop to change some perspectives in one image while keeping others intact. [Edit different perspectives in the same image](edit-different-perspectives-in-the-same-image.md).
+- Open when choosing among the Edit different perspectives in the same image topics in Photoshop: Edit multiple perspectives independently and Preserve one perspective while editing others. [Edit different perspectives in the same image references](multiple-perspectives/reference-index.md).
 - Open when looking up Enhance image quality with Generative Upscale in Photoshop. [Enhance image quality with Generative Upscale](enhance-image-quality-with-generative-upscale.md).
 - Open when looking up Erase parts of an image with the Eraser tool in Photoshop. [Erase parts of an image with the Eraser tool](erase-parts-of-an-image-with-the-eraser-tool.md).
-- Open when looking up Get started with Photomerge in Photoshop. [Get started with Photomerge](get-started-with-photomerge.md).
-- Open when looking up Get started with Photomerge in Photoshop. [Get started with Photomerge references](get-started-with-photomerge/reference-index.md).
+- Open when looking up Get started with Photomerge in Photoshop: Capture and prepare photos for building wide panoramic images in Adobe Photoshop. [Get started with Photomerge](get-started-with-photomerge.md).
+- Open when choosing among the Get started with Photomerge topics in Photoshop: Take better source photos for Photomerge. [Get started with Photomerge references](get-started-with-photomerge/reference-index.md).
 - Open when looking up Keyboard shortcuts to adjust perspective in Photoshop. [Keyboard shortcuts to adjust perspective](keyboard-shortcuts-to-adjust-perspective.md).
 - Open when looking up Manipulate the planes to adjust perspective in Photoshop. [Manipulate the planes to adjust perspective](manipulate-the-planes-to-adjust-perspective.md).
 - Open when looking up Remove imperfections with the Spot Healing Brush in Photoshop. [Remove imperfections with the Spot Healing Brush](remove-imperfections-with-the-spot-healing-brush.md).

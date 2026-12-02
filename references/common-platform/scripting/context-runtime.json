@@ -24,6 +24,5 @@
   {"topic": "$.screens", "file": "scripting/screens.md", "summary": "Open when looking up $.screens in Shared Adobe platform.", "keywords": ["$.screens"]},
   {"topic": "$.setenv()", "file": "scripting/setenv.md", "summary": "Open when looking up $.setenv() in Shared Adobe platform.", "keywords": ["$.setenv()"]},
   {"topic": "$.sleep()", "file": "scripting/sleep.md", "summary": "Open when looking up $.sleep() in Shared Adobe platform.", "keywords": ["$.sleep()"]},
-  {"topic": "$.version", "file": "scripting/version.md", "summary": "Open when looking up $.version in Shared Adobe platform.", "keywords": ["$.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "$.version", "file": "scripting/version.md", "summary": "Open when looking up $.version in Shared Adobe platform.", "keywords": ["$.version"]}
 ]}

@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/acrobat", "topics": [
-  {"topic": "Customize PDF Space experiences", "file": "web/pdf-spaces/customize-pdf-space-experiences.md", "summary": "Open when looking up Customize PDF Space experiences in Acrobat.", "keywords": ["Customize PDF Space experiences"]},
-  {"topic": "Customize PDF Space experiences references", "file": "web/pdf-spaces/customize-pdf-space-experiences/reference-index.md", "summary": "Open when looking up Customize PDF Space experiences in Acrobat.", "keywords": ["Customize PDF Space experiences references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Customize PDF Space experiences", "file": "web/pdf-spaces/customize-pdf-space-experiences.md", "summary": "Open when looking up Customize PDF Space experiences in Acrobat: Shape the way people who receive your PDF Space encounter it from the overview page.", "keywords": ["Customize PDF Space experiences"]},
+  {"topic": "Customize PDF Space experiences references", "file": "web/pdf-spaces/customize-pdf-space-experiences/reference-index.md", "summary": "Open when choosing among the 5 Customize PDF Space experiences topics in Acrobat, such as Add and manage items, Arrange the items and Customize the AI-generated audio summary.", "keywords": ["Customize PDF Space experiences references"]}
 ]}

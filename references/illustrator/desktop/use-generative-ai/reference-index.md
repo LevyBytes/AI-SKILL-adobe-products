@@ -10,20 +10,20 @@
 - Open when looking up Generate shape fills in Illustrator. [Generate shape fills](generate-shape-fills.md).
 - Open when looking up Generate similar variations without text prompts in Illustrator. [Generate similar variations without text prompts](generate-similar-variations-without-text-prompts.md).
 - Open when looking up Generate vector artwork from raster images in Illustrator. [Generate vector artwork from raster images](generate-vector-artwork-from-raster-images.md).
-- Open when looking up Generate vector graphics to expand artwork in Illustrator. [Generate vector graphics to expand artwork](generate-vector-graphics-to-expand-artwork.md).
-- Open when looking up Generate vector graphics to expand artwork in Illustrator. [Generate vector graphics to expand artwork references](generate-vector-graphics-to-expand-artwork/reference-index.md).
+- Open when looking up Generate vector graphics to expand artwork in Illustrator: Use Generative Expand to extend artwork with vector graphics that blend naturally into the existing design. [Generate vector graphics to expand artwork](generate-vector-graphics-to-expand-artwork.md).
+- Open when choosing among the Generate vector graphics to expand artwork topics in Illustrator: Expand artwork and Scenarios with different objects. [Generate vector graphics to expand artwork references](generate-vector-graphics-to-expand-artwork/reference-index.md).
 - Open when looking up Manage generated variations in Illustrator. [Manage generated variations](manage-generated-variations.md).
 - Open when looking up Options to expand the expanded artwork in Illustrator. [Options to expand the expanded artwork](options-to-expand-the-expanded-artwork.md).
 - Open when looking up Partner models in Adobe Illustrator in Illustrator. [Partner models in Adobe Illustrator](partner-models-in-adobe-illustrator.md).
-- Open when looking up Recolor artwork with text prompts in Illustrator. [Recolor artwork with text prompts](recolor-artwork-with-text-prompts.md).
-- Open when looking up Recolor artwork with text prompts in Illustrator. [Recolor artwork with text prompts references](recolor-artwork-with-text-prompts/reference-index.md).
+- Open when looking up Recolor artwork with text prompts in Illustrator: Use Generative Recolor to quickly change an artwork color scheme. [Recolor artwork with text prompts](recolor-artwork-with-text-prompts.md).
+- Open when choosing among the Recolor artwork with text prompts topics in Illustrator: Provide feedback on the output and Refine the output. [Recolor artwork with text prompts references](recolor-artwork-with-text-prompts/reference-index.md).
 - Open when looking up Remove background from images in Illustrator. [Remove background from images](remove-background-from-images.md).
 - Open when looking up Scenarios with linked variations in Illustrator. [Scenarios with linked variations](scenarios-with-linked-variations.md).
 - Open when looking up Scenarios with repeat shape fill generation in Illustrator. [Scenarios with repeat shape fill generation](scenarios-with-repeat-shape-fill-generation.md).
-- Open when looking up Use Auto Select in Illustrator. [Use Auto Select](use-auto-select.md).
-- Open when looking up Use Auto Select in Illustrator. [Use Auto Select references](use-auto-select/reference-index.md).
+- Open when looking up Use Auto Select in Illustrator: Use Auto Select in generative AI when you want Illustrator to choose the best model for a prompt. [Use Auto Select](use-auto-select.md).
+- Open when choosing among the Use Auto Select topics in Illustrator: Auto Select capabilities and Credit usage. [Use Auto Select references](use-auto-select/reference-index.md).
 - Open when looking up Use generative AI in Illustrator. [Use generative AI](use-generative-ai.md).
-- Open when looking up View 2D objects from new angles in Illustrator. [View 2D objects from new angles](view-2-d-objects-from-new-angles.md).
-- Open when looking up View 2D objects from new angles in Illustrator. [View 2D objects from new angles references](view-2-d-objects-from-new-angles/reference-index.md).
-- Open when looking up When to use Turntable and 3D in Illustrator. [When to use Turntable and 3D](when-to-use-turntable-and-3-d.md).
-- Open when looking up When to use Turntable and 3D in Illustrator. [When to use Turntable and 3D references](when-to-use-turntable-and-3-d/reference-index.md).
+- Open when looking up View 2D objects from new angles in Illustrator: Turntable in Adobe Illustrator lets you inspect vector and raster objects from multiple angles. [View 2D objects from new angles](view-2-d-objects-from-new-angles.md).
+- Open when choosing among the View 2D objects from new angles topics in Illustrator: Access the views later, Edit the views and Generate multiple views. [View 2D objects from new angles references](view-2-d-objects-from-new-angles/reference-index.md).
+- Open when looking up When to use Turntable and 3D in Illustrator: Decide whether Turntable or 3D in Adobe Illustrator is the better tool for exploring object angles. [When to use Turntable and 3D](when-to-use-turntable-and-3-d.md).
+- Open when choosing among the When to use Turntable and 3D topics in Illustrator: Unsupported objects for Turntable, When to use 3D and When to use Turntable. [When to use Turntable and 3D references](when-to-use-turntable-and-3-d/reference-index.md).

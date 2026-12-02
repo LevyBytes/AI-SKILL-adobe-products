@@ -9,6 +9,5 @@
   {"topic": "XMLData.parse", "file": "scripting/xml-data/parse.md", "summary": "Open when looking up XMLData.parse in Acrobat.", "keywords": ["XMLData.parse"]},
   {"topic": "XPath Boolean and income queries", "file": "scripting/xml-data/xpath-booleans-and-income.md", "summary": "Open when looking up XPath Boolean and income queries in Acrobat.", "keywords": ["XPath Boolean and income queries"]},
   {"topic": "XPath child selection and strings", "file": "scripting/xml-data/xpath-child-selection-and-strings.md", "summary": "Open when looking up XPath child selection and strings in Acrobat.", "keywords": ["XPath child selection and strings"]},
-  {"topic": "XPath nodes and attributes", "file": "scripting/xml-data/xpath-nodes-and-attributes.md", "summary": "Open when looking up XPath nodes and attributes in Acrobat.", "keywords": ["XPath nodes and attributes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XPath nodes and attributes", "file": "scripting/xml-data/xpath-nodes-and-attributes.md", "summary": "Open when looking up XPath nodes and attributes in Acrobat.", "keywords": ["XPath nodes and attributes"]}
 ]}

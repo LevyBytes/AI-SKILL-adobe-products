@@ -11,6 +11,5 @@
   {"topic": "rotationY", "file": "desktop/layer-3-d/rotation-y.md", "summary": "Open when looking up rotationY in After Effects.", "keywords": ["rotationY"]},
   {"topic": "rotationZ", "file": "desktop/layer-3-d/rotation-z.md", "summary": "Open when looking up rotationZ in After Effects.", "keywords": ["rotationZ"]},
   {"topic": "specularIntensity", "file": "desktop/layer-3-d/specular-intensity.md", "summary": "Open when looking up specularIntensity in After Effects.", "keywords": ["specularIntensity"]},
-  {"topic": "specularShininess", "file": "desktop/layer-3-d/specular-shininess.md", "summary": "Open when looking up specularShininess in After Effects.", "keywords": ["specularShininess"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "specularShininess", "file": "desktop/layer-3-d/specular-shininess.md", "summary": "Open when looking up specularShininess in After Effects.", "keywords": ["specularShininess"]}
 ]}

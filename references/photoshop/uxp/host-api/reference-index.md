@@ -1,51 +1,51 @@
 # Photoshop - Host api
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Action in Photoshop. [Action](action.md).
-- Open when looking up Action in Photoshop. [Action references](action/reference-index.md).
-- Open when looking up ActionSet in Photoshop. [ActionSet](action-set.md).
-- Open when looking up ActionSet in Photoshop. [ActionSet references](action-set/reference-index.md).
+- Open when looking up Action in Photoshop: Models one Action in the Actions palette. [Action](action.md).
+- Open when choosing among the 3 Action members in Photoshop, such as delete and play. [Action references](action/reference-index.md).
+- Open when looking up ActionSet in Photoshop: Photoshop Actions. [ActionSet](action-set.md).
+- Open when choosing among the 3 ActionSet members in Photoshop, such as delete and play. [ActionSet references](action-set/reference-index.md).
 - Open when looking up Application in Photoshop. [Application references](application/reference-index.md).
-- Open when looking up Channel in Photoshop. [Channel](channel.md).
-- Open when looking up Channel in Photoshop. [Channel references](channel/reference-index.md).
-- Open when looking up Channels in Photoshop. [Channels](channels.md).
-- Open when looking up Channels in Photoshop. [Channels references](channels/reference-index.md).
-- Open when looking up CharacterStyle in Photoshop. [CharacterStyle](character-style.md).
-- Open when looking up CharacterStyle in Photoshop. [CharacterStyle references](character-style/reference-index.md).
-- Open when looking up ColorSampler in Photoshop. [ColorSampler](color-sampler.md).
-- Open when looking up ColorSampler in Photoshop. [ColorSampler references](color-sampler/reference-index.md).
-- Open when looking up ColorSamplers in Photoshop. [ColorSamplers](color-samplers.md).
-- Open when looking up ColorSamplers in Photoshop. [ColorSamplers references](color-samplers/reference-index.md).
+- Open when looking up Channel in Photoshop: A Photoshop document exposes each channel through this Channel model. [Channel](channel.md).
+- Open when choosing among the 3 Channel members in Photoshop, such as merge. [Channel references](channel/reference-index.md).
+- Open when looking up Channels in Photoshop: The Channels collection supports array-style access to document channels and retains ExtendScript-style helpers such as getByName. [Channels](channels.md).
+- Open when choosing among the 4 Channels members in Photoshop, such as getByName, Indexable and removeAll. [Channels references](channels/reference-index.md).
+- Open when looking up CharacterStyle in Photoshop: Stores Character panel-related settings for Photoshop text. [CharacterStyle](character-style.md).
+- Open when choosing among the CharacterStyle members in Photoshop: reset. [CharacterStyle references](character-style/reference-index.md).
+- Open when looking up ColorSampler in Photoshop: Models a ColorSampler object in the Photoshop DOM. [ColorSampler](color-sampler.md).
+- Open when choosing among the ColorSampler members in Photoshop: move and remove. [ColorSampler references](color-sampler/reference-index.md).
+- Open when looking up ColorSamplers in Photoshop: The ColorSamplers collection provides array-style access to a document's ColorSamplers. [ColorSamplers](color-samplers.md).
+- Open when choosing among the 2 ColorSamplers members in Photoshop, such as removeAll. [ColorSamplers references](color-samplers/reference-index.md).
 - Open when looking up Count item in Photoshop. [Count item references](count-item/reference-index.md).
-- Open when looking up CountItems in Photoshop. [CountItems](count-items.md).
-- Open when looking up CountItems in Photoshop. [CountItems references](count-items/reference-index.md).
-- Open when looking up Documents in Photoshop. [Documents](documents.md).
-- Open when looking up Documents in Photoshop. [Documents references](documents/reference-index.md).
-- Open when looking up Guide in Photoshop. [Guide](guide.md).
-- Open when looking up Guide in Photoshop. [Guide references](guide/reference-index.md).
-- Open when looking up Guides in Photoshop. [Guides](guides.md).
-- Open when looking up Guides in Photoshop. [Guides references](guides/reference-index.md).
+- Open when looking up CountItems in Photoshop: CountItems is a collection class for accessing the document's CountItem entries. [CountItems](count-items.md).
+- Open when choosing among the 11 CountItems members in Photoshop, such as activateGroupByIndex, createGroup and getAll. [CountItems references](count-items/reference-index.md).
+- Open when looking up Documents in Photoshop: Collection class that supports array-style access to the application's open-document list. [Documents](documents.md).
+- Open when choosing among the 3 Documents members in Photoshop, such as getByName and Indexable. [Documents references](documents/reference-index.md).
+- Open when looking up Guide in Photoshop: Represents one guide in the document. [Guide](guide.md).
+- Open when choosing among the Guide members in Photoshop: delete. [Guide references](guide/reference-index.md).
+- Open when looking up Guides in Photoshop: Collection class that supports array-style access to guides in a document. [Guides](guides.md).
+- Open when choosing among the 3 Guides members in Photoshop, such as Indexable and removeAll. [Guides references](guides/reference-index.md).
 - Open when looking up HistoryState in Photoshop. [HistoryState](history-state.md).
-- Open when looking up HistoryStates in Photoshop. [HistoryStates](history-states.md).
-- Open when looking up HistoryStates in Photoshop. [HistoryStates references](history-states/reference-index.md).
-- Open when looking up LayerComp in Photoshop. [LayerComp](layer-comp.md).
-- Open when looking up LayerComp in Photoshop. [LayerComp references](layer-comp/reference-index.md).
-- Open when looking up LayerComps in Photoshop. [LayerComps](layer-comps.md).
-- Open when looking up LayerComps in Photoshop. [LayerComps references](layer-comps/reference-index.md).
-- Open when looking up Layers in Photoshop. [Layers](layers.md).
-- Open when looking up Layers in Photoshop. [Layers references](layers/reference-index.md).
+- Open when looking up HistoryStates in Photoshop: This collection class supports array-style access to a document's history states and also offers familiar ExtendScript-style helpers such as getByName. [HistoryStates](history-states.md).
+- Open when choosing among the HistoryStates members in Photoshop: getByName and Indexable. [HistoryStates references](history-states/reference-index.md).
+- Open when looking up LayerComp in Photoshop: One layer comp in the document is represented by this object. [LayerComp](layer-comp.md).
+- Open when choosing among the 5 LayerComp members in Photoshop, such as apply, recapture and resetLayerComp. [LayerComp references](layer-comp/reference-index.md).
+- Open when looking up LayerComps in Photoshop: Use LayerComps as a collection that supports array-style access to a document's Layer Comps. [LayerComps](layer-comps.md).
+- Open when choosing among the 4 LayerComps members in Photoshop, such as getAllByName, Indexable and removeAll. [LayerComps references](layer-comps/reference-index.md).
+- Open when looking up Layers in Photoshop: Use Layers as the document-layer collection: it provides array-style access to the application's layer list for a document, and it also retains familiar ExtendScript. [Layers](layers.md).
+- Open when choosing among the 3 Layers members in Photoshop, such as getByName and Indexable. [Layers references](layers/reference-index.md).
 - Open when looking up Objects in Photoshop. [Objects references](objects/reference-index.md).
-- Open when looking up ParagraphStyle in Photoshop. [ParagraphStyle](paragraph-style.md).
-- Open when looking up ParagraphStyle in Photoshop. [ParagraphStyle references](paragraph-style/reference-index.md).
-- Open when looking up Path Point Info in Photoshop. [Path Point Info](path-point-info.md).
-- Open when looking up Path Point Info in Photoshop. [Path Point Info references](path-point-info/reference-index.md).
-- Open when looking up PathItem in Photoshop. [PathItem](path-item.md).
-- Open when looking up PathItem in Photoshop. [PathItem references](path-item/reference-index.md).
-- Open when looking up PathItems in Photoshop. [PathItems](path-items.md).
-- Open when looking up PathItems in Photoshop. [PathItems references](path-items/reference-index.md).
+- Open when looking up ParagraphStyle in Photoshop: Paragraph panel settings in the Photoshop UI are stored by the ParagraphStyle class. [ParagraphStyle](paragraph-style.md).
+- Open when choosing among the ParagraphStyle members in Photoshop: reset. [ParagraphStyle references](paragraph-style/reference-index.md).
+- Open when looking up Path Point Info in Photoshop: Create a PathPoint with this object; the point represents both the anchor and the control-handle endpoints for one path segment. [Path Point Info](path-point-info.md).
+- Open when choosing among the Path Point Info topics in Photoshop: PathPointInfo sample script. [Path Point Info references](path-point-info/reference-index.md).
+- Open when looking up PathItem in Photoshop: Use PathItem for a path or drawing object, including shape outlines and straight or curved lines. [PathItem](path-item.md).
+- Open when choosing among the 8 PathItem members in Photoshop, such as deselect, fillPath and makeClippingPath. [PathItem references](path-item/reference-index.md).
+- Open when looking up PathItems in Photoshop: This collection contains the document's PathItem objects. [PathItems](path-items.md).
+- Open when choosing among the 4 PathItems members in Photoshop, such as getByName, Indexable and removeAll. [PathItems references](path-items/reference-index.md).
 - Open when looking up PathPoint in Photoshop. [PathPoint](path-point.md).
-- Open when looking up PathPoints in Photoshop. [PathPoints](path-points.md).
-- Open when looking up PathPoints in Photoshop. [PathPoints references](path-points/reference-index.md).
+- Open when looking up PathPoints in Photoshop: In SubPathItem.pathPoints, this collection stores the PathPoint objects that describe a subpath. [PathPoints](path-points.md).
+- Open when choosing among the PathPoints topics in Photoshop: Indexable. [PathPoints references](path-points/reference-index.md).
 - Open when looking up Photoshop module in Photoshop. [Photoshop module](photoshop-module.md).
 - Open when looking up Preferences in Photoshop. [Preferences](preferences.md).
 - Open when looking up Preferences general in Photoshop. [Preferences general references](preferences-general/reference-index.md).
@@ -60,18 +60,18 @@
 - Open when looking up PreferencesTransparencyAndGamut in Photoshop. [PreferencesTransparencyAndGamut](preferences-transparency-and-gamut.md).
 - Open when looking up PreferencesType in Photoshop. [PreferencesType](preferences-type.md).
 - Open when looking up PreferencesUnitsAndRulers in Photoshop. [PreferencesUnitsAndRulers](preferences-units-and-rulers.md).
-- Open when looking up Selection in Photoshop. [Selection](selection.md).
-- Open when looking up Selection in Photoshop. [Selection references](selection/reference-index.md).
-- Open when looking up Solid Color in Photoshop. [Solid Color](solid-color.md).
-- Open when looking up Solid Color in Photoshop. [Solid Color references](solid-color/reference-index.md).
+- Open when looking up Selection in Photoshop: Represents one or more selected areas in the document. [Selection](selection.md).
+- Open when choosing among the 21 Selection members in Photoshop, such as contract, deselect and expand. [Selection references](selection/reference-index.md).
+- Open when looking up Solid Color in Photoshop: Use SolidColor for a color value that can be expressed through any Photoshop color model. [Solid Color](solid-color.md).
+- Open when choosing among the Solid Color members in Photoshop: constructor and isEqual. [Solid Color references](solid-color/reference-index.md).
 - Open when looking up Sub Path Info in Photoshop. [Sub Path Info](sub-path-info.md).
 - Open when looking up SubPathItem in Photoshop. [SubPathItem](sub-path-item.md).
-- Open when looking up SubPathItems in Photoshop. [SubPathItems](sub-path-items.md).
-- Open when looking up SubPathItems in Photoshop. [SubPathItems references](sub-path-items/reference-index.md).
+- Open when looking up SubPathItems in Photoshop: Collection containing SubPathItem objects that compose a PathItem. [SubPathItems](sub-path-items.md).
+- Open when choosing among the SubPathItems topics in Photoshop: Indexable. [SubPathItems references](sub-path-items/reference-index.md).
 - Open when looking up Text Font in Photoshop. [Text Font](text-font.md).
-- Open when looking up TextFonts in Photoshop. [TextFonts](text-fonts.md).
-- Open when looking up TextFonts in Photoshop. [TextFonts references](text-fonts/reference-index.md).
-- Open when looking up TextItem in Photoshop. [TextItem](text-item.md).
-- Open when looking up TextItem in Photoshop. [TextItem references](text-item/reference-index.md).
-- Open when looking up WarpStyle in Photoshop. [WarpStyle](warp-style.md).
-- Open when looking up WarpStyle in Photoshop. [WarpStyle references](warp-style/reference-index.md).
+- Open when looking up TextFonts in Photoshop: TextFonts lists fonts installed on the computer. [TextFonts](text-fonts.md).
+- Open when choosing among the TextFonts members in Photoshop: getByName and Indexable. [TextFonts references](text-fonts/reference-index.md).
+- Open when looking up TextItem in Photoshop: TextItem gathers the type-related properties for a Photoshop Text Layer. [TextItem](text-item.md).
+- Open when choosing among the 7 TextItem members in Photoshop, such as characterStyle, convertToParagraphText and convertToPointText. [TextItem references](text-item/reference-index.md).
+- Open when looking up WarpStyle in Photoshop: Warp Text dialog settings are collected on this class. [WarpStyle](warp-style.md).
+- Open when choosing among the WarpStyle members in Photoshop: reset. [WarpStyle references](warp-style/reference-index.md).

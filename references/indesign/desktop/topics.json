@@ -28,6 +28,5 @@
   {"topic": "Tables references", "file": "desktop/tables/reference-index.md", "summary": "Open when looking up Tables in InDesign.", "keywords": ["Tables references"]},
   {"topic": "Text and typography references", "file": "desktop/text-and-typography/reference-index.md", "summary": "Open when looking up Text and typography in InDesign.", "keywords": ["Text and typography references"]},
   {"topic": "Troubleshoot references", "file": "desktop/troubleshoot/reference-index.md", "summary": "Open when looking up Troubleshoot in InDesign.", "keywords": ["Troubleshoot references"]},
-  {"topic": "What s new references", "file": "desktop/what-s-new/reference-index.md", "summary": "Open when looking up What s new in InDesign.", "keywords": ["What s new references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What s new references", "file": "desktop/what-s-new/reference-index.md", "summary": "Open when looking up What s new in InDesign.", "keywords": ["What s new references"]}
 ]}

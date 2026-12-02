@@ -13,6 +13,5 @@
   {"topic": "irisRoundness", "file": "desktop/camera/iris-roundness.md", "summary": "Open when looking up irisRoundness in After Effects.", "keywords": ["irisRoundness"]},
   {"topic": "irisShape", "file": "desktop/camera/iris-shape.md", "summary": "Open when looking up irisShape in After Effects.", "keywords": ["irisShape"]},
   {"topic": "pointOfInterest", "file": "desktop/camera/point-of-interest.md", "summary": "Open when looking up pointOfInterest in After Effects.", "keywords": ["pointOfInterest"]},
-  {"topic": "zoom", "file": "desktop/camera/zoom.md", "summary": "Open when looking up zoom in After Effects.", "keywords": ["zoom"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "zoom", "file": "desktop/camera/zoom.md", "summary": "Open when looking up zoom in After Effects.", "keywords": ["zoom"]}
 ]}

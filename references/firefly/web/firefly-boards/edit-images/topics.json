@@ -6,6 +6,5 @@
   {"topic": "Open in Photoshop", "file": "web/firefly-boards/edit-images/open-in-photoshop.md", "summary": "Open when looking up Open in Photoshop in Firefly.", "keywords": ["Open in Photoshop"]},
   {"topic": "Properties panel", "file": "web/firefly-boards/edit-images/properties-panel.md", "summary": "Open when looking up Properties panel in Firefly.", "keywords": ["Properties panel"]},
   {"topic": "Remove background", "file": "web/firefly-boards/edit-images/remove-background.md", "summary": "Open when looking up Remove background in Firefly.", "keywords": ["Remove background"]},
-  {"topic": "Vary", "file": "web/firefly-boards/edit-images/vary.md", "summary": "Open when looking up Vary in Firefly.", "keywords": ["Vary"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Vary", "file": "web/firefly-boards/edit-images/vary.md", "summary": "Open when looking up Vary in Firefly.", "keywords": ["Vary"]}
 ]}

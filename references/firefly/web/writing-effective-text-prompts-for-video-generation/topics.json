@@ -11,6 +11,5 @@
   {"topic": "Topics on this page:", "file": "web/writing-effective-text-prompts-for-video-generation/topics-on-this-page.md", "summary": "Open when looking up Topics on this page: in Firefly.", "keywords": ["Topics on this page:"]},
   {"topic": "Use camera angles and movements", "file": "web/writing-effective-text-prompts-for-video-generation/use-camera-angles-and-movements.md", "summary": "Open when looking up Use camera angles and movements in Firefly.", "keywords": ["Use camera angles and movements"]},
   {"topic": "Use descriptive adjectives", "file": "web/writing-effective-text-prompts-for-video-generation/use-descriptive-adjectives.md", "summary": "Open when looking up Use descriptive adjectives in Firefly.", "keywords": ["Use descriptive adjectives"]},
-  {"topic": "Use iterative prompting", "file": "web/writing-effective-text-prompts-for-video-generation/use-iterative-prompting.md", "summary": "Open when looking up Use iterative prompting in Firefly.", "keywords": ["Use iterative prompting"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Use iterative prompting", "file": "web/writing-effective-text-prompts-for-video-generation/use-iterative-prompting.md", "summary": "Open when looking up Use iterative prompting in Firefly.", "keywords": ["Use iterative prompting"]}
 ]}

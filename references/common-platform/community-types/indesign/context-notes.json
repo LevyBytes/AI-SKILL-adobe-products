@@ -21,6 +21,5 @@
   {"topic": "NoteBackgrounds", "file": "community-types/indesign/note-backgrounds.md", "summary": "Open when looking up NoteBackgrounds in Shared Adobe platform.", "keywords": ["NoteBackgrounds"]},
   {"topic": "NoteColorChoices", "file": "community-types/indesign/note-color-choices.md", "summary": "Open when looking up NoteColorChoices in Shared Adobe platform.", "keywords": ["NoteColorChoices"]},
   {"topic": "NotePreference", "file": "community-types/indesign/note-preference.md", "summary": "Open when looking up NotePreference in Shared Adobe platform.", "keywords": ["NotePreference"]},
-  {"topic": "Notes references", "file": "community-types/indesign/notes/reference-index.md", "summary": "Open when looking up Notes in Shared Adobe platform.", "keywords": ["Notes references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Notes references", "file": "community-types/indesign/notes/reference-index.md", "summary": "Open when looking up Notes in Shared Adobe platform.", "keywords": ["Notes references"]}
 ]}

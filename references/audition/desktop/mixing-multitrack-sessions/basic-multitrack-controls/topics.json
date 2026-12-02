@@ -14,6 +14,5 @@
   {"topic": "Set track output volume", "file": "desktop/mixing-multitrack-sessions/basic-multitrack-controls/set-track-output-volume.md", "summary": "Open when looking up Set track output volume in Audition.", "keywords": ["Set track output volume"]},
   {"topic": "Show or hide tracks", "file": "desktop/mixing-multitrack-sessions/basic-multitrack-controls/show-or-hide-tracks.md", "summary": "Open when looking up Show or hide tracks in Audition.", "keywords": ["Show or hide tracks"]},
   {"topic": "Track configuration", "file": "desktop/mixing-multitrack-sessions/basic-multitrack-controls/track-configuration.md", "summary": "Open when looking up Track configuration in Audition.", "keywords": ["Track configuration"]},
-  {"topic": "Vertically zoom tracks", "file": "desktop/mixing-multitrack-sessions/basic-multitrack-controls/vertically-zoom-tracks.md", "summary": "Open when looking up Vertically zoom tracks in Audition.", "keywords": ["Vertically zoom tracks"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Vertically zoom tracks", "file": "desktop/mixing-multitrack-sessions/basic-multitrack-controls/vertically-zoom-tracks.md", "summary": "Open when looking up Vertically zoom tracks in Audition.", "keywords": ["Vertically zoom tracks"]}
 ]}

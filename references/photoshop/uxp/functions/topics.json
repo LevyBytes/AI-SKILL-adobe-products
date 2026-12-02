@@ -5,6 +5,5 @@
   {"topic": "getIDFromString", "file": "uxp/functions/get-id-from-string.md", "summary": "Open when looking up getIDFromString in Photoshop.", "keywords": ["getIDFromString"]},
   {"topic": "recordAction", "file": "uxp/functions/record-action.md", "summary": "Open when looking up recordAction in Photoshop.", "keywords": ["recordAction"]},
   {"topic": "removeNotificationListener", "file": "uxp/functions/remove-notification-listener.md", "summary": "Open when looking up removeNotificationListener in Photoshop.", "keywords": ["removeNotificationListener"]},
-  {"topic": "validateReference", "file": "uxp/functions/validate-reference.md", "summary": "Open when looking up validateReference in Photoshop.", "keywords": ["validateReference"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "validateReference", "file": "uxp/functions/validate-reference.md", "summary": "Open when looking up validateReference in Photoshop.", "keywords": ["validateReference"]}
 ]}

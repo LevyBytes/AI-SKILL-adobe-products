@@ -6,6 +6,5 @@
   {"topic": "IndexingSortOption.headerType", "file": "community-types/indesign/indexing-sort-option/header-type.md", "summary": "Open when looking up IndexingSortOption.headerType in Shared Adobe platform.", "keywords": ["IndexingSortOption.headerType"]},
   {"topic": "IndexingSortOption.include", "file": "community-types/indesign/indexing-sort-option/include.md", "summary": "Open when looking up IndexingSortOption.include in Shared Adobe platform.", "keywords": ["IndexingSortOption.include"]},
   {"topic": "IndexingSortOption.priority", "file": "community-types/indesign/indexing-sort-option/priority.md", "summary": "Open when looking up IndexingSortOption.priority in Shared Adobe platform.", "keywords": ["IndexingSortOption.priority"]},
-  {"topic": "IndexingSortOption.properties", "file": "community-types/indesign/indexing-sort-option/properties.md", "summary": "Open when looking up IndexingSortOption.properties in Shared Adobe platform.", "keywords": ["IndexingSortOption.properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "IndexingSortOption.properties", "file": "community-types/indesign/indexing-sort-option/properties.md", "summary": "Open when looking up IndexingSortOption.properties in Shared Adobe platform.", "keywords": ["IndexingSortOption.properties"]}
 ]}

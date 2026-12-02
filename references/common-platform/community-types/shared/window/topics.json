@@ -40,6 +40,5 @@
   {"topic": "Window.shortcutKey", "file": "community-types/shared/window/shortcut-key.md", "summary": "Open when looking up Window.shortcutKey in Shared Adobe platform.", "keywords": ["Window.shortcutKey"]},
   {"topic": "Window.spacing", "file": "community-types/shared/window/spacing.md", "summary": "Open when looking up Window.spacing in Shared Adobe platform.", "keywords": ["Window.spacing"]},
   {"topic": "Window.text", "file": "community-types/shared/window/text.md", "summary": "Open when looking up Window.text in Shared Adobe platform.", "keywords": ["Window.text"]},
-  {"topic": "Window.version", "file": "community-types/shared/window/version.md", "summary": "Open when looking up Window.version in Shared Adobe platform.", "keywords": ["Window.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Window.version", "file": "community-types/shared/window/version.md", "summary": "Open when looking up Window.version in Shared Adobe platform.", "keywords": ["Window.version"]}
 ]}

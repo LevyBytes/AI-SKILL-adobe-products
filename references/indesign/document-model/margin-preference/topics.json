@@ -17,6 +17,5 @@
   {"topic": "right", "file": "document-model/margin-preference/right.md", "summary": "Open when looking up right in InDesign.", "keywords": ["right"]},
   {"topic": "top", "file": "document-model/margin-preference/top.md", "summary": "Open when looking up top in InDesign.", "keywords": ["top"]},
   {"topic": "toSource", "file": "document-model/margin-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/margin-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/margin-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

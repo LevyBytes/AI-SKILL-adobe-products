@@ -1,15 +1,15 @@
 # InDesign - Ink and color management
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Customize spot color appearance in InDesign. [Customize spot color appearance](customize-spot-color-appearance.md).
-- Open when looking up Customize spot color appearance in InDesign. [Customize spot color appearance references](customize-spot-color-appearance/reference-index.md).
-- Open when looking up Emulsion and image exposure settings in InDesign. [Emulsion and image exposure settings](emulsion-and-image-exposure-settings.md).
-- Open when looking up Emulsion and image exposure settings in InDesign. [Emulsion and image exposure settings references](emulsion-and-image-exposure-settings/reference-index.md).
-- Open when looking up Manage inks for separation in InDesign. [Manage inks for separation](manage-inks-for-separation.md).
-- Open when looking up Manage inks for separation in InDesign. [Manage inks for separation references](manage-inks-for-separation/reference-index.md).
-- Open when looking up Process colors (CMYK) overview in InDesign. [Process colors (CMYK) overview](process-colors-cmyk-overview.md).
-- Open when looking up Process colors (CMYK) overview in InDesign. [Process colors (CMYK) overview references](process-colors-cmyk-overview/reference-index.md).
-- Open when looking up Specify halftone frequency and resolution in InDesign. [Specify halftone frequency and resolution](specify-halftone-frequency-and-resolution.md).
-- Open when looking up Specify halftone frequency and resolution in InDesign. [Specify halftone frequency and resolution references](specify-halftone-frequency-and-resolution/reference-index.md).
-- Open when looking up Use spot colors for printing in InDesign. [Use spot colors for printing](use-spot-colors-for-printing.md).
-- Open when looking up Use spot colors for printing in InDesign. [Use spot colors for printing references](use-spot-colors-for-printing/reference-index.md).
+- Open when looking up Customize spot color appearance in InDesign: Use Lab values and color-conversion choices in InDesign to control spot-color preview and printed output behavior. [Customize spot color appearance](customize-spot-color-appearance.md).
+- Open when choosing among the 3 Customize spot color appearance topics in InDesign, such as Configure spot color display using Lab values and For workflows requiring CMYK-based display and output. [Customize spot color appearance references](customize-spot-color-appearance/reference-index.md).
+- Open when looking up Emulsion and image exposure settings in InDesign: Find where Adobe InDesign provides film emulsion direction controls and image exposure options for commercial printing output. [Emulsion and image exposure settings](emulsion-and-image-exposure-settings.md).
+- Open when choosing among the 4 Emulsion and image exposure settings topics in InDesign, such as Flip settings, Identifying emulsion side and Image exposure settings. [Emulsion and image exposure settings references](emulsion-and-image-exposure-settings/reference-index.md).
+- Open when looking up Manage inks for separation in InDesign: Use the InDesign ink controls to manage output inks, change spot colors to process colors, and set ink density for reliable color separations. [Manage inks for separation](manage-inks-for-separation.md).
+- Open when choosing among the 4 Manage inks for separation topics in InDesign, such as Adjust ink density, Convert spot colors to process and Create ink aliases for duplicate spot colors. [Manage inks for separation references](manage-inks-for-separation/reference-index.md).
+- Open when looking up Process colors (CMYK) overview in InDesign: Learn the role of CMYK process colors in commercial printing and how to decide when they belong in Adobe InDesign work. [Process colors (CMYK) overview](process-colors-cmyk-overview.md).
+- Open when choosing among the 7 Process colors (CMYK) overview topics in InDesign, such as Color mode and final values and Considerations for process color specification. [Process colors (CMYK) overview references](process-colors-cmyk-overview/reference-index.md).
+- Open when looking up Specify halftone frequency and resolution in InDesign: Set halftone screen frequency (lpi) and printer resolution (dpi) in InDesign to control dot spacing and image detail for commercial print output. [Specify halftone frequency and resolution](specify-halftone-frequency-and-resolution.md).
+- Open when choosing among the Specify halftone frequency and resolution topics in InDesign: Customize screen frequency for individual inks and Select preset screen frequencies. [Specify halftone frequency and resolution references](specify-halftone-frequency-and-resolution/reference-index.md).
+- Open when looking up Use spot colors for printing in InDesign: Use InDesign spot-color inks for commercial print projects that require controlled color application and management. [Use spot colors for printing](use-spot-colors-for-printing.md).
+- Open when choosing among the Use spot colors for printing topics in InDesign: Add a spot color swatch, Apply spot color to objects and Verify spot color separations. [Use spot colors for printing references](use-spot-colors-for-printing/reference-index.md).

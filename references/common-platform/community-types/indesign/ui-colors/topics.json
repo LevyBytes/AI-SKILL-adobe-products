@@ -36,6 +36,5 @@
   {"topic": "UIColors.TEAL", "file": "community-types/indesign/ui-colors/teal.md", "summary": "Open when looking up UIColors.TEAL in Shared Adobe platform.", "keywords": ["UIColors.TEAL"]},
   {"topic": "UIColors.VIOLET", "file": "community-types/indesign/ui-colors/violet.md", "summary": "Open when looking up UIColors.VIOLET in Shared Adobe platform.", "keywords": ["UIColors.VIOLET"]},
   {"topic": "UIColors.WHITE", "file": "community-types/indesign/ui-colors/white.md", "summary": "Open when looking up UIColors.WHITE in Shared Adobe platform.", "keywords": ["UIColors.WHITE"]},
-  {"topic": "UIColors.YELLOW", "file": "community-types/indesign/ui-colors/yellow.md", "summary": "Open when looking up UIColors.YELLOW in Shared Adobe platform.", "keywords": ["UIColors.YELLOW"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UIColors.YELLOW", "file": "community-types/indesign/ui-colors/yellow.md", "summary": "Open when looking up UIColors.YELLOW in Shared Adobe platform.", "keywords": ["UIColors.YELLOW"]}
 ]}

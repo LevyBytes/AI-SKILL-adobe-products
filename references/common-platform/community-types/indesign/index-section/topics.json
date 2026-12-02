@@ -6,6 +6,5 @@
   {"topic": "IndexSection object resolution", "file": "community-types/indesign/index-section/object-resolution.md", "summary": "Open when looking up IndexSection object resolution in Shared Adobe platform.", "keywords": ["IndexSection object resolution"]},
   {"topic": "IndexSection.allTopics", "file": "community-types/indesign/index-section/all-topics.md", "summary": "Open when looking up IndexSection.allTopics in Shared Adobe platform.", "keywords": ["IndexSection.allTopics"]},
   {"topic": "IndexSection.properties", "file": "community-types/indesign/index-section/properties.md", "summary": "Open when looking up IndexSection.properties in Shared Adobe platform.", "keywords": ["IndexSection.properties"]},
-  {"topic": "IndexSection.topics", "file": "community-types/indesign/index-section/topics.md", "summary": "Open when looking up IndexSection.topics in Shared Adobe platform.", "keywords": ["IndexSection.topics"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "IndexSection.topics", "file": "community-types/indesign/index-section/topics.md", "summary": "Open when looking up IndexSection.topics in Shared Adobe platform.", "keywords": ["IndexSection.topics"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "Hyperlinks.IndexSignature", "file": "community-types/indesign/hyperlinks/index-signature.md", "summary": "Open when looking up Hyperlinks.IndexSignature in Shared Adobe platform.", "keywords": ["Hyperlinks.IndexSignature"]},
   {"topic": "Hyperlinks.itemByRange", "file": "community-types/indesign/hyperlinks/item-by-range.md", "summary": "Open when looking up Hyperlinks.itemByRange in Shared Adobe platform.", "keywords": ["Hyperlinks.itemByRange"]},
   {"topic": "Hyperlinks.length", "file": "community-types/indesign/hyperlinks/length.md", "summary": "Open when looking up Hyperlinks.length in Shared Adobe platform.", "keywords": ["Hyperlinks.length"]},
-  {"topic": "Hyperlinks.toSource", "file": "community-types/indesign/hyperlinks/to-source.md", "summary": "Open when looking up Hyperlinks.toSource in Shared Adobe platform.", "keywords": ["Hyperlinks.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Hyperlinks.toSource", "file": "community-types/indesign/hyperlinks/to-source.md", "summary": "Open when looking up Hyperlinks.toSource in Shared Adobe platform.", "keywords": ["Hyperlinks.toSource"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "IdleTasks.IndexSignature", "file": "community-types/indesign/idle-tasks/index-signature.md", "summary": "Open when looking up IdleTasks.IndexSignature in Shared Adobe platform.", "keywords": ["IdleTasks.IndexSignature"]},
   {"topic": "IdleTasks.itemByRange", "file": "community-types/indesign/idle-tasks/item-by-range.md", "summary": "Open when looking up IdleTasks.itemByRange in Shared Adobe platform.", "keywords": ["IdleTasks.itemByRange"]},
   {"topic": "IdleTasks.length", "file": "community-types/indesign/idle-tasks/length.md", "summary": "Open when looking up IdleTasks.length in Shared Adobe platform.", "keywords": ["IdleTasks.length"]},
-  {"topic": "IdleTasks.toSource", "file": "community-types/indesign/idle-tasks/to-source.md", "summary": "Open when looking up IdleTasks.toSource in Shared Adobe platform.", "keywords": ["IdleTasks.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "IdleTasks.toSource", "file": "community-types/indesign/idle-tasks/to-source.md", "summary": "Open when looking up IdleTasks.toSource in Shared Adobe platform.", "keywords": ["IdleTasks.toSource"]}
 ]}

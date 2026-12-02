@@ -8,6 +8,5 @@
   {"topic": "Document.importStyles", "file": "community-types/indesign/document/import-styles.md", "summary": "Open when looking up Document.importStyles in Shared Adobe platform.", "keywords": ["Document.importStyles"]},
   {"topic": "Document.paragraphStyleGroups", "file": "community-types/indesign/document/paragraph-style-groups.md", "summary": "Open when looking up Document.paragraphStyleGroups in Shared Adobe platform.", "keywords": ["Document.paragraphStyleGroups"]},
   {"topic": "Document.paragraphStyles", "file": "community-types/indesign/document/paragraph-styles.md", "summary": "Open when looking up Document.paragraphStyles in Shared Adobe platform.", "keywords": ["Document.paragraphStyles"]},
-  {"topic": "Document.paraStyleMappings", "file": "community-types/indesign/document/para-style-mappings.md", "summary": "Open when looking up Document.paraStyleMappings in Shared Adobe platform.", "keywords": ["Document.paraStyleMappings"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.paraStyleMappings", "file": "community-types/indesign/document/para-style-mappings.md", "summary": "Open when looking up Document.paraStyleMappings in Shared Adobe platform.", "keywords": ["Document.paraStyleMappings"]}
 ]}

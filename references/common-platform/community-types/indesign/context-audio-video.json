@@ -17,6 +17,5 @@
   {"topic": "SoundBehavior", "file": "community-types/indesign/sound-behavior.md", "summary": "Open when looking up SoundBehavior in Shared Adobe platform.", "keywords": ["SoundBehavior"]},
   {"topic": "SoundBehaviors references", "file": "community-types/indesign/sound-behaviors/reference-index.md", "summary": "Open when looking up SoundBehaviors in Shared Adobe platform.", "keywords": ["SoundBehaviors references"]},
   {"topic": "SoundPosterTypes", "file": "community-types/indesign/sound-poster-types.md", "summary": "Open when looking up SoundPosterTypes in Shared Adobe platform.", "keywords": ["SoundPosterTypes"]},
-  {"topic": "Sounds references", "file": "community-types/indesign/sounds/reference-index.md", "summary": "Open when looking up Sounds in Shared Adobe platform.", "keywords": ["Sounds references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Sounds references", "file": "community-types/indesign/sounds/reference-index.md", "summary": "Open when looking up Sounds in Shared Adobe platform.", "keywords": ["Sounds references"]}
 ]}

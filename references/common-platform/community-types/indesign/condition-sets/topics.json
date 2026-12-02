@@ -7,6 +7,5 @@
   {"topic": "ConditionSets.IndexSignature", "file": "community-types/indesign/condition-sets/index-signature.md", "summary": "Open when looking up ConditionSets.IndexSignature in Shared Adobe platform.", "keywords": ["ConditionSets.IndexSignature"]},
   {"topic": "ConditionSets.itemByRange", "file": "community-types/indesign/condition-sets/item-by-range.md", "summary": "Open when looking up ConditionSets.itemByRange in Shared Adobe platform.", "keywords": ["ConditionSets.itemByRange"]},
   {"topic": "ConditionSets.length", "file": "community-types/indesign/condition-sets/length.md", "summary": "Open when looking up ConditionSets.length in Shared Adobe platform.", "keywords": ["ConditionSets.length"]},
-  {"topic": "ConditionSets.toSource", "file": "community-types/indesign/condition-sets/to-source.md", "summary": "Open when looking up ConditionSets.toSource in Shared Adobe platform.", "keywords": ["ConditionSets.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ConditionSets.toSource", "file": "community-types/indesign/condition-sets/to-source.md", "summary": "Open when looking up ConditionSets.toSource in Shared Adobe platform.", "keywords": ["ConditionSets.toSource"]}
 ]}

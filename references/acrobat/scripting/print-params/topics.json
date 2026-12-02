@@ -36,6 +36,5 @@
   {"topic": "tileScale", "file": "scripting/print-params/tile-scale.md", "summary": "Open when looking up tileScale in Acrobat.", "keywords": ["tileScale"]},
   {"topic": "transparencyLevel", "file": "scripting/print-params/transparency-level.md", "summary": "Open when looking up transparencyLevel in Acrobat.", "keywords": ["transparencyLevel"]},
   {"topic": "usePrinterCRD", "file": "scripting/print-params/use-printer-crd.md", "summary": "Open when looking up usePrinterCRD in Acrobat.", "keywords": ["usePrinterCRD"]},
-  {"topic": "useT1Conversion", "file": "scripting/print-params/use-t1-conversion.md", "summary": "Open when looking up useT1Conversion in Acrobat.", "keywords": ["useT1Conversion"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "useT1Conversion", "file": "scripting/print-params/use-t1-conversion.md", "summary": "Open when looking up useT1Conversion in Acrobat.", "keywords": ["useT1Conversion"]}
 ]}

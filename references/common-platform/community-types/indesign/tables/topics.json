@@ -7,6 +7,5 @@
   {"topic": "Tables.IndexSignature", "file": "community-types/indesign/tables/index-signature.md", "summary": "Open when looking up Tables.IndexSignature in Shared Adobe platform.", "keywords": ["Tables.IndexSignature"]},
   {"topic": "Tables.itemByRange", "file": "community-types/indesign/tables/item-by-range.md", "summary": "Open when looking up Tables.itemByRange in Shared Adobe platform.", "keywords": ["Tables.itemByRange"]},
   {"topic": "Tables.length", "file": "community-types/indesign/tables/length.md", "summary": "Open when looking up Tables.length in Shared Adobe platform.", "keywords": ["Tables.length"]},
-  {"topic": "Tables.toSource", "file": "community-types/indesign/tables/to-source.md", "summary": "Open when looking up Tables.toSource in Shared Adobe platform.", "keywords": ["Tables.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tables.toSource", "file": "community-types/indesign/tables/to-source.md", "summary": "Open when looking up Tables.toSource in Shared Adobe platform.", "keywords": ["Tables.toSource"]}
 ]}

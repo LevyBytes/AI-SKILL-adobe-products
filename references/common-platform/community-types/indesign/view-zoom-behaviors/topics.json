@@ -7,6 +7,5 @@
   {"topic": "ViewZoomBehaviors.IndexSignature", "file": "community-types/indesign/view-zoom-behaviors/index-signature.md", "summary": "Open when looking up ViewZoomBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["ViewZoomBehaviors.IndexSignature"]},
   {"topic": "ViewZoomBehaviors.itemByRange", "file": "community-types/indesign/view-zoom-behaviors/item-by-range.md", "summary": "Open when looking up ViewZoomBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["ViewZoomBehaviors.itemByRange"]},
   {"topic": "ViewZoomBehaviors.length", "file": "community-types/indesign/view-zoom-behaviors/length.md", "summary": "Open when looking up ViewZoomBehaviors.length in Shared Adobe platform.", "keywords": ["ViewZoomBehaviors.length"]},
-  {"topic": "ViewZoomBehaviors.toSource", "file": "community-types/indesign/view-zoom-behaviors/to-source.md", "summary": "Open when looking up ViewZoomBehaviors.toSource in Shared Adobe platform.", "keywords": ["ViewZoomBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ViewZoomBehaviors.toSource", "file": "community-types/indesign/view-zoom-behaviors/to-source.md", "summary": "Open when looking up ViewZoomBehaviors.toSource in Shared Adobe platform.", "keywords": ["ViewZoomBehaviors.toSource"]}
 ]}

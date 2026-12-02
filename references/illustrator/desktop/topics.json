@@ -61,6 +61,5 @@
   {"topic": "Troubleshoot references", "file": "desktop/troubleshoot/reference-index.md", "summary": "Open when looking up Troubleshoot in Illustrator.", "keywords": ["Troubleshoot references"]},
   {"topic": "Use generative ai references", "file": "desktop/use-generative-ai/reference-index.md", "summary": "Open when looking up Use generative ai in Illustrator.", "keywords": ["Use generative ai references"]},
   {"topic": "View artwork references", "file": "desktop/view-artwork/reference-index.md", "summary": "Open when looking up View artwork in Illustrator.", "keywords": ["View artwork references"]},
-  {"topic": "What s new references", "file": "desktop/what-s-new/reference-index.md", "summary": "Open when looking up What s new in Illustrator.", "keywords": ["What s new references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "What s new references", "file": "desktop/what-s-new/reference-index.md", "summary": "Open when looking up What s new in Illustrator.", "keywords": ["What s new references"]}
 ]}

@@ -50,6 +50,5 @@
   {"topic": "CharacterAttributes.wariChuJustification", "file": "scripting/character-attributes/wari-chu-justification.md", "summary": "Open when looking up CharacterAttributes.wariChuJustification in Illustrator.", "keywords": ["CharacterAttributes.wariChuJustification"]},
   {"topic": "CharacterAttributes.wariChuLineGap", "file": "scripting/character-attributes/wari-chu-line-gap.md", "summary": "Open when looking up CharacterAttributes.wariChuLineGap in Illustrator.", "keywords": ["CharacterAttributes.wariChuLineGap"]},
   {"topic": "CharacterAttributes.wariChuLines", "file": "scripting/character-attributes/wari-chu-lines.md", "summary": "Open when looking up CharacterAttributes.wariChuLines in Illustrator.", "keywords": ["CharacterAttributes.wariChuLines"]},
-  {"topic": "CharacterAttributes.wariChuScale", "file": "scripting/character-attributes/wari-chu-scale.md", "summary": "Open when looking up CharacterAttributes.wariChuScale in Illustrator.", "keywords": ["CharacterAttributes.wariChuScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CharacterAttributes.wariChuScale", "file": "scripting/character-attributes/wari-chu-scale.md", "summary": "Open when looking up CharacterAttributes.wariChuScale in Illustrator.", "keywords": ["CharacterAttributes.wariChuScale"]}
 ]}

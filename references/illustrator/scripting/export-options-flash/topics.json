@@ -24,6 +24,5 @@
   {"topic": "ExportOptionsFlash.replacing", "file": "scripting/export-options-flash/replacing.md", "summary": "Open when looking up ExportOptionsFlash.replacing in Illustrator.", "keywords": ["ExportOptionsFlash.replacing"]},
   {"topic": "ExportOptionsFlash.resolution", "file": "scripting/export-options-flash/resolution.md", "summary": "Open when looking up ExportOptionsFlash.resolution in Illustrator.", "keywords": ["ExportOptionsFlash.resolution"]},
   {"topic": "ExportOptionsFlash.saveMultipleArtboards", "file": "scripting/export-options-flash/save-multiple-artboards.md", "summary": "Open when looking up ExportOptionsFlash.saveMultipleArtboards in Illustrator.", "keywords": ["ExportOptionsFlash.saveMultipleArtboards"]},
-  {"topic": "ExportOptionsFlash.typename", "file": "scripting/export-options-flash/typename.md", "summary": "Open when looking up ExportOptionsFlash.typename in Illustrator.", "keywords": ["ExportOptionsFlash.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ExportOptionsFlash.typename", "file": "scripting/export-options-flash/typename.md", "summary": "Open when looking up ExportOptionsFlash.typename in Illustrator.", "keywords": ["ExportOptionsFlash.typename"]}
 ]}

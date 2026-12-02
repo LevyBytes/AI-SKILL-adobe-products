@@ -8,6 +8,5 @@
   {"topic": "DialogRows references", "file": "community-types/indesign/dialog-rows/reference-index.md", "summary": "Open when looking up DialogRows in Shared Adobe platform.", "keywords": ["DialogRows references"]},
   {"topic": "Dialogs references", "file": "community-types/indesign/dialogs/reference-index.md", "summary": "Open when looking up Dialogs in Shared Adobe platform.", "keywords": ["Dialogs references"]},
   {"topic": "EnablingGroup references", "file": "community-types/indesign/enabling-group/reference-index.md", "summary": "Open when looking up EnablingGroup in Shared Adobe platform.", "keywords": ["EnablingGroup references"]},
-  {"topic": "EnablingGroups references", "file": "community-types/indesign/enabling-groups/reference-index.md", "summary": "Open when looking up EnablingGroups in Shared Adobe platform.", "keywords": ["EnablingGroups references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "EnablingGroups references", "file": "community-types/indesign/enabling-groups/reference-index.md", "summary": "Open when looking up EnablingGroups in Shared Adobe platform.", "keywords": ["EnablingGroups references"]}
 ]}

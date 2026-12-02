@@ -14,6 +14,5 @@
   {"topic": "onLine : boolean", "file": "uxp/dom/document/on-line-boolean.md", "summary": "Open when looking up onLine : boolean in Photoshop.", "keywords": ["onLine : boolean"]},
   {"topic": "querySelector(selector)", "file": "uxp/dom/document/query-selector.md", "summary": "Open when looking up querySelector(selector) in Photoshop.", "keywords": ["querySelector(selector)"]},
   {"topic": "querySelectorAll(selector)", "file": "uxp/dom/document/query-selector-all.md", "summary": "Open when looking up querySelectorAll(selector) in Photoshop.", "keywords": ["querySelectorAll(selector)"]},
-  {"topic": "window.Document", "file": "uxp/dom/document/overview.md", "summary": "Open when looking up window.Document in Photoshop.", "keywords": ["window.Document"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Document", "file": "uxp/dom/document/overview.md", "summary": "Open when looking up window.Document in Photoshop.", "keywords": ["window.Document"]}
 ]}

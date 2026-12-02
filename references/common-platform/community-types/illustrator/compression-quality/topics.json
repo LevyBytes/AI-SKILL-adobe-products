@@ -24,6 +24,5 @@
   {"topic": "CompressionQuality.JPEGMINIMUM", "file": "community-types/illustrator/compression-quality/jpegminimum.md", "summary": "Open when looking up CompressionQuality.JPEGMINIMUM in Shared Adobe platform.", "keywords": ["CompressionQuality.JPEGMINIMUM"]},
   {"topic": "CompressionQuality.None", "file": "community-types/illustrator/compression-quality/none.md", "summary": "Open when looking up CompressionQuality.None in Shared Adobe platform.", "keywords": ["CompressionQuality.None"]},
   {"topic": "CompressionQuality.ZIP4BIT", "file": "community-types/illustrator/compression-quality/zip4-bit.md", "summary": "Open when looking up CompressionQuality.ZIP4BIT in Shared Adobe platform.", "keywords": ["CompressionQuality.ZIP4BIT"]},
-  {"topic": "CompressionQuality.ZIP8BIT", "file": "community-types/illustrator/compression-quality/zip8-bit.md", "summary": "Open when looking up CompressionQuality.ZIP8BIT in Shared Adobe platform.", "keywords": ["CompressionQuality.ZIP8BIT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CompressionQuality.ZIP8BIT", "file": "community-types/illustrator/compression-quality/zip8-bit.md", "summary": "Open when looking up CompressionQuality.ZIP8BIT in Shared Adobe platform.", "keywords": ["CompressionQuality.ZIP8BIT"]}
 ]}

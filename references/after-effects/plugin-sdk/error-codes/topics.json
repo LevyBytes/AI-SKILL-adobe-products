@@ -8,6 +8,5 @@
   {"topic": "PF_Err_NONE", "file": "plugin-sdk/error-codes/pf-err-none.md", "summary": "Open when looking up PF_Err_NONE in After Effects.", "keywords": ["PF_Err_NONE"]},
   {"topic": "PF_Err_OUT_OF_MEMORY", "file": "plugin-sdk/error-codes/pf-err-outofmemory.md", "summary": "Open when looking up PF_Err_OUT_OF_MEMORY in After Effects.", "keywords": ["PF_Err_OUT_OF_MEMORY"]},
   {"topic": "PF_Err_UNRECOGNIZED_PARAM_TYPE", "file": "plugin-sdk/error-codes/pf-err-unrecognizedparamtype.md", "summary": "Open when looking up PF_Err_UNRECOGNIZED_PARAM_TYPE in After Effects.", "keywords": ["PF_Err_UNRECOGNIZED_PARAM_TYPE"]},
-  {"topic": "PF_Interrupt_CANCEL", "file": "plugin-sdk/error-codes/pf-interrupt-cancel.md", "summary": "Open when looking up PF_Interrupt_CANCEL in After Effects.", "keywords": ["PF_Interrupt_CANCEL"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_Interrupt_CANCEL", "file": "plugin-sdk/error-codes/pf-interrupt-cancel.md", "summary": "Open when looking up PF_Interrupt_CANCEL in After Effects.", "keywords": ["PF_Interrupt_CANCEL"]}
 ]}

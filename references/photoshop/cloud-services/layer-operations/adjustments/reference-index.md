@@ -12,8 +12,8 @@
 - Open when looking up Editing existing adjustment layers in Photoshop. [Editing existing adjustment layers references](editing-existing-adjustment-layers/reference-index.md).
 - Open when looking up Exposure in Photoshop. [Exposure](exposure.md).
 - Open when looking up Feature availability in Photoshop. [Feature availability references](feature-availability/reference-index.md).
-- Open when looking up Hue/Saturation in Photoshop. [Hue/Saturation](hue-saturation.md).
-- Open when looking up Hue/Saturation in Photoshop. [Hue/Saturation references](hue-saturation/reference-index.md).
+- Open when looking up Hue/Saturation in Photoshop: V1 and V2 share the top-level shape. [Hue/Saturation](hue-saturation.md).
+- Open when choosing among the Hue/Saturation topics in Photoshop: Local range (V2). [Hue/Saturation references](hue-saturation/reference-index.md).
 - Open when looking up Key migration changes in Photoshop. [Key migration changes references](key-migration-changes/reference-index.md).
 - Open when looking up Layer Operations Adjustments in Photoshop. [Layer Operations Adjustments](layer-operations-adjustments.md).
 - Open when looking up Layer Properties in Photoshop. [Layer Properties](layer-properties.md).

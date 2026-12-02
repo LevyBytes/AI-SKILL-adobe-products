@@ -20,6 +20,5 @@
   {"topic": "textAsBlack", "file": "document-model/printer-preset/text-as-black.md", "summary": "Open when looking up textAsBlack in InDesign.", "keywords": ["textAsBlack"]},
   {"topic": "trapping", "file": "document-model/printer-preset/trapping.md", "summary": "Open when looking up trapping in InDesign.", "keywords": ["trapping"]},
   {"topic": "yellowAngle", "file": "document-model/printer-preset/yellow-angle.md", "summary": "Open when looking up yellowAngle in InDesign.", "keywords": ["yellowAngle"]},
-  {"topic": "yellowFrequency", "file": "document-model/printer-preset/yellow-frequency.md", "summary": "Open when looking up yellowFrequency in InDesign.", "keywords": ["yellowFrequency"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "yellowFrequency", "file": "document-model/printer-preset/yellow-frequency.md", "summary": "Open when looking up yellowFrequency in InDesign.", "keywords": ["yellowFrequency"]}
 ]}

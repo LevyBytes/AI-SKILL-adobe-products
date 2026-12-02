@@ -14,6 +14,5 @@
   {"topic": "toSource", "file": "document-model/display-setting/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/display-setting/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "transparency", "file": "document-model/display-setting/transparency.md", "summary": "Open when looking up transparency in InDesign.", "keywords": ["transparency"]},
-  {"topic": "vector", "file": "document-model/display-setting/vector.md", "summary": "Open when looking up vector in InDesign.", "keywords": ["vector"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "vector", "file": "document-model/display-setting/vector.md", "summary": "Open when looking up vector in InDesign.", "keywords": ["vector"]}
 ]}

@@ -8,6 +8,5 @@
   {"topic": "CrossReference.customTypeString", "file": "community-types/indesign/cross-reference/custom-type-string.md", "summary": "Open when looking up CrossReference.customTypeString in Shared Adobe platform.", "keywords": ["CrossReference.customTypeString"]},
   {"topic": "CrossReference.properties", "file": "community-types/indesign/cross-reference/properties.md", "summary": "Open when looking up CrossReference.properties in Shared Adobe platform.", "keywords": ["CrossReference.properties"]},
   {"topic": "CrossReference.referencedTopic", "file": "community-types/indesign/cross-reference/referenced-topic.md", "summary": "Open when looking up CrossReference.referencedTopic in Shared Adobe platform.", "keywords": ["CrossReference.referencedTopic"]},
-  {"topic": "CrossReference.remove", "file": "community-types/indesign/cross-reference/remove.md", "summary": "Open when looking up CrossReference.remove in Shared Adobe platform.", "keywords": ["CrossReference.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CrossReference.remove", "file": "community-types/indesign/cross-reference/remove.md", "summary": "Open when looking up CrossReference.remove in Shared Adobe platform.", "keywords": ["CrossReference.remove"]}
 ]}

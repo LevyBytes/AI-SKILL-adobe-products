@@ -7,6 +7,5 @@
   {"topic": "Assignments.IndexSignature", "file": "community-types/indesign/assignments/index-signature.md", "summary": "Open when looking up Assignments.IndexSignature in Shared Adobe platform.", "keywords": ["Assignments.IndexSignature"]},
   {"topic": "Assignments.itemByRange", "file": "community-types/indesign/assignments/item-by-range.md", "summary": "Open when looking up Assignments.itemByRange in Shared Adobe platform.", "keywords": ["Assignments.itemByRange"]},
   {"topic": "Assignments.length", "file": "community-types/indesign/assignments/length.md", "summary": "Open when looking up Assignments.length in Shared Adobe platform.", "keywords": ["Assignments.length"]},
-  {"topic": "Assignments.toSource", "file": "community-types/indesign/assignments/to-source.md", "summary": "Open when looking up Assignments.toSource in Shared Adobe platform.", "keywords": ["Assignments.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Assignments.toSource", "file": "community-types/indesign/assignments/to-source.md", "summary": "Open when looking up Assignments.toSource in Shared Adobe platform.", "keywords": ["Assignments.toSource"]}
 ]}

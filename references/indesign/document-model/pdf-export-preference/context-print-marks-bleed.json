@@ -12,6 +12,5 @@
   {"topic": "pdfMarkType", "file": "document-model/pdf-export-preference/pdf-mark-type.md", "summary": "Open when looking up pdfMarkType in InDesign.", "keywords": ["pdfMarkType"]},
   {"topic": "printerMarkWeight", "file": "document-model/pdf-export-preference/printer-mark-weight.md", "summary": "Open when looking up printerMarkWeight in InDesign.", "keywords": ["printerMarkWeight"]},
   {"topic": "registrationMarks", "file": "document-model/pdf-export-preference/registration-marks.md", "summary": "Open when looking up registrationMarks in InDesign.", "keywords": ["registrationMarks"]},
-  {"topic": "useDocumentBleedWithPDF", "file": "document-model/pdf-export-preference/use-document-bleed-with-pdf.md", "summary": "Open when looking up useDocumentBleedWithPDF in InDesign.", "keywords": ["useDocumentBleedWithPDF"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "useDocumentBleedWithPDF", "file": "document-model/pdf-export-preference/use-document-bleed-with-pdf.md", "summary": "Open when looking up useDocumentBleedWithPDF in InDesign.", "keywords": ["useDocumentBleedWithPDF"]}
 ]}

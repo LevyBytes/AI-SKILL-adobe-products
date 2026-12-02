@@ -1,8 +1,8 @@
 # Premiere Pro - Source and program monitor adjustments
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add or remove guides in Premiere Pro. [Add or remove guides](add-or-remove-guides.md).
-- Open when looking up Add or remove guides in Premiere Pro. [Add or remove guides references](add-or-remove-guides/reference-index.md).
+- Open when looking up Add or remove guides in Premiere Pro: Add guides in Program Monitor to support alignment, accuracy, and consistency while editing video. [Add or remove guides](add-or-remove-guides.md).
+- Open when choosing among the Add or remove guides topics in Premiere Pro: Add guides and Remove guides. [Add or remove guides references](add-or-remove-guides/reference-index.md).
 - Open when looking up Adjust magnification for Source and Program Monitors in Premiere Pro. [Adjust magnification for Source and Program Monitors](adjust-magnification-for-source-and-program-monitors.md).
 - Open when looking up Change the unit of measurement in Premiere Pro. [Change the unit of measurement](change-the-unit-of-measurement.md).
 - Open when looking up Choose a display mode in Premiere Pro. [Choose a display mode](choose-a-display-mode.md).
@@ -10,14 +10,14 @@
 - Open when looking up Enable Dropped Frame Indicator in Premiere Pro. [Enable Dropped Frame Indicator](enable-dropped-frame-indicator.md).
 - Open when looking up Gang Source and Program Monitor in Premiere Pro. [Gang Source and Program Monitor](gang-source-and-program-monitor.md).
 - Open when looking up Nudge clips in Program Monitor in Premiere Pro. [Nudge clips in Program Monitor](nudge-clips-in-program-monitor.md).
-- Open when looking up Overview of Source Monitor and Program Monitor in Premiere Pro. [Overview of Source Monitor and Program Monitor](overview-of-source-monitor-and-program-monitor.md).
-- Open when looking up Overview of Source Monitor and Program Monitor in Premiere Pro. [Overview of Source Monitor and Program Monitor references](overview-of-source-monitor-and-program-monitor/reference-index.md).
-- Open when looking up Save, export, and import custom guides in Premiere Pro. [Save, export, and import custom guides](save-export-and-import-custom-guides.md).
-- Open when looking up Save, export, and import custom guides in Premiere Pro. [Save, export, and import custom guides references](save-export-and-import-custom-guides/reference-index.md).
+- Open when looking up Overview of Source Monitor and Program Monitor in Premiere Pro: Source Monitor and Program Monitor basics: view clips and sequences, edit them, and change controls or display modes. [Overview of Source Monitor and Program Monitor](overview-of-source-monitor-and-program-monitor.md).
+- Open when choosing among the Overview of Source Monitor and Program Monitor topics in Premiere Pro: Program Monitor and Source Monitor. [Overview of Source Monitor and Program Monitor references](overview-of-source-monitor-and-program-monitor/reference-index.md).
+- Open when looking up Save, export, and import custom guides in Premiere Pro: Save guides as Guides Templates so they can be exported from and imported into Premiere. [Save, export, and import custom guides](save-export-and-import-custom-guides.md).
+- Open when choosing among the Save, export, and import custom guides topics in Premiere Pro: Export guides, Import guides and Save guides. [Save, export, and import custom guides references](save-export-and-import-custom-guides/reference-index.md).
 - Open when looking up Set display quality for Source and Program Monitors in Premiere Pro. [Set display quality for Source and Program Monitors](set-display-quality-for-source-and-program-monitors.md).
-- Open when looking up Set In and Out points in the Source Monitor in Premiere Pro. [Set In and Out points in the Source Monitor](set-in-and-out-points-in-the-source-monitor.md).
-- Open when looking up Set In and Out points in the Source Monitor in Premiere Pro. [Set In and Out points in the Source Monitor references](set-in-and-out-points-in-the-source-monitor/reference-index.md).
+- Open when looking up Set In and Out points in the Source Monitor in Premiere Pro: Set In and Out points in the Source Monitor, then use those points to preview and choose clips or media segments before placing them on the timeline. [Set In and Out points in the Source Monitor](set-in-and-out-points-in-the-source-monitor.md).
+- Open when choosing among the Set In and Out points in the Source Monitor topics in Premiere Pro: Cue In point and Out point, Cue to the previous or next edit and Remove In or Out point of a source clip. [Set In and Out points in the Source Monitor references](set-in-and-out-points-in-the-source-monitor/reference-index.md).
 - Open when looking up Set overlay settings in Premiere Pro. [Set overlay settings](set-overlay-settings.md).
-- Open when looking up Time controls in the Source and Program Monitors in Premiere Pro. [Time controls in the Source and Program Monitors](time-controls-in-the-source-and-program-monitors.md).
-- Open when looking up Time controls in the Source and Program Monitors in Premiere Pro. [Time controls in the Source and Program Monitors references](time-controls-in-the-source-and-program-monitors/reference-index.md).
+- Open when looking up Time controls in the Source and Program Monitors in Premiere Pro: Time controls in the Source and Program Monitors help make edits more exact and keep timeline navigation efficient. [Time controls in the Source and Program Monitors](time-controls-in-the-source-and-program-monitors.md).
+- Open when choosing among the 5 Time controls in the Source and Program Monitors topics in Premiere Pro, such as Current time displays, Duration display and Playhead. [Time controls in the Source and Program Monitors references](time-controls-in-the-source-and-program-monitors/reference-index.md).
 - Open when looking up View safe zones in the monitors in Premiere Pro. [View safe zones in the monitors](view-safe-zones-in-the-monitors.md).

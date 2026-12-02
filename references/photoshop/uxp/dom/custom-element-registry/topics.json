@@ -3,6 +3,5 @@
   {"topic": "get(name)", "file": "uxp/dom/custom-element-registry/get.md", "summary": "Open when looking up get(name) in Photoshop.", "keywords": ["get(name)"]},
   {"topic": "upgrade(root)", "file": "uxp/dom/custom-element-registry/upgrade.md", "summary": "Open when looking up upgrade(root) in Photoshop.", "keywords": ["upgrade(root)"]},
   {"topic": "whenDefined(name)", "file": "uxp/dom/custom-element-registry/when-defined.md", "summary": "Open when looking up whenDefined(name) in Photoshop.", "keywords": ["whenDefined(name)"]},
-  {"topic": "window.CustomElementRegistry", "file": "uxp/dom/custom-element-registry/overview.md", "summary": "Open when looking up window.CustomElementRegistry in Photoshop.", "keywords": ["window.CustomElementRegistry"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.CustomElementRegistry", "file": "uxp/dom/custom-element-registry/overview.md", "summary": "Open when looking up window.CustomElementRegistry in Photoshop.", "keywords": ["window.CustomElementRegistry"]}
 ]}

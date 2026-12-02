@@ -25,6 +25,5 @@
   {"topic": "toSource", "file": "document-model/hyperlink/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/hyperlink/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "visible", "file": "document-model/hyperlink/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]},
-  {"topic": "width", "file": "document-model/hyperlink/width.md", "summary": "Open when looking up width in InDesign.", "keywords": ["width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "width", "file": "document-model/hyperlink/width.md", "summary": "Open when looking up width in InDesign.", "keywords": ["width"]}
 ]}

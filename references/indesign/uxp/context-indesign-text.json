@@ -8,12 +8,11 @@
   {"topic": "Find Transliterate Preference", "file": "uxp/find-transliterate-preference.md", "summary": "Open when looking up Find Transliterate Preference in InDesign.", "keywords": ["Find Transliterate Preference"]},
   {"topic": "Insertion Point", "file": "uxp/insertion-point.md", "summary": "Open when looking up Insertion Point in InDesign.", "keywords": ["Insertion Point"]},
   {"topic": "Line", "file": "uxp/line.md", "summary": "Open when looking up Line in InDesign.", "keywords": ["Line"]},
-  {"topic": "Middle Eastern Scripting Guide", "file": "uxp/middle-eastern-scripting-guide.md", "summary": "Open when looking up Middle Eastern Scripting Guide in InDesign.", "keywords": ["Middle Eastern Scripting Guide"]},
-  {"topic": "Middle Eastern Scripting Guide references", "file": "uxp/middle-eastern-scripting-guide/reference-index.md", "summary": "Open when looking up Middle Eastern Scripting Guide in InDesign.", "keywords": ["Middle Eastern Scripting Guide references"]},
+  {"topic": "Middle Eastern Scripting Guide", "file": "uxp/middle-eastern-scripting-guide.md", "summary": "Open when looking up Middle Eastern Scripting Guide in InDesign: InDesign Server includes Middle Eastern support for document design and publishing workflows in Middle Eastern languages.", "keywords": ["Middle Eastern Scripting Guide"]},
+  {"topic": "Middle Eastern Scripting Guide references", "file": "uxp/middle-eastern-scripting-guide/reference-index.md", "summary": "Open when choosing among the 21 Middle Eastern Scripting Guide topics in InDesign, such as Characters direction, Diacritic positioning and Digits.", "keywords": ["Middle Eastern Scripting Guide references"]},
   {"topic": "Paragraph Style", "file": "uxp/paragraph-style.md", "summary": "Open when looking up Paragraph Style in InDesign.", "keywords": ["Paragraph Style"]},
-  {"topic": "Text", "file": "uxp/text.md", "summary": "Open when looking up Text in InDesign.", "keywords": ["Text"]},
+  {"topic": "Text", "file": "uxp/text.md", "summary": "Open when looking up Text in InDesign: Represents a text object.", "keywords": ["Text"]},
   {"topic": "Text Column", "file": "uxp/text-column.md", "summary": "Open when looking up Text Column in InDesign.", "keywords": ["Text Column"]},
-  {"topic": "Text references", "file": "uxp/text/reference-index.md", "summary": "Open when looking up Text in InDesign.", "keywords": ["Text references"]},
-  {"topic": "Text Style Range", "file": "uxp/text-style-range.md", "summary": "Open when looking up Text Style Range in InDesign.", "keywords": ["Text Style Range"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text references", "file": "uxp/text/reference-index.md", "summary": "Open when choosing among the 8 Text topics in InDesign, such as Text(document, textContent), nodeName : string and nodeType : number.", "keywords": ["Text references"]},
+  {"topic": "Text Style Range", "file": "uxp/text-style-range.md", "summary": "Open when looking up Text Style Range in InDesign.", "keywords": ["Text Style Range"]}
 ]}

@@ -16,6 +16,5 @@
   {"topic": "select", "file": "document-model/dtd/select.md", "summary": "Open when looking up select in InDesign.", "keywords": ["select"]},
   {"topic": "systemId", "file": "document-model/dtd/system-id.md", "summary": "Open when looking up systemId in InDesign.", "keywords": ["systemId"]},
   {"topic": "toSource", "file": "document-model/dtd/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/dtd/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/dtd/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

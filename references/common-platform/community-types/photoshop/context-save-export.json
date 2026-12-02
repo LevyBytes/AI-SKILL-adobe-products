@@ -43,6 +43,5 @@
   {"topic": "TargaBitsPerPixels", "file": "community-types/photoshop/targa-bits-per-pixels.md", "summary": "Open when looking up TargaBitsPerPixels in Shared Adobe platform.", "keywords": ["TargaBitsPerPixels"]},
   {"topic": "TargaSaveOptions", "file": "community-types/photoshop/targa-save-options.md", "summary": "Open when looking up TargaSaveOptions in Shared Adobe platform.", "keywords": ["TargaSaveOptions"]},
   {"topic": "TIFFEncoding", "file": "community-types/photoshop/tiff-encoding.md", "summary": "Open when looking up TIFFEncoding in Shared Adobe platform.", "keywords": ["TIFFEncoding"]},
-  {"topic": "TiffSaveOptions", "file": "community-types/photoshop/tiff-save-options.md", "summary": "Open when looking up TiffSaveOptions in Shared Adobe platform.", "keywords": ["TiffSaveOptions"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TiffSaveOptions", "file": "community-types/photoshop/tiff-save-options.md", "summary": "Open when looking up TiffSaveOptions in Shared Adobe platform.", "keywords": ["TiffSaveOptions"]}
 ]}

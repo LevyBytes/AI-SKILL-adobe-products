@@ -7,6 +7,5 @@
   {"topic": "Polygons.IndexSignature", "file": "community-types/indesign/polygons/index-signature.md", "summary": "Open when looking up Polygons.IndexSignature in Shared Adobe platform.", "keywords": ["Polygons.IndexSignature"]},
   {"topic": "Polygons.itemByRange", "file": "community-types/indesign/polygons/item-by-range.md", "summary": "Open when looking up Polygons.itemByRange in Shared Adobe platform.", "keywords": ["Polygons.itemByRange"]},
   {"topic": "Polygons.length", "file": "community-types/indesign/polygons/length.md", "summary": "Open when looking up Polygons.length in Shared Adobe platform.", "keywords": ["Polygons.length"]},
-  {"topic": "Polygons.toSource", "file": "community-types/indesign/polygons/to-source.md", "summary": "Open when looking up Polygons.toSource in Shared Adobe platform.", "keywords": ["Polygons.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Polygons.toSource", "file": "community-types/indesign/polygons/to-source.md", "summary": "Open when looking up Polygons.toSource in Shared Adobe platform.", "keywords": ["Polygons.toSource"]}
 ]}

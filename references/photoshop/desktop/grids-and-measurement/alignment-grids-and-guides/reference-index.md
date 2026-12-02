@@ -1,18 +1,18 @@
 # Photoshop - Alignment grids and guides
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Create guides in Photoshop. [Create guides](create-guides.md).
-- Open when looking up Create guides in Photoshop. [Create guides references](create-guides/reference-index.md).
-- Open when looking up Edit guides in Photoshop. [Edit guides](edit-guides.md).
-- Open when looking up Edit guides in Photoshop. [Edit guides references](edit-guides/reference-index.md).
-- Open when looking up Move guides in Photoshop. [Move guides](move-guides.md).
-- Open when looking up Move guides in Photoshop. [Move guides references](move-guides/reference-index.md).
-- Open when looking up Overview of guides, grids, and smart guides in Photoshop. [Overview of guides, grids, and smart guides](overview-of-guides-grids-and-smart-guides.md).
-- Open when looking up Overview of guides, grids, and smart guides in Photoshop. [Overview of guides, grids, and smart guides references](alignment-tool-overview/reference-index.md).
-- Open when looking up Remove guides in Photoshop. [Remove guides](remove-guides.md).
-- Open when looking up Remove guides in Photoshop. [Remove guides references](remove-guides/reference-index.md).
+- Open when looking up Create guides in Photoshop: Use nonprinting guide lines and grids in Adobe Photoshop to align objects, build symmetrical layouts, and place elements accurately. [Create guides](create-guides.md).
+- Open when choosing among the Create guides topics in Photoshop: Create guides from the horizontal or vertical ruler and Create guides from the View menu. [Create guides references](create-guides/reference-index.md).
+- Open when looking up Edit guides in Photoshop: Change a guide's position, orientation, and color in Adobe Photoshop so layouts stay precise and the workflow remains efficient. [Edit guides](edit-guides.md).
+- Open when choosing among the Edit guides topics in Photoshop: Edit existing guides and Edit guides when creating them. [Edit guides references](edit-guides/reference-index.md).
+- Open when looking up Move guides in Photoshop: Use the Move tool when guides need exact repositioning for aligning items in an Adobe Photoshop document. [Move guides](move-guides.md).
+- Open when choosing among the Move guides topics in Photoshop: Edit guide position numerically, Move a guide and Move multiple guides. [Move guides references](move-guides/reference-index.md).
+- Open when looking up Overview of guides, grids, and smart guides in Photoshop: Learn how guides, grids, and smart guides support exact positioning and alignment of elements in Adobe Photoshop projects for polished layouts and designs. [Overview of guides, grids, and smart guides](overview-of-guides-grids-and-smart-guides.md).
+- Open when choosing among the 7 Overview of guides, grids, and smart guides topics in Photoshop, such as Grids, Guides and Key characteristics of grids:. [Overview of guides, grids, and smart guides references](alignment-tool-overview/reference-index.md).
+- Open when looking up Remove guides in Photoshop: Use menu commands or keyboard shortcuts to clear guides from an Adobe Photoshop document and keep the workspace uncluttered. [Remove guides](remove-guides.md).
+- Open when choosing among the Remove guides topics in Photoshop: Remove all guides at once, Remove individual guides and Remove selected guides. [Remove guides references](remove-guides/reference-index.md).
 - Open when looking up Set guide and grid preferences in Photoshop. [Set guide and grid preferences](set-guide-and-grid-preferences.md).
-- Open when looking up Show or hide guides, grids, and smart guides in Photoshop. [Show or hide guides, grids, and smart guides](show-or-hide-guides-grids-and-smart-guides.md).
-- Open when looking up Show or hide guides, grids, and smart guides in Photoshop. [Show or hide guides, grids, and smart guides references](alignment-tool-visibility/reference-index.md).
-- Open when looking up Work efficiently with Smart Guides in Photoshop. [Work efficiently with Smart Guides](work-efficiently-with-smart-guides.md).
-- Open when looking up Work efficiently with Smart Guides in Photoshop. [Work efficiently with Smart Guides references](work-efficiently-with-smart-guides/reference-index.md).
+- Open when looking up Show or hide guides, grids, and smart guides in Photoshop: Control which Adobe Photoshop alignment tools are visible so the workspace stays uncluttered while you place elements precisely. [Show or hide guides, grids, and smart guides](show-or-hide-guides-grids-and-smart-guides.md).
+- Open when choosing among the Show or hide guides, grids, and smart guides topics in Photoshop: Show or hide visual alignment tools and Toggle visibility with keyboard shortcuts. [Show or hide guides, grids, and smart guides references](alignment-tool-visibility/reference-index.md).
+- Open when looking up Work efficiently with Smart Guides in Photoshop: Turn on Smart Guides in Adobe Photoshop so objects can align automatically and distances between design elements can be measured while you work. [Work efficiently with Smart Guides](work-efficiently-with-smart-guides.md).
+- Open when choosing among the Work efficiently with Smart Guides topics in Photoshop: Align objects using Smart Guides and Enable Smart Guides. [Work efficiently with Smart Guides references](work-efficiently-with-smart-guides/reference-index.md).

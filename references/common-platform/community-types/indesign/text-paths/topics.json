@@ -7,6 +7,5 @@
   {"topic": "TextPaths.IndexSignature", "file": "community-types/indesign/text-paths/index-signature.md", "summary": "Open when looking up TextPaths.IndexSignature in Shared Adobe platform.", "keywords": ["TextPaths.IndexSignature"]},
   {"topic": "TextPaths.itemByRange", "file": "community-types/indesign/text-paths/item-by-range.md", "summary": "Open when looking up TextPaths.itemByRange in Shared Adobe platform.", "keywords": ["TextPaths.itemByRange"]},
   {"topic": "TextPaths.length", "file": "community-types/indesign/text-paths/length.md", "summary": "Open when looking up TextPaths.length in Shared Adobe platform.", "keywords": ["TextPaths.length"]},
-  {"topic": "TextPaths.toSource", "file": "community-types/indesign/text-paths/to-source.md", "summary": "Open when looking up TextPaths.toSource in Shared Adobe platform.", "keywords": ["TextPaths.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextPaths.toSource", "file": "community-types/indesign/text-paths/to-source.md", "summary": "Open when looking up TextPaths.toSource in Shared Adobe platform.", "keywords": ["TextPaths.toSource"]}
 ]}

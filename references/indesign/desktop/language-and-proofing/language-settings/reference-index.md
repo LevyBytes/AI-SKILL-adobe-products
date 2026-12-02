@@ -1,11 +1,11 @@
 # InDesign - Language settings
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Adobe World-Ready Composer overview in InDesign. [Adobe World-Ready Composer overview](adobe-world-ready-composer-overview.md).
-- Open when looking up Adobe World-Ready Composer overview in InDesign. [Adobe World-Ready Composer overview references](adobe-world-ready-composer-overview/reference-index.md).
-- Open when looking up Assign a language and change default language in InDesign. [Assign a language and change default language](assign-a-language-and-change-default-language.md).
-- Open when looking up Assign a language and change default language in InDesign. [Assign a language and change default language references](language-assignment/reference-index.md).
-- Open when looking up Change default shaping engine in InDesign. [Change default shaping engine](change-default-shaping-engine.md).
-- Open when looking up Change default shaping engine in InDesign. [Change default shaping engine references](change-default-shaping-engine/reference-index.md).
-- Open when looking up Set language for text frames and styles in InDesign. [Set language for text frames and styles](set-language-for-text-frames-and-styles.md).
-- Open when looking up Set language for text frames and styles in InDesign. [Set language for text frames and styles references](set-language-for-text-frames-and-styles/reference-index.md).
+- Open when looking up Adobe World-Ready Composer overview in InDesign: See how Adobe InDesign uses the World-Ready Composer to compose multilingual text across multiple scripts. [Adobe World-Ready Composer overview](adobe-world-ready-composer-overview.md).
+- Open when choosing among the 3 Adobe World-Ready Composer overview topics in InDesign, such as Key capabilities of the World-Ready Composer and Supported languages and scripts. [Adobe World-Ready Composer overview references](adobe-world-ready-composer-overview/reference-index.md).
+- Open when looking up Assign a language and change default language in InDesign: Use language dictionaries in Adobe InDesign to govern spell-checking and hyphenation. [Assign a language and change default language](assign-a-language-and-change-default-language.md).
+- Open when choosing among the 3 Assign a language and change default language topics in InDesign, such as Assign a language to text inside a frame and Change the default language for new documents. [Assign a language and change default language references](language-assignment/reference-index.md).
+- Open when looking up Change default shaping engine in InDesign: Switch between Harfbuzz and legacy text engines when composing World-Ready text in Adobe InDesign. [Change default shaping engine](change-default-shaping-engine.md).
+- Open when choosing among the 4 Change default shaping engine topics in InDesign, such as Create and save the script, Run the script in InDesign and Switch shaping engines using a script. [Change default shaping engine references](change-default-shaping-engine/reference-index.md).
+- Open when looking up Set language for text frames and styles in InDesign: Apply language settings in Adobe InDesign so text uses the right spell-checking and hyphenation behavior. [Set language for text frames and styles](set-language-for-text-frames-and-styles.md).
+- Open when choosing among the Set language for text frames and styles topics in InDesign: Set language for selected text and Set language in paragraph or character styles. [Set language for text frames and styles references](set-language-for-text-frames-and-styles/reference-index.md).

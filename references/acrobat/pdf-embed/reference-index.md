@@ -6,62 +6,62 @@
 - Open when looking up Analytics - Basic events in Acrobat. [Analytics - Basic events](analytics-basic-events.md).
 - Open when looking up Analytics - Control analytics collection in Acrobat. [Analytics - Control analytics collection](analytics-control-analytics-collection.md).
 - Open when looking up Analytics - Default analytics in Acrobat. [Analytics - Default analytics](analytics-default-analytics.md).
-- Open when looking up Analytics - Google Analytics in Acrobat. [Analytics - Google Analytics](analytics-google-analytics.md).
-- Open when looking up Analytics - Google Analytics in Acrobat. [Analytics - Google Analytics references](analytics-google-analytics/reference-index.md).
-- Open when looking up Annotation events in Acrobat. [Annotation events](annotation-events.md).
-- Open when looking up Annotation events in Acrobat. [Annotation events references](annotation-events/reference-index.md).
-- Open when looking up Annotation schema in Acrobat. [Annotation schema](annotation-schema.md).
-- Open when looking up Annotation schema in Acrobat. [Annotation schema references](annotation-schema/reference-index.md).
+- Open when looking up Analytics - Google Analytics in Acrobat: Already running Google Analytics on your site? A short setup lets PDF analytics from PDF Embed API show up in Google Analytics too. [Analytics - Google Analytics](analytics-google-analytics.md).
+- Open when choosing among the 4 Analytics - Google Analytics topics in Acrobat, such as Configure Google Analytics, Custom Dimensions and Set up the PDF Viewer. [Analytics - Google Analytics references](analytics-google-analytics/reference-index.md).
+- Open when looking up Annotation events in Acrobat: Whenever a user's action touches an annotation, website developers can be notified through events. [Annotation events](annotation-events.md).
+- Open when choosing among the Annotation events topics in Acrobat: annotationManager interface and Events callback usage. [Annotation events references](annotation-events/reference-index.md).
+- Open when looking up Annotation schema in Acrobat: Whatever annotation data goes into or comes out of any API ought to follow a well-established, broadly accepted standard format. [Annotation schema](annotation-schema.md).
+- Open when choosing among the 4 Annotation schema topics in Acrobat, such as Add text annotation data, Annotation data examples and Note annotation data. [Annotation schema references](annotation-schema/reference-index.md).
 - Open when looking up Annotations API overview in Acrobat. [Annotations API overview](annotations-api-overview.md).
 - Open when looking up Annotations interface in Acrobat. [Annotations interface](annotations-interface.md).
-- Open when looking up APIs to control UI configurations in Acrobat. [APIs to control UI configurations](apis-to-control-ui-configurations.md).
-- Open when looking up APIs to control UI configurations in Acrobat. [APIs to control UI configurations references](apis-to-control-ui-configurations/reference-index.md).
-- Open when looking up Basic APIs for commenting in Acrobat. [Basic APIs for commenting](basic-apis-for-commenting.md).
-- Open when looking up Basic APIs for commenting in Acrobat. [Basic APIs for commenting references](basic-apis-for-commenting/reference-index.md).
+- Open when looking up APIs to control UI configurations in Acrobat: These APIs put the UI under your control. [APIs to control UI configurations](apis-to-control-ui-configurations.md).
+- Open when choosing among the 5 APIs to control UI configurations topics in Acrobat, such as endAnnotationMode API, selectAnnotation API and setConfig API. [APIs to control UI configurations references](apis-to-control-ui-configurations/reference-index.md).
+- Open when looking up Basic APIs for commenting in Acrobat: Adding, importing, exporting, deleting, and updating annotations can all be done programmatically through the handful of APIs the PDF Embed API exposes. [Basic APIs for commenting](basic-apis-for-commenting.md).
+- Open when choosing among the 4 Basic APIs for commenting topics in Acrobat, such as addAnnotations API, deleteAnnotations API and getAnnotations API. [Basic APIs for commenting references](basic-apis-for-commenting/reference-index.md).
 - Open when looking up Callbacks & workflows in Acrobat. [Callbacks & workflows](callbacks-workflows.md).
 - Open when looking up Code Samples in Acrobat. [Code Samples](code-samples.md).
-- Open when looking up Commenting feature overview in Acrobat. [Commenting feature overview](commenting-feature-overview.md).
-- Open when looking up Commenting feature overview in Acrobat. [Commenting feature overview references](commenting-feature-overview/reference-index.md).
+- Open when looking up Commenting feature overview in Acrobat: Here is the core commenting set the Embed API offers. [Commenting feature overview](commenting-feature-overview.md).
+- Open when choosing among the 7 Commenting feature overview topics in Acrobat, such as Add text comments, Drawing tool and Eraser tool. [Commenting feature overview references](commenting-feature-overview/reference-index.md).
 - Open when looking up Configure Adobe Analytics in Acrobat. [Configure Adobe Analytics](configure-adobe-analytics.md).
 - Open when looking up Embed a PDF viewer in Acrobat. [Embed a PDF viewer](embed-a-pdf-viewer.md).
-- Open when looking up Embed modes in Acrobat. [Embed modes](embed-modes.md).
-- Open when looking up Embed modes in Acrobat. [Embed modes references](embed-modes/reference-index.md).
+- Open when looking up Embed modes in Acrobat: How big the PDF viewing area is and where it sits on a web page is decided by the PDF Embed API's embed modes. [Embed modes](embed-modes.md).
+- Open when choosing among the 8 Embed modes topics in Acrobat, such as Focus on PDF rendering, Forms handling and Full window embed mode. [Embed modes references](embed-modes/reference-index.md).
 - Open when looking up Examples in Acrobat. [Examples references](examples/reference-index.md).
 - Open when looking up Getting Started - Analytics in Acrobat. [Getting Started - Analytics](getting-started-analytics.md).
 - Open when looking up Getting Started - Copy it. Run it. in Acrobat. [Getting Started - Copy it. Run it.](getting-started-copy-it-run-it.md).
 - Open when looking up Getting Started - Feedback and forum in Acrobat. [Getting Started - Feedback and forum](getting-started-feedback-and-forum.md).
 - Open when looking up Getting Started - Live demo in Acrobat. [Getting Started - Live demo](getting-started-live-demo.md).
-- Open when looking up Getting Started - Mobile support in Acrobat. [Getting Started - Mobile support](getting-started-mobile-support.md).
-- Open when looking up Getting Started - Mobile support in Acrobat. [Getting Started - Mobile support references](getting-started-mobile-support/reference-index.md).
+- Open when looking up Getting Started - Mobile support in Acrobat: On handsets and tablets the API carries over most of its desktop behavior, though a handful of features fall away. [Getting Started - Mobile support](getting-started-mobile-support.md).
+- Open when choosing among the Getting Started - Mobile support topics in Acrobat: Go to a Page, View modes in mobile browsers and Zoom in. [Getting Started - Mobile support references](getting-started-mobile-support/reference-index.md).
 - Open when looking up Getting Started - Run ready samples in Acrobat. [Getting Started - Run ready samples](getting-started-run-ready-samples.md).
 - Open when looking up Getting Started - Supported browsers in Acrobat. [Getting Started - Supported browsers](getting-started-supported-browsers.md).
-- Open when looking up Handle search engine indexing in Acrobat. [Handle search engine indexing](handle-search-engine-indexing.md).
-- Open when looking up Handle search engine indexing in Acrobat. [Handle search engine indexing references](handle-search-engine-indexing/reference-index.md).
-- Open when looking up Handling existing annotations in Acrobat. [Handling existing annotations](handling-existing-annotations.md).
-- Open when looking up Handling existing annotations in Acrobat. [Handling existing annotations references](handling-existing-annotations/reference-index.md).
+- Open when looking up Handle search engine indexing in Acrobat: By default, PDFs shown through the PDF Embed API stay out of search results and aren't indexed, because the API never plants a direct reference to the PDF URL into the. [Handle search engine indexing](handle-search-engine-indexing.md).
+- Open when choosing among the Handle search engine indexing topics in Acrobat: Alternative approaches and Sitemap. [Handle search engine indexing references](handle-search-engine-indexing/reference-index.md).
+- Open when looking up Handling existing annotations in Acrobat: On top of the others, the PDF Embed API ships two APIs for clearing out existing annotations or persisting new ones. [Handling existing annotations](handling-existing-annotations.md).
+- Open when choosing among the Handling existing annotations topics in Acrobat: addAnnotationsInPDF API and removeAnnotationsFromPDF API. [Handling existing annotations references](handling-existing-annotations/reference-index.md).
 - Open when looking up Help, support, forum in Acrobat. [Help, support, forum](help-support-forum.md).
 - Open when looking up Howtodata in Acrobat. [Howtodata](howtodata.md).
 - Open when looking up Howtos in Acrobat. [Howtos](howtos.md).
 - Open when looking up Howtos Comments in Acrobat. [Howtos Comments](howtos-comments.md).
 - Open when looking up Howtos Ui in Acrobat. [Howtos Ui](howtos-ui.md).
-- Open when looking up Introduction - What are Acrobat Services APIs? in Acrobat. [Introduction - What are Acrobat Services APIs?](introduction-what-are-acrobat-services-apis.md).
-- Open when looking up Introduction - What are Acrobat Services APIs? in Acrobat. [Introduction - What are Acrobat Services APIs? references](introduction-what-are-acrobat-services-apis/reference-index.md).
-- Open when looking up Legacy to Modern Viewer in Acrobat. [Legacy to Modern Viewer](legacy-to-modern-viewer.md).
-- Open when looking up Legacy to Modern Viewer in Acrobat. [Legacy to Modern Viewer references](legacy-to-modern-viewer/reference-index.md).
+- Open when looking up Introduction - What are Acrobat Services APIs? in Acrobat: More and more, the people who own content and applications want PDF features that are simple to use as they build today's web experiences. [Introduction - What are Acrobat Services APIs?](introduction-what-are-acrobat-services-apis.md).
+- Open when choosing among the Introduction - What are Acrobat Services APIs? topics in Acrobat: PDF Embed API for viewing and collaboration within your web pages. [Introduction - What are Acrobat Services APIs? references](introduction-what-are-acrobat-services-apis/reference-index.md).
+- Open when looking up Legacy to Modern Viewer in Acrobat: Adobe's fresh modern PDF viewer rethinks how PDF viewing looks and feels across web, desktop, mobile, and PDF integrations. [Legacy to Modern Viewer](legacy-to-modern-viewer.md).
+- Open when choosing among the 11 Legacy to Modern Viewer topics in Acrobat, such as Deprecated Features, Full window embed mode in legacy viewer and Full window embed mode in modern viewer. [Legacy to Modern Viewer references](legacy-to-modern-viewer/reference-index.md).
 - Open when looking up Limits in Acrobat. [Limits](limits.md).
 - Open when looking up Mapping event attibutes in Acrobat. [Mapping event attibutes](mapping-event-attibutes.md).
 - Open when looking up Mapping events in Acrobat. [Mapping events](mapping-events.md).
 - Open when looking up Menu and tool options in Acrobat. [Menu and tool options](menu-and-tool-options.md).
 - Open when looking up Modernviewer in Acrobat. [Modernviewer](modernviewer.md).
-- Open when looking up Passing file content in Acrobat. [Passing file content](passing-file-content.md).
-- Open when looking up Passing file content in Acrobat. [Passing file content references](passing-file-content/reference-index.md).
+- Open when looking up Passing file content in Acrobat: Per the example above, the PDF data travels through the content field, supplied as either a file URL or a file promise. [Passing file content](passing-file-content.md).
+- Open when choosing among the Passing file content topics in Acrobat: Cross-origin resource sharing, File promise and File URL. [Passing file content references](passing-file-content/reference-index.md).
 - Open when looking up Pdf Embed Api - Gettingstarted in Acrobat. [Pdf Embed Api - Gettingstarted](pdf-embed-api-gettingstarted.md).
-- Open when looking up PDF Linearization in Acrobat. [PDF Linearization](pdf-linearization.md).
-- Open when looking up PDF Linearization in Acrobat. [PDF Linearization references](pdf-linearization/reference-index.md).
-- Open when looking up Release Notes in Acrobat. [Release Notes](release-notes.md).
-- Open when looking up Release Notes in Acrobat. [Release Notes references](release-notes/reference-index.md).
-- Open when looking up Save a PDF in Acrobat. [Save a PDF](save-a-pdf.md).
-- Open when looking up Save a PDF in Acrobat. [Save a PDF references](save-a-pdf/reference-index.md).
+- Open when looking up PDF Linearization in Acrobat: To speed up viewing, linearization restructures a PDF so the opening page can be shown as fast as possible, well before the whole file finishes downloading. [PDF Linearization](pdf-linearization.md).
+- Open when choosing among the 6 PDF Linearization topics in Acrobat, such as Display linearized PDFs, Enabling byte-streaming on a server and File Promise. [PDF Linearization references](pdf-linearization/reference-index.md).
+- Open when looking up Release Notes in Acrobat: Alongside the usual bug fixes and performance gains, see the per-release notes below for what changed in each version. [Release Notes](release-notes.md).
+- Open when choosing among the 31 Release Notes topics in Acrobat, such as April, 2021, April, 2023 and August 14, 2024. [Release Notes references](release-notes/reference-index.md).
+- Open when looking up Save a PDF in Acrobat: Up on the top bar, the Save button stays out of sight until the PDF changes: only once the PDF has been modified (meaning there's genuinely something to save) does it. [Save a PDF](save-a-pdf.md).
+- Open when choosing among the Save a PDF topics in Acrobat: Save callback. [Save a PDF references](save-a-pdf/reference-index.md).
 - Open when looking up Set up the PDF Viewer in Acrobat. [Set up the PDF Viewer](set-up-the-pdf-viewer.md).
 - Open when looking up Single line implementation in Acrobat. [Single line implementation](single-line-implementation.md).
 - Open when looking up Status callback in Acrobat. [Status callback](status-callback.md).
@@ -69,6 +69,6 @@
 - Open when looking up To allow byte-streaming and range support - Troubleshooting in Acrobat. [To allow byte-streaming and range support - Troubleshooting](to-allow-byte-streaming-and-range-support-troubleshooting.md).
 - Open when looking up User Profiles in Acrobat. [User Profiles](user-profiles.md).
 - Open when looking up User settings in Acrobat. [User settings](user-settings.md).
-- Open when looking up Viewer API in Acrobat. [Viewer API](viewer-api.md).
-- Open when looking up Viewer API in Acrobat. [Viewer API references](viewer-api/reference-index.md).
+- Open when looking up Viewer API in Acrobat: For tailoring the interface and the way users interact with the PDF, the PDF Embed API ships a set of viewer APIs. [Viewer API](viewer-api.md).
+- Open when choosing among the 27 Viewer API topics in Acrobat, such as Attachment APIs, Bookmark APIs and clear. [Viewer API references](viewer-api/reference-index.md).
 - Open when looking up Viewing your data in Acrobat. [Viewing your data](viewing-your-data.md).

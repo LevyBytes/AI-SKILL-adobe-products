@@ -7,6 +7,5 @@
   {"topic": "Rows.IndexSignature", "file": "community-types/indesign/rows/index-signature.md", "summary": "Open when looking up Rows.IndexSignature in Shared Adobe platform.", "keywords": ["Rows.IndexSignature"]},
   {"topic": "Rows.itemByRange", "file": "community-types/indesign/rows/item-by-range.md", "summary": "Open when looking up Rows.itemByRange in Shared Adobe platform.", "keywords": ["Rows.itemByRange"]},
   {"topic": "Rows.length", "file": "community-types/indesign/rows/length.md", "summary": "Open when looking up Rows.length in Shared Adobe platform.", "keywords": ["Rows.length"]},
-  {"topic": "Rows.toSource", "file": "community-types/indesign/rows/to-source.md", "summary": "Open when looking up Rows.toSource in Shared Adobe platform.", "keywords": ["Rows.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Rows.toSource", "file": "community-types/indesign/rows/to-source.md", "summary": "Open when looking up Rows.toSource in Shared Adobe platform.", "keywords": ["Rows.toSource"]}
 ]}

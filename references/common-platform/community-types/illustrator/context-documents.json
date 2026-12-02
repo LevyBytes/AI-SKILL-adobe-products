@@ -8,6 +8,5 @@
   {"topic": "OpenOptions", "file": "community-types/illustrator/open-options.md", "summary": "Open when looking up OpenOptions in Shared Adobe platform.", "keywords": ["OpenOptions"]},
   {"topic": "SaveOptions", "file": "community-types/illustrator/save-options.md", "summary": "Open when looking up SaveOptions in Shared Adobe platform.", "keywords": ["SaveOptions"]},
   {"topic": "IllustratorSaveOptions", "file": "community-types/illustrator/illustrator-save-options.md", "summary": "Open when looking up IllustratorSaveOptions in Shared Adobe platform.", "keywords": ["IllustratorSaveOptions"]},
-  {"topic": "Compatibility", "file": "community-types/illustrator/compatibility.md", "summary": "Open when looking up Compatibility in Shared Adobe platform.", "keywords": ["Compatibility"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Compatibility", "file": "community-types/illustrator/compatibility.md", "summary": "Open when looking up Compatibility in Shared Adobe platform.", "keywords": ["Compatibility"]}
 ]}

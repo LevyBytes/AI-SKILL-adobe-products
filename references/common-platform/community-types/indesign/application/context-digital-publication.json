@@ -12,6 +12,5 @@
   {"topic": "Application.getSupportedArticleViewerVersions", "file": "community-types/indesign/application/get-supported-article-viewer-versions.md", "summary": "Open when looking up Application.getSupportedArticleViewerVersions in Shared Adobe platform.", "keywords": ["Application.getSupportedArticleViewerVersions"]},
   {"topic": "Application.getSupportedViewerVersions", "file": "community-types/indesign/application/get-supported-viewer-versions.md", "summary": "Open when looking up Application.getSupportedViewerVersions in Shared Adobe platform.", "keywords": ["Application.getSupportedViewerVersions"]},
   {"topic": "Application.packageUCF", "file": "community-types/indesign/application/package-ucf.md", "summary": "Open when looking up Application.packageUCF in Shared Adobe platform.", "keywords": ["Application.packageUCF"]},
-  {"topic": "Application.unpackageUCF", "file": "community-types/indesign/application/unpackage-ucf.md", "summary": "Open when looking up Application.unpackageUCF in Shared Adobe platform.", "keywords": ["Application.unpackageUCF"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.unpackageUCF", "file": "community-types/indesign/application/unpackage-ucf.md", "summary": "Open when looking up Application.unpackageUCF in Shared Adobe platform.", "keywords": ["Application.unpackageUCF"]}
 ]}

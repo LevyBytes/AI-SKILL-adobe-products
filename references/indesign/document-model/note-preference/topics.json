@@ -14,6 +14,5 @@
   {"topic": "showNoteTips", "file": "document-model/note-preference/show-note-tips.md", "summary": "Open when looking up showNoteTips in InDesign.", "keywords": ["showNoteTips"]},
   {"topic": "spellCheckNotes", "file": "document-model/note-preference/spell-check-notes.md", "summary": "Open when looking up spellCheckNotes in InDesign.", "keywords": ["spellCheckNotes"]},
   {"topic": "toSource", "file": "document-model/note-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/note-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/note-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

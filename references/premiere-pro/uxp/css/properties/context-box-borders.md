@@ -5,12 +5,12 @@ Open when working with border colors, styles and widths in Premiere Pro - Proper
 Open when selecting an exact reference: [Topic catalog](context-box-borders.json).
 
 - Open when looking up border-bottom in Premiere Pro [border-bottom](border-bottom.md).
-- Open when looking up border-bottom-color in Premiere Pro [border-bottom-color](border-bottom-color.md).
-- Open when looking up border-bottom-color in Premiere Pro [border-bottom-color references](border-bottom-color/reference-index.md).
-- Open when looking up border-bottom-style in Premiere Pro [border-bottom-style](border-bottom-style.md).
-- Open when looking up border-bottom-style in Premiere Pro [border-bottom-style references](border-bottom-style/reference-index.md).
-- Open when looking up border-bottom-width in Premiere Pro [border-bottom-width](border-bottom-width.md).
-- Open when looking up border-bottom-width in Premiere Pro [border-bottom-width references](border-bottom-width/reference-index.md).
+- Open when looking up border-bottom-color in Premiere Pro: Use this property for an element's top border color [border-bottom-color](border-bottom-color.md).
+- Open when choosing among the border-bottom-color topics in Premiere Pro: Quirks and Exceptions [border-bottom-color references](border-bottom-color/reference-index.md).
+- Open when looking up border-bottom-style in Premiere Pro: Uses style to choose the visual style drawn for the bottom border [border-bottom-style](border-bottom-style.md).
+- Open when choosing among the border-bottom-style topics in Premiere Pro: Quirks and Exceptions [border-bottom-style references](border-bottom-style/reference-index.md).
+- Open when looking up border-bottom-width in Premiere Pro: Controls how thick the bottom border is [border-bottom-width](border-bottom-width.md).
+- Open when choosing among the border-bottom-width topics in Premiere Pro: Quirks and Exceptions [border-bottom-width references](border-bottom-width/reference-index.md).
 - Open when looking up border-color in Premiere Pro [border-color](border-color.md).
 - Open when looking up border-left in Premiere Pro [border-left](border-left.md).
 - Open when looking up border-left-color in Premiere Pro [border-left-color](border-left-color.md).

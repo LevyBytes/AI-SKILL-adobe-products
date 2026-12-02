@@ -6,6 +6,5 @@
   {"topic": "Alternating row and column formats", "file": "document-model/table-style/context-alternating-table-formats.md", "summary": "Open when checking alternating row and column formats in InDesign - TableStyle.", "keywords": ["Alternating row and column formats"]},
   {"topic": "Table and cell styles", "file": "document-model/table-style/context-table-styles.md", "summary": "Open when checking table and cell styles in InDesign - TableStyle.", "keywords": ["Table and cell styles"]},
   {"topic": "Content fit, dimensions and overflow", "file": "document-model/table-style/context-cell-fitting.md", "summary": "Open when checking content fit, dimensions and overflow in InDesign - TableStyle.", "keywords": ["Content fit, dimensions and overflow"]},
-  {"topic": "Events and listeners", "file": "document-model/table-style/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - TableStyle.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/table-style/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - TableStyle.", "keywords": ["Events and listeners"]}
 ]}

@@ -49,6 +49,5 @@
   {"topic": "GroupItem.wrapOffset", "file": "scripting/group-item/wrap-offset.md", "summary": "Open when looking up GroupItem.wrapOffset in Illustrator.", "keywords": ["GroupItem.wrapOffset"]},
   {"topic": "GroupItem.wrapped", "file": "scripting/group-item/wrapped.md", "summary": "Open when looking up GroupItem.wrapped in Illustrator.", "keywords": ["GroupItem.wrapped"]},
   {"topic": "GroupItem.zOrder()", "file": "scripting/group-item/z-order.md", "summary": "Open when looking up GroupItem.zOrder() in Illustrator.", "keywords": ["GroupItem.zOrder()"]},
-  {"topic": "GroupItem.zOrderPosition", "file": "scripting/group-item/z-order-position.md", "summary": "Open when looking up GroupItem.zOrderPosition in Illustrator.", "keywords": ["GroupItem.zOrderPosition"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GroupItem.zOrderPosition", "file": "scripting/group-item/z-order-position.md", "summary": "Open when looking up GroupItem.zOrderPosition in Illustrator.", "keywords": ["GroupItem.zOrderPosition"]}
 ]}

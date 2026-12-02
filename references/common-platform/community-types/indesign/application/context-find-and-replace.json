@@ -31,6 +31,5 @@
   {"topic": "Application.findTransliterate", "file": "community-types/indesign/application/find-transliterate.md", "summary": "Open when looking up Application.findTransliterate in Shared Adobe platform.", "keywords": ["Application.findTransliterate"]},
   {"topic": "Application.findTransliteratePreferences", "file": "community-types/indesign/application/find-transliterate-preferences.md", "summary": "Open when looking up Application.findTransliteratePreferences in Shared Adobe platform.", "keywords": ["Application.findTransliteratePreferences"]},
   {"topic": "Application.loadFindChangeQuery", "file": "community-types/indesign/application/load-find-change-query.md", "summary": "Open when looking up Application.loadFindChangeQuery in Shared Adobe platform.", "keywords": ["Application.loadFindChangeQuery"]},
-  {"topic": "Application.saveFindChangeQuery", "file": "community-types/indesign/application/save-find-change-query.md", "summary": "Open when looking up Application.saveFindChangeQuery in Shared Adobe platform.", "keywords": ["Application.saveFindChangeQuery"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.saveFindChangeQuery", "file": "community-types/indesign/application/save-find-change-query.md", "summary": "Open when looking up Application.saveFindChangeQuery in Shared Adobe platform.", "keywords": ["Application.saveFindChangeQuery"]}
 ]}

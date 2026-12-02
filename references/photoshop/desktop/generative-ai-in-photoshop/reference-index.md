@@ -7,5 +7,5 @@
 - Open when looking up Generative AI in Photoshop in Photoshop. [Generative AI in Photoshop](generative-ai-in-photoshop.md).
 - Open when looking up Get new variations of generated content in Photoshop. [Get new variations of generated content](get-new-variations-of-generated-content.md).
 - Open when looking up Select an AI model for generative control in Photoshop. [Select an AI model for generative control](select-an-ai-model-for-generative-control.md).
-- Open when looking up Use Firefly Boards with Photoshop in Photoshop. [Use Firefly Boards with Photoshop](use-firefly-boards-with-photoshop.md).
-- Open when looking up Use Firefly Boards with Photoshop in Photoshop. [Use Firefly Boards with Photoshop references](use-firefly-boards-with-photoshop/reference-index.md).
+- Open when looking up Use Firefly Boards with Photoshop in Photoshop: Send Photoshop cloud documents or local PSD files to Firefly Boards when you want to develop ideas, build alternate versions, and keep editing the work. [Use Firefly Boards with Photoshop](use-firefly-boards-with-photoshop.md).
+- Open when choosing among the 3 Use Firefly Boards with Photoshop topics in Photoshop, such as Open a Board variation in Photoshop and Send a cloud document to Firefly Boards. [Use Firefly Boards with Photoshop references](use-firefly-boards-with-photoshop/reference-index.md).

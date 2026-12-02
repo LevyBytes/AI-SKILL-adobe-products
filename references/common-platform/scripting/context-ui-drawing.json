@@ -9,6 +9,5 @@
   {"topic": "Script ui graphics references", "file": "scripting/script-ui-graphics/reference-index.md", "summary": "Open when looking up Script ui graphics in Shared Adobe platform.", "keywords": ["Script ui graphics references"]},
   {"topic": "Script ui image references", "file": "scripting/script-ui-image/reference-index.md", "summary": "Open when looking up Script ui image in Shared Adobe platform.", "keywords": ["Script ui image references"]},
   {"topic": "Script ui path references", "file": "scripting/script-ui-path/reference-index.md", "summary": "Open when looking up Script ui path in Shared Adobe platform.", "keywords": ["Script ui path references"]},
-  {"topic": "Script ui pen references", "file": "scripting/script-ui-pen/reference-index.md", "summary": "Open when looking up Script ui pen in Shared Adobe platform.", "keywords": ["Script ui pen references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Script ui pen references", "file": "scripting/script-ui-pen/reference-index.md", "summary": "Open when looking up Script ui pen in Shared Adobe platform.", "keywords": ["Script ui pen references"]}
 ]}

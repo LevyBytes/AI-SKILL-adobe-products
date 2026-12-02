@@ -1,7 +1,6 @@
 {"schema_version": 1, "owner": "references/photoshop", "topics": [
-  {"topic": "Create images", "file": "desktop/create-open-and-import-images/create-images.md", "summary": "Open when looking up Create images in Photoshop.", "keywords": ["Create images"]},
-  {"topic": "Create images references", "file": "desktop/create-open-and-import-images/create-images/reference-index.md", "summary": "Open when looking up Create images in Photoshop.", "keywords": ["Create images references"]},
-  {"topic": "Import files", "file": "desktop/create-open-and-import-images/import-files.md", "summary": "Open when looking up Import files in Photoshop.", "keywords": ["Import files"]},
-  {"topic": "Import files references", "file": "desktop/create-open-and-import-images/import-files/reference-index.md", "summary": "Open when looking up Import files in Photoshop.", "keywords": ["Import files references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Create images", "file": "desktop/create-open-and-import-images/create-images.md", "summary": "Open when looking up Create images in Photoshop: Generate an image with descriptive text prompts.", "keywords": ["Create images"]},
+  {"topic": "Create images references", "file": "desktop/create-open-and-import-images/create-images/reference-index.md", "summary": "Open when choosing among the 6 Create images topics in Photoshop, such as Edit images with Generative Fill and Explore beyond the canvas with Generative Expand.", "keywords": ["Create images references"]},
+  {"topic": "Import files", "file": "desktop/create-open-and-import-images/import-files.md", "summary": "Open when looking up Import files in Photoshop: Browse, select, and import Adobe Stock assets.", "keywords": ["Import files"]},
+  {"topic": "Import files references", "file": "desktop/create-open-and-import-images/import-files/reference-index.md", "summary": "Open when choosing among the Import files topics in Photoshop: Browse, select, and import Adobe Stock assets.", "keywords": ["Import files references"]}
 ]}

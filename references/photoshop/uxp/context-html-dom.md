@@ -20,8 +20,8 @@ Open when selecting an exact reference: [Topic catalog](context-html-dom.json).
 - Open when looking up Pointer event in Photoshop [Pointer event references](pointer-event/reference-index.md).
 - Open when looking up Progress event in Photoshop [Progress event references](progress-event/reference-index.md).
 - Open when looking up Unsupported in Photoshop [Unsupported](unsupported.md).
-- Open when looking up User Interface in Photoshop [User Interface](user-interface.md).
-- Open when looking up User Interface in Photoshop [User Interface references](user-interface/reference-index.md).
+- Open when looking up User Interface in Photoshop: For plugin UI construction, the user interface section explains the available UXP Spectrum components [User Interface](user-interface.md).
+- Open when choosing among the User Interface topics in Photoshop: UXP Spectrum Components [User Interface references](user-interface/reference-index.md).
 - Open when looking up Web features in Photoshop [Web features](web-features.md).
 - Open when looking up Window in Photoshop [Window references](window/reference-index.md).
 

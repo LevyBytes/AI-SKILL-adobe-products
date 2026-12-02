@@ -11,6 +11,5 @@
   {"topic": "Scrollbar references", "file": "community-types/shared/scrollbar/reference-index.md", "summary": "Open when looking up Scrollbar in Shared Adobe platform.", "keywords": ["Scrollbar references"]},
   {"topic": "Slider references", "file": "community-types/shared/slider/reference-index.md", "summary": "Open when looking up Slider in Shared Adobe platform.", "keywords": ["Slider references"]},
   {"topic": "StaticText", "file": "community-types/shared/static-text.md", "summary": "Open when looking up StaticText in Shared Adobe platform.", "keywords": ["StaticText"]},
-  {"topic": "TreeView references", "file": "community-types/shared/tree-view/reference-index.md", "summary": "Open when looking up TreeView in Shared Adobe platform.", "keywords": ["TreeView references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TreeView references", "file": "community-types/shared/tree-view/reference-index.md", "summary": "Open when looking up TreeView in Shared Adobe platform.", "keywords": ["TreeView references"]}
 ]}

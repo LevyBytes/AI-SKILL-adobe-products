@@ -6,6 +6,5 @@
   {"topic": "LEFT_ALIGN", "file": "document-model/warichu-alignment/leftalign.md", "summary": "Open when looking up LEFT_ALIGN in InDesign.", "keywords": ["LEFT_ALIGN"]},
   {"topic": "LEFT_JUSTIFIED", "file": "document-model/warichu-alignment/leftjustified.md", "summary": "Open when looking up LEFT_JUSTIFIED in InDesign.", "keywords": ["LEFT_JUSTIFIED"]},
   {"topic": "RIGHT_ALIGN", "file": "document-model/warichu-alignment/rightalign.md", "summary": "Open when looking up RIGHT_ALIGN in InDesign.", "keywords": ["RIGHT_ALIGN"]},
-  {"topic": "RIGHT_JUSTIFIED", "file": "document-model/warichu-alignment/rightjustified.md", "summary": "Open when looking up RIGHT_JUSTIFIED in InDesign.", "keywords": ["RIGHT_JUSTIFIED"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RIGHT_JUSTIFIED", "file": "document-model/warichu-alignment/rightjustified.md", "summary": "Open when looking up RIGHT_JUSTIFIED in InDesign.", "keywords": ["RIGHT_JUSTIFIED"]}
 ]}

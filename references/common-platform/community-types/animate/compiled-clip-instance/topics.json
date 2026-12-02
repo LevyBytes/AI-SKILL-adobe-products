@@ -23,6 +23,5 @@
   {"topic": "CompiledClipInstance.tintColor", "file": "community-types/animate/compiled-clip-instance/tint-color.md", "summary": "Open when looking up CompiledClipInstance.tintColor in Shared Adobe platform.", "keywords": ["CompiledClipInstance.tintColor"]},
   {"topic": "CompiledClipInstance.tintPercent", "file": "community-types/animate/compiled-clip-instance/tint-percent.md", "summary": "Open when looking up CompiledClipInstance.tintPercent in Shared Adobe platform.", "keywords": ["CompiledClipInstance.tintPercent"]},
   {"topic": "CompiledClipInstance.useBackgroundColor", "file": "community-types/animate/compiled-clip-instance/use-background-color.md", "summary": "Open when looking up CompiledClipInstance.useBackgroundColor in Shared Adobe platform.", "keywords": ["CompiledClipInstance.useBackgroundColor"]},
-  {"topic": "CompiledClipInstance.visible", "file": "community-types/animate/compiled-clip-instance/visible.md", "summary": "Open when looking up CompiledClipInstance.visible in Shared Adobe platform.", "keywords": ["CompiledClipInstance.visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CompiledClipInstance.visible", "file": "community-types/animate/compiled-clip-instance/visible.md", "summary": "Open when looking up CompiledClipInstance.visible in Shared Adobe platform.", "keywords": ["CompiledClipInstance.visible"]}
 ]}

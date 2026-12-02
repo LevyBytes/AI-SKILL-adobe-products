@@ -62,6 +62,5 @@
   {"topic": "THIRD_SPACE", "file": "document-model/special-characters/thirdspace.md", "summary": "Open when looking up THIRD_SPACE in InDesign.", "keywords": ["THIRD_SPACE"]},
   {"topic": "TRADEMARK_SYMBOL", "file": "document-model/special-characters/trademarksymbol.md", "summary": "Open when looking up TRADEMARK_SYMBOL in InDesign.", "keywords": ["TRADEMARK_SYMBOL"]},
   {"topic": "ZERO_WIDTH_JOINER", "file": "document-model/special-characters/zerowidthjoiner.md", "summary": "Open when looking up ZERO_WIDTH_JOINER in InDesign.", "keywords": ["ZERO_WIDTH_JOINER"]},
-  {"topic": "ZERO_WIDTH_NONJOINER", "file": "document-model/special-characters/zerowidthnonjoiner.md", "summary": "Open when looking up ZERO_WIDTH_NONJOINER in InDesign.", "keywords": ["ZERO_WIDTH_NONJOINER"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ZERO_WIDTH_NONJOINER", "file": "document-model/special-characters/zerowidthnonjoiner.md", "summary": "Open when looking up ZERO_WIDTH_NONJOINER in InDesign.", "keywords": ["ZERO_WIDTH_NONJOINER"]}
 ]}

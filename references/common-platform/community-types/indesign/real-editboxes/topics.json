@@ -7,6 +7,5 @@
   {"topic": "RealEditboxes.IndexSignature", "file": "community-types/indesign/real-editboxes/index-signature.md", "summary": "Open when looking up RealEditboxes.IndexSignature in Shared Adobe platform.", "keywords": ["RealEditboxes.IndexSignature"]},
   {"topic": "RealEditboxes.itemByRange", "file": "community-types/indesign/real-editboxes/item-by-range.md", "summary": "Open when looking up RealEditboxes.itemByRange in Shared Adobe platform.", "keywords": ["RealEditboxes.itemByRange"]},
   {"topic": "RealEditboxes.length", "file": "community-types/indesign/real-editboxes/length.md", "summary": "Open when looking up RealEditboxes.length in Shared Adobe platform.", "keywords": ["RealEditboxes.length"]},
-  {"topic": "RealEditboxes.toSource", "file": "community-types/indesign/real-editboxes/to-source.md", "summary": "Open when looking up RealEditboxes.toSource in Shared Adobe platform.", "keywords": ["RealEditboxes.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "RealEditboxes.toSource", "file": "community-types/indesign/real-editboxes/to-source.md", "summary": "Open when looking up RealEditboxes.toSource in Shared Adobe platform.", "keywords": ["RealEditboxes.toSource"]}
 ]}

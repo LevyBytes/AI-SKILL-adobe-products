@@ -8,6 +8,5 @@
   {"topic": "Request structure changes", "file": "cloud-services/layer-operations-migration-overview/request-structure-changes.md", "summary": "Open when looking up Request structure changes in Photoshop.", "keywords": ["Request structure changes"]},
   {"topic": "Specific layer type guides", "file": "cloud-services/layer-operations-migration-overview/specific-layer-type-guides.md", "summary": "Open when looking up Specific layer type guides in Photoshop.", "keywords": ["Specific layer type guides"]},
   {"topic": "V1 layer operations landscape", "file": "cloud-services/layer-operations-migration-overview/v1-layer-operations-landscape.md", "summary": "Open when looking up V1 layer operations landscape in Photoshop.", "keywords": ["V1 layer operations landscape"]},
-  {"topic": "V2 unified approach", "file": "cloud-services/layer-operations-migration-overview/v2-unified-approach.md", "summary": "Open when looking up V2 unified approach in Photoshop.", "keywords": ["V2 unified approach"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "V2 unified approach", "file": "cloud-services/layer-operations-migration-overview/v2-unified-approach.md", "summary": "Open when looking up V2 unified approach in Photoshop.", "keywords": ["V2 unified approach"]}
 ]}

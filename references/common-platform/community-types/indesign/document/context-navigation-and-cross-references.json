@@ -17,6 +17,5 @@
   {"topic": "Document.indexingSortOptions", "file": "community-types/indesign/document/indexing-sort-options.md", "summary": "Open when looking up Document.indexingSortOptions in Shared Adobe platform.", "keywords": ["Document.indexingSortOptions"]},
   {"topic": "Document.paragraphDestinations", "file": "community-types/indesign/document/paragraph-destinations.md", "summary": "Open when looking up Document.paragraphDestinations in Shared Adobe platform.", "keywords": ["Document.paragraphDestinations"]},
   {"topic": "Document.tocStyles", "file": "community-types/indesign/document/toc-styles.md", "summary": "Open when looking up Document.tocStyles in Shared Adobe platform.", "keywords": ["Document.tocStyles"]},
-  {"topic": "Document.updateCrossReferences", "file": "community-types/indesign/document/update-cross-references.md", "summary": "Open when looking up Document.updateCrossReferences in Shared Adobe platform.", "keywords": ["Document.updateCrossReferences"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.updateCrossReferences", "file": "community-types/indesign/document/update-cross-references.md", "summary": "Open when looking up Document.updateCrossReferences in Shared Adobe platform.", "keywords": ["Document.updateCrossReferences"]}
 ]}

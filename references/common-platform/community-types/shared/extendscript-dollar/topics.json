@@ -30,6 +30,5 @@
   {"topic": "$.toString", "file": "community-types/shared/extendscript-dollar/to-string.md", "summary": "Open when looking up $.toString in Shared Adobe platform.", "keywords": ["$.toString"]},
   {"topic": "$.version", "file": "community-types/shared/extendscript-dollar/version.md", "summary": "Open when looking up $.version in Shared Adobe platform.", "keywords": ["$.version"]},
   {"topic": "$.write", "file": "community-types/shared/extendscript-dollar/write.md", "summary": "Open when looking up $.write in Shared Adobe platform.", "keywords": ["$.write"]},
-  {"topic": "$.writeln", "file": "community-types/shared/extendscript-dollar/writeln.md", "summary": "Open when looking up $.writeln in Shared Adobe platform.", "keywords": ["$.writeln"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "$.writeln", "file": "community-types/shared/extendscript-dollar/writeln.md", "summary": "Open when looking up $.writeln in Shared Adobe platform.", "keywords": ["$.writeln"]}
 ]}

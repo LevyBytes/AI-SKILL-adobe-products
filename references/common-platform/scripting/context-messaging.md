@@ -12,13 +12,13 @@ Open when selecting an exact reference: [Topic catalog](context-messaging.json).
 - Open when looking up Bridge talk message object properties in Shared Adobe platform [Bridge talk message object properties references](bridge-talk-message-object-properties/reference-index.md).
 - Open when looking up Bridge talk message in Shared Adobe platform [Bridge talk message references](bridge-talk-message/reference-index.md).
 - Open when looking up Bridge talk in Shared Adobe platform [Bridge talk references](bridge-talk/reference-index.md).
-- Open when looking up BridgeTalk class in Shared Adobe platform [BridgeTalk class](bridge-talk-class.md).
-- Open when looking up BridgeTalk class in Shared Adobe platform [BridgeTalk class references](bridge-talk-class/reference-index.md).
+- Open when looking up BridgeTalk class in Shared Adobe platform: This class's static properties and methods let a script query basic messaging-system information before any particular message object is created [BridgeTalk class](bridge-talk-class.md).
+- Open when choosing among the BridgeTalk class topics in Shared Adobe platform: Attributes and Methods [BridgeTalk class references](bridge-talk-class/reference-index.md).
 - Open when looking up Communicating through messages in Shared Adobe platform [Communicating through messages](communicating-through-messages.md).
 - Open when looking up Communications overview in Shared Adobe platform [Communications overview](communications-overview.md).
 - Open when looking up Cross dom api reference in Shared Adobe platform [Cross dom api reference references](cross-dom-api-reference/reference-index.md).
-- Open when looking up Cross-DOM functions in Shared Adobe platform [Cross-DOM functions](cross-dom-functions.md).
-- Open when looking up Cross-DOM functions in Shared Adobe platform [Cross-DOM functions references](cross-dom-functions/reference-index.md).
+- Open when looking up Cross-DOM functions in Shared Adobe platform: The cross-DOM is a compact application programming interface (API) containing functions common to message-enabled applications [Cross-DOM functions](cross-dom-functions.md).
+- Open when choosing among the 7 Cross-DOM functions topics in Shared Adobe platform, such as Cross-DOM Functions, executeScript() and open() [Cross-DOM functions references](cross-dom-functions/reference-index.md).
 - Open when looking up Handling responses from the message target in Shared Adobe platform [Handling responses from the message target references](handling-responses-from-the-message-target/reference-index.md).
 - Open when looking up Handling unsolicited messages in Shared Adobe platform [Handling unsolicited messages references](handling-unsolicited-messages/reference-index.md).
 - Open when looking up Identifying applications in Shared Adobe platform [Identifying applications references](identifying-applications/reference-index.md).

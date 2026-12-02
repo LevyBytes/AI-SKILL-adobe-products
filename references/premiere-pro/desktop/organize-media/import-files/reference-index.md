@@ -1,29 +1,29 @@
 # Premiere Pro - Import files
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Audio conforming specifications in Premiere Pro. [Audio conforming specifications](audio-conforming-specifications.md).
-- Open when looking up Audio conforming specifications in Premiere Pro. [Audio conforming specifications references](audio-conforming-specifications/reference-index.md).
-- Open when looking up Audio sample rates in Premiere in Premiere Pro. [Audio sample rates in Premiere](audio-sample-rates-in-premiere.md).
-- Open when looking up Audio sample rates in Premiere in Premiere Pro. [Audio sample rates in Premiere references](audio-sample-rates-in-premiere/reference-index.md).
+- Open when looking up Audio conforming specifications in Premiere Pro: Learn the technical specifications for audio conforming in Adobe Premiere projects. [Audio conforming specifications](audio-conforming-specifications.md).
+- Open when choosing among the 5 Audio conforming specifications topics in Premiere Pro, such as Audio conforming overview, Avoiding conforming and Compressed audio. [Audio conforming specifications references](audio-conforming-specifications/reference-index.md).
+- Open when looking up Audio sample rates in Premiere in Premiere Pro: Learn which sample rates Adobe Premiere supports natively and how audio conforming changes your workflow. [Audio sample rates in Premiere](audio-sample-rates-in-premiere.md).
+- Open when choosing among the 5 Audio sample rates in Premiere topics in Premiere Pro, such as Audio conforming behavior, Compressed audio and How Premiere processes audio. [Audio sample rates in Premiere references](audio-sample-rates-in-premiere/reference-index.md).
 - Open when looking up Import a Premiere Elements project in Premiere Pro. [Import a Premiere Elements project](import-a-premiere-elements-project.md).
-- Open when looking up Import and export presets in Premiere Pro. [Import and export presets](import-and-export-presets.md).
-- Open when looking up Import and export presets in Premiere Pro. [Import and export presets references](import-and-export-presets/reference-index.md).
+- Open when looking up Import and export presets in Premiere Pro: Learn how to move presets between devices by importing and exporting them in Adobe Premiere. [Import and export presets](import-and-export-presets.md).
+- Open when choosing among the Import and export presets topics in Premiere Pro: Source device and Target device. [Import and export presets references](import-and-export-presets/reference-index.md).
 - Open when looking up Import Avid Media Composer project files in Premiere Pro. [Import Avid Media Composer project files](import-avid-media-composer-project-files.md).
 - Open when looking up Import images as an image sequence in Premiere Pro. [Import images as an image sequence](import-images-as-an-image-sequence.md).
-- Open when looking up Import media from Firefly Boards to Premiere on desktop in Premiere Pro. [Import media from Firefly Boards to Premiere on desktop](import-media-from-firefly-boards-to-premiere-on-desktop.md).
-- Open when looking up Import media from Firefly Boards to Premiere on desktop in Premiere Pro. [Import media from Firefly Boards to Premiere on desktop references](import-media-from-firefly-boards-to-premiere-on-desktop/reference-index.md).
+- Open when looking up Import media from Firefly Boards to Premiere on desktop in Premiere Pro: Adobe Firefly Boards images and videos can be handed directly to Adobe Premiere on desktop for editing. [Import media from Firefly Boards to Premiere on desktop](import-media-from-firefly-boards-to-premiere-on-desktop.md).
+- Open when choosing among the Import media from Firefly Boards to Premiere on desktop topics in Premiere Pro: Supported assets and Unsupported assets. [Import media from Firefly Boards to Premiere on desktop references](import-media-from-firefly-boards-to-premiere-on-desktop/reference-index.md).
 - Open when looking up Import media from Firefly to Premiere on desktop in Premiere Pro. [Import media from Firefly to Premiere on desktop](import-media-from-firefly-to-premiere-on-desktop.md).
 - Open when looking up Import projects as project shortcuts in Premiere Pro. [Import projects as project shortcuts](import-projects-as-project-shortcuts.md).
-- Open when looking up Import still images in Premiere Pro. [Import still images](import-still-images.md).
-- Open when looking up Import still images in Premiere Pro. [Import still images references](import-still-images/reference-index.md).
-- Open when looking up Import XML files from Final Cut Pro X in Premiere Pro. [Import XML files from Final Cut Pro X](import-xml-files-from-final-cut-pro-x.md).
-- Open when looking up Import XML files from Final Cut Pro X in Premiere Pro. [Import XML files from Final Cut Pro X references](import-xml-files-from-final-cut-pro-x/reference-index.md).
-- Open when looking up Importing digital audio in Premiere Pro. [Importing digital audio](importing-digital-audio.md).
-- Open when looking up Importing digital audio in Premiere Pro. [Importing digital audio references](importing-digital-audio/reference-index.md).
+- Open when looking up Import still images in Premiere Pro: Bring individual still images, or a numbered still-image sequence, into Adobe Premiere from other Adobe applications such as Photoshop or Illustrator. [Import still images](import-still-images.md).
+- Open when choosing among the Import still images topics in Premiere Pro: Preparing still images before importing. [Import still images references](import-still-images/reference-index.md).
+- Open when looking up Import XML files from Final Cut Pro X in Premiere Pro: Premiere supports moving projects, selected clips, or selected sequences out of Final Cut Pro X only after they are converted into a format Premiere can read. [Import XML files from Final Cut Pro X](import-xml-files-from-final-cut-pro-x.md).
+- Open when choosing among the Import XML files from Final Cut Pro X topics in Premiere Pro: Import the converted XML into Premiere. [Import XML files from Final Cut Pro X references](import-xml-files-from-final-cut-pro-x/reference-index.md).
+- Open when looking up Importing digital audio in Premiere Pro: Learn how audio formats, sample rates, and conforming influence Adobe Premiere project quality and workflow. [Importing digital audio](importing-digital-audio.md).
+- Open when choosing among the Importing digital audio topics in Premiere Pro: Audio conforming behavior, Audio source formats and Native sample rate support. [Importing digital audio references](importing-digital-audio/reference-index.md).
 - Open when looking up Record a voice-over on an audio track from the Timeline in Premiere Pro. [Record a voice-over on an audio track from the Timeline](record-a-voice-over-on-an-audio-track-from-the-timeline.md).
-- Open when looking up Record audio in Premiere Pro. [Record audio](record-audio.md).
-- Open when looking up Record audio in Premiere Pro. [Record audio references](record-audio/reference-index.md).
+- Open when looking up Record audio in Premiere Pro: Record audio in Premiere through the Track Mixer or capture a voiceover directly on the timeline. [Record audio](record-audio.md).
+- Open when choosing among the Record audio topics in Premiere Pro: Prepare the audio input channel for recording and Record audio from a microphone. [Record audio references](record-audio/reference-index.md).
 - Open when looking up Record audio using the Audio Track Mixer in Premiere Pro. [Record audio using the Audio Track Mixer](record-audio-using-the-audio-track-mixer.md).
 - Open when looking up Resize imported images in Premiere Pro. [Resize imported images](resize-imported-images.md).
-- Open when looking up Supported file formats in Premiere Pro. [Supported file formats](supported-file-formats.md).
-- Open when looking up Supported file formats in Premiere Pro. [Supported file formats references](supported-file-formats/reference-index.md).
+- Open when looking up Supported file formats in Premiere Pro: Review current video, audio, and still-image formats supported by Adobe Premiere. [Supported file formats](supported-file-formats.md).
+- Open when choosing among the 17 Supported file formats topics in Premiere Pro, such as ARRI ALEXA 35, ARRI Alexa LF footage and ARRI AMIRA camera. [Supported file formats references](supported-file-formats/reference-index.md).

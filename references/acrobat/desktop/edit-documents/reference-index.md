@@ -1,29 +1,29 @@
 # Acrobat - Edit documents
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add backgrounds and watermarks in Acrobat. [Add backgrounds and watermarks](add-backgrounds-and-watermarks.md).
-- Open when looking up Add backgrounds and watermarks in Acrobat. [Add backgrounds and watermarks references](add-backgrounds-and-watermarks/reference-index.md).
-- Open when looking up Apply bates numbering in Acrobat. [Apply bates numbering](apply-bates-numbering.md).
-- Open when looking up Apply bates numbering in Acrobat. [Apply bates numbering references](apply-bates-numbering/reference-index.md).
-- Open when looking up Apply PDF actions in Acrobat. [Apply PDF actions](apply-pdf-actions.md).
-- Open when looking up Apply PDF actions in Acrobat. [Apply PDF actions references](apply-pdf-actions/reference-index.md).
-- Open when looking up Combine files in Acrobat. [Combine files](combine-files.md).
-- Open when looking up Combine files in Acrobat. [Combine files references](combine-files/reference-index.md).
-- Open when looking up Edit images or objects in Acrobat. [Edit images or objects](edit-images-or-objects.md).
-- Open when looking up Edit images or objects in Acrobat. [Edit images or objects references](edit-images-or-objects/reference-index.md).
-- Open when looking up Edit PDF properties in Acrobat. [Edit PDF properties](edit-pdf-properties.md).
-- Open when looking up Edit PDF properties in Acrobat. [Edit PDF properties references](edit-pdf-properties/reference-index.md).
-- Open when looking up Edit text in PDFs in Acrobat. [Edit text in PDFs](edit-text-in-pdfs.md).
-- Open when looking up Edit text in PDFs in Acrobat. [Edit text in PDFs references](edit-text-in-pdfs/reference-index.md).
-- Open when looking up Enhance PDFs with Adobe Express in Acrobat. [Enhance PDFs with Adobe Express](enhance-pdfs-with-adobe-express.md).
-- Open when looking up Enhance PDFs with Adobe Express in Acrobat. [Enhance PDFs with Adobe Express references](enhance-pdfs-with-adobe-express/reference-index.md).
-- Open when looking up Organize pages in Acrobat. [Organize pages](organize-pages.md).
-- Open when looking up Organize pages in Acrobat. [Organize pages references](organize-pages/reference-index.md).
-- Open when looking up Use headers and footers in Acrobat. [Use headers and footers](use-headers-and-footers.md).
-- Open when looking up Use headers and footers in Acrobat. [Use headers and footers references](use-headers-and-footers/reference-index.md).
-- Open when looking up Use links and attachments in Acrobat. [Use links and attachments](use-links-and-attachments.md).
-- Open when looking up Use links and attachments in Acrobat. [Use links and attachments references](use-links-and-attachments/reference-index.md).
-- Open when looking up Work with geospatial PDFs in Acrobat. [Work with geospatial PDFs](work-with-geospatial-pdfs.md).
-- Open when looking up Work with geospatial PDFs in Acrobat. [Work with geospatial PDFs references](geospatial-pdfs/reference-index.md).
-- Open when looking up Work with PDF layers in Acrobat. [Work with PDF layers](work-with-pdf-layers.md).
-- Open when looking up Work with PDF layers in Acrobat. [Work with PDF layers references](work-with-pdf-layers/reference-index.md).
+- Open when looking up Add backgrounds and watermarks in Acrobat: Add watermarks to PDFs. [Add backgrounds and watermarks](add-backgrounds-and-watermarks.md).
+- Open when choosing among the 5 Add backgrounds and watermarks topics in Acrobat, such as Add backgrounds to PDFs, Add watermarks to PDFs and Remove watermarks. [Add backgrounds and watermarks references](add-backgrounds-and-watermarks/reference-index.md).
+- Open when looking up Apply bates numbering in Acrobat: Add Bates numbering in Acrobat Pro. [Apply bates numbering](apply-bates-numbering.md).
+- Open when choosing among the 4 Apply bates numbering topics in Acrobat, such as Add Bates numbering in Acrobat Pro and Add Bates numbering to existing file names in Acrobat Pro. [Apply bates numbering references](apply-bates-numbering/reference-index.md).
+- Open when looking up Apply PDF actions in Acrobat: PDF actions overview. [Apply PDF actions](apply-pdf-actions.md).
+- Open when choosing among the Apply PDF actions topics in Acrobat: Add actions to page thumbnails, Add actions to PDF elements and PDF actions overview. [Apply PDF actions references](apply-pdf-actions/reference-index.md).
+- Open when looking up Combine files in Acrobat: Combine files into one PDF. [Combine files](combine-files.md).
+- Open when choosing among the Combine files topics in Acrobat: Embed PDFs in OLE container documents, Insert web pages into a PDF and Rearrange or resize combined files. [Combine files references](combine-files/reference-index.md).
+- Open when looking up Edit images or objects in Acrobat: Add images. [Edit images or objects](edit-images-or-objects.md).
+- Open when choosing among the 4 Edit images or objects topics in Acrobat, such as Add objects, Delete images and Edit images with external applications. [Edit images or objects references](edit-images-or-objects/reference-index.md).
+- Open when looking up Edit PDF properties in Acrobat: Document properties and metadata overview. [Edit PDF properties](edit-pdf-properties.md).
+- Open when choosing among the Edit PDF properties topics in Acrobat: Create document properties, Document properties and metadata overview and Edit document metadata. [Edit PDF properties references](edit-pdf-properties/reference-index.md).
+- Open when looking up Edit text in PDFs in Acrobat: Add new text. [Edit text in PDFs](edit-text-in-pdfs.md).
+- Open when choosing among the 7 Edit text in PDFs topics in Acrobat, such as Add new text, Adjust text boxes and Change, replace, or delete text. [Edit text in PDFs references](edit-text-in-pdfs/reference-index.md).
+- Open when looking up Enhance PDFs with Adobe Express in Acrobat: Adobe Express in Acrobat overview. [Enhance PDFs with Adobe Express](enhance-pdfs-with-adobe-express.md).
+- Open when choosing among the 7 Enhance PDFs with Adobe Express topics in Acrobat, such as About cover pages in Acrobat and Adobe Express in Acrobat overview. [Enhance PDFs with Adobe Express references](enhance-pdfs-with-adobe-express/reference-index.md).
+- Open when looking up Organize pages in Acrobat: Delete pages in PDFs. [Organize pages](organize-pages.md).
+- Open when choosing among the 7 Organize pages topics in Acrobat, such as Delete pages in PDFs, Extract pages from PDFs and Move or copy pages between two PDFs. [Organize pages references](organize-pages/reference-index.md).
+- Open when looking up Use headers and footers in Acrobat: Add headers and footers to PDFs. [Use headers and footers](use-headers-and-footers.md).
+- Open when choosing among the Use headers and footers topics in Acrobat: Modify headers and footers in PDFs and Remove headers and footers. [Use headers and footers references](use-headers-and-footers/reference-index.md).
+- Open when looking up Use links and attachments in Acrobat: Add links to PDFs. [Use links and attachments](use-links-and-attachments.md).
+- Open when choosing among the 7 Use links and attachments topics in Acrobat, such as Add attachments to PDFs, Add links to PDFs and Change link formatting in PDFs. [Use links and attachments references](use-links-and-attachments/reference-index.md).
+- Open when looking up Work with geospatial PDFs in Acrobat: Geospatial PDFs overview. [Work with geospatial PDFs](work-with-geospatial-pdfs.md).
+- Open when choosing among the 7 Work with geospatial PDFs topics in Acrobat, such as Calculate distances and areas on geospatial PDFs, Create geospatial PDFs and Customize geospatial measurements. [Work with geospatial PDFs references](geospatial-pdfs/reference-index.md).
+- Open when looking up Work with PDF layers in Acrobat: PDF layers overview. [Work with PDF layers](work-with-pdf-layers.md).
+- Open when choosing among the 7 Work with PDF layers topics in Acrobat, such as Add layer navigation, Edit layer properties and Import files as layers. [Work with PDF layers references](work-with-pdf-layers/reference-index.md).

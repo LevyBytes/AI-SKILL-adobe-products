@@ -11,6 +11,5 @@
   {"topic": "text", "file": "scripting/span/text.md", "summary": "Open when looking up text in Acrobat.", "keywords": ["text"]},
   {"topic": "textColor", "file": "scripting/span/text-color.md", "summary": "Open when looking up textColor in Acrobat.", "keywords": ["textColor"]},
   {"topic": "textSize", "file": "scripting/span/text-size.md", "summary": "Open when looking up textSize in Acrobat.", "keywords": ["textSize"]},
-  {"topic": "underline", "file": "scripting/span/underline.md", "summary": "Open when looking up underline in Acrobat.", "keywords": ["underline"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "underline", "file": "scripting/span/underline.md", "summary": "Open when looking up underline in Acrobat.", "keywords": ["underline"]}
 ]}

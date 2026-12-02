@@ -8,6 +8,5 @@
   {"topic": "Preferences", "file": "community-types/indesign/preferences.md", "summary": "Open when looking up Preferences in Shared Adobe platform.", "keywords": ["Preferences"]},
   {"topic": "UserDictionaries", "file": "community-types/indesign/user-dictionaries.md", "summary": "Open when looking up UserDictionaries in Shared Adobe platform.", "keywords": ["UserDictionaries"]},
   {"topic": "UserDictionary references", "file": "community-types/indesign/user-dictionary/reference-index.md", "summary": "Open when looking up UserDictionary in Shared Adobe platform.", "keywords": ["UserDictionary references"]},
-  {"topic": "UserInteractionLevels", "file": "community-types/indesign/user-interaction-levels.md", "summary": "Open when looking up UserInteractionLevels in Shared Adobe platform.", "keywords": ["UserInteractionLevels"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "UserInteractionLevels", "file": "community-types/indesign/user-interaction-levels.md", "summary": "Open when looking up UserInteractionLevels in Shared Adobe platform.", "keywords": ["UserInteractionLevels"]}
 ]}

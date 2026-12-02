@@ -5,6 +5,5 @@
   {"topic": "Application.isFillActive", "file": "community-types/illustrator/application/is-fill-active.md", "summary": "Open when looking up Application.isFillActive in Shared Adobe platform.", "keywords": ["Application.isFillActive"]},
   {"topic": "Application.isStrokeActive", "file": "community-types/illustrator/application/is-stroke-active.md", "summary": "Open when looking up Application.isStrokeActive in Shared Adobe platform.", "keywords": ["Application.isStrokeActive"]},
   {"topic": "Application.loadColorSettings", "file": "community-types/illustrator/application/load-color-settings.md", "summary": "Open when looking up Application.loadColorSettings in Shared Adobe platform.", "keywords": ["Application.loadColorSettings"]},
-  {"topic": "Application.showColorPicker", "file": "community-types/illustrator/application/show-color-picker.md", "summary": "Open when looking up Application.showColorPicker in Shared Adobe platform.", "keywords": ["Application.showColorPicker"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.showColorPicker", "file": "community-types/illustrator/application/show-color-picker.md", "summary": "Open when looking up Application.showColorPicker in Shared Adobe platform.", "keywords": ["Application.showColorPicker"]}
 ]}

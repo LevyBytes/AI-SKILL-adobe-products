@@ -3,6 +3,5 @@
   {"topic": "PREVIEW_OFF", "file": "document-model/screen-mode-options/previewoff.md", "summary": "Open when looking up PREVIEW_OFF in InDesign.", "keywords": ["PREVIEW_OFF"]},
   {"topic": "PREVIEW_TO_BLEED", "file": "document-model/screen-mode-options/previewtobleed.md", "summary": "Open when looking up PREVIEW_TO_BLEED in InDesign.", "keywords": ["PREVIEW_TO_BLEED"]},
   {"topic": "PREVIEW_TO_PAGE", "file": "document-model/screen-mode-options/previewtopage.md", "summary": "Open when looking up PREVIEW_TO_PAGE in InDesign.", "keywords": ["PREVIEW_TO_PAGE"]},
-  {"topic": "PREVIEW_TO_SLUG", "file": "document-model/screen-mode-options/previewtoslug.md", "summary": "Open when looking up PREVIEW_TO_SLUG in InDesign.", "keywords": ["PREVIEW_TO_SLUG"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PREVIEW_TO_SLUG", "file": "document-model/screen-mode-options/previewtoslug.md", "summary": "Open when looking up PREVIEW_TO_SLUG in InDesign.", "keywords": ["PREVIEW_TO_SLUG"]}
 ]}

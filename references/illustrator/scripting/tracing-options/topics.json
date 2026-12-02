@@ -22,6 +22,5 @@
   {"topic": "TracingOptions.livePaintOutput", "file": "scripting/tracing-options/live-paint-output.md", "summary": "Open when looking up TracingOptions.livePaintOutput in Illustrator.", "keywords": ["TracingOptions.livePaintOutput"]},
   {"topic": "TracingOptions.outputToSwatches", "file": "scripting/tracing-options/output-to-swatches.md", "summary": "Open when looking up TracingOptions.outputToSwatches in Illustrator.", "keywords": ["TracingOptions.outputToSwatches"]},
   {"topic": "TracingOptions.viewRaster", "file": "scripting/tracing-options/view-raster.md", "summary": "Open when looking up TracingOptions.viewRaster in Illustrator.", "keywords": ["TracingOptions.viewRaster"]},
-  {"topic": "TracingOptions.viewVector", "file": "scripting/tracing-options/view-vector.md", "summary": "Open when looking up TracingOptions.viewVector in Illustrator.", "keywords": ["TracingOptions.viewVector"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TracingOptions.viewVector", "file": "scripting/tracing-options/view-vector.md", "summary": "Open when looking up TracingOptions.viewVector in Illustrator.", "keywords": ["TracingOptions.viewVector"]}
 ]}

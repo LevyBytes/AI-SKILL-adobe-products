@@ -12,6 +12,5 @@
   {"topic": "Request(input, options)", "file": "uxp/network-and-data/request/request.md", "summary": "Open when looking up Request(input, options) in Photoshop.", "keywords": ["Request(input, options)"]},
   {"topic": "text()", "file": "uxp/network-and-data/request/text.md", "summary": "Open when looking up text() in Photoshop.", "keywords": ["text()"]},
   {"topic": "url : string", "file": "uxp/network-and-data/request/url-string.md", "summary": "Open when looking up url : string in Photoshop.", "keywords": ["url : string"]},
-  {"topic": "window.Request", "file": "uxp/network-and-data/request/overview.md", "summary": "Open when looking up window.Request in Photoshop.", "keywords": ["window.Request"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Request", "file": "uxp/network-and-data/request/overview.md", "summary": "Open when looking up window.Request in Photoshop.", "keywords": ["window.Request"]}
 ]}

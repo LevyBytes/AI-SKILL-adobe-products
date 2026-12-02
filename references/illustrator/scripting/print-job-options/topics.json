@@ -10,6 +10,5 @@
   {"topic": "PrintJobOptions.printArea", "file": "scripting/print-job-options/print-area.md", "summary": "Open when looking up PrintJobOptions.printArea in Illustrator.", "keywords": ["PrintJobOptions.printArea"]},
   {"topic": "PrintJobOptions.printAsBitmap", "file": "scripting/print-job-options/print-as-bitmap.md", "summary": "Open when looking up PrintJobOptions.printAsBitmap in Illustrator.", "keywords": ["PrintJobOptions.printAsBitmap"]},
   {"topic": "PrintJobOptions.reversePages", "file": "scripting/print-job-options/reverse-pages.md", "summary": "Open when looking up PrintJobOptions.reversePages in Illustrator.", "keywords": ["PrintJobOptions.reversePages"]},
-  {"topic": "PrintJobOptions.typename", "file": "scripting/print-job-options/typename.md", "summary": "Open when looking up PrintJobOptions.typename in Illustrator.", "keywords": ["PrintJobOptions.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintJobOptions.typename", "file": "scripting/print-job-options/typename.md", "summary": "Open when looking up PrintJobOptions.typename in Illustrator.", "keywords": ["PrintJobOptions.typename"]}
 ]}

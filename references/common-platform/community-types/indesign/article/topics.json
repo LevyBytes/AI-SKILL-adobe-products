@@ -8,6 +8,5 @@
   {"topic": "Article.addDocumentContent", "file": "community-types/indesign/article/add-document-content.md", "summary": "Open when looking up Article.addDocumentContent in Shared Adobe platform.", "keywords": ["Article.addDocumentContent"]},
   {"topic": "Article.articleExportStatus", "file": "community-types/indesign/article/article-export-status.md", "summary": "Open when looking up Article.articleExportStatus in Shared Adobe platform.", "keywords": ["Article.articleExportStatus"]},
   {"topic": "Article.articleMembers", "file": "community-types/indesign/article/article-members.md", "summary": "Open when looking up Article.articleMembers in Shared Adobe platform.", "keywords": ["Article.articleMembers"]},
-  {"topic": "Article.properties", "file": "community-types/indesign/article/properties.md", "summary": "Open when looking up Article.properties in Shared Adobe platform.", "keywords": ["Article.properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Article.properties", "file": "community-types/indesign/article/properties.md", "summary": "Open when looking up Article.properties in Shared Adobe platform.", "keywords": ["Article.properties"]}
 ]}

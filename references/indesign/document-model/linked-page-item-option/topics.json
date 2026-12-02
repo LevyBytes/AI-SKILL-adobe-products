@@ -15,6 +15,5 @@
   {"topic": "toSource", "file": "document-model/linked-page-item-option/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/linked-page-item-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "updateLinkWhileSaving", "file": "document-model/linked-page-item-option/update-link-while-saving.md", "summary": "Open when looking up updateLinkWhileSaving in InDesign.", "keywords": ["updateLinkWhileSaving"]},
-  {"topic": "warnOnUpdateOfEditedPageItem", "file": "document-model/linked-page-item-option/warn-on-update-of-edited-page-item.md", "summary": "Open when looking up warnOnUpdateOfEditedPageItem in InDesign.", "keywords": ["warnOnUpdateOfEditedPageItem"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "warnOnUpdateOfEditedPageItem", "file": "document-model/linked-page-item-option/warn-on-update-of-edited-page-item.md", "summary": "Open when looking up warnOnUpdateOfEditedPageItem in InDesign.", "keywords": ["warnOnUpdateOfEditedPageItem"]}
 ]}

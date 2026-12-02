@@ -15,6 +15,5 @@
   {"topic": "Endnote.textColumns", "file": "community-types/indesign/endnote/text-columns.md", "summary": "Open when looking up Endnote.textColumns in Shared Adobe platform.", "keywords": ["Endnote.textColumns"]},
   {"topic": "Endnote.texts", "file": "community-types/indesign/endnote/texts.md", "summary": "Open when looking up Endnote.texts in Shared Adobe platform.", "keywords": ["Endnote.texts"]},
   {"topic": "Endnote.textStyleRanges", "file": "community-types/indesign/endnote/text-style-ranges.md", "summary": "Open when looking up Endnote.textStyleRanges in Shared Adobe platform.", "keywords": ["Endnote.textStyleRanges"]},
-  {"topic": "Endnote.words", "file": "community-types/indesign/endnote/words.md", "summary": "Open when looking up Endnote.words in Shared Adobe platform.", "keywords": ["Endnote.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Endnote.words", "file": "community-types/indesign/endnote/words.md", "summary": "Open when looking up Endnote.words in Shared Adobe platform.", "keywords": ["Endnote.words"]}
 ]}

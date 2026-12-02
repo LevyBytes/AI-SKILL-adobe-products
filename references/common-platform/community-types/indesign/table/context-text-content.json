@@ -4,6 +4,5 @@
   {"topic": "Table.convertToText", "file": "community-types/indesign/table/convert-to-text.md", "summary": "Open when looking up Table.convertToText in Shared Adobe platform.", "keywords": ["Table.convertToText"]},
   {"topic": "Table.hiddenTexts", "file": "community-types/indesign/table/hidden-texts.md", "summary": "Open when looking up Table.hiddenTexts in Shared Adobe platform.", "keywords": ["Table.hiddenTexts"]},
   {"topic": "Table.recompose", "file": "community-types/indesign/table/recompose.md", "summary": "Open when looking up Table.recompose in Shared Adobe platform.", "keywords": ["Table.recompose"]},
-  {"topic": "Table.textVariableInstances", "file": "community-types/indesign/table/text-variable-instances.md", "summary": "Open when looking up Table.textVariableInstances in Shared Adobe platform.", "keywords": ["Table.textVariableInstances"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Table.textVariableInstances", "file": "community-types/indesign/table/text-variable-instances.md", "summary": "Open when looking up Table.textVariableInstances in Shared Adobe platform.", "keywords": ["Table.textVariableInstances"]}
 ]}

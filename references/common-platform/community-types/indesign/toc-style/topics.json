@@ -16,6 +16,5 @@
   {"topic": "TOCStyle.setStoryDirection", "file": "community-types/indesign/toc-style/set-story-direction.md", "summary": "Open when looking up TOCStyle.setStoryDirection in Shared Adobe platform.", "keywords": ["TOCStyle.setStoryDirection"]},
   {"topic": "TOCStyle.title", "file": "community-types/indesign/toc-style/title.md", "summary": "Open when looking up TOCStyle.title in Shared Adobe platform.", "keywords": ["TOCStyle.title"]},
   {"topic": "TOCStyle.titleStyle", "file": "community-types/indesign/toc-style/title-style.md", "summary": "Open when looking up TOCStyle.titleStyle in Shared Adobe platform.", "keywords": ["TOCStyle.titleStyle"]},
-  {"topic": "TOCStyle.tocStyleEntries", "file": "community-types/indesign/toc-style/toc-style-entries.md", "summary": "Open when looking up TOCStyle.tocStyleEntries in Shared Adobe platform.", "keywords": ["TOCStyle.tocStyleEntries"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TOCStyle.tocStyleEntries", "file": "community-types/indesign/toc-style/toc-style-entries.md", "summary": "Open when looking up TOCStyle.tocStyleEntries in Shared Adobe platform.", "keywords": ["TOCStyle.tocStyleEntries"]}
 ]}

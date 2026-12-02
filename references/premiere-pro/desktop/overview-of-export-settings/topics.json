@@ -8,6 +8,5 @@
   {"topic": "Multiplexer", "file": "desktop/overview-of-export-settings/multiplexer.md", "summary": "Open when looking up Multiplexer in Premiere Pro.", "keywords": ["Multiplexer"]},
   {"topic": "Set Start Timecode", "file": "desktop/overview-of-export-settings/set-start-timecode.md", "summary": "Open when looking up Set Start Timecode in Premiere Pro.", "keywords": ["Set Start Timecode"]},
   {"topic": "Video", "file": "desktop/overview-of-export-settings/video.md", "summary": "Open when looking up Video in Premiere Pro.", "keywords": ["Video"]},
-  {"topic": "VR Video", "file": "desktop/overview-of-export-settings/vr-video.md", "summary": "Open when looking up VR Video in Premiere Pro.", "keywords": ["VR Video"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VR Video", "file": "desktop/overview-of-export-settings/vr-video.md", "summary": "Open when looking up VR Video in Premiere Pro.", "keywords": ["VR Video"]}
 ]}

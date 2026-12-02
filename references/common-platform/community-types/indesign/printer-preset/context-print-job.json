@@ -17,6 +17,5 @@
   {"topic": "PrinterPreset.printSpreads", "file": "community-types/indesign/printer-preset/print-spreads.md", "summary": "Open when looking up PrinterPreset.printSpreads in Shared Adobe platform.", "keywords": ["PrinterPreset.printSpreads"]},
   {"topic": "PrinterPreset.printYellow", "file": "community-types/indesign/printer-preset/print-yellow.md", "summary": "Open when looking up PrinterPreset.printYellow in Shared Adobe platform.", "keywords": ["PrinterPreset.printYellow"]},
   {"topic": "PrinterPreset.reverseOrder", "file": "community-types/indesign/printer-preset/reverse-order.md", "summary": "Open when looking up PrinterPreset.reverseOrder in Shared Adobe platform.", "keywords": ["PrinterPreset.reverseOrder"]},
-  {"topic": "PrinterPreset.sequence", "file": "community-types/indesign/printer-preset/sequence.md", "summary": "Open when looking up PrinterPreset.sequence in Shared Adobe platform.", "keywords": ["PrinterPreset.sequence"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrinterPreset.sequence", "file": "community-types/indesign/printer-preset/sequence.md", "summary": "Open when looking up PrinterPreset.sequence in Shared Adobe platform.", "keywords": ["PrinterPreset.sequence"]}
 ]}

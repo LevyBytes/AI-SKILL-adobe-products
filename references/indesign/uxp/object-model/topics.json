@@ -4,6 +4,5 @@
   {"topic": "Document", "file": "uxp/object-model/document.md", "summary": "Open when looking up Document in InDesign.", "keywords": ["Document"]},
   {"topic": "Libraries", "file": "uxp/object-model/libraries.md", "summary": "Open when looking up Libraries in InDesign.", "keywords": ["Libraries"]},
   {"topic": "Pages or spreads", "file": "uxp/object-model/pages-or-spreads.md", "summary": "Open when looking up Pages or spreads in InDesign.", "keywords": ["Pages or spreads"]},
-  {"topic": "Stories", "file": "uxp/object-model/stories.md", "summary": "Open when looking up Stories in InDesign.", "keywords": ["Stories"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Stories", "file": "uxp/object-model/stories.md", "summary": "Open when looking up Stories in InDesign.", "keywords": ["Stories"]}
 ]}

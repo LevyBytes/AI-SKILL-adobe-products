@@ -1,11 +1,11 @@
 # After Effects - Work with variable font axes
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up FAQ for Variable Font Axes in After Effects. [FAQ for Variable Font Axes](faq-for-variable-font-axes.md).
-- Open when looking up FAQ for Variable Font Axes in After Effects. [FAQ for Variable Font Axes references](faq-for-variable-font-axes/reference-index.md).
-- Open when looking up Scripting support for Variable Font Axes in After Effects. [Scripting support for Variable Font Axes](scripting-support-for-variable-font-axes.md).
-- Open when looking up Scripting support for Variable Font Axes in After Effects. [Scripting support for Variable Font Axes references](scripting-support-for-variable-font-axes/reference-index.md).
-- Open when looking up Variable Font Axes support in After Effects. [Variable Font Axes support](variable-font-axes-support.md).
-- Open when looking up Variable Font Axes support in After Effects. [Variable Font Axes support references](variable-font-axes-support/reference-index.md).
-- Open when looking up Working with Variable Font Axes in After Effects. [Working with Variable Font Axes](working-with-variable-font-axes.md).
-- Open when looking up Working with Variable Font Axes in After Effects. [Working with Variable Font Axes references](axis-animation/reference-index.md).
+- Open when looking up FAQ for Variable Font Axes in After Effects: Answers to the questions that come up most often around how Variable Font Axes work in After Effects. [FAQ for Variable Font Axes](faq-for-variable-font-axes.md).
+- Open when choosing among the FAQ for Variable Font Axes topics in After Effects: Best practices, Helpful resources and Troubleshooting. [FAQ for Variable Font Axes references](faq-for-variable-font-axes/reference-index.md).
+- Open when looking up Scripting support for Variable Font Axes in After Effects: A look at how ExtendScript can reach into and steer variable font axes within After Effects. [Scripting support for Variable Font Axes](scripting-support-for-variable-font-axes.md).
+- Open when choosing among the Scripting support for Variable Font Axes topics in After Effects: Accessing Font Axes, Adding Axis Animators via Script and Checking Available Axes. [Scripting support for Variable Font Axes references](scripting-support-for-variable-font-axes/reference-index.md).
+- Open when looking up Variable Font Axes support in After Effects: Get to know Variable Font Axes and the commonly registered axes that make flexible designs and smooth animations possible. [Variable Font Axes support](variable-font-axes-support.md).
+- Open when choosing among the 7 Variable Font Axes support topics in After Effects, such as About Variable Fonts, Common registered axes and Custom font-specific axes. [Variable Font Axes support references](variable-font-axes-support/reference-index.md).
+- Open when looking up Working with Variable Font Axes in After Effects: Dig deeper into using variable font axes in After Effects, reaching them, adding them as text animators, applying selectors, and beyond. [Working with Variable Font Axes](working-with-variable-font-axes.md).
+- Open when choosing among the 16 Working with Variable Font Axes topics in After Effects, such as Adding Variable Font Axes, Adding Variable Font Axes as Text Animators and Advanced techniques. [Working with Variable Font Axes references](axis-animation/reference-index.md).

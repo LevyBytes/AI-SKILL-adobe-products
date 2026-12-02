@@ -8,6 +8,5 @@
   {"topic": "African writing systems", "file": "community-types/aftereffects/ct-script/context-africa.md", "summary": "Open when working with african writing systems in Shared Adobe platform - CTScript.", "keywords": ["African writing systems"]},
   {"topic": "Indigenous American writing systems", "file": "community-types/aftereffects/ct-script/context-americas.md", "summary": "Open when working with indigenous american writing systems in Shared Adobe platform - CTScript.", "keywords": ["Indigenous American writing systems"]},
   {"topic": "Historical and classical writing systems", "file": "community-types/aftereffects/ct-script/context-historical.md", "summary": "Open when working with historical and classical writing systems in Shared Adobe platform - CTScript.", "keywords": ["Historical and classical writing systems"]},
-  {"topic": "CTScript enum declaration", "file": "community-types/aftereffects/ct-script/context-declaration.md", "summary": "Open when working with ctscript enum declaration in Shared Adobe platform - CTScript.", "keywords": ["CTScript enum declaration"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CTScript enum declaration", "file": "community-types/aftereffects/ct-script/context-declaration.md", "summary": "Open when working with ctscript enum declaration in Shared Adobe platform - CTScript.", "keywords": ["CTScript enum declaration"]}
 ]}

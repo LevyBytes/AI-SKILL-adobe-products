@@ -7,6 +7,5 @@
   {"topic": "Localization in ScriptUI objects", "file": "scripting/localization-in-script-ui-objects.md", "summary": "Open when looking up Localization in ScriptUI objects in Shared Adobe platform.", "keywords": ["Localization in ScriptUI objects"]},
   {"topic": "Localizing ExtendScript strings", "file": "scripting/localizing-extend-script-strings.md", "summary": "Open when looking up Localizing ExtendScript strings in Shared Adobe platform.", "keywords": ["Localizing ExtendScript strings"]},
   {"topic": "Testing localization references", "file": "scripting/testing-localization/reference-index.md", "summary": "Open when looking up Testing localization in Shared Adobe platform.", "keywords": ["Testing localization references"]},
-  {"topic": "Variable values in localized strings references", "file": "scripting/variable-values-in-localized-strings/reference-index.md", "summary": "Open when looking up Variable values in localized strings in Shared Adobe platform.", "keywords": ["Variable values in localized strings references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Variable values in localized strings references", "file": "scripting/variable-values-in-localized-strings/reference-index.md", "summary": "Open when looking up Variable values in localized strings in Shared Adobe platform.", "keywords": ["Variable values in localized strings references"]}
 ]}

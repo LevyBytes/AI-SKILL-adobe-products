@@ -23,6 +23,5 @@
   {"topic": "eventListeners", "file": "document-model/document/event-listeners.md", "summary": "Open when looking up eventListeners in InDesign.", "keywords": ["eventListeners"]},
   {"topic": "events", "file": "document-model/document/events.md", "summary": "Open when looking up events in InDesign.", "keywords": ["events"]},
   {"topic": "FAILED_EXPORT", "file": "document-model/document/failedexport.md", "summary": "Open when looking up FAILED_EXPORT in InDesign.", "keywords": ["FAILED_EXPORT"]},
-  {"topic": "removeEventListener", "file": "document-model/document/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "removeEventListener", "file": "document-model/document/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]}
 ]}

@@ -1,19 +1,19 @@
 # InDesign - Edit with in copy
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About assignment files between InDesign and InCopy in InDesign. [About assignment files between InDesign and InCopy](about-assignment-files-between-in-design-and-in-copy.md).
-- Open when looking up About assignment files between InDesign and InCopy in InDesign. [About assignment files between InDesign and InCopy references](assignment-files/reference-index.md).
-- Open when looking up Check in and check out content in InDesign. [Check in and check out content](check-in-and-check-out-content.md).
-- Open when looking up Check in and check out content in InDesign. [Check in and check out content references](check-in-and-check-out-content/reference-index.md).
-- Open when looking up Create and manage assignments in InDesign. [Create and manage assignments](create-and-manage-assignments.md).
-- Open when looking up Create and manage assignments in InDesign. [Create and manage assignments references](create-and-manage-assignments/reference-index.md).
-- Open when looking up Open and update managed content in InDesign. [Open and update managed content](open-and-update-managed-content.md).
-- Open when looking up Open and update managed content in InDesign. [Open and update managed content references](open-and-update-managed-content/reference-index.md).
-- Open when looking up Relink or unlink assignment files in InDesign. [Relink or unlink assignment files](relink-or-unlink-assignment-files.md).
-- Open when looking up Relink or unlink assignment files in InDesign. [Relink or unlink assignment files references](relink-or-unlink-assignment-files/reference-index.md).
-- Open when looking up Save managed layout changes in InDesign. [Save managed layout changes](save-managed-layout-changes.md).
-- Open when looking up Save managed layout changes in InDesign. [Save managed layout changes references](save-managed-layout-changes/reference-index.md).
-- Open when looking up Set up assignment packages for InCopy workflows in InDesign. [Set up assignment packages for InCopy workflows](set-up-assignment-packages-for-in-copy-workflows.md).
-- Open when looking up Set up assignment packages for InCopy workflows in InDesign. [Set up assignment packages for InCopy workflows references](assignment-packages/reference-index.md).
+- Open when looking up About assignment files between InDesign and InCopy in InDesign: Assignment files help organize content and support collaboration between Adobe InDesign and InCopy. [About assignment files between InDesign and InCopy](about-assignment-files-between-in-design-and-in-copy.md).
+- Open when choosing among the About assignment files between InDesign and InCopy topics in InDesign: Assignment file options in InDesign, How assignments work and What assignment files contain. [About assignment files between InDesign and InCopy references](assignment-files/reference-index.md).
+- Open when looking up Check in and check out content in InDesign: In Adobe InDesign managed workflows, lock content for exclusive editing and then release it for others. [Check in and check out content](check-in-and-check-out-content.md).
+- Open when choosing among the Check in and check out content topics in InDesign: Check in content and Check out content. [Check in and check out content references](check-in-and-check-out-content/reference-index.md).
+- Open when looking up Create and manage assignments in InDesign: In Adobe InDesign, assignment packages help organize content and share it with InCopy users. [Create and manage assignments](create-and-manage-assignments.md).
+- Open when choosing among the Create and manage assignments topics in InDesign: Delete assignments and Move content between assignments. [Create and manage assignments references](create-and-manage-assignments/reference-index.md).
+- Open when looking up Open and update managed content in InDesign: In Adobe InDesign, open shared files and synchronize changes used in collaborative workflows. [Open and update managed content](open-and-update-managed-content.md).
+- Open when choosing among the Open and update managed content topics in InDesign: Open shared content, Update assignment files and Update content. [Open and update managed content references](open-and-update-managed-content/reference-index.md).
+- Open when looking up Relink or unlink assignment files in InDesign: In Adobe InDesign, missing assignments can be reconnected, or content can be removed from managed workflows when necessary. [Relink or unlink assignment files](relink-or-unlink-assignment-files.md).
+- Open when choosing among the Relink or unlink assignment files topics in InDesign: Recreate in original location, Relocate to new location and Unlink content files. [Relink or unlink assignment files references](relink-or-unlink-assignment-files/reference-index.md).
+- Open when looking up Save managed layout changes in InDesign: In Adobe InDesign, save assignment updates so layout changes are shared with InCopy users editing content. [Save managed layout changes](save-managed-layout-changes.md).
+- Open when choosing among the Save managed layout changes topics in InDesign: Save checked-out content, Save document copy and Save document with new name. [Save managed layout changes references](save-managed-layout-changes/reference-index.md).
+- Open when looking up Set up assignment packages for InCopy workflows in InDesign: Use assignments in Adobe InDesign to organize material and share it with InCopy users. [Set up assignment packages for InCopy workflows](set-up-assignment-packages-for-in-copy-workflows.md).
+- Open when choosing among the Set up assignment packages for InCopy workflows topics in InDesign: Create and distribute assignment packages and Open and edit returned packages. [Set up assignment packages for InCopy workflows references](assignment-packages/reference-index.md).
 - Open when looking up Set user identification in InDesign. [Set user identification](set-user-identification.md).
 - Open when looking up Workflow icons for managed files in InDesign. [Workflow icons for managed files](workflow-icons-for-managed-files.md).

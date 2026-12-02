@@ -20,6 +20,5 @@
   {"topic": "PrinterPreset.textAsBlack", "file": "community-types/indesign/printer-preset/text-as-black.md", "summary": "Open when looking up PrinterPreset.textAsBlack in Shared Adobe platform.", "keywords": ["PrinterPreset.textAsBlack"]},
   {"topic": "PrinterPreset.trapping", "file": "community-types/indesign/printer-preset/trapping.md", "summary": "Open when looking up PrinterPreset.trapping in Shared Adobe platform.", "keywords": ["PrinterPreset.trapping"]},
   {"topic": "PrinterPreset.yellowAngle", "file": "community-types/indesign/printer-preset/yellow-angle.md", "summary": "Open when looking up PrinterPreset.yellowAngle in Shared Adobe platform.", "keywords": ["PrinterPreset.yellowAngle"]},
-  {"topic": "PrinterPreset.yellowFrequency", "file": "community-types/indesign/printer-preset/yellow-frequency.md", "summary": "Open when looking up PrinterPreset.yellowFrequency in Shared Adobe platform.", "keywords": ["PrinterPreset.yellowFrequency"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrinterPreset.yellowFrequency", "file": "community-types/indesign/printer-preset/yellow-frequency.md", "summary": "Open when looking up PrinterPreset.yellowFrequency in Shared Adobe platform.", "keywords": ["PrinterPreset.yellowFrequency"]}
 ]}

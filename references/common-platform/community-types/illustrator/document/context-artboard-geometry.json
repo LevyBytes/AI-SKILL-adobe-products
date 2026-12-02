@@ -11,6 +11,5 @@
   {"topic": "Document.rulerOrigin", "file": "community-types/illustrator/document/ruler-origin.md", "summary": "Open when looking up Document.rulerOrigin in Shared Adobe platform.", "keywords": ["Document.rulerOrigin"]},
   {"topic": "Document.rulerUnits", "file": "community-types/illustrator/document/ruler-units.md", "summary": "Open when looking up Document.rulerUnits in Shared Adobe platform.", "keywords": ["Document.rulerUnits"]},
   {"topic": "Document.visibleBounds", "file": "community-types/illustrator/document/visible-bounds.md", "summary": "Open when looking up Document.visibleBounds in Shared Adobe platform.", "keywords": ["Document.visibleBounds"]},
-  {"topic": "Document.width", "file": "community-types/illustrator/document/width.md", "summary": "Open when looking up Document.width in Shared Adobe platform.", "keywords": ["Document.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.width", "file": "community-types/illustrator/document/width.md", "summary": "Open when looking up Document.width in Shared Adobe platform.", "keywords": ["Document.width"]}
 ]}

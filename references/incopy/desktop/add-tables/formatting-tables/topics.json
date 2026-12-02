@@ -19,6 +19,5 @@
   {"topic": "Rotate text in a cell", "file": "desktop/add-tables/formatting-tables/rotate-text-in-a-cell.md", "summary": "Open when looking up Rotate text in a cell in InCopy.", "keywords": ["Rotate text in a cell"]},
   {"topic": "Split cells", "file": "desktop/add-tables/formatting-tables/split-cells.md", "summary": "Open when looking up Split cells in InCopy.", "keywords": ["Split cells"]},
   {"topic": "Unmerge cells", "file": "desktop/add-tables/formatting-tables/unmerge-cells.md", "summary": "Open when looking up Unmerge cells in InCopy.", "keywords": ["Unmerge cells"]},
-  {"topic": "Work with overset cells", "file": "desktop/add-tables/formatting-tables/work-with-overset-cells.md", "summary": "Open when looking up Work with overset cells in InCopy.", "keywords": ["Work with overset cells"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Work with overset cells", "file": "desktop/add-tables/formatting-tables/work-with-overset-cells.md", "summary": "Open when looking up Work with overset cells in InCopy.", "keywords": ["Work with overset cells"]}
 ]}

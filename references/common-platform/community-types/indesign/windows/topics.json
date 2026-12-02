@@ -7,6 +7,5 @@
   {"topic": "Windows.IndexSignature", "file": "community-types/indesign/windows/index-signature.md", "summary": "Open when looking up Windows.IndexSignature in Shared Adobe platform.", "keywords": ["Windows.IndexSignature"]},
   {"topic": "Windows.itemByRange", "file": "community-types/indesign/windows/item-by-range.md", "summary": "Open when looking up Windows.itemByRange in Shared Adobe platform.", "keywords": ["Windows.itemByRange"]},
   {"topic": "Windows.length", "file": "community-types/indesign/windows/length.md", "summary": "Open when looking up Windows.length in Shared Adobe platform.", "keywords": ["Windows.length"]},
-  {"topic": "Windows.toSource", "file": "community-types/indesign/windows/to-source.md", "summary": "Open when looking up Windows.toSource in Shared Adobe platform.", "keywords": ["Windows.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Windows.toSource", "file": "community-types/indesign/windows/to-source.md", "summary": "Open when looking up Windows.toSource in Shared Adobe platform.", "keywords": ["Windows.toSource"]}
 ]}

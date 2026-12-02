@@ -1,31 +1,31 @@
 # Illustrator - Work with fonts and scripts
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About Adobe Asian composers in Illustrator. [About Adobe Asian composers](about-adobe-asian-composers.md).
-- Open when looking up About Adobe Asian composers in Illustrator. [About Adobe Asian composers references](about-adobe-asian-composers/reference-index.md).
-- Open when looking up Apply Retype-suggested fonts to live text in Illustrator. [Apply Retype-suggested fonts to live text](apply-retype-suggested-fonts-to-live-text.md).
-- Open when looking up Apply Retype-suggested fonts to live text in Illustrator. [Apply Retype-suggested fonts to live text references](apply-retype-suggested-fonts-to-live-text/reference-index.md).
+- Open when looking up About Adobe Asian composers in Illustrator: Adobe Asian composers help you create content in Middle Eastern and South Asian languages. [About Adobe Asian composers](about-adobe-asian-composers.md).
+- Open when choosing among the About Adobe Asian composers topics in Illustrator: Support for Arabic and Hebrew. [About Adobe Asian composers references](about-adobe-asian-composers/reference-index.md).
+- Open when looking up Apply Retype-suggested fonts to live text in Illustrator: Customize live text by applying fonts suggested by Retype. [Apply Retype-suggested fonts to live text](apply-retype-suggested-fonts-to-live-text.md).
+- Open when choosing among the Apply Retype-suggested fonts to live text topics in Illustrator: Apply the suggested fonts to live text and Provide feedback on Retype. [Apply Retype-suggested fonts to live text references](apply-retype-suggested-fonts-to-live-text/reference-index.md).
 - Open when looking up Apply the fonts organized in Creative Cloud Libraries in Illustrator. [Apply the fonts organized in Creative Cloud Libraries](apply-the-fonts-organized-in-creative-cloud-libraries.md).
-- Open when looking up Edit fonts in Illustrator. [Edit fonts](edit-fonts.md).
-- Open when looking up Edit fonts in Illustrator. [Edit fonts references](edit-fonts/reference-index.md).
+- Open when looking up Edit fonts in Illustrator: Adjust font size and apply styles to refine how text looks. [Edit fonts](edit-fonts.md).
+- Open when choosing among the Edit fonts topics in Illustrator: Change the font size and Change the font style. [Edit fonts references](edit-fonts/reference-index.md).
 - Open when looking up Edit text without replacing missing fonts in Illustrator. [Edit text without replacing missing fonts](edit-text-without-replacing-missing-fonts.md).
-- Open when looking up Find and apply fonts in Illustrator. [Find and apply fonts](find-and-apply-fonts.md).
-- Open when looking up Find and apply fonts in Illustrator. [Find and apply fonts references](find-and-apply-fonts/reference-index.md).
+- Open when looking up Find and apply fonts in Illustrator: Find, preview, and apply local fonts and Adobe Fonts entries when styling text in Adobe Illustrator. [Find and apply fonts](find-and-apply-fonts.md).
+- Open when choosing among the Find and apply fonts topics in Illustrator: Discover more fonts from Adobe Fonts, Find and apply local or added fonts and Find similar fonts. [Find and apply fonts references](find-and-apply-fonts/reference-index.md).
 - Open when looking up Find and replace fonts in Illustrator. [Find and replace fonts](find-and-replace-fonts.md).
 - Open when looking up Find, apply, and adjust variable fonts in Illustrator. [Find, apply, and adjust variable fonts](find-apply-and-adjust-variable-fonts.md).
-- Open when looking up Font browser overview in Illustrator. [Font browser overview](font-browser-overview.md).
-- Open when looking up Font browser overview in Illustrator. [Font browser overview references](font-browser-overview/reference-index.md).
-- Open when looking up Format Japanese text in Illustrator in Illustrator. [Format Japanese text in Illustrator](format-japanese-text-in-illustrator.md).
-- Open when looking up Format Japanese text in Illustrator in Illustrator. [Format Japanese text in Illustrator references](format-japanese-text-in-illustrator/reference-index.md).
-- Open when looking up Identify fonts using Retype in Illustrator. [Identify fonts using Retype](identify-fonts-using-retype.md).
-- Open when looking up Identify fonts using Retype in Illustrator. [Identify fonts using Retype references](identify-fonts-using-retype/reference-index.md).
-- Open when looking up Justify text using Kashida and hyphenation in Illustrator. [Justify text using Kashida and hyphenation](justify-text-using-kashida-and-hyphenation.md).
-- Open when looking up Justify text using Kashida and hyphenation in Illustrator. [Justify text using Kashida and hyphenation references](justify-text-using-kashida-and-hyphenation/reference-index.md).
-- Open when looking up Mojikumi and Kinsoku overview for Japanese text formatting in Illustrator. [Mojikumi and Kinsoku overview for Japanese text formatting](mojikumi-and-kinsoku-overview-for-japanese-text-formatting.md).
-- Open when looking up Mojikumi and Kinsoku overview for Japanese text formatting in Illustrator. [Mojikumi and Kinsoku overview for Japanese text formatting references](japanese-mojikumi-and-kinsoku/reference-index.md).
-- Open when looking up Mojikumi and Kinsoku settings in Illustrator in Illustrator. [Mojikumi and Kinsoku settings in Illustrator](mojikumi-and-kinsoku-settings-in-illustrator.md).
-- Open when looking up Mojikumi and Kinsoku settings in Illustrator in Illustrator. [Mojikumi and Kinsoku settings in Illustrator references](mojikumi-and-kinsoku-settings-in-illustrator/reference-index.md).
-- Open when looking up Preview, add, or replace missing fonts in Illustrator. [Preview, add, or replace missing fonts](preview-add-or-replace-missing-fonts.md).
-- Open when looking up Preview, add, or replace missing fonts in Illustrator. [Preview, add, or replace missing fonts references](preview-add-or-replace-missing-fonts/reference-index.md).
-- Open when looking up Supported font file types in Adobe Illustrator in Illustrator. [Supported font file types in Adobe Illustrator](supported-font-file-types-in-adobe-illustrator.md).
-- Open when looking up Supported font file types in Adobe Illustrator in Illustrator. [Supported font file types in Adobe Illustrator references](supported-font-file-types-in-adobe-illustrator/reference-index.md).
+- Open when looking up Font browser overview in Illustrator: Use this overview to understand the font browser in Adobe Illustrator and how it helps with finding, previewing, and organizing fonts. [Font browser overview](font-browser-overview.md).
+- Open when choosing among the 7 Font browser overview topics in Illustrator, such as Controls related to using and browsing fonts, Discover More and Filters. [Font browser overview references](font-browser-overview/reference-index.md).
+- Open when looking up Format Japanese text in Illustrator in Illustrator: In Illustrator, Mojikumi and Kinsoku settings let Japanese text control spacing between characters and where lines break. [Format Japanese text in Illustrator](format-japanese-text-in-illustrator.md).
+- Open when choosing among the 6 Format Japanese text in Illustrator topics in Illustrator, such as Apply a Kinsoku set, Apply a Mojikumi set and Create a Kinsoku set. [Format Japanese text in Illustrator references](format-japanese-text-in-illustrator/reference-index.md).
+- Open when looking up Identify fonts using Retype in Illustrator: Use Retype to identify fonts that appear in raster images and outlined text. [Identify fonts using Retype](identify-fonts-using-retype.md).
+- Open when choosing among the Identify fonts using Retype topics in Illustrator: Identify fonts and Use Retype on Japanese text. [Identify fonts using Retype references](identify-fonts-using-retype/reference-index.md).
+- Open when looking up Justify text using Kashida and hyphenation in Illustrator: Arabic text can use automatic Kashidas to change how visible the text appears. [Justify text using Kashida and hyphenation](justify-text-using-kashida-and-hyphenation.md).
+- Open when choosing among the 4 Justify text using Kashida and hyphenation topics in Illustrator, such as Automatic Kashida insertion, Hebrew text and Hyphenation. [Justify text using Kashida and hyphenation references](justify-text-using-kashida-and-hyphenation/reference-index.md).
+- Open when looking up Mojikumi and Kinsoku overview for Japanese text formatting in Illustrator: See how Mojikumi and Kinsoku operate in Illustrator when formatting Japanese text. [Mojikumi and Kinsoku overview for Japanese text formatting](mojikumi-and-kinsoku-overview-for-japanese-text-formatting.md).
+- Open when choosing among the 4 Mojikumi and Kinsoku overview for Japanese text formatting topics in Illustrator, such as Kinsoku Shori, Mojikumi and Types of Kinsoku sets. [Mojikumi and Kinsoku overview for Japanese text formatting references](japanese-mojikumi-and-kinsoku/reference-index.md).
+- Open when looking up Mojikumi and Kinsoku settings in Illustrator in Illustrator: Review Mojikumi and Kinsoku settings in Illustrator to see the available controls for spacing and line breaks. [Mojikumi and Kinsoku settings in Illustrator](mojikumi-and-kinsoku-settings-in-illustrator.md).
+- Open when choosing among the Mojikumi and Kinsoku settings in Illustrator topics in Illustrator: Kinsoku sets, Kinsoku Shori types and Mojikumi settings options. [Mojikumi and Kinsoku settings in Illustrator references](mojikumi-and-kinsoku-settings-in-illustrator/reference-index.md).
+- Open when looking up Preview, add, or replace missing fonts in Illustrator: Manage missing fonts so designs stay consistent and manual replacement work is reduced. [Preview, add, or replace missing fonts](preview-add-or-replace-missing-fonts.md).
+- Open when choosing among the Preview, add, or replace missing fonts topics in Illustrator: Set up automatic addition of missing fonts. [Preview, add, or replace missing fonts references](preview-add-or-replace-missing-fonts/reference-index.md).
+- Open when looking up Supported font file types in Adobe Illustrator in Illustrator: Review which font file formats Adobe Illustrator can use. [Supported font file types in Adobe Illustrator](supported-font-file-types-in-adobe-illustrator.md).
+- Open when choosing among the Supported font file types in Adobe Illustrator topics in Illustrator: COLR fonts, SVG fonts and Variable fonts. [Supported font file types in Adobe Illustrator references](supported-font-file-types-in-adobe-illustrator/reference-index.md).

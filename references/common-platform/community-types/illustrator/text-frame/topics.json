@@ -33,6 +33,5 @@
   {"topic": "TextFrame.textRange", "file": "community-types/illustrator/text-frame/text-range.md", "summary": "Open when looking up TextFrame.textRange in Shared Adobe platform.", "keywords": ["TextFrame.textRange"]},
   {"topic": "TextFrame.textRanges", "file": "community-types/illustrator/text-frame/text-ranges.md", "summary": "Open when looking up TextFrame.textRanges in Shared Adobe platform.", "keywords": ["TextFrame.textRanges"]},
   {"topic": "TextFrame.textSelection", "file": "community-types/illustrator/text-frame/text-selection.md", "summary": "Open when looking up TextFrame.textSelection in Shared Adobe platform.", "keywords": ["TextFrame.textSelection"]},
-  {"topic": "TextFrame.words", "file": "community-types/illustrator/text-frame/words.md", "summary": "Open when looking up TextFrame.words in Shared Adobe platform.", "keywords": ["TextFrame.words"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextFrame.words", "file": "community-types/illustrator/text-frame/words.md", "summary": "Open when looking up TextFrame.words in Shared Adobe platform.", "keywords": ["TextFrame.words"]}
 ]}

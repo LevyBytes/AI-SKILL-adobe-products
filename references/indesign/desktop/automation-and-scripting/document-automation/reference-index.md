@@ -1,13 +1,13 @@
 # InDesign - Document automation
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Automate workflows with scripts in InDesign. [Automate workflows with scripts](automate-workflows-with-scripts.md).
-- Open when looking up Automate workflows with scripts in InDesign. [Automate workflows with scripts references](automate-workflows-with-scripts/reference-index.md).
-- Open when looking up Automated workflows overview in InDesign. [Automated workflows overview](automated-workflows-overview.md).
-- Open when looking up Automated workflows overview in InDesign. [Automated workflows overview references](automated-workflows-overview/reference-index.md).
-- Open when looking up Import XML data into InDesign in InDesign. [Import XML data into InDesign](import-xml-data-into-in-design.md).
-- Open when looking up Import XML data into InDesign in InDesign. [Import XML data into InDesign references](import-xml-data-into-in-design/reference-index.md).
-- Open when looking up Link and update content across documents in InDesign. [Link and update content across documents](link-and-update-content-across-documents.md).
-- Open when looking up Link and update content across documents in InDesign. [Link and update content across documents references](link-and-update-content-across-documents/reference-index.md).
-- Open when looking up Structure and tag documents for XML in InDesign. [Structure and tag documents for XML](structure-and-tag-documents-for-xml.md).
-- Open when looking up Structure and tag documents for XML in InDesign. [Structure and tag documents for XML references](structure-and-tag-documents-for-xml/reference-index.md).
+- Open when looking up Automate workflows with scripts in InDesign: Use the Scripts and Script Label panels in Adobe InDesign to automate work and keep repeated production steps faster and more consistent. [Automate workflows with scripts](automate-workflows-with-scripts.md).
+- Open when choosing among the 5 Automate workflows with scripts topics in InDesign, such as Available sample scripts in InDesign, Community-contributed scripts and Script Label panel. [Automate workflows with scripts references](automate-workflows-with-scripts/reference-index.md).
+- Open when looking up Automated workflows overview in InDesign: In Adobe InDesign projects, XML, IDML, and scripting technologies can automate publishing work and raise production efficiency. [Automated workflows overview](automated-workflows-overview.md).
+- Open when choosing among the Automated workflows overview topics in InDesign: What is document automation? and What is metadata technology. [Automated workflows overview references](automated-workflows-overview/reference-index.md).
+- Open when looking up Import XML data into InDesign in InDesign: Import XML data from external sources when Adobe InDesign needs structured content. [Import XML data into InDesign](import-xml-data-into-in-design.md).
+- Open when choosing among the Import XML data into InDesign topics in InDesign: Import XML in merge mode. [Import XML data into InDesign references](import-xml-data-into-in-design/reference-index.md).
+- Open when looking up Link and update content across documents in InDesign: Replicate and refresh content across documents with linked content in Adobe InDesign. [Link and update content across documents](link-and-update-content-across-documents.md).
+- Open when choosing among the 4 Link and update content across documents topics in InDesign, such as Collect and place linked content, Key considerations and Place and link content directly. [Link and update content across documents references](link-and-update-content-across-documents/reference-index.md).
+- Open when looking up Structure and tag documents for XML in InDesign: Prepare Adobe InDesign content for export workflows by structuring it and applying XML tags. [Structure and tag documents for XML](structure-and-tag-documents-for-xml.md).
+- Open when choosing among the 7 Structure and tag documents for XML topics in InDesign, such as Add an attribute, Create an XML tag and Edit or delete an attribute. [Structure and tag documents for XML references](structure-and-tag-documents-for-xml/reference-index.md).

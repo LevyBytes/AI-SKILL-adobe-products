@@ -28,6 +28,5 @@
   {"topic": "setUserIdleTime", "file": "uxp/photoshop-core/set-user-idle-time.md", "summary": "Open when looking up setUserIdleTime in Photoshop.", "keywords": ["setUserIdleTime"]},
   {"topic": "showAlert", "file": "uxp/photoshop-core/show-alert.md", "summary": "Open when looking up showAlert in Photoshop.", "keywords": ["showAlert"]},
   {"topic": "suppressResizeGripper", "file": "uxp/photoshop-core/suppress-resize-gripper.md", "summary": "Open when looking up suppressResizeGripper in Photoshop.", "keywords": ["suppressResizeGripper"]},
-  {"topic": "translateUIString", "file": "uxp/photoshop-core/translate-ui-string.md", "summary": "Open when looking up translateUIString in Photoshop.", "keywords": ["translateUIString"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "translateUIString", "file": "uxp/photoshop-core/translate-ui-string.md", "summary": "Open when looking up translateUIString in Photoshop.", "keywords": ["translateUIString"]}
 ]}

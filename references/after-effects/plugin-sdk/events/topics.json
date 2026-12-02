@@ -10,6 +10,5 @@
   {"topic": "PF_Event_IDLE", "file": "plugin-sdk/events/pf-event-idle.md", "summary": "Open when looking up PF_Event_IDLE in After Effects.", "keywords": ["PF_Event_IDLE"]},
   {"topic": "PF_Event_KEYDOWN", "file": "plugin-sdk/events/pf-event-keydown.md", "summary": "Open when looking up PF_Event_KEYDOWN in After Effects.", "keywords": ["PF_Event_KEYDOWN"]},
   {"topic": "PF_Event_MOUSE_EXITED", "file": "plugin-sdk/events/pf-event-mouseexited.md", "summary": "Open when looking up PF_Event_MOUSE_EXITED in After Effects.", "keywords": ["PF_Event_MOUSE_EXITED"]},
-  {"topic": "PF_Event_NEW_CONTEXT", "file": "plugin-sdk/events/pf-event-newcontext.md", "summary": "Open when looking up PF_Event_NEW_CONTEXT in After Effects.", "keywords": ["PF_Event_NEW_CONTEXT"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_Event_NEW_CONTEXT", "file": "plugin-sdk/events/pf-event-newcontext.md", "summary": "Open when looking up PF_Event_NEW_CONTEXT in After Effects.", "keywords": ["PF_Event_NEW_CONTEXT"]}
 ]}

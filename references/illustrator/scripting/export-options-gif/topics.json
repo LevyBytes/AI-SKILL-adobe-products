@@ -14,6 +14,5 @@
   {"topic": "ExportOptionsGIF.transparency", "file": "scripting/export-options-gif/transparency.md", "summary": "Open when looking up ExportOptionsGIF.transparency in Illustrator.", "keywords": ["ExportOptionsGIF.transparency"]},
   {"topic": "ExportOptionsGIF.typename", "file": "scripting/export-options-gif/typename.md", "summary": "Open when looking up ExportOptionsGIF.typename in Illustrator.", "keywords": ["ExportOptionsGIF.typename"]},
   {"topic": "ExportOptionsGIF.verticalScale", "file": "scripting/export-options-gif/vertical-scale.md", "summary": "Open when looking up ExportOptionsGIF.verticalScale in Illustrator.", "keywords": ["ExportOptionsGIF.verticalScale"]},
-  {"topic": "ExportOptionsGIF.webSnap", "file": "scripting/export-options-gif/web-snap.md", "summary": "Open when looking up ExportOptionsGIF.webSnap in Illustrator.", "keywords": ["ExportOptionsGIF.webSnap"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ExportOptionsGIF.webSnap", "file": "scripting/export-options-gif/web-snap.md", "summary": "Open when looking up ExportOptionsGIF.webSnap in Illustrator.", "keywords": ["ExportOptionsGIF.webSnap"]}
 ]}

@@ -22,6 +22,5 @@
   {"topic": "toSpecifier", "file": "document-model/pages-panel/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "transitionsIcons", "file": "document-model/pages-panel/transitions-icons.md", "summary": "Open when looking up transitionsIcons in InDesign.", "keywords": ["transitionsIcons"]},
   {"topic": "transparencyIcons", "file": "document-model/pages-panel/transparency-icons.md", "summary": "Open when looking up transparencyIcons in InDesign.", "keywords": ["transparencyIcons"]},
-  {"topic": "visible", "file": "document-model/pages-panel/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "visible", "file": "document-model/pages-panel/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]}
 ]}

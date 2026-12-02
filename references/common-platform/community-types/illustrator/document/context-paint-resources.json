@@ -8,6 +8,5 @@
   {"topic": "Document.swatches", "file": "community-types/illustrator/document/swatches.md", "summary": "Open when looking up Document.swatches in Shared Adobe platform.", "keywords": ["Document.swatches"]},
   {"topic": "Document.swatchGroups", "file": "community-types/illustrator/document/swatch-groups.md", "summary": "Open when looking up Document.swatchGroups in Shared Adobe platform.", "keywords": ["Document.swatchGroups"]},
   {"topic": "Document.symbolItems", "file": "community-types/illustrator/document/symbol-items.md", "summary": "Open when looking up Document.symbolItems in Shared Adobe platform.", "keywords": ["Document.symbolItems"]},
-  {"topic": "Document.symbols", "file": "community-types/illustrator/document/symbols.md", "summary": "Open when looking up Document.symbols in Shared Adobe platform.", "keywords": ["Document.symbols"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.symbols", "file": "community-types/illustrator/document/symbols.md", "summary": "Open when looking up Document.symbols in Shared Adobe platform.", "keywords": ["Document.symbols"]}
 ]}

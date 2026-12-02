@@ -34,6 +34,5 @@
   {"topic": "Application.COMMAND_WINDOW_TRANSPORT", "file": "community-types/audition/application/commandwindowtransport.md", "summary": "Open when looking up Application.COMMAND_WINDOW_TRANSPORT in Shared Adobe platform.", "keywords": ["Application.COMMAND_WINDOW_TRANSPORT"]},
   {"topic": "Application.COMMAND_WINDOW_UINODESPY", "file": "community-types/audition/application/commandwindowuinodespy.md", "summary": "Open when looking up Application.COMMAND_WINDOW_UINODESPY in Shared Adobe platform.", "keywords": ["Application.COMMAND_WINDOW_UINODESPY"]},
   {"topic": "Application.COMMAND_WINDOW_VIDEO", "file": "community-types/audition/application/commandwindowvideo.md", "summary": "Open when looking up Application.COMMAND_WINDOW_VIDEO in Shared Adobe platform.", "keywords": ["Application.COMMAND_WINDOW_VIDEO"]},
-  {"topic": "Application.COMMAND_WINDOW_ZOOM", "file": "community-types/audition/application/commandwindowzoom.md", "summary": "Open when looking up Application.COMMAND_WINDOW_ZOOM in Shared Adobe platform.", "keywords": ["Application.COMMAND_WINDOW_ZOOM"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.COMMAND_WINDOW_ZOOM", "file": "community-types/audition/application/commandwindowzoom.md", "summary": "Open when looking up Application.COMMAND_WINDOW_ZOOM in Shared Adobe platform.", "keywords": ["Application.COMMAND_WINDOW_ZOOM"]}
 ]}

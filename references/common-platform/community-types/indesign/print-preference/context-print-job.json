@@ -19,6 +19,5 @@
   {"topic": "PrintPreference.printSpreads", "file": "community-types/indesign/print-preference/print-spreads.md", "summary": "Open when looking up PrintPreference.printSpreads in Shared Adobe platform.", "keywords": ["PrintPreference.printSpreads"]},
   {"topic": "PrintPreference.printYellow", "file": "community-types/indesign/print-preference/print-yellow.md", "summary": "Open when looking up PrintPreference.printYellow in Shared Adobe platform.", "keywords": ["PrintPreference.printYellow"]},
   {"topic": "PrintPreference.reverseOrder", "file": "community-types/indesign/print-preference/reverse-order.md", "summary": "Open when looking up PrintPreference.reverseOrder in Shared Adobe platform.", "keywords": ["PrintPreference.reverseOrder"]},
-  {"topic": "PrintPreference.sequence", "file": "community-types/indesign/print-preference/sequence.md", "summary": "Open when looking up PrintPreference.sequence in Shared Adobe platform.", "keywords": ["PrintPreference.sequence"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PrintPreference.sequence", "file": "community-types/indesign/print-preference/sequence.md", "summary": "Open when looking up PrintPreference.sequence in Shared Adobe platform.", "keywords": ["PrintPreference.sequence"]}
 ]}

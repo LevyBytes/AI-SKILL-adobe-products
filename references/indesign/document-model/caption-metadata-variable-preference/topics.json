@@ -11,6 +11,5 @@
   {"topic": "textAfter", "file": "document-model/caption-metadata-variable-preference/text-after.md", "summary": "Open when looking up textAfter in InDesign.", "keywords": ["textAfter"]},
   {"topic": "textBefore", "file": "document-model/caption-metadata-variable-preference/text-before.md", "summary": "Open when looking up textBefore in InDesign.", "keywords": ["textBefore"]},
   {"topic": "toSource", "file": "document-model/caption-metadata-variable-preference/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/caption-metadata-variable-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/caption-metadata-variable-preference/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

@@ -14,6 +14,5 @@
   {"topic": "Camera, lights and 3D properties", "file": "scripting/context-scene-properties.md", "summary": "Open when working with camera, lights and 3d properties in After Effects - Scripting APIs.", "keywords": ["Camera, lights and 3D properties"]},
   {"topic": "Effect families and match names", "file": "scripting/context-effect-identifiers.md", "summary": "Open when working with effect families and match names in After Effects - Scripting APIs.", "keywords": ["Effect families and match names"]},
   {"topic": "Guide contribution and source licensing", "file": "scripting/context-guide-project.md", "summary": "Open when working with guide contribution and source licensing in After Effects - Scripting APIs.", "keywords": ["Guide contribution and source licensing"]},
-  {"topic": "Version-specific scripting changes", "file": "scripting/context-version-history.md", "summary": "Open when working with version-specific scripting changes in After Effects - Scripting APIs.", "keywords": ["Version-specific scripting changes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Version-specific scripting changes", "file": "scripting/context-version-history.md", "summary": "Open when working with version-specific scripting changes in After Effects - Scripting APIs.", "keywords": ["Version-specific scripting changes"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "MaskPropertyGroup.maskFeatherFalloff", "file": "scripting/mask-property-group/mask-feather-falloff.md", "summary": "Open when looking up MaskPropertyGroup.maskFeatherFalloff in After Effects.", "keywords": ["MaskPropertyGroup.maskFeatherFalloff"]},
   {"topic": "MaskPropertyGroup.maskMode", "file": "scripting/mask-property-group/mask-mode.md", "summary": "Open when looking up MaskPropertyGroup.maskMode in After Effects.", "keywords": ["MaskPropertyGroup.maskMode"]},
   {"topic": "MaskPropertyGroup.maskMotionBlur", "file": "scripting/mask-property-group/mask-motion-blur.md", "summary": "Open when looking up MaskPropertyGroup.maskMotionBlur in After Effects.", "keywords": ["MaskPropertyGroup.maskMotionBlur"]},
-  {"topic": "MaskPropertyGroup.rotoBezier", "file": "scripting/mask-property-group/roto-bezier.md", "summary": "Open when looking up MaskPropertyGroup.rotoBezier in After Effects.", "keywords": ["MaskPropertyGroup.rotoBezier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MaskPropertyGroup.rotoBezier", "file": "scripting/mask-property-group/roto-bezier.md", "summary": "Open when looking up MaskPropertyGroup.rotoBezier in After Effects.", "keywords": ["MaskPropertyGroup.rotoBezier"]}
 ]}

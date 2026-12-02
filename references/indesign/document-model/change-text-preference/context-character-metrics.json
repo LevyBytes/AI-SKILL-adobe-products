@@ -11,6 +11,5 @@
   {"topic": "scaleAffectsLineHeight", "file": "document-model/change-text-preference/scale-affects-line-height.md", "summary": "Open when looking up scaleAffectsLineHeight in InDesign.", "keywords": ["scaleAffectsLineHeight"]},
   {"topic": "skew", "file": "document-model/change-text-preference/skew.md", "summary": "Open when looking up skew in InDesign.", "keywords": ["skew"]},
   {"topic": "tracking", "file": "document-model/change-text-preference/tracking.md", "summary": "Open when looking up tracking in InDesign.", "keywords": ["tracking"]},
-  {"topic": "verticalScale", "file": "document-model/change-text-preference/vertical-scale.md", "summary": "Open when looking up verticalScale in InDesign.", "keywords": ["verticalScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "verticalScale", "file": "document-model/change-text-preference/vertical-scale.md", "summary": "Open when looking up verticalScale in InDesign.", "keywords": ["verticalScale"]}
 ]}

@@ -17,6 +17,5 @@
   {"topic": "Save Files", "file": "desktop/save-and-export/save-files/save-files.md", "summary": "Open when looking up Save Files in Photoshop.", "keywords": ["Save Files"]},
   {"topic": "Save for Web", "file": "desktop/save-and-export/save-files/save-for-web.md", "summary": "Open when looking up Save for Web in Photoshop.", "keywords": ["Save for Web"]},
   {"topic": "Save large documents", "file": "desktop/save-and-export/save-files/save-large-documents.md", "summary": "Open when looking up Save large documents in Photoshop.", "keywords": ["Save large documents"]},
-  {"topic": "Save your work", "file": "desktop/save-and-export/save-files/save-your-work.md", "summary": "Open when looking up Save your work in Photoshop.", "keywords": ["Save your work"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Save your work", "file": "desktop/save-and-export/save-files/save-your-work.md", "summary": "Open when looking up Save your work in Photoshop.", "keywords": ["Save your work"]}
 ]}

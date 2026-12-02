@@ -13,6 +13,5 @@
   {"topic": "secondary", "file": "scripting/monitors/secondary.md", "summary": "Open when looking up secondary in Acrobat.", "keywords": ["secondary"]},
   {"topic": "select", "file": "scripting/monitors/select.md", "summary": "Open when looking up select in Acrobat.", "keywords": ["select"]},
   {"topic": "tallest", "file": "scripting/monitors/tallest.md", "summary": "Open when looking up tallest in Acrobat.", "keywords": ["tallest"]},
-  {"topic": "widest", "file": "scripting/monitors/widest.md", "summary": "Open when looking up widest in Acrobat.", "keywords": ["widest"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "widest", "file": "scripting/monitors/widest.md", "summary": "Open when looking up widest in Acrobat.", "keywords": ["widest"]}
 ]}

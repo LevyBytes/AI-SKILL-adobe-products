@@ -46,6 +46,5 @@
   {"topic": "AVLayer.timeRemapEnabled", "file": "community-types/aftereffects/av-layer/time-remap-enabled.md", "summary": "Open when looking up AVLayer.timeRemapEnabled in Shared Adobe platform.", "keywords": ["AVLayer.timeRemapEnabled"]},
   {"topic": "AVLayer.trackMatteLayer", "file": "community-types/aftereffects/av-layer/track-matte-layer.md", "summary": "Open when looking up AVLayer.trackMatteLayer in Shared Adobe platform.", "keywords": ["AVLayer.trackMatteLayer"]},
   {"topic": "AVLayer.trackMatteType", "file": "community-types/aftereffects/av-layer/track-matte-type.md", "summary": "Open when looking up AVLayer.trackMatteType in Shared Adobe platform.", "keywords": ["AVLayer.trackMatteType"]},
-  {"topic": "AVLayer.width", "file": "community-types/aftereffects/av-layer/width.md", "summary": "Open when looking up AVLayer.width in Shared Adobe platform.", "keywords": ["AVLayer.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "AVLayer.width", "file": "community-types/aftereffects/av-layer/width.md", "summary": "Open when looking up AVLayer.width in Shared Adobe platform.", "keywords": ["AVLayer.width"]}
 ]}

@@ -9,6 +9,5 @@
   {"topic": "Bookmark.destination", "file": "community-types/indesign/bookmark/destination.md", "summary": "Open when looking up Bookmark.destination in Shared Adobe platform.", "keywords": ["Bookmark.destination"]},
   {"topic": "Bookmark.indent", "file": "community-types/indesign/bookmark/indent.md", "summary": "Open when looking up Bookmark.indent in Shared Adobe platform.", "keywords": ["Bookmark.indent"]},
   {"topic": "Bookmark.properties", "file": "community-types/indesign/bookmark/properties.md", "summary": "Open when looking up Bookmark.properties in Shared Adobe platform.", "keywords": ["Bookmark.properties"]},
-  {"topic": "Bookmark.showBookmark", "file": "community-types/indesign/bookmark/show-bookmark.md", "summary": "Open when looking up Bookmark.showBookmark in Shared Adobe platform.", "keywords": ["Bookmark.showBookmark"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Bookmark.showBookmark", "file": "community-types/indesign/bookmark/show-bookmark.md", "summary": "Open when looking up Bookmark.showBookmark in Shared Adobe platform.", "keywords": ["Bookmark.showBookmark"]}
 ]}

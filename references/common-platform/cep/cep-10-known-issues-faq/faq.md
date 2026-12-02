@@ -1,6 +1,6 @@
 # FAQ
 
-- **See the migration Guidelines for [CEP 9 to CEP 10](../cep-10-0/migration-from-cep-9-to-cep-10.md)**
+- **See the migration Guidelines for [CEP 9 to CEP 10](../cep-10-0/cep-9-to-cep-10-migration.md)**
 
 - **If the debug console shows a similar error, confirm\verfiy these items**
 

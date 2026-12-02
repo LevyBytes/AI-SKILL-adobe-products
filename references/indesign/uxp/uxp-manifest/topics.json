@@ -11,6 +11,5 @@
   {"topic": "Permission module for Scripts", "file": "uxp/uxp-manifest/permission-module-for-scripts.md", "summary": "Open when looking up Permission module for Scripts in InDesign.", "keywords": ["Permission module for Scripts"]},
   {"topic": "PermissionsDefinition", "file": "uxp/uxp-manifest/permissions-definition.md", "summary": "Open when looking up PermissionsDefinition in InDesign.", "keywords": ["PermissionsDefinition"]},
   {"topic": "StringsDefinition", "file": "uxp/uxp-manifest/strings-definition.md", "summary": "Open when looking up StringsDefinition in InDesign.", "keywords": ["StringsDefinition"]},
-  {"topic": "WebViewPermission", "file": "uxp/uxp-manifest/web-view-permission.md", "summary": "Open when looking up WebViewPermission in InDesign.", "keywords": ["WebViewPermission"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "WebViewPermission", "file": "uxp/uxp-manifest/web-view-permission.md", "summary": "Open when looking up WebViewPermission in InDesign.", "keywords": ["WebViewPermission"]}
 ]}

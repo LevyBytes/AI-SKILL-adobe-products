@@ -27,6 +27,5 @@
   {"topic": "TOCStyleEntry references", "file": "community-types/indesign/toc-style-entry/reference-index.md", "summary": "Open when looking up TOCStyleEntry in Shared Adobe platform.", "keywords": ["TOCStyleEntry references"]},
   {"topic": "TOCStyles references", "file": "community-types/indesign/toc-styles/reference-index.md", "summary": "Open when looking up TOCStyles in Shared Adobe platform.", "keywords": ["TOCStyles references"]},
   {"topic": "Topic references", "file": "community-types/indesign/topic/reference-index.md", "summary": "Open when looking up Topic in Shared Adobe platform.", "keywords": ["Topic references"]},
-  {"topic": "Topics references", "file": "community-types/indesign/topics/reference-index.md", "summary": "Open when looking up Topics in Shared Adobe platform.", "keywords": ["Topics references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Topics references", "file": "community-types/indesign/topics/reference-index.md", "summary": "Open when looking up Topics in Shared Adobe platform.", "keywords": ["Topics references"]}
 ]}

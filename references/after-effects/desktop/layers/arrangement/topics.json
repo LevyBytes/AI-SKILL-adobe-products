@@ -1,5 +1,4 @@
 {"schema_version": 1, "owner": "references/after-effects", "topics": [
-  {"topic": "Selecting Arranging Layers", "file": "desktop/layers/arrangement/selecting-arranging-layers.md", "summary": "Open when looking up Selecting Arranging Layers in After Effects.", "keywords": ["Selecting Arranging Layers"]},
-  {"topic": "Selecting Arranging Layers references", "file": "desktop/layers/arrangement/selecting-arranging-layers/reference-index.md", "summary": "Open when looking up Selecting Arranging Layers in After Effects.", "keywords": ["Selecting Arranging Layers references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Selecting Arranging Layers", "file": "desktop/layers/arrangement/selecting-arranging-layers.md", "summary": "Open when looking up Selecting Arranging Layers in After Effects: Learn how to select, reorder, and organize layers in After Effects to keep your compositions clean and easy to manage.", "keywords": ["Selecting Arranging Layers"]},
+  {"topic": "Selecting Arranging Layers references", "file": "desktop/layers/arrangement/selecting-arranging-layers/reference-index.md", "summary": "Open when choosing among the 20 Selecting Arranging Layers topics in After Effects, such as Align or distribute layers in 2D space, Arrange layers in time sequentially and Auto-Orientation options.", "keywords": ["Selecting Arranging Layers references"]}
 ]}

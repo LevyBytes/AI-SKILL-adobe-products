@@ -25,6 +25,5 @@
   {"topic": "rubyXOffset", "file": "document-model/change-transliterate-preference/ruby-x-offset.md", "summary": "Open when looking up rubyXOffset in InDesign.", "keywords": ["rubyXOffset"]},
   {"topic": "rubyXScale", "file": "document-model/change-transliterate-preference/ruby-x-scale.md", "summary": "Open when looking up rubyXScale in InDesign.", "keywords": ["rubyXScale"]},
   {"topic": "rubyYOffset", "file": "document-model/change-transliterate-preference/ruby-y-offset.md", "summary": "Open when looking up rubyYOffset in InDesign.", "keywords": ["rubyYOffset"]},
-  {"topic": "rubyYScale", "file": "document-model/change-transliterate-preference/ruby-y-scale.md", "summary": "Open when looking up rubyYScale in InDesign.", "keywords": ["rubyYScale"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "rubyYScale", "file": "document-model/change-transliterate-preference/ruby-y-scale.md", "summary": "Open when looking up rubyYScale in InDesign.", "keywords": ["rubyYScale"]}
 ]}

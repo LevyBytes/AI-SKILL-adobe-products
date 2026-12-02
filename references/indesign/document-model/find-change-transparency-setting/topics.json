@@ -19,6 +19,5 @@
   {"topic": "removeEventListener", "file": "document-model/find-change-transparency-setting/remove-event-listener.md", "summary": "Open when looking up removeEventListener in InDesign.", "keywords": ["removeEventListener"]},
   {"topic": "satinSettings", "file": "document-model/find-change-transparency-setting/satin-settings.md", "summary": "Open when looking up satinSettings in InDesign.", "keywords": ["satinSettings"]},
   {"topic": "toSource", "file": "document-model/find-change-transparency-setting/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/find-change-transparency-setting/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/find-change-transparency-setting/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

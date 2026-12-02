@@ -17,6 +17,5 @@
   {"topic": "ExportOptionsSVG.saveMultipleArtboards", "file": "community-types/illustrator/export-options-svg/save-multiple-artboards.md", "summary": "Open when looking up ExportOptionsSVG.saveMultipleArtboards in Shared Adobe platform.", "keywords": ["ExportOptionsSVG.saveMultipleArtboards"]},
   {"topic": "ExportOptionsSVG.slices", "file": "community-types/illustrator/export-options-svg/slices.md", "summary": "Open when looking up ExportOptionsSVG.slices in Shared Adobe platform.", "keywords": ["ExportOptionsSVG.slices"]},
   {"topic": "ExportOptionsSVG.sVGAutoKerning", "file": "community-types/illustrator/export-options-svg/s-vg-auto-kerning.md", "summary": "Open when looking up ExportOptionsSVG.sVGAutoKerning in Shared Adobe platform.", "keywords": ["ExportOptionsSVG.sVGAutoKerning"]},
-  {"topic": "ExportOptionsSVG.sVGTextOnPath", "file": "community-types/illustrator/export-options-svg/s-vg-text-on-path.md", "summary": "Open when looking up ExportOptionsSVG.sVGTextOnPath in Shared Adobe platform.", "keywords": ["ExportOptionsSVG.sVGTextOnPath"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ExportOptionsSVG.sVGTextOnPath", "file": "community-types/illustrator/export-options-svg/s-vg-text-on-path.md", "summary": "Open when looking up ExportOptionsSVG.sVGTextOnPath in Shared Adobe platform.", "keywords": ["ExportOptionsSVG.sVGTextOnPath"]}
 ]}

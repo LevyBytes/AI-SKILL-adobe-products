@@ -4,6 +4,5 @@
   {"topic": "PathPoints.length", "file": "scripting/path-points/length.md", "summary": "Open when looking up PathPoints.length in Illustrator.", "keywords": ["PathPoints.length"]},
   {"topic": "PathPoints.parent", "file": "scripting/path-points/parent.md", "summary": "Open when looking up PathPoints.parent in Illustrator.", "keywords": ["PathPoints.parent"]},
   {"topic": "PathPoints.removeAll()", "file": "scripting/path-points/remove-all.md", "summary": "Open when looking up PathPoints.removeAll() in Illustrator.", "keywords": ["PathPoints.removeAll()"]},
-  {"topic": "PathPoints.typename", "file": "scripting/path-points/typename.md", "summary": "Open when looking up PathPoints.typename in Illustrator.", "keywords": ["PathPoints.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PathPoints.typename", "file": "scripting/path-points/typename.md", "summary": "Open when looking up PathPoints.typename in Illustrator.", "keywords": ["PathPoints.typename"]}
 ]}

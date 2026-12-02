@@ -26,6 +26,5 @@
   {"topic": "Save And Export", "file": "desktop/save-export-and-publish/save-and-export/save-and-export.md", "summary": "Open when looking up Save And Export in InDesign.", "keywords": ["Save And Export"]},
   {"topic": "Save documents", "file": "desktop/save-export-and-publish/save-and-export/save-documents.md", "summary": "Open when looking up Save documents in InDesign.", "keywords": ["Save documents"]},
   {"topic": "Save InDesign cloud documents", "file": "desktop/save-export-and-publish/save-and-export/save-in-design-cloud-documents.md", "summary": "Open when looking up Save InDesign cloud documents in InDesign.", "keywords": ["Save InDesign cloud documents"]},
-  {"topic": "Save InDesign Markup (IDML) documents", "file": "desktop/save-export-and-publish/save-and-export/save-in-design-markup-idml-documents.md", "summary": "Open when looking up Save InDesign Markup (IDML) documents in InDesign.", "keywords": ["Save InDesign Markup (IDML) documents"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Save InDesign Markup (IDML) documents", "file": "desktop/save-export-and-publish/save-and-export/save-in-design-markup-idml-documents.md", "summary": "Open when looking up Save InDesign Markup (IDML) documents in InDesign.", "keywords": ["Save InDesign Markup (IDML) documents"]}
 ]}

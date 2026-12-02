@@ -16,6 +16,5 @@
   {"topic": "Library termination references", "file": "scripting/library-termination/reference-index.md", "summary": "Open when looking up Library termination in Shared Adobe platform.", "keywords": ["Library termination references"]},
   {"topic": "Loading and using shared libraries", "file": "scripting/loading-and-using-shared-libraries.md", "summary": "Open when looking up Loading and using shared libraries in Shared Adobe platform.", "keywords": ["Loading and using shared libraries"]},
   {"topic": "Shared library function api references", "file": "scripting/shared-library-function-api/reference-index.md", "summary": "Open when looking up Shared library function api in Shared Adobe platform.", "keywords": ["Shared library function api references"]},
-  {"topic": "Support structures references", "file": "scripting/support-structures/reference-index.md", "summary": "Open when looking up Support structures in Shared Adobe platform.", "keywords": ["Support structures references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Support structures references", "file": "scripting/support-structures/reference-index.md", "summary": "Open when looking up Support structures in Shared Adobe platform.", "keywords": ["Support structures references"]}
 ]}

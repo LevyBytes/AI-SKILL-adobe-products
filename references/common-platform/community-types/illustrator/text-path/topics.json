@@ -31,6 +31,5 @@
   {"topic": "TextPath.strokeOverprint", "file": "community-types/illustrator/text-path/stroke-overprint.md", "summary": "Open when looking up TextPath.strokeOverprint in Shared Adobe platform.", "keywords": ["TextPath.strokeOverprint"]},
   {"topic": "TextPath.strokeWidth", "file": "community-types/illustrator/text-path/stroke-width.md", "summary": "Open when looking up TextPath.strokeWidth in Shared Adobe platform.", "keywords": ["TextPath.strokeWidth"]},
   {"topic": "TextPath.top", "file": "community-types/illustrator/text-path/top.md", "summary": "Open when looking up TextPath.top in Shared Adobe platform.", "keywords": ["TextPath.top"]},
-  {"topic": "TextPath.width", "file": "community-types/illustrator/text-path/width.md", "summary": "Open when looking up TextPath.width in Shared Adobe platform.", "keywords": ["TextPath.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextPath.width", "file": "community-types/illustrator/text-path/width.md", "summary": "Open when looking up TextPath.width in Shared Adobe platform.", "keywords": ["TextPath.width"]}
 ]}

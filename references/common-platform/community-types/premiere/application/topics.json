@@ -44,6 +44,5 @@
   {"topic": "Application.trace", "file": "community-types/premiere/application/trace.md", "summary": "Open when looking up Application.trace in Shared Adobe platform.", "keywords": ["Application.trace"]},
   {"topic": "Application.unbind", "file": "community-types/premiere/application/unbind.md", "summary": "Open when looking up Application.unbind in Shared Adobe platform.", "keywords": ["Application.unbind"]},
   {"topic": "Application.userGuid", "file": "community-types/premiere/application/user-guid.md", "summary": "Open when looking up Application.userGuid in Shared Adobe platform.", "keywords": ["Application.userGuid"]},
-  {"topic": "Application.version", "file": "community-types/premiere/application/version.md", "summary": "Open when looking up Application.version in Shared Adobe platform.", "keywords": ["Application.version"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.version", "file": "community-types/premiere/application/version.md", "summary": "Open when looking up Application.version in Shared Adobe platform.", "keywords": ["Application.version"]}
 ]}

@@ -7,6 +7,5 @@
   {"topic": "thisLayer", "file": "desktop/global-objects-attributes-and-methods/this-layer.md", "summary": "Open when looking up thisLayer in After Effects.", "keywords": ["thisLayer"]},
   {"topic": "thisProject", "file": "desktop/global-objects-attributes-and-methods/this-project.md", "summary": "Open when looking up thisProject in After Effects.", "keywords": ["thisProject"]},
   {"topic": "thisProperty", "file": "desktop/global-objects-attributes-and-methods/this-property.md", "summary": "Open when looking up thisProperty in After Effects.", "keywords": ["thisProperty"]},
-  {"topic": "time", "file": "desktop/global-objects-attributes-and-methods/time.md", "summary": "Open when looking up time in After Effects.", "keywords": ["time"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "time", "file": "desktop/global-objects-attributes-and-methods/time.md", "summary": "Open when looking up time in After Effects.", "keywords": ["time"]}
 ]}

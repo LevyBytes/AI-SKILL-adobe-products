@@ -13,6 +13,5 @@
   {"topic": "Table references", "file": "community-types/indesign/table/reference-index.md", "summary": "Open when looking up Table in Shared Adobe platform.", "keywords": ["Table references"]},
   {"topic": "TableDirectionOptions", "file": "community-types/indesign/table-direction-options.md", "summary": "Open when looking up TableDirectionOptions in Shared Adobe platform.", "keywords": ["TableDirectionOptions"]},
   {"topic": "TableFormattingOptions", "file": "community-types/indesign/table-formatting-options.md", "summary": "Open when looking up TableFormattingOptions in Shared Adobe platform.", "keywords": ["TableFormattingOptions"]},
-  {"topic": "Tables references", "file": "community-types/indesign/tables/reference-index.md", "summary": "Open when looking up Tables in Shared Adobe platform.", "keywords": ["Tables references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tables references", "file": "community-types/indesign/tables/reference-index.md", "summary": "Open when looking up Tables in Shared Adobe platform.", "keywords": ["Tables references"]}
 ]}

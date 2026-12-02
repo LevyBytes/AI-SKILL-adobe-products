@@ -7,6 +7,5 @@
   {"topic": "MotionPreset object resolution", "file": "community-types/indesign/motion-preset/object-resolution.md", "summary": "Open when looking up MotionPreset object resolution in Shared Adobe platform.", "keywords": ["MotionPreset object resolution"]},
   {"topic": "MotionPreset.contents", "file": "community-types/indesign/motion-preset/contents.md", "summary": "Open when looking up MotionPreset.contents in Shared Adobe platform.", "keywords": ["MotionPreset.contents"]},
   {"topic": "MotionPreset.properties", "file": "community-types/indesign/motion-preset/properties.md", "summary": "Open when looking up MotionPreset.properties in Shared Adobe platform.", "keywords": ["MotionPreset.properties"]},
-  {"topic": "MotionPreset.saveACopy", "file": "community-types/indesign/motion-preset/save-a-copy.md", "summary": "Open when looking up MotionPreset.saveACopy in Shared Adobe platform.", "keywords": ["MotionPreset.saveACopy"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "MotionPreset.saveACopy", "file": "community-types/indesign/motion-preset/save-a-copy.md", "summary": "Open when looking up MotionPreset.saveACopy in Shared Adobe platform.", "keywords": ["MotionPreset.saveACopy"]}
 ]}

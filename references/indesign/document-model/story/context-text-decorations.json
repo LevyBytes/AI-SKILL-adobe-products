@@ -18,6 +18,5 @@
   {"topic": "underlineOverprint", "file": "document-model/story/underline-overprint.md", "summary": "Open when looking up underlineOverprint in InDesign.", "keywords": ["underlineOverprint"]},
   {"topic": "underlineTint", "file": "document-model/story/underline-tint.md", "summary": "Open when looking up underlineTint in InDesign.", "keywords": ["underlineTint"]},
   {"topic": "underlineType", "file": "document-model/story/underline-type.md", "summary": "Open when looking up underlineType in InDesign.", "keywords": ["underlineType"]},
-  {"topic": "underlineWeight", "file": "document-model/story/underline-weight.md", "summary": "Open when looking up underlineWeight in InDesign.", "keywords": ["underlineWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "underlineWeight", "file": "document-model/story/underline-weight.md", "summary": "Open when looking up underlineWeight in InDesign.", "keywords": ["underlineWeight"]}
 ]}

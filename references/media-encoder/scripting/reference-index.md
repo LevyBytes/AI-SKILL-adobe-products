@@ -2,8 +2,8 @@
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up Adobe Media Encoder (AME) Scripting API Reference (A-Z) in Media Encoder. [Adobe Media Encoder (AME) Scripting API Reference (A-Z)](adobe-media-encoder-ame-scripting-api-reference-a-z.md).
-- Open when looking up Adobe Media Encoder (AME) Scripting API Reference (A-Z) - ExporterScriptObject in Media Encoder. [Adobe Media Encoder (AME) Scripting API Reference (A-Z) - ExporterScriptObject](exporter-script-object.md).
-- Open when looking up Adobe Media Encoder (AME) Scripting API Reference (A-Z) - ExporterScriptObject in Media Encoder. [Adobe Media Encoder (AME) Scripting API Reference (A-Z) - ExporterScriptObject references](exporter-examples/reference-index.md).
+- Open when looking up Adobe Media Encoder (AME) Scripting API Reference (A-Z) - ExporterScriptObject in Media Encoder: Provides several AME encoding entry points. [Adobe Media Encoder (AME) Scripting API Reference (A-Z) - ExporterScriptObject](exporter-script-object.md).
+- Open when choosing among the 8 Adobe Media Encoder (AME) Scripting API Reference (A-Z) - ExporterScriptObject topics in Media Encoder, such as elapsedMilliseconds example, encodeID example and exportGroup example. [Adobe Media Encoder (AME) Scripting API Reference (A-Z) - ExporterScriptObject references](exporter-examples/reference-index.md).
 - Open when looking up Ame batch item creation failed event in Media Encoder. [Ame batch item creation failed event references](ame-batch-item-creation-failed-event/reference-index.md).
 - Open when looking up Ame export event in Media Encoder. [Ame export event references](ame-export-event/reference-index.md).
 - Open when looking up Ame frontend event in Media Encoder. [Ame frontend event references](ame-frontend-event/reference-index.md).

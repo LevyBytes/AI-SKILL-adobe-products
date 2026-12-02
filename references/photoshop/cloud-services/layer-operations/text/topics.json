@@ -13,6 +13,5 @@
   {"topic": "Paragraph style properties", "file": "cloud-services/layer-operations/text/paragraph-style-properties.md", "summary": "Open when looking up Paragraph style properties in Photoshop.", "keywords": ["Paragraph style properties"]},
   {"topic": "Text layer migration: V1 payload", "file": "cloud-services/layer-operations/text/text-layer-migration.md", "summary": "Open when looking up Text layer migration: V1 payload in Photoshop.", "keywords": ["Text layer migration: V1 payload"]},
   {"topic": "Text layer migration: V2 payload", "file": "cloud-services/layer-operations/text/v2-text-layer-request.md", "summary": "Open when looking up Text layer migration: V2 payload in Photoshop.", "keywords": ["Text layer migration: V2 payload"]},
-  {"topic": "Text positioning references", "file": "cloud-services/layer-operations/text/text-positioning/reference-index.md", "summary": "Open when looking up Text positioning in Photoshop.", "keywords": ["Text positioning references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text positioning references", "file": "cloud-services/layer-operations/text/text-positioning/reference-index.md", "summary": "Open when looking up Text positioning in Photoshop.", "keywords": ["Text positioning references"]}
 ]}

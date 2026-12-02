@@ -5,6 +5,5 @@
   {"topic": "FIT_FRAME_TO_CONTENT", "file": "document-model/fitting/fitframetocontent.md", "summary": "Open when looking up FIT_FRAME_TO_CONTENT in InDesign.", "keywords": ["FIT_FRAME_TO_CONTENT"]},
   {"topic": "HONOUR_EXISTING_STYLE", "file": "document-model/fitting/honourexistingstyle.md", "summary": "Open when looking up HONOUR_EXISTING_STYLE in InDesign.", "keywords": ["HONOUR_EXISTING_STYLE"]},
   {"topic": "PRESERVE_SIZES", "file": "document-model/fitting/preservesizes.md", "summary": "Open when looking up PRESERVE_SIZES in InDesign.", "keywords": ["PRESERVE_SIZES"]},
-  {"topic": "PROPORTIONAL", "file": "document-model/fitting/proportional.md", "summary": "Open when looking up PROPORTIONAL in InDesign.", "keywords": ["PROPORTIONAL"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PROPORTIONAL", "file": "document-model/fitting/proportional.md", "summary": "Open when looking up PROPORTIONAL in InDesign.", "keywords": ["PROPORTIONAL"]}
 ]}

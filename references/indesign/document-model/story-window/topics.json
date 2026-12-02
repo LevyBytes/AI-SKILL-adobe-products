@@ -27,6 +27,5 @@
   {"topic": "selection", "file": "document-model/story-window/selection.md", "summary": "Open when looking up selection in InDesign.", "keywords": ["selection"]},
   {"topic": "selectionKeyObject", "file": "document-model/story-window/selection-key-object.md", "summary": "Open when looking up selectionKeyObject in InDesign.", "keywords": ["selectionKeyObject"]},
   {"topic": "toSource", "file": "document-model/story-window/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/story-window/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/story-window/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}

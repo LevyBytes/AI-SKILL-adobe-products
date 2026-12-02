@@ -38,6 +38,5 @@
   {"topic": "topLeftCornerRadius", "file": "document-model/pdf/top-left-corner-radius.md", "summary": "Open when looking up topLeftCornerRadius in InDesign.", "keywords": ["topLeftCornerRadius"]},
   {"topic": "topRightCornerOption", "file": "document-model/pdf/top-right-corner-option.md", "summary": "Open when looking up topRightCornerOption in InDesign.", "keywords": ["topRightCornerOption"]},
   {"topic": "topRightCornerRadius", "file": "document-model/pdf/top-right-corner-radius.md", "summary": "Open when looking up topRightCornerRadius in InDesign.", "keywords": ["topRightCornerRadius"]},
-  {"topic": "transparencySettings", "file": "document-model/pdf/transparency-settings.md", "summary": "Open when looking up transparencySettings in InDesign.", "keywords": ["transparencySettings"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "transparencySettings", "file": "document-model/pdf/transparency-settings.md", "summary": "Open when looking up transparencySettings in InDesign.", "keywords": ["transparencySettings"]}
 ]}

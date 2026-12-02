@@ -18,8 +18,8 @@ Open when selecting an exact reference: [Topic catalog](context-toolkit.json).
 - Open when looking up The call stack in Shared Adobe platform [The call stack references](the-call-stack/reference-index.md).
 - Open when looking up The ExtendScript Toolkit in Shared Adobe platform [The ExtendScript Toolkit](the-extend-script-toolkit.md).
 - Open when looking up The java script console in Shared Adobe platform [The java script console references](the-java-script-console/reference-index.md).
-- Open when looking up The Script Editor in Shared Adobe platform [The Script Editor](the-script-editor.md).
-- Open when looking up The Script Editor in Shared Adobe platform [The Script Editor references](the-script-editor/reference-index.md).
+- Open when looking up The Script Editor in Shared Adobe platform: The Script Editor provides a complete JavaScript source-code editing environment [The Script Editor](the-script-editor.md).
+- Open when choosing among the The Script Editor topics in Shared Adobe platform: Bookmarks, Function finders and View options [The Script Editor references](the-script-editor/reference-index.md).
 - Open when looking up The scripts panel and favorite script locations in Shared Adobe platform [The scripts panel and favorite script locations references](the-scripts-panel-and-favorite-script-locations/reference-index.md).
 - Open when looking up Tracking data in Shared Adobe platform [Tracking data references](tracking-data/reference-index.md).
 - Open when looking up Using breakpoints in Shared Adobe platform [Using breakpoints references](using-breakpoints/reference-index.md).

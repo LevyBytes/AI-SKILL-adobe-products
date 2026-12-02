@@ -61,6 +61,5 @@
   {"topic": "Table.startRowStrokeTint", "file": "community-types/indesign/table/start-row-stroke-tint.md", "summary": "Open when looking up Table.startRowStrokeTint in Shared Adobe platform.", "keywords": ["Table.startRowStrokeTint"]},
   {"topic": "Table.startRowStrokeType", "file": "community-types/indesign/table/start-row-stroke-type.md", "summary": "Open when looking up Table.startRowStrokeType in Shared Adobe platform.", "keywords": ["Table.startRowStrokeType"]},
   {"topic": "Table.startRowStrokeWeight", "file": "community-types/indesign/table/start-row-stroke-weight.md", "summary": "Open when looking up Table.startRowStrokeWeight in Shared Adobe platform.", "keywords": ["Table.startRowStrokeWeight"]},
-  {"topic": "Table.strokeOrder", "file": "community-types/indesign/table/stroke-order.md", "summary": "Open when looking up Table.strokeOrder in Shared Adobe platform.", "keywords": ["Table.strokeOrder"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Table.strokeOrder", "file": "community-types/indesign/table/stroke-order.md", "summary": "Open when looking up Table.strokeOrder in Shared Adobe platform.", "keywords": ["Table.strokeOrder"]}
 ]}

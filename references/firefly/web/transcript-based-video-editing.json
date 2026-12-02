@@ -5,6 +5,5 @@
   {"topic": "Assign speaker using the transcript references", "file": "web/assign-speaker-using-the-transcript/reference-index.md", "summary": "Open when looking up Assign speaker using the transcript in Firefly.", "keywords": ["Assign speaker using the transcript references"]},
   {"topic": "Show pauses in transcript references", "file": "web/show-pauses-in-transcript/reference-index.md", "summary": "Open when looking up Show pauses in transcript in Firefly.", "keywords": ["Show pauses in transcript references"]},
   {"topic": "Auto scroll transcript references", "file": "web/auto-scroll-transcript/reference-index.md", "summary": "Open when looking up Auto scroll transcript in Firefly.", "keywords": ["Auto scroll transcript references"]},
-  {"topic": "Add text from the transcript to timeline references", "file": "web/add-text-from-the-transcript-to-timeline/reference-index.md", "summary": "Open when looking up Add text from the transcript to timeline in Firefly.", "keywords": ["Add text from the transcript to timeline references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Add text from the transcript to timeline references", "file": "web/add-text-from-the-transcript-to-timeline/reference-index.md", "summary": "Open when looking up Add text from the transcript to timeline in Firefly.", "keywords": ["Add text from the transcript to timeline references"]}
 ]}

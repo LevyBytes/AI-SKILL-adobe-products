@@ -16,6 +16,5 @@
   {"topic": "searchBackwards", "file": "document-model/find-change-grep-option/search-backwards.md", "summary": "Open when looking up searchBackwards in InDesign.", "keywords": ["searchBackwards"]},
   {"topic": "toSource", "file": "document-model/find-change-grep-option/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/find-change-grep-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "widthSensitive", "file": "document-model/find-change-grep-option/width-sensitive.md", "summary": "Open when looking up widthSensitive in InDesign.", "keywords": ["widthSensitive"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "widthSensitive", "file": "document-model/find-change-grep-option/width-sensitive.md", "summary": "Open when looking up widthSensitive in InDesign.", "keywords": ["widthSensitive"]}
 ]}

@@ -16,10 +16,9 @@
   {"topic": "Style run alignment type references", "file": "scripting/style-run-alignment-type/reference-index.md", "summary": "Open when looking up Style run alignment type in Illustrator.", "keywords": ["Style run alignment type references"]},
   {"topic": "Tab stop alignment references", "file": "scripting/tab-stop-alignment/reference-index.md", "summary": "Open when looking up Tab stop alignment in Illustrator.", "keywords": ["Tab stop alignment references"]},
   {"topic": "Tab stop info example references", "file": "scripting/tab-stop-info-example/reference-index.md", "summary": "Open when looking up Tab stop info example in Illustrator.", "keywords": ["Tab stop info example references"]},
-  {"topic": "TabStopInfo", "file": "scripting/tab-stop-info.md", "summary": "Open when looking up TabStopInfo in Illustrator.", "keywords": ["TabStopInfo"]},
-  {"topic": "TabStopInfo references", "file": "scripting/tab-stop-info/reference-index.md", "summary": "Open when looking up TabStopInfo in Illustrator.", "keywords": ["TabStopInfo references"]},
+  {"topic": "TabStopInfo", "file": "scripting/tab-stop-info.md", "summary": "Open when looking up TabStopInfo in Illustrator: Describes a ParagraphAttributes tab stop, including its alignment, position, and related details.", "keywords": ["TabStopInfo"]},
+  {"topic": "TabStopInfo references", "file": "scripting/tab-stop-info/reference-index.md", "summary": "Open when choosing among the 5 TabStopInfo members in Illustrator, such as TabStopInfo.alignment, TabStopInfo.decimalCharacter and TabStopInfo.leader.", "keywords": ["TabStopInfo references"]},
   {"topic": "Text antialias references", "file": "scripting/text-antialias/reference-index.md", "summary": "Open when looking up Text antialias in Illustrator.", "keywords": ["Text antialias references"]},
   {"topic": "Text orientation references", "file": "scripting/text-orientation/reference-index.md", "summary": "Open when looking up Text orientation in Illustrator.", "keywords": ["Text orientation references"]},
-  {"topic": "Wari chu justification type references", "file": "scripting/wari-chu-justification-type/reference-index.md", "summary": "Open when looking up Wari chu justification type in Illustrator.", "keywords": ["Wari chu justification type references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Wari chu justification type references", "file": "scripting/wari-chu-justification-type/reference-index.md", "summary": "Open when looking up Wari chu justification type in Illustrator.", "keywords": ["Wari chu justification type references"]}
 ]}

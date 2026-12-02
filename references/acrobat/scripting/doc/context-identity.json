@@ -19,6 +19,5 @@
   {"topic": "requiresFullSave", "file": "scripting/doc/requires-full-save.md", "summary": "Open when looking up requiresFullSave in Acrobat.", "keywords": ["requiresFullSave"]},
   {"topic": "subject", "file": "scripting/doc/subject.md", "summary": "Open when looking up subject in Acrobat.", "keywords": ["subject"]},
   {"topic": "title", "file": "scripting/doc/title.md", "summary": "Open when looking up title in Acrobat.", "keywords": ["title"]},
-  {"topic": "URL", "file": "scripting/doc/url.md", "summary": "Open when looking up URL in Acrobat.", "keywords": ["URL"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "URL", "file": "scripting/doc/url.md", "summary": "Open when looking up URL in Acrobat.", "keywords": ["URL"]}
 ]}

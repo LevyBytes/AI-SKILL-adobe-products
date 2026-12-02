@@ -33,6 +33,5 @@
   {"topic": "window.Element - setPointerCapture(pointerId)", "file": "uxp/dom/element/set-pointer-capture.md", "summary": "Open when looking up window.Element - setPointerCapture(pointerId) in Premiere Pro.", "keywords": ["window.Element - setPointerCapture(pointerId)"]},
   {"topic": "window.Element - shadowRoot : ShadowRoot", "file": "uxp/dom/element/shadow-root.md", "summary": "Open when looking up window.Element - shadowRoot : ShadowRoot in Premiere Pro.", "keywords": ["window.Element - shadowRoot : ShadowRoot"]},
   {"topic": "window.Element - slot : string", "file": "uxp/dom/element/slot.md", "summary": "Open when looking up window.Element - slot : string in Premiere Pro.", "keywords": ["window.Element - slot : string"]},
-  {"topic": "window.Element - tagName : string", "file": "uxp/dom/element/tag-name.md", "summary": "Open when looking up window.Element - tagName : string in Premiere Pro.", "keywords": ["window.Element - tagName : string"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.Element - tagName : string", "file": "uxp/dom/element/tag-name.md", "summary": "Open when looking up window.Element - tagName : string in Premiere Pro.", "keywords": ["window.Element - tagName : string"]}
 ]}

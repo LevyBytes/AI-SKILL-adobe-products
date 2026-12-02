@@ -6,6 +6,5 @@
   {"topic": "PICTs.IndexSignature", "file": "community-types/indesign/pic-ts/index-signature.md", "summary": "Open when looking up PICTs.IndexSignature in Shared Adobe platform.", "keywords": ["PICTs.IndexSignature"]},
   {"topic": "PICTs.itemByRange", "file": "community-types/indesign/pic-ts/item-by-range.md", "summary": "Open when looking up PICTs.itemByRange in Shared Adobe platform.", "keywords": ["PICTs.itemByRange"]},
   {"topic": "PICTs.length", "file": "community-types/indesign/pic-ts/length.md", "summary": "Open when looking up PICTs.length in Shared Adobe platform.", "keywords": ["PICTs.length"]},
-  {"topic": "PICTs.toSource", "file": "community-types/indesign/pic-ts/to-source.md", "summary": "Open when looking up PICTs.toSource in Shared Adobe platform.", "keywords": ["PICTs.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PICTs.toSource", "file": "community-types/indesign/pic-ts/to-source.md", "summary": "Open when looking up PICTs.toSource in Shared Adobe platform.", "keywords": ["PICTs.toSource"]}
 ]}

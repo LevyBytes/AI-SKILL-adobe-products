@@ -32,6 +32,5 @@
   {"topic": "target", "file": "scripting/draw-state/target.md", "summary": "Open when looking up target in Shared Adobe platform.", "keywords": ["target"]},
   {"topic": "timeStamp", "file": "scripting/draw-state/time-stamp.md", "summary": "Open when looking up timeStamp in Shared Adobe platform.", "keywords": ["timeStamp"]},
   {"topic": "UIEvent Object Attributes", "file": "scripting/draw-state/ui-event-object-attributes.md", "summary": "Open when looking up UIEvent Object Attributes in Shared Adobe platform.", "keywords": ["UIEvent Object Attributes"]},
-  {"topic": "view", "file": "scripting/draw-state/view.md", "summary": "Open when looking up view in Shared Adobe platform.", "keywords": ["view"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "view", "file": "scripting/draw-state/view.md", "summary": "Open when looking up view in Shared Adobe platform.", "keywords": ["view"]}
 ]}

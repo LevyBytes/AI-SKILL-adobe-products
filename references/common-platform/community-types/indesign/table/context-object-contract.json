@@ -4,6 +4,5 @@
   {"topic": "Table labels and metadata", "file": "community-types/indesign/table/labels-and-metadata.md", "summary": "Open when looking up Table labels and metadata in Shared Adobe platform.", "keywords": ["Table labels and metadata"]},
   {"topic": "Table object resolution", "file": "community-types/indesign/table/object-resolution.md", "summary": "Open when looking up Table object resolution in Shared Adobe platform.", "keywords": ["Table object resolution"]},
   {"topic": "Table.properties", "file": "community-types/indesign/table/properties.md", "summary": "Open when looking up Table.properties in Shared Adobe platform.", "keywords": ["Table.properties"]},
-  {"topic": "Table.remove", "file": "community-types/indesign/table/remove.md", "summary": "Open when looking up Table.remove in Shared Adobe platform.", "keywords": ["Table.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Table.remove", "file": "community-types/indesign/table/remove.md", "summary": "Open when looking up Table.remove in Shared Adobe platform.", "keywords": ["Table.remove"]}
 ]}

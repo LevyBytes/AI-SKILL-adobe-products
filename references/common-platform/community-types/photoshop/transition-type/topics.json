@@ -17,6 +17,5 @@
   {"topic": "TransitionType.WIPEDOWN", "file": "community-types/photoshop/transition-type/wipedown.md", "summary": "Open when looking up TransitionType.WIPEDOWN in Shared Adobe platform.", "keywords": ["TransitionType.WIPEDOWN"]},
   {"topic": "TransitionType.WIPELEFT", "file": "community-types/photoshop/transition-type/wipeleft.md", "summary": "Open when looking up TransitionType.WIPELEFT in Shared Adobe platform.", "keywords": ["TransitionType.WIPELEFT"]},
   {"topic": "TransitionType.WIPERIGHT", "file": "community-types/photoshop/transition-type/wiperight.md", "summary": "Open when looking up TransitionType.WIPERIGHT in Shared Adobe platform.", "keywords": ["TransitionType.WIPERIGHT"]},
-  {"topic": "TransitionType.WIPEUP", "file": "community-types/photoshop/transition-type/wipeup.md", "summary": "Open when looking up TransitionType.WIPEUP in Shared Adobe platform.", "keywords": ["TransitionType.WIPEUP"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TransitionType.WIPEUP", "file": "community-types/photoshop/transition-type/wipeup.md", "summary": "Open when looking up TransitionType.WIPEUP in Shared Adobe platform.", "keywords": ["TransitionType.WIPEUP"]}
 ]}

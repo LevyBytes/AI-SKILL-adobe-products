@@ -19,6 +19,5 @@
   {"topic": "HtmlItems references", "file": "community-types/indesign/html-items/reference-index.md", "summary": "Open when looking up HtmlItems in Shared Adobe platform.", "keywords": ["HtmlItems references"]},
   {"topic": "PublishCoverEnum", "file": "community-types/indesign/publish-cover-enum.md", "summary": "Open when looking up PublishCoverEnum in Shared Adobe platform.", "keywords": ["PublishCoverEnum"]},
   {"topic": "PublishExportPreference", "file": "community-types/indesign/publish-export-preference.md", "summary": "Open when looking up PublishExportPreference in Shared Adobe platform.", "keywords": ["PublishExportPreference"]},
-  {"topic": "PublishFormatEnum", "file": "community-types/indesign/publish-format-enum.md", "summary": "Open when looking up PublishFormatEnum in Shared Adobe platform.", "keywords": ["PublishFormatEnum"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PublishFormatEnum", "file": "community-types/indesign/publish-format-enum.md", "summary": "Open when looking up PublishFormatEnum in Shared Adobe platform.", "keywords": ["PublishFormatEnum"]}
 ]}

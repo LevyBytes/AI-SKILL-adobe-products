@@ -59,6 +59,5 @@
   {"topic": "TextItem.warpHorizontalDistortion", "file": "community-types/photoshop/text-item/warp-horizontal-distortion.md", "summary": "Open when looking up TextItem.warpHorizontalDistortion in Shared Adobe platform.", "keywords": ["TextItem.warpHorizontalDistortion"]},
   {"topic": "TextItem.warpStyle", "file": "community-types/photoshop/text-item/warp-style.md", "summary": "Open when looking up TextItem.warpStyle in Shared Adobe platform.", "keywords": ["TextItem.warpStyle"]},
   {"topic": "TextItem.warpVerticalDistortion", "file": "community-types/photoshop/text-item/warp-vertical-distortion.md", "summary": "Open when looking up TextItem.warpVerticalDistortion in Shared Adobe platform.", "keywords": ["TextItem.warpVerticalDistortion"]},
-  {"topic": "TextItem.width", "file": "community-types/photoshop/text-item/width.md", "summary": "Open when looking up TextItem.width in Shared Adobe platform.", "keywords": ["TextItem.width"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextItem.width", "file": "community-types/photoshop/text-item/width.md", "summary": "Open when looking up TextItem.width in Shared Adobe platform.", "keywords": ["TextItem.width"]}
 ]}

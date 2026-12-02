@@ -5,6 +5,5 @@
   {"topic": "window.HTMLAnchorElement - lang : string", "file": "uxp/html-anchor-element/lang.md", "summary": "Open when looking up window.HTMLAnchorElement - lang : string in Premiere Pro.", "keywords": ["window.HTMLAnchorElement - lang : string"]},
   {"topic": "window.HTMLAnchorElement - dir : string", "file": "uxp/html-anchor-element/dir.md", "summary": "Open when looking up window.HTMLAnchorElement - dir : string in Premiere Pro.", "keywords": ["window.HTMLAnchorElement - dir : string"]},
   {"topic": "window.HTMLAnchorElement - hidden : boolean \\| string", "file": "uxp/html-anchor-element/hidden.md", "summary": "Open when looking up window.HTMLAnchorElement - hidden : boolean \\| string in Premiere Pro.", "keywords": ["window.HTMLAnchorElement - hidden : boolean \\| string"]},
-  {"topic": "window.HTMLAnchorElement - dataset", "file": "uxp/html-anchor-element/dataset.md", "summary": "Open when looking up window.HTMLAnchorElement - dataset in Premiere Pro.", "keywords": ["window.HTMLAnchorElement - dataset"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "window.HTMLAnchorElement - dataset", "file": "uxp/html-anchor-element/dataset.md", "summary": "Open when looking up window.HTMLAnchorElement - dataset in Premiere Pro.", "keywords": ["window.HTMLAnchorElement - dataset"]}
 ]}

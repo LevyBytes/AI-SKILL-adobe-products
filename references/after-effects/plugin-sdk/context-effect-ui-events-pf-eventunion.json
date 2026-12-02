@@ -4,7 +4,6 @@
   {"topic": "Click references", "file": "plugin-sdk/click/reference-index.md", "summary": "Open when looking up Click in After Effects.", "keywords": ["Click references"]},
   {"topic": "Draw references", "file": "plugin-sdk/draw/reference-index.md", "summary": "Open when looking up Draw in After Effects.", "keywords": ["Draw references"]},
   {"topic": "Keydown references", "file": "plugin-sdk/keydown/reference-index.md", "summary": "Open when looking up Keydown in After Effects.", "keywords": ["Keydown references"]},
-  {"topic": "PF_EventUnion", "file": "plugin-sdk/pf-event-union.md", "summary": "Open when looking up PF_EventUnion in After Effects.", "keywords": ["PF_EventUnion"]},
-  {"topic": "PF_EventUnion references", "file": "plugin-sdk/pf-event-union/reference-index.md", "summary": "Open when looking up PF_EventUnion in After Effects.", "keywords": ["PF_EventUnion references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PF_EventUnion", "file": "plugin-sdk/pf-event-union.md", "summary": "Open when looking up PF_EventUnion in After Effects: Four structures, listed below, are unioned together to form the PF_EventUnion within PF_EventExtra.", "keywords": ["PF_EventUnion"]},
+  {"topic": "PF_EventUnion references", "file": "plugin-sdk/pf-event-union/reference-index.md", "summary": "Open when choosing among the PF_EventUnion topics in After Effects: PF_AdjustCursorEventInfo fields.", "keywords": ["PF_EventUnion references"]}
 ]}

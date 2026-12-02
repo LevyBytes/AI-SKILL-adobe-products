@@ -23,6 +23,5 @@
   {"topic": "SaveDocumentType.TARGA", "file": "community-types/photoshop/save-document-type/targa.md", "summary": "Open when looking up SaveDocumentType.TARGA in Shared Adobe platform.", "keywords": ["SaveDocumentType.TARGA"]},
   {"topic": "SaveDocumentType.TIFF", "file": "community-types/photoshop/save-document-type/tiff.md", "summary": "Open when looking up SaveDocumentType.TIFF in Shared Adobe platform.", "keywords": ["SaveDocumentType.TIFF"]},
   {"topic": "SaveDocumentType.WAVEFRONTRLA", "file": "community-types/photoshop/save-document-type/wavefrontrla.md", "summary": "Open when looking up SaveDocumentType.WAVEFRONTRLA in Shared Adobe platform.", "keywords": ["SaveDocumentType.WAVEFRONTRLA"]},
-  {"topic": "SaveDocumentType.WIRELESSBITMAP", "file": "community-types/photoshop/save-document-type/wirelessbitmap.md", "summary": "Open when looking up SaveDocumentType.WIRELESSBITMAP in Shared Adobe platform.", "keywords": ["SaveDocumentType.WIRELESSBITMAP"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SaveDocumentType.WIRELESSBITMAP", "file": "community-types/photoshop/save-document-type/wirelessbitmap.md", "summary": "Open when looking up SaveDocumentType.WIRELESSBITMAP in Shared Adobe platform.", "keywords": ["SaveDocumentType.WIRELESSBITMAP"]}
 ]}

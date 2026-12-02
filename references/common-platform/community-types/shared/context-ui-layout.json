@@ -13,6 +13,5 @@
   {"topic": "_Orientation", "file": "community-types/shared/orientation.md", "summary": "Open when looking up _Orientation in Shared Adobe platform.", "keywords": ["_Orientation"]},
   {"topic": "Point", "file": "community-types/shared/point.md", "summary": "Open when looking up Point in Shared Adobe platform.", "keywords": ["Point"]},
   {"topic": "_TitleLayout", "file": "community-types/shared/title-layout.md", "summary": "Open when looking up _TitleLayout in Shared Adobe platform.", "keywords": ["_TitleLayout"]},
-  {"topic": "_Truncate", "file": "community-types/shared/truncate.md", "summary": "Open when looking up _Truncate in Shared Adobe platform.", "keywords": ["_Truncate"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_Truncate", "file": "community-types/shared/truncate.md", "summary": "Open when looking up _Truncate in Shared Adobe platform.", "keywords": ["_Truncate"]}
 ]}

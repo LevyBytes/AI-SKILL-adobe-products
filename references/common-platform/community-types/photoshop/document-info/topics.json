@@ -23,6 +23,5 @@
   {"topic": "DocumentInfo.supplementalCategories", "file": "community-types/photoshop/document-info/supplemental-categories.md", "summary": "Open when looking up DocumentInfo.supplementalCategories in Shared Adobe platform.", "keywords": ["DocumentInfo.supplementalCategories"]},
   {"topic": "DocumentInfo.title", "file": "community-types/photoshop/document-info/title.md", "summary": "Open when looking up DocumentInfo.title in Shared Adobe platform.", "keywords": ["DocumentInfo.title"]},
   {"topic": "DocumentInfo.transmissionReference", "file": "community-types/photoshop/document-info/transmission-reference.md", "summary": "Open when looking up DocumentInfo.transmissionReference in Shared Adobe platform.", "keywords": ["DocumentInfo.transmissionReference"]},
-  {"topic": "DocumentInfo.urgency", "file": "community-types/photoshop/document-info/urgency.md", "summary": "Open when looking up DocumentInfo.urgency in Shared Adobe platform.", "keywords": ["DocumentInfo.urgency"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DocumentInfo.urgency", "file": "community-types/photoshop/document-info/urgency.md", "summary": "Open when looking up DocumentInfo.urgency in Shared Adobe platform.", "keywords": ["DocumentInfo.urgency"]}
 ]}

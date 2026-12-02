@@ -16,6 +16,5 @@
   {"topic": "Debugging and engine logs", "file": "cep/cep-9-0/context-debugging.md", "summary": "Open when working with debugging and engine logs in Shared Adobe platform - Cep 9 0.", "keywords": ["Debugging and engine logs"]},
   {"topic": "Signing and distribution", "file": "cep/cep-9-0/context-distribution.md", "summary": "Open when working with signing and distribution in Shared Adobe platform - Cep 9 0.", "keywords": ["Signing and distribution"]},
   {"topic": "Samples, contribution and support", "file": "cep/cep-9-0/context-support.md", "summary": "Open when working with samples, contribution and support in Shared Adobe platform - Cep 9 0.", "keywords": ["Samples, contribution and support"]},
-  {"topic": "Version migration requirements", "file": "cep/cep-9-0/context-migration.md", "summary": "Open when working with version migration requirements in Shared Adobe platform - Cep 9 0.", "keywords": ["Version migration requirements"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Version migration requirements", "file": "cep/cep-9-0/context-migration.md", "summary": "Open when working with version migration requirements in Shared Adobe platform - Cep 9 0.", "keywords": ["Version migration requirements"]}
 ]}

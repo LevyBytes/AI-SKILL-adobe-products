@@ -15,6 +15,5 @@
   {"topic": "Section.pageStart", "file": "community-types/indesign/section/page-start.md", "summary": "Open when looking up Section.pageStart in Shared Adobe platform.", "keywords": ["Section.pageStart"]},
   {"topic": "Section.properties", "file": "community-types/indesign/section/properties.md", "summary": "Open when looking up Section.properties in Shared Adobe platform.", "keywords": ["Section.properties"]},
   {"topic": "Section.remove", "file": "community-types/indesign/section/remove.md", "summary": "Open when looking up Section.remove in Shared Adobe platform.", "keywords": ["Section.remove"]},
-  {"topic": "Section.sectionPrefix", "file": "community-types/indesign/section/section-prefix.md", "summary": "Open when looking up Section.sectionPrefix in Shared Adobe platform.", "keywords": ["Section.sectionPrefix"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Section.sectionPrefix", "file": "community-types/indesign/section/section-prefix.md", "summary": "Open when looking up Section.sectionPrefix in Shared Adobe platform.", "keywords": ["Section.sectionPrefix"]}
 ]}

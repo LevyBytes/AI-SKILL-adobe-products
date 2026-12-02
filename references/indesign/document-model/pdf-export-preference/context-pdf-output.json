@@ -30,6 +30,5 @@
   {"topic": "pdfXProfile", "file": "document-model/pdf-export-preference/pdf-x-profile.md", "summary": "Open when looking up pdfXProfile in InDesign.", "keywords": ["pdfXProfile"]},
   {"topic": "singlePagesPDFSuffix", "file": "document-model/pdf-export-preference/single-pages-pdf-suffix.md", "summary": "Open when looking up singlePagesPDFSuffix in InDesign.", "keywords": ["singlePagesPDFSuffix"]},
   {"topic": "standardsCompliance", "file": "document-model/pdf-export-preference/standards-compliance.md", "summary": "Open when looking up standardsCompliance in InDesign.", "keywords": ["standardsCompliance"]},
-  {"topic": "viewPDF", "file": "document-model/pdf-export-preference/view-pdf.md", "summary": "Open when looking up viewPDF in InDesign.", "keywords": ["viewPDF"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "viewPDF", "file": "document-model/pdf-export-preference/view-pdf.md", "summary": "Open when looking up viewPDF in InDesign.", "keywords": ["viewPDF"]}
 ]}

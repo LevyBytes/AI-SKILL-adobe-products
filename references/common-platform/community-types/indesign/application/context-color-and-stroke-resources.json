@@ -18,6 +18,5 @@
   {"topic": "Application.strokeStyles", "file": "community-types/indesign/application/stroke-styles.md", "summary": "Open when looking up Application.strokeStyles in Shared Adobe platform.", "keywords": ["Application.strokeStyles"]},
   {"topic": "Application.swatches", "file": "community-types/indesign/application/swatches.md", "summary": "Open when looking up Application.swatches in Shared Adobe platform.", "keywords": ["Application.swatches"]},
   {"topic": "Application.tints", "file": "community-types/indesign/application/tints.md", "summary": "Open when looking up Application.tints in Shared Adobe platform.", "keywords": ["Application.tints"]},
-  {"topic": "Application.unusedSwatches", "file": "community-types/indesign/application/unused-swatches.md", "summary": "Open when looking up Application.unusedSwatches in Shared Adobe platform.", "keywords": ["Application.unusedSwatches"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.unusedSwatches", "file": "community-types/indesign/application/unused-swatches.md", "summary": "Open when looking up Application.unusedSwatches in Shared Adobe platform.", "keywords": ["Application.unusedSwatches"]}
 ]}

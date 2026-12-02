@@ -7,6 +7,5 @@
   {"topic": "ParagraphDestinations.IndexSignature", "file": "community-types/indesign/paragraph-destinations/index-signature.md", "summary": "Open when looking up ParagraphDestinations.IndexSignature in Shared Adobe platform.", "keywords": ["ParagraphDestinations.IndexSignature"]},
   {"topic": "ParagraphDestinations.itemByRange", "file": "community-types/indesign/paragraph-destinations/item-by-range.md", "summary": "Open when looking up ParagraphDestinations.itemByRange in Shared Adobe platform.", "keywords": ["ParagraphDestinations.itemByRange"]},
   {"topic": "ParagraphDestinations.length", "file": "community-types/indesign/paragraph-destinations/length.md", "summary": "Open when looking up ParagraphDestinations.length in Shared Adobe platform.", "keywords": ["ParagraphDestinations.length"]},
-  {"topic": "ParagraphDestinations.toSource", "file": "community-types/indesign/paragraph-destinations/to-source.md", "summary": "Open when looking up ParagraphDestinations.toSource in Shared Adobe platform.", "keywords": ["ParagraphDestinations.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphDestinations.toSource", "file": "community-types/indesign/paragraph-destinations/to-source.md", "summary": "Open when looking up ParagraphDestinations.toSource in Shared Adobe platform.", "keywords": ["ParagraphDestinations.toSource"]}
 ]}

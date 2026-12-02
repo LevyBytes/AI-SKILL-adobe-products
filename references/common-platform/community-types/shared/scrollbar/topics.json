@@ -15,6 +15,5 @@
   {"topic": "Scrollbar.onShortcutKey", "file": "community-types/shared/scrollbar/on-shortcut-key.md", "summary": "Open when looking up Scrollbar.onShortcutKey in Shared Adobe platform.", "keywords": ["Scrollbar.onShortcutKey"]},
   {"topic": "Scrollbar.shortcutKey", "file": "community-types/shared/scrollbar/shortcut-key.md", "summary": "Open when looking up Scrollbar.shortcutKey in Shared Adobe platform.", "keywords": ["Scrollbar.shortcutKey"]},
   {"topic": "Scrollbar.stepdelta", "file": "community-types/shared/scrollbar/stepdelta.md", "summary": "Open when looking up Scrollbar.stepdelta in Shared Adobe platform.", "keywords": ["Scrollbar.stepdelta"]},
-  {"topic": "Scrollbar.value", "file": "community-types/shared/scrollbar/value.md", "summary": "Open when looking up Scrollbar.value in Shared Adobe platform.", "keywords": ["Scrollbar.value"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Scrollbar.value", "file": "community-types/shared/scrollbar/value.md", "summary": "Open when looking up Scrollbar.value in Shared Adobe platform.", "keywords": ["Scrollbar.value"]}
 ]}

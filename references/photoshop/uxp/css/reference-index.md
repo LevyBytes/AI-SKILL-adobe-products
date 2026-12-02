@@ -3,20 +3,20 @@
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
 - Open when looking up ::after in Photoshop. [::after](after.md).
 - Open when looking up ::before in Photoshop. [::before](before.md).
-- Open when looking up :active in Photoshop. [:active](active.md).
-- Open when looking up :active in Photoshop. [:active references](active/reference-index.md).
-- Open when looking up :checked in Photoshop. [:checked](checked.md).
-- Open when looking up :checked in Photoshop. [:checked references](checked/reference-index.md).
-- Open when looking up :defined in Photoshop. [:defined](defined.md).
-- Open when looking up :defined in Photoshop. [:defined references](defined/reference-index.md).
-- Open when looking up :disabled in Photoshop. [:disabled](disabled.md).
-- Open when looking up :disabled in Photoshop. [:disabled references](disabled/reference-index.md).
+- Open when looking up :active in Photoshop: Selects the chosen element while it is in the active state. [:active](active.md).
+- Open when choosing among the :active topics in Photoshop: Quirks and Exceptions. [:active references](active/reference-index.md).
+- Open when looking up :checked in Photoshop: Applies to checked selections. [:checked](checked.md).
+- Open when choosing among the :checked topics in Photoshop: Quirks and Exceptions. [:checked references](checked/reference-index.md).
+- Open when looking up :defined in Photoshop: Applies after element definitions are available. [:defined](defined.md).
+- Open when choosing among the :defined members in Photoshop: CSS and HTML. [:defined references](defined/reference-index.md).
+- Open when looking up :disabled in Photoshop: Applies to disabled selections. [:disabled](disabled.md).
+- Open when choosing among the :disabled topics in Photoshop: Quirks and Exceptions. [:disabled references](disabled/reference-index.md).
 - Open when looking up :empty in Photoshop. [:empty](empty.md).
-- Open when looking up :enabled in Photoshop. [:enabled](enabled.md).
-- Open when looking up :enabled in Photoshop. [:enabled references](enabled/reference-index.md).
+- Open when looking up :enabled in Photoshop: Applies to enabled selections. [:enabled](enabled.md).
+- Open when choosing among the :enabled topics in Photoshop: Quirks and Exceptions. [:enabled references](enabled/reference-index.md).
 - Open when looking up :first-child in Photoshop. [:first-child](first-child.md).
-- Open when looking up :focus in Photoshop. [:focus](focus.md).
-- Open when looking up :focus in Photoshop. [:focus references](focus/reference-index.md).
+- Open when looking up :focus in Photoshop: Selects the chosen element when it has focus. [:focus](focus.md).
+- Open when choosing among the :focus topics in Photoshop: Quirks and Exceptions. [:focus references](focus/reference-index.md).
 - Open when looking up :hover in Photoshop. [:hover](hover.md).
 - Open when looking up :last-child in Photoshop. [:last-child](last-child.md).
 - Open when looking up :nth-child in Photoshop. [:nth-child](nth-child.md).
@@ -27,20 +27,20 @@
 - Open when looking up :root in Photoshop. [:root](root.md).
 - Open when looking up Adjacent Sibling combinator in Photoshop. [Adjacent Sibling combinator](adjacent-sibling-combinator.md).
 - Open when looking up Attribute selector in Photoshop. [Attribute selector](attribute-selector.md).
-- Open when looking up calc in Photoshop. [calc](calc.md).
-- Open when looking up calc in Photoshop. [calc references](calc/reference-index.md).
+- Open when looking up calc in Photoshop: Inside a CSS style rule, calc evaluates arbitrary expressions. [calc](calc.md).
+- Open when choosing among the calc topics in Photoshop: Quirks and Exceptions. [calc references](calc/reference-index.md).
 - Open when looking up Child combinator in Photoshop. [Child combinator](child-combinator.md).
 - Open when looking up Class selector in Photoshop. [Class selector](class-selector.md).
-- Open when looking up CSS Reference in Photoshop. [CSS Reference](css-reference.md).
-- Open when looking up CSS Reference in Photoshop. [CSS Reference references](css-reference/reference-index.md).
+- Open when looking up CSS Reference in Photoshop: Reference material covering the CSS styles and features that UXP makes available. [CSS Reference](css-reference.md).
+- Open when choosing among the CSS Reference topics in Photoshop: Pages in this section. [CSS Reference references](css-reference/reference-index.md).
 - Open when looking up CSS Units in Photoshop. [CSS Units](css-units.md).
 - Open when looking up CSS Variables in Photoshop. [CSS Variables](css-variables.md).
 - Open when looking up Descendant combinator in Photoshop. [Descendant combinator](descendant-combinator.md).
 - Open when looking up General in Photoshop. [General](css-feature-overview.md).
 - Open when looking up General Sibling combinator in Photoshop. [General Sibling combinator](general-sibling-combinator.md).
 - Open when looking up Identifier selector in Photoshop. [Identifier selector](identifier-selector.md).
-- Open when looking up Media Queries in Photoshop. [Media Queries](media-queries.md).
-- Open when looking up Media Queries in Photoshop. [Media Queries references](media-queries/reference-index.md).
+- Open when looking up Media Queries in Photoshop: links to height, prefers-color-scheme and width. [Media Queries](media-queries.md).
+- Open when choosing among the Media Queries topics in Photoshop: height, prefers-color-scheme and width. [Media Queries references](media-queries/reference-index.md).
 - Open when looking up Properties in Photoshop. [Properties references](properties/reference-index.md).
 - Open when looking up Pseudo-classes in Photoshop. [Pseudo-classes](pseudo-classes.md).
 - Open when looking up Pseudo-elements in Photoshop. [Pseudo-elements](pseudo-elements.md).

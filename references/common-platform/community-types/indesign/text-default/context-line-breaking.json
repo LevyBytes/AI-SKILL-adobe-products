@@ -20,6 +20,5 @@
   {"topic": "TextDefault.keepWithPrevious", "file": "community-types/indesign/text-default/keep-with-previous.md", "summary": "Open when looking up TextDefault.keepWithPrevious in Shared Adobe platform.", "keywords": ["TextDefault.keepWithPrevious"]},
   {"topic": "TextDefault.noBreak", "file": "community-types/indesign/text-default/no-break.md", "summary": "Open when looking up TextDefault.noBreak in Shared Adobe platform.", "keywords": ["TextDefault.noBreak"]},
   {"topic": "TextDefault.providerHyphenationStyle", "file": "community-types/indesign/text-default/provider-hyphenation-style.md", "summary": "Open when looking up TextDefault.providerHyphenationStyle in Shared Adobe platform.", "keywords": ["TextDefault.providerHyphenationStyle"]},
-  {"topic": "TextDefault.startParagraph", "file": "community-types/indesign/text-default/start-paragraph.md", "summary": "Open when looking up TextDefault.startParagraph in Shared Adobe platform.", "keywords": ["TextDefault.startParagraph"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TextDefault.startParagraph", "file": "community-types/indesign/text-default/start-paragraph.md", "summary": "Open when looking up TextDefault.startParagraph in Shared Adobe platform.", "keywords": ["TextDefault.startParagraph"]}
 ]}

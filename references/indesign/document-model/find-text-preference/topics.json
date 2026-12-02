@@ -16,6 +16,5 @@
   {"topic": "Conditional text and editorial review", "file": "document-model/find-text-preference/context-conditions-and-review.md", "summary": "Open when checking conditional text and editorial review in InDesign - Find text preference.", "keywords": ["Conditional text and editorial review"]},
   {"topic": "Find, replace and transliterate", "file": "document-model/find-text-preference/context-find-and-replace.md", "summary": "Open when checking find, replace and transliterate in InDesign - Find text preference.", "keywords": ["Find, replace and transliterate"]},
   {"topic": "Fill, stroke and transparency", "file": "document-model/find-text-preference/context-fill-and-stroke.md", "summary": "Open when checking fill, stroke and transparency in InDesign - Find text preference.", "keywords": ["Fill, stroke and transparency"]},
-  {"topic": "Events and listeners", "file": "document-model/find-text-preference/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Find text preference.", "keywords": ["Events and listeners"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Events and listeners", "file": "document-model/find-text-preference/context-event-delivery.md", "summary": "Open when checking events and listeners in InDesign - Find text preference.", "keywords": ["Events and listeners"]}
 ]}

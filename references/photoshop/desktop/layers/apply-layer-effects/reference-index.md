@@ -1,23 +1,23 @@
 # Photoshop - Apply layer effects
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Add layer styles in Photoshop. [Add layer styles](add-layer-styles.md).
-- Open when looking up Add layer styles in Photoshop. [Add layer styles references](add-layer-styles/reference-index.md).
+- Open when looking up Add layer styles in Photoshop: Adobe Photoshop layer styles add non-destructive effects to a layer. [Add layer styles](add-layer-styles.md).
+- Open when choosing among the Add layer styles topics in Photoshop: Use the layer effects icon, Use the Layer menu and Use the Styles panel. [Add layer styles references](add-layer-styles/reference-index.md).
 - Open when looking up Convert layer styles to image layers in Photoshop. [Convert layer styles to image layers](convert-layer-styles-to-image-layers.md).
 - Open when looking up Copy and paste layer styles in Photoshop. [Copy and paste layer styles](copy-and-paste-layer-styles.md).
 - Open when looking up Display or hide layer styles in Photoshop. [Display or hide layer styles](display-or-hide-layer-styles.md).
 - Open when looking up Import preset style libraries in Photoshop. [Import preset style libraries](import-preset-style-libraries.md).
 - Open when looking up Layer style effects and options overview in Photoshop. [Layer style effects and options overview](layer-style-effects-and-options-overview.md).
-- Open when looking up Manage contours in Photoshop. [Manage contours](manage-contours.md).
-- Open when looking up Manage contours in Photoshop. [Manage contours references](manage-contours/reference-index.md).
-- Open when looking up Manage preset styles in Photoshop. [Manage preset styles](manage-preset-styles.md).
-- Open when looking up Manage preset styles in Photoshop. [Manage preset styles references](manage-preset-styles/reference-index.md).
-- Open when looking up Remove layer effects in Photoshop. [Remove layer effects](remove-layer-effects.md).
-- Open when looking up Remove layer effects in Photoshop. [Remove layer effects references](remove-layer-effects/reference-index.md).
+- Open when looking up Manage contours in Photoshop: Use the Contour Editor in Adobe Photoshop to shape layer-style effects such as shadows, glows, and bevels. [Manage contours](manage-contours.md).
+- Open when choosing among the Manage contours topics in Photoshop: Access and modify contours and Understand contour applications. [Manage contours references](manage-contours/reference-index.md).
+- Open when looking up Manage preset styles in Photoshop: Create, rename, delete, and save preset styles. [Manage preset styles](manage-preset-styles.md).
+- Open when choosing among the 4 Manage preset styles topics in Photoshop, such as Create a preset style, Delete a preset style and Rename a preset style. [Manage preset styles references](manage-preset-styles/reference-index.md).
+- Open when looking up Remove layer effects in Photoshop: Use Photoshop techniques to remove a single effect or clear all layer styles from selected layers while leaving the underlying content unchanged. [Remove layer effects](remove-layer-effects.md).
+- Open when choosing among the 4 Remove layer effects topics in Photoshop, such as Remove all layer effects at once, Remove effects from multiple layers and Remove individual layer effects. [Remove layer effects references](remove-layer-effects/reference-index.md).
 - Open when looking up Scale layer effects in Photoshop. [Scale layer effects](scale-layer-effects.md).
-- Open when looking up Set a global lighting angle for all layers in Photoshop. [Set a global lighting angle for all layers](set-a-global-lighting-angle-for-all-layers.md).
-- Open when looking up Set a global lighting angle for all layers in Photoshop. [Set a global lighting angle for all layers references](set-a-global-lighting-angle-for-all-layers/reference-index.md).
-- Open when looking up Work with layer styles in Photoshop. [Work with layer styles](work-with-layer-styles.md).
-- Open when looking up Work with layer styles in Photoshop. [Work with layer styles references](work-with-layer-styles/reference-index.md).
-- Open when looking up Work with preset styles in Photoshop. [Work with preset styles](work-with-preset-styles.md).
-- Open when looking up Work with preset styles in Photoshop. [Work with preset styles references](work-with-preset-styles/reference-index.md).
+- Open when looking up Set a global lighting angle for all layers in Photoshop: Set one lighting direction in Adobe Photoshop so compatible layer effects update from a shared light angle. [Set a global lighting angle for all layers](set-a-global-lighting-angle-for-all-layers.md).
+- Open when choosing among the Set a global lighting angle for all layers topics in Photoshop: Set global lighting from a layer effect and Set the global lighting angle. [Set a global lighting angle for all layers references](set-a-global-lighting-angle-for-all-layers/reference-index.md).
+- Open when looking up Work with layer styles in Photoshop: Apply a custom layer style, then store custom settings through the Layer Style dialog. [Work with layer styles](work-with-layer-styles.md).
+- Open when choosing among the Work with layer styles topics in Photoshop: Apply or edit a custom layer style and Save custom settings. [Work with layer styles references](work-with-layer-styles/reference-index.md).
+- Open when looking up Work with preset styles in Photoshop: Preset styles in Adobe Photoshop can be applied and managed to enhance layers quickly. [Work with preset styles](work-with-preset-styles.md).
+- Open when choosing among the 3 Work with preset styles topics in Photoshop, such as Apply a style from another layer and Apply preset styles. [Work with preset styles references](work-with-preset-styles/reference-index.md).

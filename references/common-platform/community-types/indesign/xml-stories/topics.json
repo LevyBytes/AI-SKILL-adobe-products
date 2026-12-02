@@ -6,6 +6,5 @@
   {"topic": "XmlStories.IndexSignature", "file": "community-types/indesign/xml-stories/index-signature.md", "summary": "Open when looking up XmlStories.IndexSignature in Shared Adobe platform.", "keywords": ["XmlStories.IndexSignature"]},
   {"topic": "XmlStories.itemByRange", "file": "community-types/indesign/xml-stories/item-by-range.md", "summary": "Open when looking up XmlStories.itemByRange in Shared Adobe platform.", "keywords": ["XmlStories.itemByRange"]},
   {"topic": "XmlStories.length", "file": "community-types/indesign/xml-stories/length.md", "summary": "Open when looking up XmlStories.length in Shared Adobe platform.", "keywords": ["XmlStories.length"]},
-  {"topic": "XmlStories.toSource", "file": "community-types/indesign/xml-stories/to-source.md", "summary": "Open when looking up XmlStories.toSource in Shared Adobe platform.", "keywords": ["XmlStories.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XmlStories.toSource", "file": "community-types/indesign/xml-stories/to-source.md", "summary": "Open when looking up XmlStories.toSource in Shared Adobe platform.", "keywords": ["XmlStories.toSource"]}
 ]}

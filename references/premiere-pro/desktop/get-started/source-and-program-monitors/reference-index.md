@@ -1,11 +1,11 @@
 # Premiere Pro - Source and program monitors
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up Compare edits to clips in the Program Monitor in Premiere Pro. [Compare edits to clips in the Program Monitor](compare-edits-to-clips-in-the-program-monitor.md).
-- Open when looking up Compare edits to clips in the Program Monitor in Premiere Pro. [Compare edits to clips in the Program Monitor references](compare-edits-to-clips-in-the-program-monitor/reference-index.md).
-- Open when looking up Display metadata as overlays in Premiere Pro. [Display metadata as overlays](display-metadata-as-overlays.md).
-- Open when looking up Display metadata as overlays in Premiere Pro. [Display metadata as overlays references](display-metadata-as-overlays/reference-index.md).
-- Open when looking up Navigate clips in the Source menu in the Source Monitor in Premiere Pro. [Navigate clips in the Source menu in the Source Monitor](navigate-clips-in-the-source-menu-in-the-source-monitor.md).
-- Open when looking up Navigate clips in the Source menu in the Source Monitor in Premiere Pro. [Navigate clips in the Source menu in the Source Monitor references](source-menu-navigation/reference-index.md).
-- Open when looking up Open or clear a clip in the Source Monitor in Premiere Pro. [Open or clear a clip in the Source Monitor](open-or-clear-a-clip-in-the-source-monitor.md).
-- Open when looking up Open or clear a clip in the Source Monitor in Premiere Pro. [Open or clear a clip in the Source Monitor references](open-or-clear-a-clip-in-the-source-monitor/reference-index.md).
+- Open when looking up Compare edits to clips in the Program Monitor in Premiere Pro: Compare clip changes by enabling Comparison View in the Program Monitor. [Compare edits to clips in the Program Monitor](compare-edits-to-clips-in-the-program-monitor.md).
+- Open when choosing among the Compare edits to clips in the Program Monitor topics in Premiere Pro: Frame Comparison and Shot Comparison. [Compare edits to clips in the Program Monitor references](compare-edits-to-clips-in-the-program-monitor/reference-index.md).
+- Open when looking up Display metadata as overlays in Premiere Pro: Review the metadata types and display choices available for Program Monitor and Source Monitor overlays in Adobe Premiere. [Display metadata as overlays](display-metadata-as-overlays.md).
+- Open when choosing among the 6 Display metadata as overlays topics in Premiere Pro, such as Available metadata fields, Edit point and media indicators and Multi-Camera view display. [Display metadata as overlays references](display-metadata-as-overlays/reference-index.md).
+- Open when looking up Navigate clips in the Source menu in the Source Monitor in Premiere Pro: Use keyboard shortcuts to move through multiple clips in the Source Monitor. [Navigate clips in the Source menu in the Source Monitor](navigate-clips-in-the-source-menu-in-the-source-monitor.md).
+- Open when choosing among the Navigate clips in the Source menu in the Source Monitor topics in Premiere Pro: Navigate several clips in the Source Monitor with keyboard shortcuts. [Navigate clips in the Source menu in the Source Monitor references](source-menu-navigation/reference-index.md).
+- Open when looking up Open or clear a clip in the Source Monitor in Premiere Pro: Open project clips in Source Monitor to preview and prepare footage before placing it on the timeline. [Open or clear a clip in the Source Monitor](open-or-clear-a-clip-in-the-source-monitor.md).
+- Open when choosing among the Open or clear a clip in the Source Monitor topics in Premiere Pro: Clear a clip and Open a clip. [Open or clear a clip in the Source Monitor references](open-or-clear-a-clip-in-the-source-monitor/reference-index.md).

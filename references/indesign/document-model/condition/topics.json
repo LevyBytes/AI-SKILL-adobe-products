@@ -19,6 +19,5 @@
   {"topic": "toSource", "file": "document-model/condition/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
   {"topic": "toSpecifier", "file": "document-model/condition/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
   {"topic": "underlineIndicatorAppearance", "file": "document-model/condition/underline-indicator-appearance.md", "summary": "Open when looking up underlineIndicatorAppearance in InDesign.", "keywords": ["underlineIndicatorAppearance"]},
-  {"topic": "visible", "file": "document-model/condition/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "visible", "file": "document-model/condition/visible.md", "summary": "Open when looking up visible in InDesign.", "keywords": ["visible"]}
 ]}

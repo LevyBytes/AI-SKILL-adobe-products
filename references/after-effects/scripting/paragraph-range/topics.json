@@ -4,6 +4,5 @@
   {"topic": "ParagraphRange.characterRange()", "file": "scripting/paragraph-range/character-range.md", "summary": "Open when looking up ParagraphRange.characterRange() in After Effects.", "keywords": ["ParagraphRange.characterRange()"]},
   {"topic": "ParagraphRange.characterStart", "file": "scripting/paragraph-range/character-start.md", "summary": "Open when looking up ParagraphRange.characterStart in After Effects.", "keywords": ["ParagraphRange.characterStart"]},
   {"topic": "ParagraphRange.isRangeValid", "file": "scripting/paragraph-range/is-range-valid.md", "summary": "Open when looking up ParagraphRange.isRangeValid in After Effects.", "keywords": ["ParagraphRange.isRangeValid"]},
-  {"topic": "ParagraphRange.toString()", "file": "scripting/paragraph-range/to-string.md", "summary": "Open when looking up ParagraphRange.toString() in After Effects.", "keywords": ["ParagraphRange.toString()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ParagraphRange.toString()", "file": "scripting/paragraph-range/to-string.md", "summary": "Open when looking up ParagraphRange.toString() in After Effects.", "keywords": ["ParagraphRange.toString()"]}
 ]}

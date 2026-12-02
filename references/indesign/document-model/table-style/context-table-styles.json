@@ -7,6 +7,5 @@
   {"topic": "leftColumnRegionCellStyle", "file": "document-model/table-style/left-column-region-cell-style.md", "summary": "Open when looking up leftColumnRegionCellStyle in InDesign.", "keywords": ["leftColumnRegionCellStyle"]},
   {"topic": "leftColumnRegionSameAsBodyRegion", "file": "document-model/table-style/left-column-region-same-as-body-region.md", "summary": "Open when looking up leftColumnRegionSameAsBodyRegion in InDesign.", "keywords": ["leftColumnRegionSameAsBodyRegion"]},
   {"topic": "rightColumnRegionCellStyle", "file": "document-model/table-style/right-column-region-cell-style.md", "summary": "Open when looking up rightColumnRegionCellStyle in InDesign.", "keywords": ["rightColumnRegionCellStyle"]},
-  {"topic": "rightColumnRegionSameAsBodyRegion", "file": "document-model/table-style/right-column-region-same-as-body-region.md", "summary": "Open when looking up rightColumnRegionSameAsBodyRegion in InDesign.", "keywords": ["rightColumnRegionSameAsBodyRegion"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "rightColumnRegionSameAsBodyRegion", "file": "document-model/table-style/right-column-region-same-as-body-region.md", "summary": "Open when looking up rightColumnRegionSameAsBodyRegion in InDesign.", "keywords": ["rightColumnRegionSameAsBodyRegion"]}
 ]}

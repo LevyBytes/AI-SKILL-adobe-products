@@ -5,6 +5,5 @@
   {"topic": "Next Steps", "file": "uxp/hybrid-plugins/next-steps.md", "summary": "Open when looking up Next Steps in Premiere Pro.", "keywords": ["Next Steps"]},
   {"topic": "Releases", "file": "uxp/hybrid-plugins/releases.md", "summary": "Open when looking up Releases in Premiere Pro.", "keywords": ["Releases"]},
   {"topic": "SDK Contents", "file": "uxp/hybrid-plugins/sdk-contents.md", "summary": "Open when looking up SDK Contents in Premiere Pro.", "keywords": ["SDK Contents"]},
-  {"topic": "Use Cases", "file": "uxp/hybrid-plugins/use-cases.md", "summary": "Open when looking up Use Cases in Premiere Pro.", "keywords": ["Use Cases"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Use Cases", "file": "uxp/hybrid-plugins/use-cases.md", "summary": "Open when looking up Use Cases in Premiere Pro.", "keywords": ["Use Cases"]}
 ]}

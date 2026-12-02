@@ -18,6 +18,5 @@
   {"topic": "Assignment.properties", "file": "community-types/indesign/assignment/properties.md", "summary": "Open when looking up Assignment.properties in Shared Adobe platform.", "keywords": ["Assignment.properties"]},
   {"topic": "Assignment.remove", "file": "community-types/indesign/assignment/remove.md", "summary": "Open when looking up Assignment.remove in Shared Adobe platform.", "keywords": ["Assignment.remove"]},
   {"topic": "Assignment.update", "file": "community-types/indesign/assignment/update.md", "summary": "Open when looking up Assignment.update in Shared Adobe platform.", "keywords": ["Assignment.update"]},
-  {"topic": "Assignment.userName", "file": "community-types/indesign/assignment/user-name.md", "summary": "Open when looking up Assignment.userName in Shared Adobe platform.", "keywords": ["Assignment.userName"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Assignment.userName", "file": "community-types/indesign/assignment/user-name.md", "summary": "Open when looking up Assignment.userName in Shared Adobe platform.", "keywords": ["Assignment.userName"]}
 ]}

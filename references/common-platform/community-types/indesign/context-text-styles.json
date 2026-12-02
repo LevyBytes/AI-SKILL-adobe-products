@@ -24,6 +24,5 @@
   {"topic": "StyleConflict", "file": "community-types/indesign/style-conflict.md", "summary": "Open when looking up StyleConflict in Shared Adobe platform.", "keywords": ["StyleConflict"]},
   {"topic": "StyleExportTagMap references", "file": "community-types/indesign/style-export-tag-map/reference-index.md", "summary": "Open when looking up StyleExportTagMap in Shared Adobe platform.", "keywords": ["StyleExportTagMap references"]},
   {"topic": "StyleExportTagMaps references", "file": "community-types/indesign/style-export-tag-maps/reference-index.md", "summary": "Open when looking up StyleExportTagMaps in Shared Adobe platform.", "keywords": ["StyleExportTagMaps references"]},
-  {"topic": "StyleType", "file": "community-types/indesign/style-type.md", "summary": "Open when looking up StyleType in Shared Adobe platform.", "keywords": ["StyleType"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "StyleType", "file": "community-types/indesign/style-type.md", "summary": "Open when looking up StyleType in Shared Adobe platform.", "keywords": ["StyleType"]}
 ]}

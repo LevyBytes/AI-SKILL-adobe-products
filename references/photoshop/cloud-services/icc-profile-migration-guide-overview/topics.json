@@ -25,6 +25,5 @@
   {"topic": "Standard profile example", "file": "cloud-services/icc-profile-migration-guide-overview/standard-profile-example.md", "summary": "Open when looking up Standard profile example in Photoshop.", "keywords": ["Standard profile example"]},
   {"topic": "Standard profile names", "file": "cloud-services/icc-profile-migration-guide-overview/standard-profile-names.md", "summary": "Open when looking up Standard profile names in Photoshop.", "keywords": ["Standard profile names"]},
   {"topic": "Standard profiles", "file": "cloud-services/icc-profile-migration-guide-overview/standard-profiles.md", "summary": "Open when looking up Standard profiles in Photoshop.", "keywords": ["Standard profiles"]},
-  {"topic": "Validation", "file": "cloud-services/icc-profile-migration-guide-overview/validation.md", "summary": "Open when looking up Validation in Photoshop.", "keywords": ["Validation"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Validation", "file": "cloud-services/icc-profile-migration-guide-overview/validation.md", "summary": "Open when looking up Validation in Photoshop.", "keywords": ["Validation"]}
 ]}

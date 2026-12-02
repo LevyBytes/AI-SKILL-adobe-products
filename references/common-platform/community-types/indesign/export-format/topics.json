@@ -15,6 +15,5 @@
   {"topic": "ExportFormat.RTF", "file": "community-types/indesign/export-format/rtf.md", "summary": "Open when looking up ExportFormat.RTF in Shared Adobe platform.", "keywords": ["ExportFormat.RTF"]},
   {"topic": "ExportFormat.TAGGED_TEXT", "file": "community-types/indesign/export-format/taggedtext.md", "summary": "Open when looking up ExportFormat.TAGGED_TEXT in Shared Adobe platform.", "keywords": ["ExportFormat.TAGGED_TEXT"]},
   {"topic": "ExportFormat.TEXT_TYPE", "file": "community-types/indesign/export-format/texttype.md", "summary": "Open when looking up ExportFormat.TEXT_TYPE in Shared Adobe platform.", "keywords": ["ExportFormat.TEXT_TYPE"]},
-  {"topic": "ExportFormat.XML", "file": "community-types/indesign/export-format/xml.md", "summary": "Open when looking up ExportFormat.XML in Shared Adobe platform.", "keywords": ["ExportFormat.XML"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ExportFormat.XML", "file": "community-types/indesign/export-format/xml.md", "summary": "Open when looking up ExportFormat.XML in Shared Adobe platform.", "keywords": ["ExportFormat.XML"]}
 ]}

@@ -22,6 +22,5 @@
   {"topic": "taggedDataFree()", "file": "scripting/shared-library-function-api/tagged-data-free.md", "summary": "Open when looking up taggedDataFree() in Shared Adobe platform.", "keywords": ["taggedDataFree()"]},
   {"topic": "taggedDataInit()", "file": "scripting/shared-library-function-api/tagged-data-init.md", "summary": "Open when looking up taggedDataInit() in Shared Adobe platform.", "keywords": ["taggedDataInit()"]},
   {"topic": "toString()", "file": "scripting/shared-library-function-api/to-string.md", "summary": "Open when looking up toString() in Shared Adobe platform.", "keywords": ["toString()"]},
-  {"topic": "valueOf()", "file": "scripting/shared-library-function-api/value-of.md", "summary": "Open when looking up valueOf() in Shared Adobe platform.", "keywords": ["valueOf()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "valueOf()", "file": "scripting/shared-library-function-api/value-of.md", "summary": "Open when looking up valueOf() in Shared Adobe platform.", "keywords": ["valueOf()"]}
 ]}

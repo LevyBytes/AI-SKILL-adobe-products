@@ -8,6 +8,5 @@
   {"topic": "Off", "file": "scripting/profiling-options/off.md", "summary": "Open when looking up Off in Shared Adobe platform.", "keywords": ["Off"]},
   {"topic": "Save Data As", "file": "scripting/profiling-options/save-data-as.md", "summary": "Open when looking up Save Data As in Shared Adobe platform.", "keywords": ["Save Data As"]},
   {"topic": "Show Hit Count", "file": "scripting/profiling-options/show-hit-count.md", "summary": "Open when looking up Show Hit Count in Shared Adobe platform.", "keywords": ["Show Hit Count"]},
-  {"topic": "Show Timing", "file": "scripting/profiling-options/show-timing.md", "summary": "Open when looking up Show Timing in Shared Adobe platform.", "keywords": ["Show Timing"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Show Timing", "file": "scripting/profiling-options/show-timing.md", "summary": "Open when looking up Show Timing in Shared Adobe platform.", "keywords": ["Show Timing"]}
 ]}

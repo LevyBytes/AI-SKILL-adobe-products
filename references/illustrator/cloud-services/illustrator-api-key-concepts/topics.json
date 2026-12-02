@@ -8,6 +8,5 @@
   {"topic": "The apiEntryPoints field", "file": "cloud-services/illustrator-api-key-concepts/the-api-entry-points-field.md", "summary": "Open when looking up The apiEntryPoints field in Illustrator.", "keywords": ["The apiEntryPoints field"]},
   {"topic": "The script.jsx file", "file": "cloud-services/illustrator-api-key-concepts/the-script-jsx-file.md", "summary": "Open when looking up The script.jsx file in Illustrator.", "keywords": ["The script.jsx file"]},
   {"topic": "What is a pre-signed URL?", "file": "cloud-services/illustrator-api-key-concepts/what-is-a-pre-signed-url.md", "summary": "Open when looking up What is a pre-signed URL? in Illustrator.", "keywords": ["What is a pre-signed URL?"]},
-  {"topic": "Zipping and updating a custom script bundle", "file": "cloud-services/illustrator-api-key-concepts/zipping-and-updating-a-custom-script-bundle.md", "summary": "Open when looking up Zipping and updating a custom script bundle in Illustrator.", "keywords": ["Zipping and updating a custom script bundle"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Zipping and updating a custom script bundle", "file": "cloud-services/illustrator-api-key-concepts/zipping-and-updating-a-custom-script-bundle.md", "summary": "Open when looking up Zipping and updating a custom script bundle in Illustrator.", "keywords": ["Zipping and updating a custom script bundle"]}
 ]}

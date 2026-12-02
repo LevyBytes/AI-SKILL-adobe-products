@@ -13,12 +13,12 @@ Open when selecting an exact reference: [Topic catalog](context-indesign-text.js
 - Open when looking up Find Transliterate Preference in InDesign [Find Transliterate Preference](find-transliterate-preference.md).
 - Open when looking up Insertion Point in InDesign [Insertion Point](insertion-point.md).
 - Open when looking up Line in InDesign [Line](line.md).
-- Open when looking up Middle Eastern Scripting Guide in InDesign [Middle Eastern Scripting Guide](middle-eastern-scripting-guide.md).
-- Open when looking up Middle Eastern Scripting Guide in InDesign [Middle Eastern Scripting Guide references](middle-eastern-scripting-guide/reference-index.md).
+- Open when looking up Middle Eastern Scripting Guide in InDesign: InDesign Server includes Middle Eastern support for document design and publishing workflows in Middle Eastern languages [Middle Eastern Scripting Guide](middle-eastern-scripting-guide.md).
+- Open when choosing among the 21 Middle Eastern Scripting Guide topics in InDesign, such as Characters direction, Diacritic positioning and Digits [Middle Eastern Scripting Guide references](middle-eastern-scripting-guide/reference-index.md).
 - Open when looking up Paragraph Style in InDesign [Paragraph Style](paragraph-style.md).
-- Open when looking up Text in InDesign [Text](text.md).
+- Open when looking up Text in InDesign: Represents a text object [Text](text.md).
 - Open when looking up Text Column in InDesign [Text Column](text-column.md).
-- Open when looking up Text in InDesign [Text references](text/reference-index.md).
+- Open when choosing among the 8 Text topics in InDesign, such as Text(document, textContent), nodeName : string and nodeType : number [Text references](text/reference-index.md).
 - Open when looking up Text Style Range in InDesign [Text Style Range](text-style-range.md).
 
 [Context index](reference-index.md)

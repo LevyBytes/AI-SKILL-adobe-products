@@ -19,6 +19,5 @@
   {"topic": "Text.paragraphShadingTopOrigin", "file": "community-types/indesign/text/paragraph-shading-top-origin.md", "summary": "Open when looking up Text.paragraphShadingTopOrigin in Shared Adobe platform.", "keywords": ["Text.paragraphShadingTopOrigin"]},
   {"topic": "Text.paragraphShadingTopRightCornerOption", "file": "community-types/indesign/text/paragraph-shading-top-right-corner-option.md", "summary": "Open when looking up Text.paragraphShadingTopRightCornerOption in Shared Adobe platform.", "keywords": ["Text.paragraphShadingTopRightCornerOption"]},
   {"topic": "Text.paragraphShadingTopRightCornerRadius", "file": "community-types/indesign/text/paragraph-shading-top-right-corner-radius.md", "summary": "Open when looking up Text.paragraphShadingTopRightCornerRadius in Shared Adobe platform.", "keywords": ["Text.paragraphShadingTopRightCornerRadius"]},
-  {"topic": "Text.paragraphShadingWidth", "file": "community-types/indesign/text/paragraph-shading-width.md", "summary": "Open when looking up Text.paragraphShadingWidth in Shared Adobe platform.", "keywords": ["Text.paragraphShadingWidth"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text.paragraphShadingWidth", "file": "community-types/indesign/text/paragraph-shading-width.md", "summary": "Open when looking up Text.paragraphShadingWidth in Shared Adobe platform.", "keywords": ["Text.paragraphShadingWidth"]}
 ]}

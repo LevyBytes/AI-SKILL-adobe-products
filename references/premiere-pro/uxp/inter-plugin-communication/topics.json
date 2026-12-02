@@ -5,6 +5,5 @@
   {"topic": "Requester", "file": "uxp/inter-plugin-communication/requester.md", "summary": "Open when looking up Requester in Premiere Pro.", "keywords": ["Requester"]},
   {"topic": "Responder", "file": "uxp/inter-plugin-communication/responder.md", "summary": "Open when looking up Responder in Premiere Pro.", "keywords": ["Responder"]},
   {"topic": "style.css", "file": "uxp/inter-plugin-communication/style-css.md", "summary": "Open when looking up style.css in Premiere Pro.", "keywords": ["style.css"]},
-  {"topic": "Summary", "file": "uxp/inter-plugin-communication/summary.md", "summary": "Open when looking up Summary in Premiere Pro.", "keywords": ["Summary"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Summary", "file": "uxp/inter-plugin-communication/summary.md", "summary": "Open when looking up Summary in Premiere Pro.", "keywords": ["Summary"]}
 ]}

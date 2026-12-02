@@ -7,6 +7,5 @@
   {"topic": "FormFields.IndexSignature", "file": "community-types/indesign/form-fields/index-signature.md", "summary": "Open when looking up FormFields.IndexSignature in Shared Adobe platform.", "keywords": ["FormFields.IndexSignature"]},
   {"topic": "FormFields.itemByRange", "file": "community-types/indesign/form-fields/item-by-range.md", "summary": "Open when looking up FormFields.itemByRange in Shared Adobe platform.", "keywords": ["FormFields.itemByRange"]},
   {"topic": "FormFields.length", "file": "community-types/indesign/form-fields/length.md", "summary": "Open when looking up FormFields.length in Shared Adobe platform.", "keywords": ["FormFields.length"]},
-  {"topic": "FormFields.toSource", "file": "community-types/indesign/form-fields/to-source.md", "summary": "Open when looking up FormFields.toSource in Shared Adobe platform.", "keywords": ["FormFields.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FormFields.toSource", "file": "community-types/indesign/form-fields/to-source.md", "summary": "Open when looking up FormFields.toSource in Shared Adobe platform.", "keywords": ["FormFields.toSource"]}
 ]}

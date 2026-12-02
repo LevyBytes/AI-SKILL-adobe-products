@@ -15,6 +15,5 @@
   {"topic": "undo", "file": "document-model/document/undo.md", "summary": "Open when looking up undo in InDesign.", "keywords": ["undo"]},
   {"topic": "undoHistory", "file": "document-model/document/undo-history.md", "summary": "Open when looking up undoHistory in InDesign.", "keywords": ["undoHistory"]},
   {"topic": "undoName", "file": "document-model/document/undo-name.md", "summary": "Open when looking up undoName in InDesign.", "keywords": ["undoName"]},
-  {"topic": "versionState", "file": "document-model/document/version-state.md", "summary": "Open when looking up versionState in InDesign.", "keywords": ["versionState"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "versionState", "file": "document-model/document/version-state.md", "summary": "Open when looking up versionState in InDesign.", "keywords": ["versionState"]}
 ]}

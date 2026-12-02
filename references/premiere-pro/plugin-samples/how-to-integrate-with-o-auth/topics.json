@@ -6,6 +6,5 @@
   {"topic": "Configuration", "file": "plugin-samples/how-to-integrate-with-o-auth/configuration.md", "summary": "Open when looking up Configuration in Premiere Pro.", "keywords": ["Configuration"]},
   {"topic": "Overview of the OAuth workflow", "file": "plugin-samples/how-to-integrate-with-o-auth/overview-of-the-o-auth-workflow.md", "summary": "Open when looking up Overview of the OAuth workflow in Premiere Pro.", "keywords": ["Overview of the OAuth workflow"]},
   {"topic": "Prerequisites", "file": "plugin-samples/how-to-integrate-with-o-auth/prerequisites.md", "summary": "Open when looking up Prerequisites in Premiere Pro.", "keywords": ["Prerequisites"]},
-  {"topic": "Technology Used", "file": "plugin-samples/how-to-integrate-with-o-auth/technology-used.md", "summary": "Open when looking up Technology Used in Premiere Pro.", "keywords": ["Technology Used"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Technology Used", "file": "plugin-samples/how-to-integrate-with-o-auth/technology-used.md", "summary": "Open when looking up Technology Used in Premiere Pro.", "keywords": ["Technology Used"]}
 ]}

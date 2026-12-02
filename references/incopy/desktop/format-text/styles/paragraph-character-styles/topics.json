@@ -30,6 +30,5 @@
   {"topic": "Preserve or remove overrides when applying paragraph styles", "file": "desktop/format-text/styles/paragraph-character-styles/preserve-or-remove-overrides-when-applying-paragraph-styles.md", "summary": "Open when looking up Preserve or remove overrides when applying paragraph styles in InCopy.", "keywords": ["Preserve or remove overrides when applying paragraph styles"]},
   {"topic": "Redefine a style to match selected text", "file": "desktop/format-text/styles/paragraph-character-styles/redefine-a-style-to-match-selected-text.md", "summary": "Open when looking up Redefine a style to match selected text in InCopy.", "keywords": ["Redefine a style to match selected text"]},
   {"topic": "Style overrides", "file": "desktop/format-text/styles/paragraph-character-styles/style-overrides.md", "summary": "Open when looking up Style overrides in InCopy.", "keywords": ["Style overrides"]},
-  {"topic": "Tips and tricks", "file": "desktop/format-text/styles/paragraph-character-styles/tips-and-tricks.md", "summary": "Open when looking up Tips and tricks in InCopy.", "keywords": ["Tips and tricks"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Tips and tricks", "file": "desktop/format-text/styles/paragraph-character-styles/tips-and-tricks.md", "summary": "Open when looking up Tips and tricks in InCopy.", "keywords": ["Tips and tricks"]}
 ]}

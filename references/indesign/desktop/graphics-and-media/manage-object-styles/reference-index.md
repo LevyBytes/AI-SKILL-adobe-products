@@ -1,11 +1,11 @@
 # InDesign - Manage object styles
 
 - Open when navigating this context through structured topic metadata. [Topic catalog](topics.json).
-- Open when looking up About object styles in InDesign. [About object styles](about-object-styles.md).
-- Open when looking up About object styles in InDesign. [About object styles references](about-object-styles/reference-index.md).
-- Open when looking up Create, import, and apply object styles in InDesign. [Create, import, and apply object styles](create-import-and-apply-object-styles.md).
-- Open when looking up Create, import, and apply object styles in InDesign. [Create, import, and apply object styles references](create-import-and-apply-object-styles/reference-index.md).
-- Open when looking up Edit and manage object styles in InDesign. [Edit and manage object styles](edit-and-manage-object-styles.md).
-- Open when looking up Edit and manage object styles in InDesign. [Edit and manage object styles references](edit-and-manage-object-styles/reference-index.md).
-- Open when looking up Remove overrides or break object style links in InDesign. [Remove overrides or break object style links](remove-overrides-or-break-object-style-links.md).
-- Open when looking up Remove overrides or break object style links in InDesign. [Remove overrides or break object style links references](remove-overrides-or-break-object-style-links/reference-index.md).
+- Open when looking up About object styles in InDesign: Reusable attribute settings let Adobe InDesign object styles automate formatting for frames, graphics, and text. [About object styles](about-object-styles.md).
+- Open when choosing among the 4 About object styles topics in InDesign, such as Control how styles affect objects, Object style categories and Use default object styles. [About object styles references](about-object-styles/reference-index.md).
+- Open when looking up Create, import, and apply object styles in InDesign: Create, apply, and import object styles in Adobe InDesign so frames and graphics keep consistent formatting throughout a document. [Create, import, and apply object styles](create-import-and-apply-object-styles.md).
+- Open when choosing among the Create, import, and apply object styles topics in InDesign: Apply an object style, Create a new object style and Import Object Styles. [Create, import, and apply object styles references](create-import-and-apply-object-styles/reference-index.md).
+- Open when looking up Edit and manage object styles in InDesign: In Adobe InDesign, manage object styles by setting defaults, renaming styles, editing them, deleting them, or redefining them. [Edit and manage object styles](edit-and-manage-object-styles.md).
+- Open when choosing among the 5 Edit and manage object styles topics in InDesign, such as Delete an object style, Edit object style properties and Redefine an object style. [Edit and manage object styles references](edit-and-manage-object-styles/reference-index.md).
+- Open when looking up Remove overrides or break object style links in InDesign: Clear overrides, remove ignored attributes, or disconnect object style links in Adobe InDesign to return formatting to the intended state. [Remove overrides or break object style links](remove-overrides-or-break-object-style-links.md).
+- Open when choosing among the Remove overrides or break object style links topics in InDesign: Break the link to an object style, Clear attributes the style ignores and Clear formatting defined by the style. [Remove overrides or break object style links references](remove-overrides-or-break-object-style-links/reference-index.md).

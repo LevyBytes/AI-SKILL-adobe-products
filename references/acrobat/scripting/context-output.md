@@ -11,7 +11,7 @@ Open when selecting an exact reference: [Topic catalog](context-output.json).
 - Open when looking up Preflight in Acrobat [Preflight references](preflight/reference-index.md).
 - Open when looking up Preflight result in Acrobat [Preflight result references](preflight-result/reference-index.md).
 - Open when looking up Print params in Acrobat [Print params references](print-params/reference-index.md).
-- Open when looking up Report in Acrobat [Report](report.md).
-- Open when looking up Report in Acrobat [Report references](report/reference-index.md).
+- Open when looking up Report in Acrobat: A constructor [Report](report.md).
+- Open when choosing among the 13 Report topics in Acrobat, such as absIndent, breakPage and color [Report references](report/reference-index.md).
 
 [Context index](reference-index.md)

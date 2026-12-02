@@ -24,6 +24,5 @@
   {"topic": "ruleBelowRightIndent", "file": "document-model/story/rule-below-right-indent.md", "summary": "Open when looking up ruleBelowRightIndent in InDesign.", "keywords": ["ruleBelowRightIndent"]},
   {"topic": "ruleBelowTint", "file": "document-model/story/rule-below-tint.md", "summary": "Open when looking up ruleBelowTint in InDesign.", "keywords": ["ruleBelowTint"]},
   {"topic": "ruleBelowType", "file": "document-model/story/rule-below-type.md", "summary": "Open when looking up ruleBelowType in InDesign.", "keywords": ["ruleBelowType"]},
-  {"topic": "ruleBelowWidth", "file": "document-model/story/rule-below-width.md", "summary": "Open when looking up ruleBelowWidth in InDesign.", "keywords": ["ruleBelowWidth"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ruleBelowWidth", "file": "document-model/story/rule-below-width.md", "summary": "Open when looking up ruleBelowWidth in InDesign.", "keywords": ["ruleBelowWidth"]}
 ]}

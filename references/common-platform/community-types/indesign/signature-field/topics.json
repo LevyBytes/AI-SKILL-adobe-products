@@ -38,6 +38,5 @@
   {"topic": "SignatureField.submitFormBehaviors", "file": "community-types/indesign/signature-field/submit-form-behaviors.md", "summary": "Open when looking up SignatureField.submitFormBehaviors in Shared Adobe platform.", "keywords": ["SignatureField.submitFormBehaviors"]},
   {"topic": "SignatureField.textFrames", "file": "community-types/indesign/signature-field/text-frames.md", "summary": "Open when looking up SignatureField.textFrames in Shared Adobe platform.", "keywords": ["SignatureField.textFrames"]},
   {"topic": "SignatureField.viewZoomBehaviors", "file": "community-types/indesign/signature-field/view-zoom-behaviors.md", "summary": "Open when looking up SignatureField.viewZoomBehaviors in Shared Adobe platform.", "keywords": ["SignatureField.viewZoomBehaviors"]},
-  {"topic": "SignatureField.wmfs", "file": "community-types/indesign/signature-field/wmfs.md", "summary": "Open when looking up SignatureField.wmfs in Shared Adobe platform.", "keywords": ["SignatureField.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "SignatureField.wmfs", "file": "community-types/indesign/signature-field/wmfs.md", "summary": "Open when looking up SignatureField.wmfs in Shared Adobe platform.", "keywords": ["SignatureField.wmfs"]}
 ]}

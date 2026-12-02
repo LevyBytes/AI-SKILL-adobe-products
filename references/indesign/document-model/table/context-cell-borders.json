@@ -30,6 +30,5 @@
   {"topic": "topBorderStrokeOverprint", "file": "document-model/table/top-border-stroke-overprint.md", "summary": "Open when looking up topBorderStrokeOverprint in InDesign.", "keywords": ["topBorderStrokeOverprint"]},
   {"topic": "topBorderStrokeTint", "file": "document-model/table/top-border-stroke-tint.md", "summary": "Open when looking up topBorderStrokeTint in InDesign.", "keywords": ["topBorderStrokeTint"]},
   {"topic": "topBorderStrokeType", "file": "document-model/table/top-border-stroke-type.md", "summary": "Open when looking up topBorderStrokeType in InDesign.", "keywords": ["topBorderStrokeType"]},
-  {"topic": "topBorderStrokeWeight", "file": "document-model/table/top-border-stroke-weight.md", "summary": "Open when looking up topBorderStrokeWeight in InDesign.", "keywords": ["topBorderStrokeWeight"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "topBorderStrokeWeight", "file": "document-model/table/top-border-stroke-weight.md", "summary": "Open when looking up topBorderStrokeWeight in InDesign.", "keywords": ["topBorderStrokeWeight"]}
 ]}

@@ -11,6 +11,5 @@
   {"topic": "_CommandID.SplitLayer", "file": "community-types/aftereffects/command-id/split-layer.md", "summary": "Open when looking up _CommandID.SplitLayer in Shared Adobe platform.", "keywords": ["_CommandID.SplitLayer"]},
   {"topic": "_CommandID.HideOtherVideo", "file": "community-types/aftereffects/command-id/hide-other-video.md", "summary": "Open when looking up _CommandID.HideOtherVideo in Shared Adobe platform.", "keywords": ["_CommandID.HideOtherVideo"]},
   {"topic": "_CommandID.ShowAllVideo", "file": "community-types/aftereffects/command-id/show-all-video.md", "summary": "Open when looking up _CommandID.ShowAllVideo in Shared Adobe platform.", "keywords": ["_CommandID.ShowAllVideo"]},
-  {"topic": "_CommandID.UnlockAllLayers", "file": "community-types/aftereffects/command-id/unlock-all-layers.md", "summary": "Open when looking up _CommandID.UnlockAllLayers in Shared Adobe platform.", "keywords": ["_CommandID.UnlockAllLayers"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.UnlockAllLayers", "file": "community-types/aftereffects/command-id/unlock-all-layers.md", "summary": "Open when looking up _CommandID.UnlockAllLayers in Shared Adobe platform.", "keywords": ["_CommandID.UnlockAllLayers"]}
 ]}

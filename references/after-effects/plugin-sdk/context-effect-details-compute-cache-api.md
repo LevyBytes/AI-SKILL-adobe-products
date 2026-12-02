@@ -8,8 +8,8 @@ Open when selecting an exact reference: [Topic catalog](context-effect-details-c
 - Open when looking up Checking cache state in After Effects [Checking cache state references](checking-cache-state/reference-index.md).
 - Open when looking up Compute Cache API in After Effects [Compute Cache API](compute-cache-api.md).
 - Open when looking up Compute Cache API - AEGP_ComputeCacheSuite1 in After Effects [Compute Cache API - AEGP_ComputeCacheSuite1 references](compute-cache-api-aegp-compute-cache-suite1/reference-index.md).
-- Open when looking up Compute Cache API - AEGP_HashSuite1 in After Effects [Compute Cache API - AEGP_HashSuite1](compute-cache-api-aegp-hash-suite1.md).
-- Open when looking up Compute Cache API - AEGP_HashSuite1 in After Effects [Compute Cache API - AEGP_HashSuite1 references](compute-cache-api-aegp-hash-suite1/reference-index.md).
+- Open when looking up Compute Cache API - AEGP_HashSuite1 in After Effects: To mint a unique key inside the generate_key() callback of AEGP_ComputeCacheCallbacks, lean on the AEGP_HashSuite1 [Compute Cache API - AEGP_HashSuite1](compute-cache-api-aegp-hash-suite1.md).
+- Open when choosing among the Compute Cache API - AEGP_HashSuite1 members in After Effects: AEGP_CreateHashFromPtr and AEGP_HashMixInPtr [Compute Cache API - AEGP_HashSuite1 references](compute-cache-api-aegp-hash-suite1/reference-index.md).
 - Open when looking up Compute or checkout the cache value in After Effects [Compute or checkout the cache value references](compute-or-checkout-the-cache-value/reference-index.md).
 - Open when looking up Generating a key in After Effects [Generating a key references](generating-a-key/reference-index.md).
 - Open when looking up Impact of waitforotherthread b on aegp compute if needed and checkout in After Effects [Impact of waitforotherthread b on aegp compute if needed and checkout references](compute-cache-thread-waiting/reference-index.md).

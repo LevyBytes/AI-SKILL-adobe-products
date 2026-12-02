@@ -7,6 +7,5 @@
   {"topic": "TrapPresets.IndexSignature", "file": "community-types/indesign/trap-presets/index-signature.md", "summary": "Open when looking up TrapPresets.IndexSignature in Shared Adobe platform.", "keywords": ["TrapPresets.IndexSignature"]},
   {"topic": "TrapPresets.itemByRange", "file": "community-types/indesign/trap-presets/item-by-range.md", "summary": "Open when looking up TrapPresets.itemByRange in Shared Adobe platform.", "keywords": ["TrapPresets.itemByRange"]},
   {"topic": "TrapPresets.length", "file": "community-types/indesign/trap-presets/length.md", "summary": "Open when looking up TrapPresets.length in Shared Adobe platform.", "keywords": ["TrapPresets.length"]},
-  {"topic": "TrapPresets.toSource", "file": "community-types/indesign/trap-presets/to-source.md", "summary": "Open when looking up TrapPresets.toSource in Shared Adobe platform.", "keywords": ["TrapPresets.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "TrapPresets.toSource", "file": "community-types/indesign/trap-presets/to-source.md", "summary": "Open when looking up TrapPresets.toSource in Shared Adobe platform.", "keywords": ["TrapPresets.toSource"]}
 ]}

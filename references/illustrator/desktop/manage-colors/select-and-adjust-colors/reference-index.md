@@ -6,16 +6,16 @@
 - Open when looking up Adjust saturation of multiple colors in Illustrator. [Adjust saturation of multiple colors](adjust-saturation-of-multiple-colors.md).
 - Open when looking up Blend colors in Illustrator. [Blend colors](blend-colors.md).
 - Open when looking up Change color tints in Illustrator. [Change color tints](change-color-tints.md).
-- Open when looking up Change colors to their inverse or complement in Illustrator. [Change colors to their inverse or complement](change-colors-to-their-inverse-or-complement.md).
-- Open when looking up Change colors to their inverse or complement in Illustrator. [Change colors to their inverse or complement references](inverse-and-complement-colors/reference-index.md).
+- Open when looking up Change colors to their inverse or complement in Illustrator: In Adobe Illustrator, use the Color panel or Edit Colors options to invert colors or apply complementary colors in artwork. [Change colors to their inverse or complement](change-colors-to-their-inverse-or-complement.md).
+- Open when choosing among the Change colors to their inverse or complement topics in Illustrator: Change the inverse or complement of a single color and Invert multiple colors. [Change colors to their inverse or complement references](inverse-and-complement-colors/reference-index.md).
 - Open when looking up Color panel options in Illustrator. [Color panel options](color-panel-options.md).
 - Open when looking up Color Picker overview in Illustrator. [Color Picker overview](color-picker-overview.md).
-- Open when looking up Convert color modes in Illustrator. [Convert color modes](convert-color-modes.md).
-- Open when looking up Convert color modes in Illustrator. [Convert color modes references](convert-color-modes/reference-index.md).
+- Open when looking up Convert color modes in Illustrator: In Illustrator, convert color modes when you need color display to stay accurate and consistent across different output formats. [Convert color modes](convert-color-modes.md).
+- Open when choosing among the 3 Convert color modes topics in Illustrator, such as Colorize Grayscale or 1-bit images and Convert colors to Grayscale. [Convert color modes references](convert-color-modes/reference-index.md).
 - Open when looking up Get precise spot colors using lab values in Illustrator. [Get precise spot colors using lab values](get-precise-spot-colors-using-lab-values.md).
-- Open when looking up Make colors printable or web safe in Illustrator. [Make colors printable or web safe](make-colors-printable-or-web-safe.md).
-- Open when looking up Make colors printable or web safe in Illustrator. [Make colors printable or web safe references](make-colors-printable-or-web-safe/reference-index.md).
-- Open when looking up Select colors using the Color panel in Illustrator. [Select colors using the Color panel](select-colors-using-the-color-panel.md).
-- Open when looking up Select colors using the Color panel in Illustrator. [Select colors using the Color panel references](select-colors-using-the-color-panel/reference-index.md).
-- Open when looking up Select colors using the Eyedropper and Color Picker tool in Illustrator. [Select colors using the Eyedropper and Color Picker tool](select-colors-using-the-eyedropper-and-color-picker-tool.md).
-- Open when looking up Select colors using the Eyedropper and Color Picker tool in Illustrator. [Select colors using the Eyedropper and Color Picker tool references](eyedropper-and-color-picker/reference-index.md).
+- Open when looking up Make colors printable or web safe in Illustrator: In Adobe Illustrator, make colors printable or web-safe so the artwork displays or prints as expected. [Make colors printable or web safe](make-colors-printable-or-web-safe.md).
+- Open when choosing among the 4 Make colors printable or web safe topics in Illustrator, such as Change the color mode of a document, Display web-safe colors and Shift a color to a web-safe color. [Make colors printable or web safe references](make-colors-printable-or-web-safe/reference-index.md).
+- Open when looking up Select colors using the Color panel in Illustrator: Color panel selections can be applied to artwork for consistent and accurate design colors. [Select colors using the Color panel](select-colors-using-the-color-panel.md).
+- Open when choosing among the Select colors using the Color panel topics in Illustrator: Use recent colors across your document. [Select colors using the Color panel references](select-colors-using-the-color-panel/reference-index.md).
+- Open when looking up Select colors using the Eyedropper and Color Picker tool in Illustrator: The Eyedropper and Color Picker tools in Illustrator support selecting, changing, and sampling colors. [Select colors using the Eyedropper and Color Picker tool](select-colors-using-the-eyedropper-and-color-picker-tool.md).
+- Open when choosing among the Select colors using the Eyedropper and Color Picker tool topics in Illustrator: Preview and apply colors with the Color Picker tool and Select colors with the Eyedropper tool. [Select colors using the Eyedropper and Color Picker tool references](eyedropper-and-color-picker/reference-index.md).

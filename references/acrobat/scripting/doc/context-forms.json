@@ -20,6 +20,5 @@
   {"topic": "resetForm", "file": "scripting/doc/reset-form.md", "summary": "Open when looking up resetForm in Acrobat.", "keywords": ["resetForm"]},
   {"topic": "setPageTabOrder", "file": "scripting/doc/set-page-tab-order.md", "summary": "Open when looking up setPageTabOrder in Acrobat.", "keywords": ["setPageTabOrder"]},
   {"topic": "xfa", "file": "scripting/doc/xfa.md", "summary": "Open when looking up xfa in Acrobat.", "keywords": ["xfa"]},
-  {"topic": "XFAForeground", "file": "scripting/doc/xfa-foreground.md", "summary": "Open when looking up XFAForeground in Acrobat.", "keywords": ["XFAForeground"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "XFAForeground", "file": "scripting/doc/xfa-foreground.md", "summary": "Open when looking up XFAForeground in Acrobat.", "keywords": ["XFAForeground"]}
 ]}

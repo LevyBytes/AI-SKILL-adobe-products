@@ -31,6 +31,5 @@
   {"topic": "findTransliterate", "file": "document-model/application/find-transliterate.md", "summary": "Open when looking up findTransliterate in InDesign.", "keywords": ["findTransliterate"]},
   {"topic": "findTransliteratePreferences", "file": "document-model/application/find-transliterate-preferences.md", "summary": "Open when looking up findTransliteratePreferences in InDesign.", "keywords": ["findTransliteratePreferences"]},
   {"topic": "loadFindChangeQuery", "file": "document-model/application/load-find-change-query.md", "summary": "Open when looking up loadFindChangeQuery in InDesign.", "keywords": ["loadFindChangeQuery"]},
-  {"topic": "saveFindChangeQuery", "file": "document-model/application/save-find-change-query.md", "summary": "Open when looking up saveFindChangeQuery in InDesign.", "keywords": ["saveFindChangeQuery"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "saveFindChangeQuery", "file": "document-model/application/save-find-change-query.md", "summary": "Open when looking up saveFindChangeQuery in InDesign.", "keywords": ["saveFindChangeQuery"]}
 ]}

@@ -6,6 +6,5 @@
   {"topic": "Encoder.launchEncoder()", "file": "scripting/encoder/launch-encoder.md", "summary": "Open when looking up Encoder.launchEncoder() in Premiere Pro.", "keywords": ["Encoder.launchEncoder()"]},
   {"topic": "Encoder.setEmbeddedXMPEnabled()", "file": "scripting/encoder/set-embedded-xmp-enabled.md", "summary": "Open when looking up Encoder.setEmbeddedXMPEnabled() in Premiere Pro.", "keywords": ["Encoder.setEmbeddedXMPEnabled()"]},
   {"topic": "Encoder.setSidecarXMPEnabled()", "file": "scripting/encoder/set-sidecar-xmp-enabled.md", "summary": "Open when looking up Encoder.setSidecarXMPEnabled() in Premiere Pro.", "keywords": ["Encoder.setSidecarXMPEnabled()"]},
-  {"topic": "Encoder.startBatch()", "file": "scripting/encoder/start-batch.md", "summary": "Open when looking up Encoder.startBatch() in Premiere Pro.", "keywords": ["Encoder.startBatch()"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Encoder.startBatch()", "file": "scripting/encoder/start-batch.md", "summary": "Open when looking up Encoder.startBatch() in Premiere Pro.", "keywords": ["Encoder.startBatch()"]}
 ]}

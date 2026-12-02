@@ -21,6 +21,5 @@
   {"topic": "IndexOptions.replaceExistingIndex", "file": "community-types/indesign/index-options/replace-existing-index.md", "summary": "Open when looking up IndexOptions.replaceExistingIndex in Shared Adobe platform.", "keywords": ["IndexOptions.replaceExistingIndex"]},
   {"topic": "IndexOptions.sectionHeadingStyle", "file": "community-types/indesign/index-options/section-heading-style.md", "summary": "Open when looking up IndexOptions.sectionHeadingStyle in Shared Adobe platform.", "keywords": ["IndexOptions.sectionHeadingStyle"]},
   {"topic": "IndexOptions.title", "file": "community-types/indesign/index-options/title.md", "summary": "Open when looking up IndexOptions.title in Shared Adobe platform.", "keywords": ["IndexOptions.title"]},
-  {"topic": "IndexOptions.titleStyle", "file": "community-types/indesign/index-options/title-style.md", "summary": "Open when looking up IndexOptions.titleStyle in Shared Adobe platform.", "keywords": ["IndexOptions.titleStyle"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "IndexOptions.titleStyle", "file": "community-types/indesign/index-options/title-style.md", "summary": "Open when looking up IndexOptions.titleStyle in Shared Adobe platform.", "keywords": ["IndexOptions.titleStyle"]}
 ]}

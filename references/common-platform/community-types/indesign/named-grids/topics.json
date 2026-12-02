@@ -7,6 +7,5 @@
   {"topic": "NamedGrids.IndexSignature", "file": "community-types/indesign/named-grids/index-signature.md", "summary": "Open when looking up NamedGrids.IndexSignature in Shared Adobe platform.", "keywords": ["NamedGrids.IndexSignature"]},
   {"topic": "NamedGrids.itemByRange", "file": "community-types/indesign/named-grids/item-by-range.md", "summary": "Open when looking up NamedGrids.itemByRange in Shared Adobe platform.", "keywords": ["NamedGrids.itemByRange"]},
   {"topic": "NamedGrids.length", "file": "community-types/indesign/named-grids/length.md", "summary": "Open when looking up NamedGrids.length in Shared Adobe platform.", "keywords": ["NamedGrids.length"]},
-  {"topic": "NamedGrids.toSource", "file": "community-types/indesign/named-grids/to-source.md", "summary": "Open when looking up NamedGrids.toSource in Shared Adobe platform.", "keywords": ["NamedGrids.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NamedGrids.toSource", "file": "community-types/indesign/named-grids/to-source.md", "summary": "Open when looking up NamedGrids.toSource in Shared Adobe platform.", "keywords": ["NamedGrids.toSource"]}
 ]}

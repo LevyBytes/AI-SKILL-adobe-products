@@ -6,6 +6,5 @@
   {"topic": "Number of images", "file": "cloud-services/migrating-to-the-image5-model/number-of-images.md", "summary": "Open when looking up Number of images in Firefly.", "keywords": ["Number of images"]},
   {"topic": "Prompts", "file": "cloud-services/migrating-to-the-image5-model/prompts.md", "summary": "Open when looking up Prompts in Firefly.", "keywords": ["Prompts"]},
   {"topic": "Removed fields", "file": "cloud-services/migrating-to-the-image5-model/removed-fields.md", "summary": "Open when looking up Removed fields in Firefly.", "keywords": ["Removed fields"]},
-  {"topic": "Repurposed fields", "file": "cloud-services/migrating-to-the-image5-model/repurposed-fields.md", "summary": "Open when looking up Repurposed fields in Firefly.", "keywords": ["Repurposed fields"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Repurposed fields", "file": "cloud-services/migrating-to-the-image5-model/repurposed-fields.md", "summary": "Open when looking up Repurposed fields in Firefly.", "keywords": ["Repurposed fields"]}
 ]}

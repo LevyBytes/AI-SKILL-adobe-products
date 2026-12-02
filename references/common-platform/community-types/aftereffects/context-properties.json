@@ -29,6 +29,5 @@
   {"topic": "TwoDType", "file": "community-types/aftereffects/two-d-type.md", "summary": "Open when looking up TwoDType in Shared Adobe platform.", "keywords": ["TwoDType"]},
   {"topic": "UnknownPropertyType", "file": "community-types/aftereffects/unknown-property-type.md", "summary": "Open when looking up UnknownPropertyType in Shared Adobe platform.", "keywords": ["UnknownPropertyType"]},
   {"topic": "BooleanType", "file": "community-types/aftereffects/boolean-type.md", "summary": "Open when looking up BooleanType in Shared Adobe platform.", "keywords": ["BooleanType"]},
-  {"topic": "Range", "file": "community-types/aftereffects/range.md", "summary": "Open when looking up Range in Shared Adobe platform.", "keywords": ["Range"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Range", "file": "community-types/aftereffects/range.md", "summary": "Open when looking up Range in Shared Adobe platform.", "keywords": ["Range"]}
 ]}

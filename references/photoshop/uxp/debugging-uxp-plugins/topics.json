@@ -6,6 +6,5 @@
   {"topic": "JavaScript Problems", "file": "uxp/debugging-uxp-plugins/java-script-problems.md", "summary": "Open when looking up JavaScript Problems in Photoshop.", "keywords": ["JavaScript Problems"]},
   {"topic": "Manifest Problems", "file": "uxp/debugging-uxp-plugins/manifest-problems.md", "summary": "Open when looking up Manifest Problems in Photoshop.", "keywords": ["Manifest Problems"]},
   {"topic": "Not Watching", "file": "uxp/debugging-uxp-plugins/not-watching.md", "summary": "Open when looking up Not Watching in Photoshop.", "keywords": ["Not Watching"]},
-  {"topic": "Why Doesn't My Plugin Work?", "file": "uxp/debugging-uxp-plugins/why-doesn-t-my-plugin-work.md", "summary": "Open when looking up Why Doesn't My Plugin Work? in Photoshop.", "keywords": ["Why Doesn't My Plugin Work?"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Why Doesn't My Plugin Work?", "file": "uxp/debugging-uxp-plugins/why-doesn-t-my-plugin-work.md", "summary": "Open when looking up Why Doesn't My Plugin Work? in Photoshop.", "keywords": ["Why Doesn't My Plugin Work?"]}
 ]}

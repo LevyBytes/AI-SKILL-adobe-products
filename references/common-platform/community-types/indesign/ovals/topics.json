@@ -7,6 +7,5 @@
   {"topic": "Ovals.IndexSignature", "file": "community-types/indesign/ovals/index-signature.md", "summary": "Open when looking up Ovals.IndexSignature in Shared Adobe platform.", "keywords": ["Ovals.IndexSignature"]},
   {"topic": "Ovals.itemByRange", "file": "community-types/indesign/ovals/item-by-range.md", "summary": "Open when looking up Ovals.itemByRange in Shared Adobe platform.", "keywords": ["Ovals.itemByRange"]},
   {"topic": "Ovals.length", "file": "community-types/indesign/ovals/length.md", "summary": "Open when looking up Ovals.length in Shared Adobe platform.", "keywords": ["Ovals.length"]},
-  {"topic": "Ovals.toSource", "file": "community-types/indesign/ovals/to-source.md", "summary": "Open when looking up Ovals.toSource in Shared Adobe platform.", "keywords": ["Ovals.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Ovals.toSource", "file": "community-types/indesign/ovals/to-source.md", "summary": "Open when looking up Ovals.toSource in Shared Adobe platform.", "keywords": ["Ovals.toSource"]}
 ]}

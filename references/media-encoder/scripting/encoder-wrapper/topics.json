@@ -5,6 +5,5 @@
   {"topic": "getPresetList example", "file": "scripting/encoder-wrapper/get-preset-list-example.md", "summary": "Open when looking up getPresetList example in Media Encoder.", "keywords": ["getPresetList example"]},
   {"topic": "loadFormat example", "file": "scripting/encoder-wrapper/load-format-example.md", "summary": "Open when looking up loadFormat example in Media Encoder.", "keywords": ["loadFormat example"]},
   {"topic": "loadPreset example", "file": "scripting/encoder-wrapper/load-preset-example.md", "summary": "Open when looking up loadPreset example in Media Encoder.", "keywords": ["loadPreset example"]},
-  {"topic": "setWorkAreaInTicks example", "file": "scripting/encoder-wrapper/set-work-area-in-ticks-example.md", "summary": "Open when looking up setWorkAreaInTicks example in Media Encoder.", "keywords": ["setWorkAreaInTicks example"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "setWorkAreaInTicks example", "file": "scripting/encoder-wrapper/set-work-area-in-ticks-example.md", "summary": "Open when looking up setWorkAreaInTicks example in Media Encoder.", "keywords": ["setWorkAreaInTicks example"]}
 ]}

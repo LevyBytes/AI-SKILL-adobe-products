@@ -5,6 +5,5 @@
   {"topic": "ALIGN_EM_TOP", "file": "document-model/grid-alignment/alignemtop.md", "summary": "Open when looking up ALIGN_EM_TOP in InDesign.", "keywords": ["ALIGN_EM_TOP"]},
   {"topic": "ALIGN_ICF_BOTTOM", "file": "document-model/grid-alignment/alignicfbottom.md", "summary": "Open when looking up ALIGN_ICF_BOTTOM in InDesign.", "keywords": ["ALIGN_ICF_BOTTOM"]},
   {"topic": "ALIGN_ICF_TOP", "file": "document-model/grid-alignment/alignicftop.md", "summary": "Open when looking up ALIGN_ICF_TOP in InDesign.", "keywords": ["ALIGN_ICF_TOP"]},
-  {"topic": "NONE", "file": "document-model/grid-alignment/none.md", "summary": "Open when looking up NONE in InDesign.", "keywords": ["NONE"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NONE", "file": "document-model/grid-alignment/none.md", "summary": "Open when looking up NONE in InDesign.", "keywords": ["NONE"]}
 ]}

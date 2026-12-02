@@ -19,6 +19,5 @@
   {"topic": "Localized strings and UI", "file": "scripting/context-localization.md", "summary": "Open when working with localized strings and ui in Shared Adobe platform - Scripting APIs.", "keywords": ["Localized strings and UI"]},
   {"topic": "XML and E4X data access", "file": "scripting/context-xml.md", "summary": "Open when working with xml and e4x data access in Shared Adobe platform - Scripting APIs.", "keywords": ["XML and E4X data access"]},
   {"topic": "XMP metadata APIs", "file": "scripting/context-xmp.md", "summary": "Open when working with xmp metadata apis in Shared Adobe platform - Scripting APIs.", "keywords": ["XMP metadata APIs"]},
-  {"topic": "Runtime debugging and diagnostics", "file": "scripting/context-runtime-debugging.md", "summary": "Open when working with runtime debugging and diagnostics in Shared Adobe platform - Scripting APIs.", "keywords": ["Runtime debugging and diagnostics"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Runtime debugging and diagnostics", "file": "scripting/context-runtime-debugging.md", "summary": "Open when working with runtime debugging and diagnostics in Shared Adobe platform - Scripting APIs.", "keywords": ["Runtime debugging and diagnostics"]}
 ]}

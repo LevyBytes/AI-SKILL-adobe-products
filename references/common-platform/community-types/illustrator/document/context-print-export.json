@@ -13,6 +13,5 @@
   {"topic": "Document.printTiles", "file": "community-types/illustrator/document/print-tiles.md", "summary": "Open when looking up Document.printTiles in Shared Adobe platform.", "keywords": ["Document.printTiles"]},
   {"topic": "Document.splitLongPaths", "file": "community-types/illustrator/document/split-long-paths.md", "summary": "Open when looking up Document.splitLongPaths in Shared Adobe platform.", "keywords": ["Document.splitLongPaths"]},
   {"topic": "Document.tileFullPages", "file": "community-types/illustrator/document/tile-full-pages.md", "summary": "Open when looking up Document.tileFullPages in Shared Adobe platform.", "keywords": ["Document.tileFullPages"]},
-  {"topic": "Document.useDefaultScreen", "file": "community-types/illustrator/document/use-default-screen.md", "summary": "Open when looking up Document.useDefaultScreen in Shared Adobe platform.", "keywords": ["Document.useDefaultScreen"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Document.useDefaultScreen", "file": "community-types/illustrator/document/use-default-screen.md", "summary": "Open when looking up Document.useDefaultScreen in Shared Adobe platform.", "keywords": ["Document.useDefaultScreen"]}
 ]}

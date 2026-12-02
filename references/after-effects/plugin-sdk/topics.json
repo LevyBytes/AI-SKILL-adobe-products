@@ -88,6 +88,5 @@
   {"topic": "Plug-Ins... Reloaded", "file": "plugin-sdk/context-ppro-plug-ins-reloaded.md", "summary": "Open when working with plug-ins... reloaded in After Effects - C++ plugin SDK.", "keywords": ["Plug-Ins... Reloaded"]},
   {"topic": "Premiere Elements", "file": "plugin-sdk/context-ppro-premiere-elements.md", "summary": "Open when working with premiere elements in After Effects - C++ plugin SDK.", "keywords": ["Premiere Elements"]},
   {"topic": "Unsupported Features", "file": "plugin-sdk/context-ppro-unsupported-features.md", "summary": "Open when working with unsupported features in After Effects - C++ plugin SDK.", "keywords": ["Unsupported Features"]},
-  {"topic": "Other Hosts", "file": "plugin-sdk/context-ppro-other-hosts.md", "summary": "Open when working with other hosts in After Effects - C++ plugin SDK.", "keywords": ["Other Hosts"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Other Hosts", "file": "plugin-sdk/context-ppro-other-hosts.md", "summary": "Open when working with other hosts in After Effects - C++ plugin SDK.", "keywords": ["Other Hosts"]}
 ]}

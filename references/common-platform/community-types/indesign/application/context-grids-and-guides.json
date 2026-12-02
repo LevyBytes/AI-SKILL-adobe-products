@@ -8,6 +8,5 @@
   {"topic": "Application.namedGrids", "file": "community-types/indesign/application/named-grids.md", "summary": "Open when looking up Application.namedGrids in Shared Adobe platform.", "keywords": ["Application.namedGrids"]},
   {"topic": "Application.pasteboardPreferences", "file": "community-types/indesign/application/pasteboard-preferences.md", "summary": "Open when looking up Application.pasteboardPreferences in Shared Adobe platform.", "keywords": ["Application.pasteboardPreferences"]},
   {"topic": "Application.smartGuidePreferences", "file": "community-types/indesign/application/smart-guide-preferences.md", "summary": "Open when looking up Application.smartGuidePreferences in Shared Adobe platform.", "keywords": ["Application.smartGuidePreferences"]},
-  {"topic": "Application.storyGridData", "file": "community-types/indesign/application/story-grid-data.md", "summary": "Open when looking up Application.storyGridData in Shared Adobe platform.", "keywords": ["Application.storyGridData"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Application.storyGridData", "file": "community-types/indesign/application/story-grid-data.md", "summary": "Open when looking up Application.storyGridData in Shared Adobe platform.", "keywords": ["Application.storyGridData"]}
 ]}

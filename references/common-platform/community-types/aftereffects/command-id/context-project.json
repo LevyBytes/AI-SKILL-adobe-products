@@ -16,6 +16,5 @@
   {"topic": "_CommandID.OpenRecentProject2", "file": "community-types/aftereffects/command-id/open-recent-project2.md", "summary": "Open when looking up _CommandID.OpenRecentProject2 in Shared Adobe platform.", "keywords": ["_CommandID.OpenRecentProject2"]},
   {"topic": "_CommandID.OpenRecentProject3", "file": "community-types/aftereffects/command-id/open-recent-project3.md", "summary": "Open when looking up _CommandID.OpenRecentProject3 in Shared Adobe platform.", "keywords": ["_CommandID.OpenRecentProject3"]},
   {"topic": "_CommandID.OpenRecentProject4", "file": "community-types/aftereffects/command-id/open-recent-project4.md", "summary": "Open when looking up _CommandID.OpenRecentProject4 in Shared Adobe platform.", "keywords": ["_CommandID.OpenRecentProject4"]},
-  {"topic": "_CommandID.OpenRecentProject5", "file": "community-types/aftereffects/command-id/open-recent-project5.md", "summary": "Open when looking up _CommandID.OpenRecentProject5 in Shared Adobe platform.", "keywords": ["_CommandID.OpenRecentProject5"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "_CommandID.OpenRecentProject5", "file": "community-types/aftereffects/command-id/open-recent-project5.md", "summary": "Open when looking up _CommandID.OpenRecentProject5 in Shared Adobe platform.", "keywords": ["_CommandID.OpenRecentProject5"]}
 ]}

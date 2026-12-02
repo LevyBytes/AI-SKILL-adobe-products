@@ -6,6 +6,5 @@
   {"topic": "PathPoint.remove()", "file": "scripting/path-point/remove.md", "summary": "Open when looking up PathPoint.remove() in Illustrator.", "keywords": ["PathPoint.remove()"]},
   {"topic": "PathPoint.rightDirection", "file": "scripting/path-point/right-direction.md", "summary": "Open when looking up PathPoint.rightDirection in Illustrator.", "keywords": ["PathPoint.rightDirection"]},
   {"topic": "PathPoint.selected", "file": "scripting/path-point/selected.md", "summary": "Open when looking up PathPoint.selected in Illustrator.", "keywords": ["PathPoint.selected"]},
-  {"topic": "PathPoint.typename", "file": "scripting/path-point/typename.md", "summary": "Open when looking up PathPoint.typename in Illustrator.", "keywords": ["PathPoint.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PathPoint.typename", "file": "scripting/path-point/typename.md", "summary": "Open when looking up PathPoint.typename in Illustrator.", "keywords": ["PathPoint.typename"]}
 ]}

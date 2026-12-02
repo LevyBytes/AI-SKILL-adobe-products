@@ -10,6 +10,5 @@
   {"topic": "timeDelay", "file": "scripting/full-screen/time-delay.md", "summary": "Open when looking up timeDelay in Acrobat.", "keywords": ["timeDelay"]},
   {"topic": "transitions", "file": "scripting/full-screen/transitions.md", "summary": "Open when looking up transitions in Acrobat.", "keywords": ["transitions"]},
   {"topic": "usePageTiming", "file": "scripting/full-screen/use-page-timing.md", "summary": "Open when looking up usePageTiming in Acrobat.", "keywords": ["usePageTiming"]},
-  {"topic": "useTimer", "file": "scripting/full-screen/use-timer.md", "summary": "Open when looking up useTimer in Acrobat.", "keywords": ["useTimer"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "useTimer", "file": "scripting/full-screen/use-timer.md", "summary": "Open when looking up useTimer in Acrobat.", "keywords": ["useTimer"]}
 ]}

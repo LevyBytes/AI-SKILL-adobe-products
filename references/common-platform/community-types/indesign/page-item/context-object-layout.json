@@ -22,6 +22,5 @@
   {"topic": "PageItem.transformSequenceAgainIndividually", "file": "community-types/indesign/page-item/transform-sequence-again-individually.md", "summary": "Open when looking up PageItem.transformSequenceAgainIndividually in Shared Adobe platform.", "keywords": ["PageItem.transformSequenceAgainIndividually"]},
   {"topic": "PageItem.transformValuesOf", "file": "community-types/indesign/page-item/transform-values-of.md", "summary": "Open when looking up PageItem.transformValuesOf in Shared Adobe platform.", "keywords": ["PageItem.transformValuesOf"]},
   {"topic": "PageItem.verticalLayoutConstraints", "file": "community-types/indesign/page-item/vertical-layout-constraints.md", "summary": "Open when looking up PageItem.verticalLayoutConstraints in Shared Adobe platform.", "keywords": ["PageItem.verticalLayoutConstraints"]},
-  {"topic": "PageItem.visibleBounds", "file": "community-types/indesign/page-item/visible-bounds.md", "summary": "Open when looking up PageItem.visibleBounds in Shared Adobe platform.", "keywords": ["PageItem.visibleBounds"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "PageItem.visibleBounds", "file": "community-types/indesign/page-item/visible-bounds.md", "summary": "Open when looking up PageItem.visibleBounds in Shared Adobe platform.", "keywords": ["PageItem.visibleBounds"]}
 ]}

@@ -15,6 +15,5 @@
   {"topic": "transformAttrTopReference", "file": "document-model/transform-attribute-option/transform-attr-top-reference.md", "summary": "Open when looking up transformAttrTopReference in InDesign.", "keywords": ["transformAttrTopReference"]},
   {"topic": "transformAttrWidth", "file": "document-model/transform-attribute-option/transform-attr-width.md", "summary": "Open when looking up transformAttrWidth in InDesign.", "keywords": ["transformAttrWidth"]},
   {"topic": "transformAttrX", "file": "document-model/transform-attribute-option/transform-attr-x.md", "summary": "Open when looking up transformAttrX in InDesign.", "keywords": ["transformAttrX"]},
-  {"topic": "transformAttrY", "file": "document-model/transform-attribute-option/transform-attr-y.md", "summary": "Open when looking up transformAttrY in InDesign.", "keywords": ["transformAttrY"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "transformAttrY", "file": "document-model/transform-attribute-option/transform-attr-y.md", "summary": "Open when looking up transformAttrY in InDesign.", "keywords": ["transformAttrY"]}
 ]}

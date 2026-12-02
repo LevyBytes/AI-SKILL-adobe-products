@@ -7,6 +7,5 @@
   {"topic": "Text.multiStateObjects", "file": "community-types/indesign/text/multi-state-objects.md", "summary": "Open when looking up Text.multiStateObjects in Shared Adobe platform.", "keywords": ["Text.multiStateObjects"]},
   {"topic": "Text.radioButtons", "file": "community-types/indesign/text/radio-buttons.md", "summary": "Open when looking up Text.radioButtons in Shared Adobe platform.", "keywords": ["Text.radioButtons"]},
   {"topic": "Text.signatureFields", "file": "community-types/indesign/text/signature-fields.md", "summary": "Open when looking up Text.signatureFields in Shared Adobe platform.", "keywords": ["Text.signatureFields"]},
-  {"topic": "Text.textBoxes", "file": "community-types/indesign/text/text-boxes.md", "summary": "Open when looking up Text.textBoxes in Shared Adobe platform.", "keywords": ["Text.textBoxes"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Text.textBoxes", "file": "community-types/indesign/text/text-boxes.md", "summary": "Open when looking up Text.textBoxes in Shared Adobe platform.", "keywords": ["Text.textBoxes"]}
 ]}

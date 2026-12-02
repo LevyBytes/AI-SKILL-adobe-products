@@ -7,6 +7,5 @@
   {"topic": "NavigationPoints.IndexSignature", "file": "community-types/indesign/navigation-points/index-signature.md", "summary": "Open when looking up NavigationPoints.IndexSignature in Shared Adobe platform.", "keywords": ["NavigationPoints.IndexSignature"]},
   {"topic": "NavigationPoints.itemByRange", "file": "community-types/indesign/navigation-points/item-by-range.md", "summary": "Open when looking up NavigationPoints.itemByRange in Shared Adobe platform.", "keywords": ["NavigationPoints.itemByRange"]},
   {"topic": "NavigationPoints.length", "file": "community-types/indesign/navigation-points/length.md", "summary": "Open when looking up NavigationPoints.length in Shared Adobe platform.", "keywords": ["NavigationPoints.length"]},
-  {"topic": "NavigationPoints.toSource", "file": "community-types/indesign/navigation-points/to-source.md", "summary": "Open when looking up NavigationPoints.toSource in Shared Adobe platform.", "keywords": ["NavigationPoints.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "NavigationPoints.toSource", "file": "community-types/indesign/navigation-points/to-source.md", "summary": "Open when looking up NavigationPoints.toSource in Shared Adobe platform.", "keywords": ["NavigationPoints.toSource"]}
 ]}

@@ -17,6 +17,5 @@
   {"topic": "Twist references", "file": "scripting/twist/reference-index.md", "summary": "Open when looking up Twist in After Effects.", "keywords": ["Twist references"]},
   {"topic": "Wiggle paths references", "file": "scripting/wiggle-paths/reference-index.md", "summary": "Open when looking up Wiggle paths in After Effects.", "keywords": ["Wiggle paths references"]},
   {"topic": "Wiggle transform references", "file": "scripting/wiggle-transform/reference-index.md", "summary": "Open when looking up Wiggle transform in After Effects.", "keywords": ["Wiggle transform references"]},
-  {"topic": "Zig zag references", "file": "scripting/zig-zag/reference-index.md", "summary": "Open when looking up Zig zag in After Effects.", "keywords": ["Zig zag references"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Zig zag references", "file": "scripting/zig-zag/reference-index.md", "summary": "Open when looking up Zig zag in After Effects.", "keywords": ["Zig zag references"]}
 ]}

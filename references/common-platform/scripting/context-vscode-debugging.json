@@ -10,6 +10,5 @@
   {"topic": "Running the debugger references", "file": "scripting/running-the-debugger/reference-index.md", "summary": "Open when looking up Running the debugger in Shared Adobe platform.", "keywords": ["Running the debugger references"]},
   {"topic": "Selecting a debugging target references", "file": "scripting/selecting-a-debugging-target/reference-index.md", "summary": "Open when looking up Selecting a debugging target in Shared Adobe platform.", "keywords": ["Selecting a debugging target references"]},
   {"topic": "The VS Code Debugger", "file": "scripting/the-vs-code-debugger.md", "summary": "Open when looking up The VS Code Debugger in Shared Adobe platform.", "keywords": ["The VS Code Debugger"]},
-  {"topic": "VS Code Extension Features", "file": "scripting/vs-code-extension-features.md", "summary": "Open when looking up VS Code Extension Features in Shared Adobe platform.", "keywords": ["VS Code Extension Features"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "VS Code Extension Features", "file": "scripting/vs-code-extension-features.md", "summary": "Open when looking up VS Code Extension Features in Shared Adobe platform.", "keywords": ["VS Code Extension Features"]}
 ]}

@@ -41,6 +41,5 @@
   {"topic": "CheckBox.submitFormBehaviors", "file": "community-types/indesign/check-box/submit-form-behaviors.md", "summary": "Open when looking up CheckBox.submitFormBehaviors in Shared Adobe platform.", "keywords": ["CheckBox.submitFormBehaviors"]},
   {"topic": "CheckBox.textFrames", "file": "community-types/indesign/check-box/text-frames.md", "summary": "Open when looking up CheckBox.textFrames in Shared Adobe platform.", "keywords": ["CheckBox.textFrames"]},
   {"topic": "CheckBox.viewZoomBehaviors", "file": "community-types/indesign/check-box/view-zoom-behaviors.md", "summary": "Open when looking up CheckBox.viewZoomBehaviors in Shared Adobe platform.", "keywords": ["CheckBox.viewZoomBehaviors"]},
-  {"topic": "CheckBox.wmfs", "file": "community-types/indesign/check-box/wmfs.md", "summary": "Open when looking up CheckBox.wmfs in Shared Adobe platform.", "keywords": ["CheckBox.wmfs"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "CheckBox.wmfs", "file": "community-types/indesign/check-box/wmfs.md", "summary": "Open when looking up CheckBox.wmfs in Shared Adobe platform.", "keywords": ["CheckBox.wmfs"]}
 ]}

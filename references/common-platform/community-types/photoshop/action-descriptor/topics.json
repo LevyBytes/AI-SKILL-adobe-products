@@ -38,6 +38,5 @@
   {"topic": "ActionDescriptor.putString", "file": "community-types/photoshop/action-descriptor/put-string.md", "summary": "Open when looking up ActionDescriptor.putString in Shared Adobe platform.", "keywords": ["ActionDescriptor.putString"]},
   {"topic": "ActionDescriptor.putUnitDouble", "file": "community-types/photoshop/action-descriptor/put-unit-double.md", "summary": "Open when looking up ActionDescriptor.putUnitDouble in Shared Adobe platform.", "keywords": ["ActionDescriptor.putUnitDouble"]},
   {"topic": "ActionDescriptor.toStream", "file": "community-types/photoshop/action-descriptor/to-stream.md", "summary": "Open when looking up ActionDescriptor.toStream in Shared Adobe platform.", "keywords": ["ActionDescriptor.toStream"]},
-  {"topic": "ActionDescriptor.typename", "file": "community-types/photoshop/action-descriptor/typename.md", "summary": "Open when looking up ActionDescriptor.typename in Shared Adobe platform.", "keywords": ["ActionDescriptor.typename"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ActionDescriptor.typename", "file": "community-types/photoshop/action-descriptor/typename.md", "summary": "Open when looking up ActionDescriptor.typename in Shared Adobe platform.", "keywords": ["ActionDescriptor.typename"]}
 ]}

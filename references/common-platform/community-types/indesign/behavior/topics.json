@@ -7,6 +7,5 @@
   {"topic": "Behavior.behaviorEvent", "file": "community-types/indesign/behavior/behavior-event.md", "summary": "Open when looking up Behavior.behaviorEvent in Shared Adobe platform.", "keywords": ["Behavior.behaviorEvent"]},
   {"topic": "Behavior.enableBehavior", "file": "community-types/indesign/behavior/enable-behavior.md", "summary": "Open when looking up Behavior.enableBehavior in Shared Adobe platform.", "keywords": ["Behavior.enableBehavior"]},
   {"topic": "Behavior.properties", "file": "community-types/indesign/behavior/properties.md", "summary": "Open when looking up Behavior.properties in Shared Adobe platform.", "keywords": ["Behavior.properties"]},
-  {"topic": "Behavior.remove", "file": "community-types/indesign/behavior/remove.md", "summary": "Open when looking up Behavior.remove in Shared Adobe platform.", "keywords": ["Behavior.remove"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "Behavior.remove", "file": "community-types/indesign/behavior/remove.md", "summary": "Open when looking up Behavior.remove in Shared Adobe platform.", "keywords": ["Behavior.remove"]}
 ]}

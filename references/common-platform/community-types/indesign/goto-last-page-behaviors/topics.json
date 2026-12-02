@@ -7,6 +7,5 @@
   {"topic": "GotoLastPageBehaviors.IndexSignature", "file": "community-types/indesign/goto-last-page-behaviors/index-signature.md", "summary": "Open when looking up GotoLastPageBehaviors.IndexSignature in Shared Adobe platform.", "keywords": ["GotoLastPageBehaviors.IndexSignature"]},
   {"topic": "GotoLastPageBehaviors.itemByRange", "file": "community-types/indesign/goto-last-page-behaviors/item-by-range.md", "summary": "Open when looking up GotoLastPageBehaviors.itemByRange in Shared Adobe platform.", "keywords": ["GotoLastPageBehaviors.itemByRange"]},
   {"topic": "GotoLastPageBehaviors.length", "file": "community-types/indesign/goto-last-page-behaviors/length.md", "summary": "Open when looking up GotoLastPageBehaviors.length in Shared Adobe platform.", "keywords": ["GotoLastPageBehaviors.length"]},
-  {"topic": "GotoLastPageBehaviors.toSource", "file": "community-types/indesign/goto-last-page-behaviors/to-source.md", "summary": "Open when looking up GotoLastPageBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoLastPageBehaviors.toSource"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "GotoLastPageBehaviors.toSource", "file": "community-types/indesign/goto-last-page-behaviors/to-source.md", "summary": "Open when looking up GotoLastPageBehaviors.toSource in Shared Adobe platform.", "keywords": ["GotoLastPageBehaviors.toSource"]}
 ]}

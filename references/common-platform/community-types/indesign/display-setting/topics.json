@@ -8,6 +8,5 @@
   {"topic": "DisplaySetting.properties", "file": "community-types/indesign/display-setting/properties.md", "summary": "Open when looking up DisplaySetting.properties in Shared Adobe platform.", "keywords": ["DisplaySetting.properties"]},
   {"topic": "DisplaySetting.raster", "file": "community-types/indesign/display-setting/raster.md", "summary": "Open when looking up DisplaySetting.raster in Shared Adobe platform.", "keywords": ["DisplaySetting.raster"]},
   {"topic": "DisplaySetting.transparency", "file": "community-types/indesign/display-setting/transparency.md", "summary": "Open when looking up DisplaySetting.transparency in Shared Adobe platform.", "keywords": ["DisplaySetting.transparency"]},
-  {"topic": "DisplaySetting.vector", "file": "community-types/indesign/display-setting/vector.md", "summary": "Open when looking up DisplaySetting.vector in Shared Adobe platform.", "keywords": ["DisplaySetting.vector"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "DisplaySetting.vector", "file": "community-types/indesign/display-setting/vector.md", "summary": "Open when looking up DisplaySetting.vector in Shared Adobe platform.", "keywords": ["DisplaySetting.vector"]}
 ]}

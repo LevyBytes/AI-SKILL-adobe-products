@@ -40,6 +40,5 @@
   {"topic": "FootnoteOption.spaceBetween", "file": "community-types/indesign/footnote-option/space-between.md", "summary": "Open when looking up FootnoteOption.spaceBetween in Shared Adobe platform.", "keywords": ["FootnoteOption.spaceBetween"]},
   {"topic": "FootnoteOption.spacer", "file": "community-types/indesign/footnote-option/spacer.md", "summary": "Open when looking up FootnoteOption.spacer in Shared Adobe platform.", "keywords": ["FootnoteOption.spacer"]},
   {"topic": "FootnoteOption.startAt", "file": "community-types/indesign/footnote-option/start-at.md", "summary": "Open when looking up FootnoteOption.startAt in Shared Adobe platform.", "keywords": ["FootnoteOption.startAt"]},
-  {"topic": "FootnoteOption.suffix", "file": "community-types/indesign/footnote-option/suffix.md", "summary": "Open when looking up FootnoteOption.suffix in Shared Adobe platform.", "keywords": ["FootnoteOption.suffix"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "FootnoteOption.suffix", "file": "community-types/indesign/footnote-option/suffix.md", "summary": "Open when looking up FootnoteOption.suffix in Shared Adobe platform.", "keywords": ["FootnoteOption.suffix"]}
 ]}

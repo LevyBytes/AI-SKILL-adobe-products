@@ -4,6 +4,5 @@
   {"topic": "ObjectStyle labels and metadata", "file": "community-types/indesign/object-style/labels-and-metadata.md", "summary": "Open when looking up ObjectStyle labels and metadata in Shared Adobe platform.", "keywords": ["ObjectStyle labels and metadata"]},
   {"topic": "ObjectStyle object lifecycle", "file": "community-types/indesign/object-style/object-lifecycle.md", "summary": "Open when looking up ObjectStyle object lifecycle in Shared Adobe platform.", "keywords": ["ObjectStyle object lifecycle"]},
   {"topic": "ObjectStyle object resolution", "file": "community-types/indesign/object-style/object-resolution.md", "summary": "Open when looking up ObjectStyle object resolution in Shared Adobe platform.", "keywords": ["ObjectStyle object resolution"]},
-  {"topic": "ObjectStyle.properties", "file": "community-types/indesign/object-style/properties.md", "summary": "Open when looking up ObjectStyle.properties in Shared Adobe platform.", "keywords": ["ObjectStyle.properties"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "ObjectStyle.properties", "file": "community-types/indesign/object-style/properties.md", "summary": "Open when looking up ObjectStyle.properties in Shared Adobe platform.", "keywords": ["ObjectStyle.properties"]}
 ]}

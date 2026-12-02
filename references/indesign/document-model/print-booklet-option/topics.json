@@ -21,6 +21,5 @@
   {"topic": "spaceBetweenPages", "file": "document-model/print-booklet-option/space-between-pages.md", "summary": "Open when looking up spaceBetweenPages in InDesign.", "keywords": ["spaceBetweenPages"]},
   {"topic": "topMargin", "file": "document-model/print-booklet-option/top-margin.md", "summary": "Open when looking up topMargin in InDesign.", "keywords": ["topMargin"]},
   {"topic": "toSource", "file": "document-model/print-booklet-option/to-source.md", "summary": "Open when looking up toSource in InDesign.", "keywords": ["toSource"]},
-  {"topic": "toSpecifier", "file": "document-model/print-booklet-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]},
-  {"topic": "Reference Language Selection", "file": "languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+  {"topic": "toSpecifier", "file": "document-model/print-booklet-option/to-specifier.md", "summary": "Open when looking up toSpecifier in InDesign.", "keywords": ["toSpecifier"]}
 ]}
