@@ -1,12 +1,24 @@
 # Adobe Products Agent Skill
 
-![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](.github/readme-banner.png)
+![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](.github/readme-banner.svg)
 
 Gives Claude Code, Codex and other coding agents the documentation for eleven Adobe product areas, from desktop workflows to ExtendScript, UXP, plug-in SDKs and cloud APIs, so they can check object models, method arguments and host requirements before they write a script or explain a workflow.
 
 **Status: early draft.** The reference pages are in place; scripts, assets and evaluations will be added over time.
 
 ## Install
+
+### Quick install
+
+This needs [Node.js](https://nodejs.org/en/download) 22.20 or newer and [Git](https://git-scm.com/downloads), and uses the open source [skills CLI](https://github.com/vercel-labs/skills):
+
+```sh
+npx skills add LevyBytes/AI-SKILL-adobe-products
+```
+
+It asks which of your agents should get the skill, and whether to install it for the current project or your whole account. The CLI sends anonymous usage data to [skills.sh](https://www.skills.sh/), such as the repository, the skill and the agents you chose, and asks it for the skill's security audit results. Setting `DISABLE_TELEMETRY=1` turns off both.
+
+### One copy for every agent
 
 These commands make a skills folder, copy this skill into it, and link it into the folders Claude Code and Codex load skills from. Linking saves storage space: every agent and project uses the one copy in the skills folder instead of keeping a duplicate of its own, and an update to that copy reaches all of them. The example keeps the skills folder at `D:\dev\SKILLS` on Windows and `~/dev/SKILLS` on Linux, and names it with an environment variable, `DEVSKILLS`; any folder works. Copying the repository needs [Git](https://git-scm.com/downloads).
 
@@ -195,6 +207,24 @@ ln -s "$DEVSKILLS/adobe-products" ~/.agents/skills/adobe-products
 ```
 
 </details>
+
+## Supported agents
+
+This is a standard [Agent Skills](https://agentskills.io/) folder. The shared copy above is linked into both folders in this table, so every agent listed can find it.
+
+| Agent | Loads the skill from | Name for `npx skills add --agent` |
+| --- | --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills` | `claude-code` |
+| [Codex](https://developers.openai.com/codex/skills) | `~/.agents/skills` | `codex` |
+| [Google Antigravity](https://antigravity.google/docs/skills) app and CLI | `~/.agents/skills` | `antigravity-cli` |
+| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | `~/.agents/skills` | `github-copilot` |
+| [Cursor](https://cursor.com/docs/skills) | `~/.agents/skills` | `cursor` |
+| [Pi](https://pi.dev/docs/latest/skills) | `~/.agents/skills` | `pi` |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/HEAD/packages/skill/skill-filesystem/README.md) | `~/.agents/skills` | none of its own; installing for `codex` fills the folder it reads |
+
+The standalone Antigravity IDE is not in the table, because the shared copy does not reach it: it loads skills for your whole account from `~/.gemini/config/skills`. To install it there, add `--agent antigravity --global` to the quick install command.
+
+The skill is used with Claude Code and Codex. For the other agents, the folder comes from each agent's own documentation, and the skill has not been tried in them yet.
 
 ## Use
 

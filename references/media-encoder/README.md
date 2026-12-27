@@ -1,6 +1,6 @@
 # Adobe Media Encoder: encoding queues, presets and scripting
 
-![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.png)
+![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
 Part of the [Adobe Products agent skill](../../README.md), this product area covers queues, presets, watch folders, formats, export settings and publishing destinations. Its 311 pages include 222 on desktop workflows and 82 on scripting, alongside 2 automation scripts. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
 

@@ -1,6 +1,6 @@
 # Adobe Firefly: generative image, vector, audio and video, and Firefly APIs
 
-![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.png)
+![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
 Part of the [Adobe Products agent skill](../../README.md), this product area covers image, vector, audio and video generation and editing, Boards, the video editor, custom models and enterprise features. Its 1,136 pages include 872 on web workflows and 250 on the cloud service APIs, alongside 34 Node.js and Python API examples. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
 

@@ -1,6 +1,6 @@
 # Adobe Premiere Pro: video editing, UXP, scripting and plug-in samples
 
-![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.png)
+![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
 Part of the [Adobe Products agent skill](../../README.md), this product area covers timelines, media and proxies, text-based editing, captions, audio mixing, effects and export. Its 4,880 pages include 2,513 on desktop workflows, 1,925 on UXP plugins and APIs, 400 on scripting and 40 on plug-in samples. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
 

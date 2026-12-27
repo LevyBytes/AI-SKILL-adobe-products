@@ -1,6 +1,6 @@
 # Adobe After Effects: compositing, expressions, scripting and the C++ plug-in SDK
 
-![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.png)
+![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
 Part of the [Adobe Products agent skill](../../README.md), this product area covers compositions, layers, animation, expressions, tracking, keying, effects, 3D and rendering. Its 5,665 pages include 2,602 on desktop workflows, 2,036 on the C++ plug-in SDK and 1,025 on ExtendScript scripting objects. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
 

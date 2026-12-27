@@ -1,6 +1,6 @@
 # Adobe Illustrator: vector artwork, Illustrator scripting and cloud automation
 
-![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.png)
+![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
 Part of the [Adobe Products agent skill](../../README.md), this product area covers paths, shapes, typography, color, artboards, layers, effects and generative artwork. Its 4,224 pages include 2,696 on scripting, 1,460 on desktop workflows and 66 on cloud service APIs. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
 

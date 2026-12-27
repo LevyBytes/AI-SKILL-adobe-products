@@ -1,6 +1,6 @@
 # Adobe InCopy: editorial stories, assignments and InDesign collaboration
 
-![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.png)
+![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
 Part of the [Adobe Products agent skill](../../README.md), this product area covers managed stories and assignments, collaboration with InDesign, copy editing, tracked changes and notes in 977 pages. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
 

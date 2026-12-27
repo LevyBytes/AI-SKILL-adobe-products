@@ -1,6 +1,6 @@
 # Adobe Photoshop: image editing, UXP plugins and Photoshop cloud APIs
 
-![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.png)
+![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
 Part of the [Adobe Products agent skill](../../README.md), this product area covers layers, selections, masks, color, typography, filters, automation and export. Its 4,738 pages include 1,955 on UXP plugins and APIs, 1,434 on cloud service APIs, 1,206 on desktop workflows and 141 on plug-in samples. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
 
