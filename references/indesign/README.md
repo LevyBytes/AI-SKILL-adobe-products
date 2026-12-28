@@ -2,25 +2,21 @@
 
 ![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
-This product area of the [Adobe Products agent skill](../../README.md) is structured as 33,857 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
+This product area of the [Adobe Products agent skill](../../README.md) is structured as 30,900 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
 
 ## Scope
 
-This product area covers page layout, documents and books, typography, tables, interactive documents and publishing. Its 33,857 pages include 30,331 on the document object model used by scripts, 2,651 on desktop workflows and 873 on UXP plugins and APIs.
+This product area covers page layout, documents and books, typography, tables, interactive documents and publishing.
 
-Its catalog is [INDEX.md](INDEX.md).
+[INDEX.md](INDEX.md) is the full catalog.
 
 ## Skill Contents
 
 | Reference area | Pages |
 | --- | ---: |
-| [Desktop workflows](desktop/reference-index.md) | 2,651 |
-| [InDesign document object model](document-model/reference-index.md) | 30,331 |
-| [UXP plugins and APIs](uxp/reference-index.md) | 873 |
-
-## Installation
-
-This product area installs with the parent skill, as described in [Installation](../../README.md#installation).
+| [Desktop workflows](desktop/reference-index.md) | 2,146 |
+| [InDesign document object model](document-model/reference-index.md) | 28,049 |
+| [UXP plugins and APIs](uxp/reference-index.md) | 705 |
 
 ## Contributing
 
@@ -30,4 +26,7 @@ Contributions follow the parent skill's process, as described in [CONTRIBUTING](
 
 The reference pages are interpreted from the [official documentation](https://helpx.adobe.com/indesign.html). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](../../LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
+Adobe Products Agent Skill is dual-licensed under [MIT](../../LICENSE-MIT) or [Apache-2.0](../../LICENSE-APACHE), at your option.
+Copyright (c) 2026 David Levy (LevyBytes) and the Adobe Products Agent Skill contributors. Required notices are in [NOTICE](../../NOTICE).
+
+This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.

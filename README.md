@@ -2,7 +2,7 @@
 
 ![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](.github/readme-banner.svg)
 
-Adobe desktop, scripting, plug-in SDK and service API documentation, structured as 80,907 reference pages in eleven product areas for AI coding agents. Scripts will be added as they are developed or contributed.
+Adobe desktop, scripting, plug-in SDK and service API documentation, structured as 71,726 reference pages in eleven product areas for AI coding agents. Scripts will be added as they are developed or contributed.
 
 ## Scope
 
@@ -10,51 +10,51 @@ This skill covers Acrobat, After Effects, Audition, Firefly, Illustrator, InCopy
 
 ## Skill Contents
 
-The reference pages are grouped into eleven product areas. Each product index notes its host, platform, runtime and version requirements, since desktop scripting, UXP and cloud APIs can expose different operations within one product.
+Each product index notes its host, platform, runtime and version requirements, since desktop scripting, UXP and cloud APIs can expose different operations within one product.
 
 ### Acrobat: PDF workflows, Acrobat JavaScript and PDF Services API
 
-[Acrobat](references/acrobat/README.md) covers creating, editing, reviewing, signing and securing PDFs on desktop, web and mobile. Its 4,836 pages include 1,496 on Acrobat JavaScript scripting, 1,146 on the PDF Services API, 197 on the PDF Embed API, 138 on the Document Generation API, 148 on Acrobat AI workflows and 112 on application integrations.
+[Acrobat](references/acrobat/README.md) covers creating, editing, reviewing, signing and securing PDFs on desktop, web and mobile. Its 3,892 pages include 1,355 on Acrobat JavaScript scripting, 821 on the PDF Services API, 177 on the PDF Embed API, 116 on the Document Generation API, 124 on Acrobat AI workflows and 87 on application integrations.
 
 ### After Effects: compositing, expressions, scripting and the C++ plug-in SDK
 
-[After Effects](references/after-effects/README.md) covers compositions, layers, animation, expressions, tracking, keying, effects, 3D and rendering. Its 5,665 pages include 2,602 on desktop workflows, 2,036 on the C++ plug-in SDK and 1,025 on ExtendScript scripting objects.
+[After Effects](references/after-effects/README.md) covers compositions, layers, animation, expressions, tracking, keying, effects, 3D and rendering. Its 4,775 pages include 2,303 on desktop workflows, 1,618 on the C++ plug-in SDK and 854 on ExtendScript scripting objects.
 
 ### Audition: audio recording, restoration and mixing
 
-[Audition](references/audition/README.md) covers recording, Waveform editing, Multitrack mixing, restoration, effects, audio analysis and podcast production in 570 pages.
+[Audition](references/audition/README.md) covers recording, Waveform editing, Multitrack mixing, restoration, effects, audio analysis and podcast production in 479 pages.
 
 ### Firefly: generative image, vector, audio and video, and Firefly APIs
 
-[Firefly](references/firefly/README.md) covers image, vector, audio and video generation and editing, Boards, the video editor, custom models and enterprise features. Its 1,136 pages include 872 on web workflows and 250 on the cloud service APIs, alongside 34 Node.js and Python API examples.
+[Firefly](references/firefly/README.md) covers image, vector, audio and video generation and editing, Boards, the video editor, custom models and enterprise features. Its 878 pages include 660 on web workflows and 210 on the cloud service APIs, alongside 34 Node.js and Python API examples.
 
 ### Illustrator: vector artwork, Illustrator scripting and cloud automation
 
-[Illustrator](references/illustrator/README.md) covers paths, shapes, typography, color, artboards, layers, effects and generative artwork. Its 4,224 pages include 2,696 on scripting, 1,460 on desktop workflows and 66 on cloud service APIs.
+[Illustrator](references/illustrator/README.md) covers paths, shapes, typography, color, artboards, layers, effects and generative artwork. Its 3,448 pages include 2,230 on scripting, 1,161 on desktop workflows and 57 on cloud service APIs.
 
 ### InCopy: editorial stories, assignments and InDesign collaboration
 
-[InCopy](references/incopy/README.md) covers managed stories and assignments, collaboration with InDesign, copy editing, tracked changes and notes in 977 pages.
+[InCopy](references/incopy/README.md) covers managed stories and assignments, collaboration with InDesign, copy editing, tracked changes and notes in 881 pages.
 
 ### InDesign: page layout, the InDesign scripting object model and UXP
 
-[InDesign](references/indesign/README.md) covers page layout, documents and books, typography, tables, interactive documents and publishing. Its 33,857 pages include 30,331 on the document object model used by scripts, 2,651 on desktop workflows and 873 on UXP plugins and APIs.
+[InDesign](references/indesign/README.md) covers page layout, documents and books, typography, tables, interactive documents and publishing. Its 30,900 pages include 28,049 on the document object model used by scripts, 2,146 on desktop workflows and 705 on UXP plugins and APIs.
 
 ### Media Encoder: encoding queues, presets and scripting
 
-[Media Encoder](references/media-encoder/README.md) covers queues, presets, watch folders, formats, export settings and publishing destinations. Its 311 pages include 222 on desktop workflows and 82 on scripting, alongside 2 automation scripts.
+[Media Encoder](references/media-encoder/README.md) covers queues, presets, watch folders, formats, export settings and publishing destinations. Its 252 pages include 186 on desktop workflows and 65 on scripting, alongside 2 automation scripts.
 
 ### Photoshop: image editing, UXP plugins and Photoshop cloud APIs
 
-[Photoshop](references/photoshop/README.md) covers layers, selections, masks, color, typography, filters, automation and export. Its 4,738 pages include 1,955 on UXP plugins and APIs, 1,434 on cloud service APIs, 1,206 on desktop workflows and 141 on plug-in samples.
+[Photoshop](references/photoshop/README.md) covers layers, selections, masks, color, typography, filters, automation and export. Its 3,924 pages include 1,656 on UXP plugins and APIs, 1,188 on cloud service APIs, 962 on desktop workflows and 118 on plug-in samples.
 
 ### Premiere Pro: video editing, UXP, scripting and plug-in samples
 
-[Premiere Pro](references/premiere-pro/README.md) covers timelines, media and proxies, text-based editing, captions, audio mixing, effects and export. Its 4,880 pages include 2,513 on desktop workflows, 1,925 on UXP plugins and APIs, 400 on scripting and 40 on plug-in samples.
+[Premiere Pro](references/premiere-pro/README.md) covers timelines, media and proxies, text-based editing, captions, audio mixing, effects and export. Its 3,976 pages include 1,982 on desktop workflows, 1,596 on UXP plugins and APIs, 363 on scripting and 35 on plug-in samples.
 
 ### Shared Adobe platform: ExtendScript, ScriptUI and CEP extensions
 
-[Shared Adobe platform](references/common-platform/README.md) covers the developer APIs that several Adobe apps share: ExtendScript, ScriptUI, BridgeTalk, Socket, ExternalObject and XMPScript, plus CEP extensions. Its 19,713 pages include 1,153 on scripting, 833 on CEP and 17,725 on separately attributed community type declarations.
+[Shared Adobe platform](references/common-platform/README.md) covers the developer APIs that several Adobe apps share: ExtendScript, ScriptUI, BridgeTalk, Socket, ExternalObject and XMPScript, plus CEP extensions. Its 18,320 pages include 933 on scripting, 718 on CEP and 16,669 on separately attributed community type declarations.
 
 ## Open Source Creative Apps
 
@@ -372,4 +372,7 @@ Pull requests are accepted from approved contributors. Open an issue that descri
 
 The reference pages are interpreted from the [official documentation](https://developer.adobe.com/). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
+Adobe Products Agent Skill is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+Copyright (c) 2026 David Levy (LevyBytes) and the Adobe Products Agent Skill contributors. Required notices are in [NOTICE](NOTICE).
+
+This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.

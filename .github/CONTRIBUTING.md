@@ -8,4 +8,6 @@ Pull requests are accepted from approved contributors only.
 
 New maintainers are approved the same way: open an issue, and the maintainer reviews it and your GitHub account.
 
+Contributions are dual-licensed under [MIT](../LICENSE-MIT) or [Apache-2.0](../LICENSE-APACHE), at the user's option.
+
 Report a security problem privately, as [SECURITY.md](../SECURITY.md) describes, not in an issue.

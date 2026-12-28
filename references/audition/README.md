@@ -2,23 +2,19 @@
 
 ![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
-This product area of the [Adobe Products agent skill](../../README.md) is structured as 570 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
+This product area of the [Adobe Products agent skill](../../README.md) is structured as 479 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
 
 ## Scope
 
 This product area covers recording, Waveform editing, Multitrack mixing, restoration, effects, audio analysis and podcast production.
 
-Its catalog is [INDEX.md](INDEX.md).
+[INDEX.md](INDEX.md) is the full catalog.
 
 ## Skill Contents
 
 | Reference area | Pages |
 | --- | ---: |
-| [Desktop workflows](desktop/reference-index.md) | 568 |
-
-## Installation
-
-This product area installs with the parent skill, as described in [Installation](../../README.md#installation).
+| [Desktop workflows](desktop/reference-index.md) | 479 |
 
 ## Contributing
 
@@ -28,4 +24,7 @@ Contributions follow the parent skill's process, as described in [CONTRIBUTING](
 
 The reference pages are interpreted from the [official documentation](https://helpx.adobe.com/audition.html). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](../../LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
+Adobe Products Agent Skill is dual-licensed under [MIT](../../LICENSE-MIT) or [Apache-2.0](../../LICENSE-APACHE), at your option.
+Copyright (c) 2026 David Levy (LevyBytes) and the Adobe Products Agent Skill contributors. Required notices are in [NOTICE](../../NOTICE).
+
+This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.

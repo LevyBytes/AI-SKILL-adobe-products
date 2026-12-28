@@ -1,10 +1,10 @@
 ---
 name: adobe-products
 description: "Use when a task needs Adobe product documentation, workflows, scripting, plugins, SDKs or service APIs for Acrobat, Photoshop, Illustrator, InDesign, InCopy, Premiere Pro, After Effects, Audition, Media Encoder, Firefly, or shared CEP, ExtendScript and ScriptUI. Not for other creative software or generic image or PDF tasks without an Adobe product."
-license: Apache-2.0
+license: MIT OR Apache-2.0
 metadata:
   skill-type: "collection"
-  last-updated: "2026-10-28"
+  last-updated: "2026-12-28"
 ---
 
 # Context Router
