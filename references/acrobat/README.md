@@ -2,11 +2,15 @@
 
 ![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
-Part of the [Adobe Products agent skill](../../README.md), this product area covers creating, editing, reviewing, signing and securing PDFs on desktop, web and mobile. Its 4,836 pages include 1,496 on Acrobat JavaScript scripting, 1,146 on the PDF Services API, 197 on the PDF Embed API, 138 on the Document Generation API, 148 on Acrobat AI workflows and 112 on application integrations. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
+This product area of the [Adobe Products agent skill](../../README.md) is structured as 4,836 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
 
-**Status: early draft.** The reference pages are in place; scripts, assets and evaluations will be added over time.
+## Scope
 
-## What's inside
+This product area covers creating, editing, reviewing, signing and securing PDFs on desktop, web and mobile. Its 4,836 pages include 1,496 on Acrobat JavaScript scripting, 1,146 on the PDF Services API, 197 on the PDF Embed API, 138 on the Document Generation API, 148 on Acrobat AI workflows and 112 on application integrations.
+
+Its catalog is [INDEX.md](INDEX.md).
+
+## Skill Contents
 
 | Reference area | Pages |
 | --- | ---: |
@@ -20,20 +24,16 @@ Part of the [Adobe Products agent skill](../../README.md), this product area cov
 | [Scripting APIs](scripting/reference-index.md) | 1,496 |
 | [Web workflows](web/reference-index.md) | 393 |
 
-## When agents open this product area
+## Installation
 
-Use when creating, editing, reviewing, signing, securing, or troubleshooting PDFs in Adobe Acrobat desktop, web, or Reader; automating Acrobat with JavaScript; or integrating Adobe PDF Services, Document Generation, PDF Extract, PDF Embed, or electronic seals. Includes forms, accessibility, printing, and Acrobat AI workflows.
-
-## The work behind the references
-
-Adobe Acrobat references for document workflows, PDF automation and application integration. Desktop, web and mobile tasks have separate routes from JavaScript and document-service APIs, keeping the relevant product surface explicit. Examples apply to desktop, web, mobile or service behavior as each reference states, and the index also links Document Generation, PDF Embed, application integrations and AI workflows.
+This product area installs with the parent skill, as described in [Installation](../../README.md#installation).
 
 ## Contributing
 
-Contributions follow the parent skill's process: pull requests are accepted from approved contributors only, after the maintainer reviews and approves an issue. See [CONTRIBUTING](../../.github/CONTRIBUTING.md).
+Contributions follow the parent skill's process, as described in [CONTRIBUTING](../../.github/CONTRIBUTING.md).
 
-## Sources and license
+## Sources and License
 
-Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://helpx.adobe.com/acrobat.html) when dealing with defects or issues that may come up from interpreting this skill's references.
+The reference pages are interpreted from the [official documentation](https://helpx.adobe.com/acrobat.html). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](../../LICENSE). Part of the [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library.
+Licensed under **Apache-2.0**; see [LICENSE](../../LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.

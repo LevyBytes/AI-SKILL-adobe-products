@@ -2,30 +2,30 @@
 
 ![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
-Part of the [Adobe Products agent skill](../../README.md), this product area covers managed stories and assignments, collaboration with InDesign, copy editing, tracked changes and notes in 977 pages. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
+This product area of the [Adobe Products agent skill](../../README.md) is structured as 977 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
 
-**Status: early draft.** The reference pages are in place; scripts, assets and evaluations will be added over time.
+## Scope
 
-## What's inside
+This product area covers managed stories and assignments, collaboration with InDesign, copy editing, tracked changes and notes.
+
+Its catalog is [INDEX.md](INDEX.md).
+
+## Skill Contents
 
 | Reference area | Pages |
 | --- | ---: |
 | [Desktop workflows](desktop/reference-index.md) | 975 |
 
-## When agents open this product area
+## Installation
 
-Use when a task concerns Adobe InCopy editorial work: managed stories and assignments, InDesign collaboration, copy editing, tracked changes and notes, typography and CJK text, tables, placed graphics, references and links, XML, or document export and printing.
-
-## The work behind the references
-
-Adobe InCopy references for editorial work within a publishing workflow. The material connects managed stories and assignments with copy editing, collaboration, typography and document exchange. Workflows depend on their document and assignment context and keep the documented InDesign collaboration and version requirements.
+This product area installs with the parent skill, as described in [Installation](../../README.md#installation).
 
 ## Contributing
 
-Contributions follow the parent skill's process: pull requests are accepted from approved contributors only, after the maintainer reviews and approves an issue. See [CONTRIBUTING](../../.github/CONTRIBUTING.md).
+Contributions follow the parent skill's process, as described in [CONTRIBUTING](../../.github/CONTRIBUTING.md).
 
-## Sources and license
+## Sources and License
 
-Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://helpx.adobe.com/incopy.html) when dealing with defects or issues that may come up from interpreting this skill's references.
+The reference pages are interpreted from the [official documentation](https://helpx.adobe.com/incopy.html). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](../../LICENSE). Part of the [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library.
+Licensed under **Apache-2.0**; see [LICENSE](../../LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.

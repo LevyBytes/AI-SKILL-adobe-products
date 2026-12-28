@@ -2,30 +2,30 @@
 
 ![Adobe Products agent skill: Creative Workflows, Scripting + Plugins, Cloud + APIs](../../.github/readme-banner.svg)
 
-Part of the [Adobe Products agent skill](../../README.md), this product area covers recording, Waveform editing, Multitrack mixing, restoration, effects, audio analysis and podcast production in 570 pages. Its catalog is [INDEX.md](INDEX.md); it installs with the parent skill, as described in [Install](../../README.md#install).
+This product area of the [Adobe Products agent skill](../../README.md) is structured as 570 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
 
-**Status: early draft.** The reference pages are in place; scripts, assets and evaluations will be added over time.
+## Scope
 
-## What's inside
+This product area covers recording, Waveform editing, Multitrack mixing, restoration, effects, audio analysis and podcast production.
+
+Its catalog is [INDEX.md](INDEX.md).
+
+## Skill Contents
 
 | Reference area | Pages |
 | --- | ---: |
 | [Desktop workflows](desktop/reference-index.md) | 568 |
 
-## When agents open this product area
+## Installation
 
-Use when a task concerns Adobe Audition audio recording, Waveform editing, Multitrack mixing, restoration, effects, audio analysis, podcast production, surround sound, or saving and exporting audio.
-
-## The work behind the references
-
-Adobe Audition references for recording, editing, restoring and mixing audio. The material connects Waveform and Multitrack work with analysis, effects and export guidance for production tasks. Procedures depend on the editing mode and audio workflow and keep their documented version, channel and output-format conditions.
+This product area installs with the parent skill, as described in [Installation](../../README.md#installation).
 
 ## Contributing
 
-Contributions follow the parent skill's process: pull requests are accepted from approved contributors only, after the maintainer reviews and approves an issue. See [CONTRIBUTING](../../.github/CONTRIBUTING.md).
+Contributions follow the parent skill's process, as described in [CONTRIBUTING](../../.github/CONTRIBUTING.md).
 
-## Sources and license
+## Sources and License
 
-Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://helpx.adobe.com/audition.html) when dealing with defects or issues that may come up from interpreting this skill's references.
+The reference pages are interpreted from the [official documentation](https://helpx.adobe.com/audition.html). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](../../LICENSE). Part of the [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library.
+Licensed under **Apache-2.0**; see [LICENSE](../../LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
