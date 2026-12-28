@@ -356,7 +356,7 @@ A scripted installation is available from my [skill-drafting](https://github.com
 | [Codex](https://developers.openai.com/codex/skills) | `~/.agents/skills` |
 | [Google Antigravity](https://antigravity.google/docs/skills) | `~/.gemini/config/skills` |
 | [GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | `~/.agents/skills` |
-| [Cursor](https://cursor.com/docs/skills) | `~/.agents/skills` |
+| [Grok Build](https://docs.grok.com/build/agents-window/skills) (formerly Cursor) | `~/.agents/skills` |
 | [Pi](https://pi.dev/docs/latest/skills) | `~/.agents/skills` |
 | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/HEAD/packages/skill/skill-filesystem/README.md) | `~/.agents/skills` |
 

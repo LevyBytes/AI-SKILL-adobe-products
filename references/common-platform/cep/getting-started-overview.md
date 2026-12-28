@@ -16,6 +16,4 @@ The [example extension animation](https://raw.githubusercontent.com/Adobe-CEP/Ge
 - [Client-side debugging](client-side-debugging.md)
 - [CEP reference index](reference-index.md)
 
-## Source
-
-Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://github.com/Adobe-CEP/Getting-Started-guides/blob/master/readme.md) when dealing with defects or issues that may come up from interpreting this skill's references.
+Source: [Getting-Started-guides/readme.md](https://github.com/Adobe-CEP/Getting-Started-guides/blob/master/readme.md)
