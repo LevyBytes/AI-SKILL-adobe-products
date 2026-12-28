@@ -1,6 +1,6 @@
 # Known And Fixed Issues
 
-Covers: Troubleshoot; Known and fixed issues.
+Contents: Troubleshoot; Known and fixed issues.
 
 ## Known and fixed issues
 

@@ -4,7 +4,7 @@ Search Last updated on Apr 2, 2025
 
 Push your 3D animation compositions further by tapping into a handful of handy After Effects features.
 
-What this article covers:
+Contents:
 
 - Set preferences for 3D layers
 - Use the composition panel toolbar for 3D workflows

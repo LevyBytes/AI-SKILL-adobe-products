@@ -1,6 +1,6 @@
 # Firefly Graph Overview
 
-Covers: Firefly Graph; Firefly Graph overview.
+Contents: Firefly Graph; Firefly Graph overview.
 
 ## Firefly Graph overview
 

@@ -1,6 +1,6 @@
 # Select Objects
 
-Covers: Manage objects; Object selection methods and preferences; Select objects; Select objects by characteristics; Select objects enclosed in a marquee; Select object groups and nested object groups; Select faces and edges in Live Paint groups; Group or ungroup objects; Isolate objects; Save object selections; Select objects using layers and nested selection; Select objects using the Magic Wand tool.
+Contents: Manage objects; Object selection methods and preferences; Select objects; Select objects by characteristics; Select objects enclosed in a marquee; Select object groups and nested object groups; Select faces and edges in Live Paint groups; Group or ungroup objects; Isolate objects; Save object selections; Select objects using layers and nested selection; Select objects using the Magic Wand tool.
 
 ### Select objects
 

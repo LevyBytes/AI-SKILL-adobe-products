@@ -6,7 +6,7 @@ Search Last updated on Mar 27, 2026
 
 Get a handle on what rendering and exporting your projects in After Effects really involves. You'll learn to pick the rendering options that suit you, render compositions, manage export settings, and more.
 
-Topics in this article:
+Contents:
 
 - Rendering and exporting overview
 - What is rendering?

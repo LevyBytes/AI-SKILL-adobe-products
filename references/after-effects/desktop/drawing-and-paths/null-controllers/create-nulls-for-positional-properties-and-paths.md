@@ -4,7 +4,7 @@ Search Last updated on Apr 2, 2025
 
 Learn to create Nulls for controlling positional properties and paths, simplifying animation with enhanced control and efficiency.
 
-Topics on this page:
+Contents:
 
 - Create Null controllers for Positional properties
 - Possible use cases

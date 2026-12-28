@@ -1,6 +1,6 @@
 # Merge Data
 
-Covers: Automation and scripting; Data merging overview; Merge data; Data source files overview; Set up target documents; Add QR codes to merged documents; Add and edit data fields; Update, remove, or replace data source files; Preview records in the target document; Edit data field placeholders; Set content placement options; Merge records.
+Contents: Automation and scripting; Data merging overview; Merge data; Data source files overview; Set up target documents; Add QR codes to merged documents; Add and edit data fields; Update, remove, or replace data source files; Preview records in the target document; Edit data field placeholders; Set content placement options; Merge records.
 
 ### Merge data
 

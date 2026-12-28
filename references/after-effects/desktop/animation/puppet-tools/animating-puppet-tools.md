@@ -6,7 +6,7 @@ Search Last updated on Apr 30, 2026
 
 Bring characters and artwork to life in After Effects, using the Puppet tools' pins and deformation controls for supple, lifelike motion.
 
-On this page:
+Contents:
 
 - Basics of Legacy Puppet tool
 - Manually animate an image with the Puppet tools

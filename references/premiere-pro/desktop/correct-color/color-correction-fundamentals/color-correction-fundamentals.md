@@ -1,6 +1,6 @@
 # Color Correction Fundamentals
 
-Covers: Correct color; Color grading overview; Basic color correction options; Color settings; Create and edit multiple Lumetri Color effects; Color correction workflow.
+Contents: Correct color; Color grading overview; Basic color correction options; Color settings; Create and edit multiple Lumetri Color effects; Color correction workflow.
 
 ### Color correction fundamentals
 

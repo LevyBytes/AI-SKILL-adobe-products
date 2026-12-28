@@ -6,7 +6,7 @@ Search Last updated on Mar 27, 2026
 
 Take a tour of what the Preferences dialog box offers and the things this menu lets you do.
 
-On this page:
+Contents:
 
 - Reset preferences
 - Reveal preferences

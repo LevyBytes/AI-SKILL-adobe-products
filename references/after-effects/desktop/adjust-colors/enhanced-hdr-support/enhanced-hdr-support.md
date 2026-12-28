@@ -4,7 +4,7 @@ Search Last updated on Apr 2, 2025
 
 Learn about previewing your work in HDR to view exactly how it will appear on HDR-capable high-end monitors once exported.
 
-On this page:
+Contents:
 
 - Create an HDR project
 - Color managed formats in After Effects

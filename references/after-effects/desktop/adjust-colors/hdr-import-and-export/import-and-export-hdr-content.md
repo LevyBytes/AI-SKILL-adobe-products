@@ -4,7 +4,7 @@ Search Last updated on Mar 27, 2026
 
 Learn the process of importing HDR content and how to export your final compositions while maintaining the HDR quality.
 
-On this page:
+Contents:
 
 - About CICP
 - Import HDR content
